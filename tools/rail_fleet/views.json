@@ -1,0 +1,322 @@
+{
+  "cab-Drive094": [
+    "Porter",
+    "Strasburg Thomas · Cab view",
+    "The forward view looks through the right round window beside the boiler."
+  ],
+  "Porter-start": [
+    "Porter",
+    "Strasburg Thomas",
+    "Cylinder drains open below the running boards during departure."
+  ],
+  "Porter-closed": [
+    "Porter",
+    "Valves closed",
+    "The two outer safety valves stay closed at 175 psi with the whistle off."
+  ],
+  "Porter-safety": [
+    "Porter",
+    "Safety valves at 180 psi",
+    "Each plume starts at the slotted ring and follows its casting, 25° outboard."
+  ],
+  "Porter-whistle": [
+    "Porter",
+    "Whistle test",
+    "The whistle operates separately. Both safety outlets remain shut."
+  ],
+  "Porter-rods": [
+    "Porter",
+    "Strasburg Thomas · Reverse",
+    "The long main rod runs from the rear driver to the crosshead. The side rod turns with all three crankpins."
+  ],
+  "cab-Drive001": [
+    "M",
+    "475 · Cab view",
+    "The engineer looks along the running board through the front window."
+  ],
+  "cab-Stoke001": [
+    "M",
+    "475 · Fireman",
+    "The fireman sits on the other side, next to the bell cord. The panel shows the tender supplies."
+  ],
+  "Class-M-forward": [
+    "M",
+    "475 · Baker motion",
+    "The yoke carries the upper bearings. The lower journal remains fixed."
+  ],
+  "Class-M-linkage": [
+    "M",
+    "475 · Full forward",
+    "The two upper pins move with the reversing yoke. The crank drives the eccentric rod below."
+  ],
+  "Class-M-reverse": [
+    "M",
+    "475 · Full reverse",
+    "With the gear reversed, the radius bar moves to the opposite side of the bell crank."
+  ],
+  "Class-M-tender": [
+    "M",
+    "475 · Tender trucks",
+    "The four wheelsets turn separately from the restored sideframes."
+  ],
+  "cab-Drive041": [
+    "J",
+    "611 · Cab view",
+    "The view follows the right side of the streamlined boiler, with the large sliding window to the right."
+  ],
+  "Class-J-forward": [
+    "J",
+    "611 · Forward gear",
+    "Forward position of the Baker reversing linkage on the J."
+  ],
+  "Class-J-reverse": [
+    "J",
+    "611 · Reverse gear",
+    "The reversing mechanism swings to the opposite side of center."
+  ],
+  "J-drains": [
+    "J",
+    "611 · Pulling away",
+    "The two visible cylinder outlets discharge below the steam chest. The main and coupling rods move together."
+  ],
+  "cab-Drive021": [
+    "E-10-a",
+    "Green Mountain 89 · Cab view",
+    "The seating position is inboard of the cab side. The initial view clears the boiler."
+  ],
+  "cab-Stoke025": [
+    "E-10-a",
+    "Green Mountain 89 · Fireman",
+    "The fireman looks out on the opposite side, with access to the firing panel."
+  ],
+  "Mogul-motion": [
+    "E-10-a",
+    "89 · Driver motion",
+    "The side rod follows all three crankpins. The main rod runs back from the crosshead."
+  ],
+  "Mogul-tender": [
+    "E-10-a",
+    "89 · Tender",
+    "The four rotating axles sit inside two restored tender trucks. The reservoirs and frame remain level."
+  ],
+  "cab-Drive063": [
+    "O-9-a",
+    "SRC 31 · Cab view",
+    "The cab looks past the firebox through the narrow forward opening."
+  ],
+  "O9-drivers": [
+    "O-9-a",
+    "Three coupled axles",
+    "The large bearing on the middle crankpin of No. 31 takes the load from the red main rod."
+  ],
+  "O9-forward": [
+    "O-9-a",
+    "Forward on No. 31",
+    "Look between the drivers for the long slot just behind the rocker. The block is near the top at 75% forward cutoff."
+  ],
+  "O9-reverse": [
+    "O-9-a",
+    "Reverse on No. 31",
+    "The expansion link lifts, putting the block at the opposite end of the slot. The rocker pivot and the guide stay fixed."
+  ],
+  "cab-Drive027": [
+    "D16sb",
+    "1223 · Film livery · Cab view",
+    "The film livery uses the same crew positions as the other 1223 variants."
+  ],
+  "D16-rocker": [
+    "D16sb",
+    "The film engine’s rocker",
+    "The small lever above the main rod drives the upper slide behind the white guide. Hello, Dolly! uses the same repaired motion as PRR 1223."
+  ],
+  "cab-Drive050": [
+    "E2",
+    "7002 · 1902 · Cab view",
+    "The original E2 has its own 185 psi setting. The seat cushion sits lower on the box."
+  ],
+  "E2-drivers": [
+    "E2",
+    "7002 · 1902 drivers",
+    "The side rod connects the two driver pins. The main rod continues toward the crosshead on the right."
+  ],
+  "E2-rocker": [
+    "E2",
+    "7002 · Upper rocker",
+    "The arm above the crosshead connects to the motion between the frames."
+  ],
+  "E2-eccentrics": [
+    "E2",
+    "7002 · Between the frames",
+    "The paired eccentrics and straps move the link on each side of the axle."
+  ],
+  "cab-Stoke052": [
+    "E2a",
+    "8063 · Fireman",
+    "The fireman now has a seat on the wood platform opposite the engineer."
+  ],
+  "E2a-inside": [
+    "E2a",
+    "PRR 8063 · between the frames",
+    "The paired eccentrics ride on the axle inside the driving wheels. Follow the four rods out toward the links."
+  ],
+  "E2a-rockers": [
+    "E2a",
+    "The other ends of the rods",
+    "Two slotted links flank the inside of the frame. The lower rocker takes motion from the sliding block and transfers it to the valve."
+  ],
+  "cab-Drive051": [
+    "E7s",
+    "7002 · 1939 · Cab view",
+    "The crew position is inboard of the window sill and aligned with the forward window."
+  ],
+  "E7s-drivers": [
+    "E7s",
+    "PRR 7002 · 1939",
+    "The gold-lined drivers have a common side rod. The main rod to the crosshead rises as the locomotive pulls away."
+  ],
+  "E7s-rocker": [
+    "E7s",
+    "The E7s piston valve",
+    "The rocker moves the upper stem above the crosshead. This later 7002 uses a different valve timing profile from the original E2."
+  ],
+  "cab-Drive049": [
+    "K4s",
+    "3730 · Cab view",
+    "The driver looks through the small forward opening beyond the firebox."
+  ],
+  "K4s-forward": [
+    "K4s",
+    "3730 · Forward gear",
+    "The radius bar runs from the lower half of the expansion link toward the valve at the right. The return crank drives the link from below."
+  ],
+  "K4s-reverse": [
+    "K4s",
+    "3730 · Reverse gear",
+    "The lifting arm has raised the radius bar into the upper half of the same link."
+  ],
+  "cab-Drive054": [
+    "A5s",
+    "94 · Cab view",
+    "The cab view looks through the right-hand opening toward the switching lead."
+  ],
+  "A5-running": [
+    "A5s",
+    "PRR 94 under power",
+    "The two joints in context during a forward start. The short return crank drives the upper linkage while the crosshead slides along the guide."
+  ],
+  "A5-return": [
+    "A5s",
+    "PRR 94’s rear crank",
+    "The small arm on the main pin now turns with this wheel. Its mate on the other side has its own setting."
+  ],
+  "A5-lever": [
+    "A5s",
+    "The upper joint on PRR 94",
+    "The radius bar reaches the top of the combination lever. There used to be a gap of 0.80 stud here. The lower end follows the crosshead."
+  ],
+  "cab-Drive059": [
+    "A4b",
+    "Reading 1187 · Cab view",
+    "The seat angles toward the controls while the initial view looks past the speaking tube."
+  ],
+  "A4b-drain": [
+    "A4b",
+    "1187 · Crosshead and guides",
+    "The piston rod follows the crosshead between the guides. Steam clears below the cylinder on departure."
+  ],
+  "cab-Drive076": [
+    "SW8",
+    "SRC 8618 · Cab view",
+    "The engineer sits diagonally. The camera looks along the hood toward the track."
+  ],
+  "SW8-cab": [
+    "SW8",
+    "8618 · Under power",
+    "Load, transition, rpm, fuel flow and pipe pressure with the engine running."
+  ],
+  "SW8-truck": [
+    "SW8",
+    "Mavis · Forward truck",
+    "The two wheelsets rotate in the sideframes. This view shows the springs and the brake rigging above the axles."
+  ],
+  "cab-Drive065": [
+    "GE 44-ton",
+    "SRC 33 · Cab view",
+    "The view clears the hood. The power and air gauges use the switcher's own settings."
+  ],
+  "GE-cab": [
+    "GE 44-ton",
+    "GE · Under power",
+    "The twin-engine switcher has its own load curve and field control."
+  ],
+  "GE-twin": [
+    "GE 44-ton",
+    "9331 · Twin exhausts",
+    "As the generator takes load, both engine exhausts respond on opposite ends of the cab."
+  ],
+  "cab-Drive031": [
+    "Lady",
+    "Lady · Cab view",
+    "The forward view compensates for the seat facing across the cab."
+  ],
+  "Lady-rods": [
+    "Lady",
+    "Lady pulling away",
+    "The side rod joins the driver pins while the main rod follows the sliding crosshead. This view also shows the open cylinder drains."
+  ],
+  "cab-Drive017": [
+    "Dummy",
+    "Dummy Thomas · Cab view",
+    "The helper warning and air readings replace the propulsion controls."
+  ],
+  "Replica-tow": [
+    "Dummy",
+    "Dummy Thomas · Mavis assisting",
+    "The SW8 pushes at coupling speed. The replica rolls on three axles with its air pipe charged."
+  ],
+  "Replica-rod": [
+    "Dummy",
+    "Dummy Thomas · Side rod",
+    "All three crankpins move with the axles while the helper pulls back."
+  ],
+  "cab-Drive057": [
+    "Percy",
+    "Percy · Cab view",
+    "The helper supplies traction. The replica retains the signals and air display."
+  ],
+  "Percy-helper": [
+    "Percy",
+    "Percy · Strasburg Thomas assisting",
+    "The working tank engine supplies all the pulling force and charges both brake systems."
+  ],
+  "Percy-rod": [
+    "Percy",
+    "Percy · Return run",
+    "The crankpin drives the crosshead along the guides as the helper pulls forward."
+  ],
+  "Coupled": [
+    "Cars",
+    "475 · Coupled on a curve",
+    "Both knuckles stay interlocked as the couplers pivot between the vehicles."
+  ],
+  "Bethlehem-flat": [
+    "Cars",
+    "Bethlehem flat · Paradise",
+    "The two wheelsets turn inside the sideframes on the angled siding."
+  ],
+  "Boxcar-wheelsets": [
+    "Cars",
+    "Boxcar · Wheelsets",
+    "The fixed frame, bolster and rotating wheels use separate geometry."
+  ],
+  "Hopper-truck": [
+    "Cars",
+    "Hopper · Axle and spring detail",
+    "The shaft and the two wheels now turn together."
+  ],
+  "Vintage-boxcar": [
+    "Cars",
+    "Vintage freight · Boxcar",
+    "The restored truck sits below the sill with the neighboring car coupled."
+  ]
+}

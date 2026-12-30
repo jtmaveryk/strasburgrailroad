@@ -1,0 +1,91 @@
+{
+  "save": {
+    "location": "TeamCreate",
+    "status": "Saved",
+    "version": 6204,
+    "message": "Saved to Roblox."
+  },
+  "editAudit": {
+    "grips": 4,
+    "axles": 13,
+    "contacts": 26,
+    "dials": 7,
+    "couplers": 2,
+    "maxGap": 0.03500097990036011,
+    "maxOffset": 0.00013496700557880104,
+    "parts": 208,
+    "motors": 4
+  },
+  "context": "Single-player Studio Play. Isolated Adonis loader during tests, restored in Edit. A disposable copy of the board handler used a BindableEvent instead of a mouse click. The client sent normal preview and spawn requests.",
+  "access": {
+    "rank249": {
+      "menu": false,
+      "preview": false,
+      "spawn": false,
+      "seat": false
+    },
+    "rank250": {
+      "menu": true,
+      "seat": true,
+      "previewParts": 108,
+      "spawn": true,
+      "duplicate": "Track occupied"
+    },
+    "rankLoss": {
+      "operators": 0,
+      "seatReleased": true,
+      "brake": 4
+    }
+  },
+  "assembly": {
+    "parts": 208,
+    "anchoredAfterSpawn": 0,
+    "singlePartAssemblies": 0
+  },
+  "remote": {
+    "enginesSelected": [
+      "Nº 90",
+      "Nº 765"
+    ],
+    "speedScales": [
+      50,
+      80
+    ],
+    "fireAndBell": true,
+    "deselected": true,
+    "stock765": {
+      "readySeconds": 24.65,
+      "boilerPSI": 209,
+      "airPSI": 95,
+      "whistlePlaying": true,
+      "bellPlaying": true,
+      "pumpLoaded": true,
+      "forwardStuds": 13.1,
+      "reverseStuds": -13.15,
+      "parkedBrake": 4
+    }
+  },
+  "cab": {
+    "note": "Play-only callback harness invoked lever handlers, bypassing pointer input. Viewport remained 1x1. The mesh inspection used a separate projection from Studio mesh data.",
+    "direction": 1,
+    "independent": 1,
+    "trainBrake": 3,
+    "throttle": 1,
+    "gaugesEnabled": 7,
+    "cameraEntered": "Scriptable",
+    "cameraRestored": "Custom",
+    "gaugeHiddenOnExit": true
+  },
+  "remotePicking": {
+    "note": "Side-on grid of 81 model-filtered rays per region in Play, including empty space within mesh bounds. Enabled queries on the same parts in Edit.",
+    "boiler": 80,
+    "cab": 57,
+    "firebox": 71,
+    "tender": 69
+  },
+  "untested": [
+    "Rendered Studio appearance and pointer input",
+    "Multiplayer",
+    "Full-speed or loaded running"
+  ]
+}

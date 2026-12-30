@@ -1,0 +1,2285 @@
+{
+  "templates": {
+    "stock-042": {
+      "track": "Left",
+      "name": "N&W Class J #611 Snow",
+      "active": true,
+      "pass": 24485976,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.2 611.Versionlist.Snowy.Model"
+      ]
+    },
+    "stock-030": {
+      "track": "Left",
+      "name": "IV 475 (1999)",
+      "active": true,
+      "pass": 27097680,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.475.Versionlist.IV 475 (1999).Model"
+      ]
+    },
+    "stock-057": {
+      "track": "Right",
+      "name": "Percy",
+      "active": true,
+      "pass": 767935676,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.1 Thomas.Versionlist.Percy.Model"
+      ]
+    },
+    "stock-096": {
+      "track": "Left",
+      "name": "The bite of 475",
+      "active": true,
+      "pass": 100659579,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.The bite of 475.Versionlist.Excavated.Model"
+      ]
+    },
+    "stock-093": {
+      "track": "Right",
+      "name": "Strasburg Mavis",
+      "active": true,
+      "pass": 767935676,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.1 Thomas.Versionlist.Mavis.Model"
+      ]
+    },
+    "stock-040": {
+      "track": "Left",
+      "name": "N&W 475 Snow",
+      "active": true,
+      "pass": 27097901,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.Christmas Engines.Versionlist.N&W 475 Snow.Model"
+      ]
+    },
+    "stock-037": {
+      "track": "Left",
+      "name": "N&W 475 (2019)",
+      "active": true,
+      "pass": 27097680,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.475.Versionlist.N&W 475 (2019).Model"
+      ]
+    },
+    "stock-083": {
+      "track": "Right",
+      "active": true,
+      "name": "SRC 90 Present Day",
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Free.90.Model"
+      ]
+    },
+    "stock-078": {
+      "track": "Left",
+      "name": "SRC 89 Christmas Lights",
+      "active": true,
+      "pass": 27097901,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.Christmas Engines.Versionlist.SRC 89 Christmas Lights.Model"
+      ]
+    },
+    "stock-081": {
+      "track": "Left",
+      "name": "SRC 90 Christmas Lights",
+      "active": true,
+      "pass": 27097901,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.Christmas Engines.Versionlist.SRC 90 Christmas Lights.Model"
+      ]
+    },
+    "stock-061": {
+      "track": "Station 3",
+      "name": "SRC \"Cinder Catcher\" Lounge Car w/ regen ANTILAG",
+      "active": true,
+      "pass": 20024369,
+      "refs": [
+        "Workspace.Spawners.Coach Spawner.ClickDetector.Script.ScreenGui.Gamepass.cinder.Model"
+      ]
+    },
+    "stock-036": {
+      "track": "Left",
+      "name": "N&W 475 (2017-2018)",
+      "active": true,
+      "pass": 27097680,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.475.Versionlist.N&W 475 (2017-2018).Model"
+      ]
+    },
+    "stock-024": {
+      "track": "Right",
+      "name": "GMR V4",
+      "active": true,
+      "pass": 674969381,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.89.Versionlist.GMR V4.Model"
+      ]
+    },
+    "stock-027": {
+      "track": "Left",
+      "name": "Hello Dolly",
+      "active": true,
+      "pass": 675895618,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.3 PRR 1223.Versionlist.Hello Dollree.Model"
+      ]
+    },
+    "stock-046": {
+      "active": false,
+      "name": "Open Car #99 \"Valley View\"",
+      "refs": []
+    },
+    "stock-071": {
+      "track": "Left",
+      "name": "SRC 475 (2014 1)",
+      "active": true,
+      "pass": 27097680,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.475.Versionlist.SRC 475 (2014 1).Model"
+      ]
+    },
+    "stock-094": {
+      "track": "Right",
+      "name": "Strasburg Thomas",
+      "active": true,
+      "pass": 767935676,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.1 Thomas.Versionlist.Strasburg Thomas.Model"
+      ]
+    },
+    "stock-062": {
+      "track": "Left",
+      "active": true,
+      "name": "SRC 31 (2000)",
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Free.7312.Versionlist.SRC 31 (2000-2006).Model"
+      ]
+    },
+    "stock-065": {
+      "track": "Right",
+      "active": true,
+      "name": "SRC 33",
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Free.33.Versionlist.S.R.C. 33.Model"
+      ]
+    },
+    "stock-045": {
+      "active": false,
+      "name": "Open Car #99 \"Valley View\"",
+      "refs": []
+    },
+    "stock-052": {
+      "track": "Left",
+      "name": "PRR 8063",
+      "active": true,
+      "pass": 24061736,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.4 PRR 7002.Versionlist.PRR 8063.Model"
+      ]
+    },
+    "stock-008": {
+      "active": false,
+      "name": "Coach No.65 \"Walnut Hollow\"",
+      "refs": []
+    },
+    "stock-049": {
+      "track": "Right",
+      "name": "PRR 3730 K4",
+      "active": true,
+      "pass": 1030807648,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.2 611.Versionlist.N&W 611.Model"
+      ]
+    },
+    "stock-048": {
+      "track": "Left",
+      "name": "PRR 1223 Penn Special",
+      "active": true,
+      "pass": 675895618,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.3 PRR 1223.Versionlist.Penn Special.Model"
+      ]
+    },
+    "stock-015": {
+      "active": false,
+      "name": "Combine No.60 \"Donald E.L. Hallock\"",
+      "refs": []
+    },
+    "stock-017": {
+      "track": "Right",
+      "name": "Dummy Thomas",
+      "active": true,
+      "pass": 767935676,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.1 Thomas.Versionlist.Thomas.Model"
+      ]
+    },
+    "stock-086": {
+      "track": "Right",
+      "name": "SRC Egg 89",
+      "active": true,
+      "pass": 674969381,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.89.Versionlist.SRC Egg 89.Model"
+      ]
+    },
+    "stock-054": {
+      "track": "Right",
+      "name": "PRR 94",
+      "active": true,
+      "pass": 24023742,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.4 PRR 94.Model"
+      ]
+    },
+    "stock-097": {
+      "track": "Right",
+      "name": "USATC  89",
+      "active": true,
+      "pass": 674969381,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.89.Versionlist.USATC 89.Model"
+      ]
+    },
+    "stock-001": {
+      "track": "Left",
+      "name": "N&W 475 (Excursion Livery W/ Whitewalls)",
+      "active": true,
+      "badge": 2407940644249020,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Reward.475.Model"
+      ]
+    },
+    "stock-047": {
+      "track": "Left",
+      "name": "PRR 1223",
+      "active": true,
+      "badge": 1571976186608150,
+      "pass": 675895618,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.3 PRR 1223.Versionlist.1223.Model",
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Reward.1223.Model"
+      ]
+    },
+    "stock-101": {
+      "track": "Right",
+      "name": "Yellow V3 89",
+      "active": true,
+      "pass": 674969381,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.89.Versionlist.Yellow V3 89.Model"
+      ]
+    },
+    "stock-073": {
+      "track": "Left",
+      "active": true,
+      "name": "SRC 7312",
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Free.7312.Versionlist.CN 7312.Model"
+      ]
+    },
+    "stock-099": {
+      "track": "Right",
+      "name": "Yellow V1 89",
+      "active": true,
+      "pass": 674969381,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.89.Versionlist.Yellow V1 89.Model"
+      ]
+    },
+    "stock-066": {
+      "track": "Right",
+      "name": "SRC 4",
+      "active": true,
+      "badge": 2124770967,
+      "pass": 27877534,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.9     4.Versionlist.SRC 4.Model",
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Reward.SRC 4.Model"
+      ]
+    },
+    "stock-059": {
+      "track": "Right",
+      "name": "RDG 1887",
+      "active": true,
+      "badge": 2124770967,
+      "pass": 27877534,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.9     4.Versionlist.RDG 1187.Model"
+      ]
+    },
+    "stock-095": {
+      "active": false,
+      "name": "Strasburg Thomas",
+      "refs": []
+    },
+    "stock-055": {
+      "active": false,
+      "name": "PRR Business Coach",
+      "refs": []
+    },
+    "stock-077": {
+      "track": "Right",
+      "active": true,
+      "name": "SRC 89",
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Free.89.Model"
+      ]
+    },
+    "stock-010": {
+      "active": false,
+      "name": "Coach No.72 \"Mill Creek\"",
+      "refs": []
+    },
+    "stock-089": {
+      "active": false,
+      "name": "SRC Vintage Set \"Rutland 9194\" Boxcar",
+      "refs": []
+    },
+    "stock-035": {
+      "track": "Left",
+      "name": "N&W \"382\" (2019)",
+      "active": true,
+      "pass": 27097680,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.475.Versionlist.N&W \"382\" (2019).Model"
+      ]
+    },
+    "stock-076": {
+      "track": "Right",
+      "active": true,
+      "name": "SRC 8618",
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Free.8618.Model"
+      ]
+    },
+    "stock-084": {
+      "track": "Left",
+      "name": "SRC 90 Snow",
+      "active": true,
+      "pass": 27097901,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.Christmas Engines.Versionlist.SRC 90 Snow.Model"
+      ]
+    },
+    "stock-012": {
+      "active": false,
+      "name": "Coach No.96 \"William McFarlan\"",
+      "refs": []
+    },
+    "stock-100": {
+      "track": "Right",
+      "name": "Yellow V2 89",
+      "active": true,
+      "pass": 674969381,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.89.Versionlist.Yellow V2 89.Model"
+      ]
+    },
+    "stock-090": {
+      "track": "Station 3",
+      "name": "Santa Fe Coaches",
+      "active": true,
+      "pass": 865225237,
+      "refs": [
+        "Workspace.Spawners.Coach Spawner.ClickDetector.Script.ScreenGui.Gamepass.atsf.Model"
+      ]
+    },
+    "stock-053": {
+      "track": "Right",
+      "active": true,
+      "name": "PRR 9331",
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Free.33.Versionlist.P.R.R. 9331.Model"
+      ]
+    },
+    "stock-079": {
+      "track": "Left",
+      "name": "SRC 89 Snow",
+      "active": true,
+      "pass": 27097901,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.Christmas Engines.Versionlist.SRC 89 Snow.Model"
+      ]
+    },
+    "stock-016": {
+      "active": false,
+      "name": "Combine No.60 \"Donald E.L. Hallock\"",
+      "refs": []
+    },
+    "stock-058": {
+      "track": "Station 2",
+      "name": "Powhatan Arrow",
+      "active": true,
+      "pass": 24485976,
+      "refs": [
+        "Workspace.Spawners.Coach Spawner.ClickDetector.Script.ScreenGui.Gamepass.powhatan.Model"
+      ]
+    },
+    "stock-022": {
+      "track": "Right",
+      "name": "GMR V2",
+      "active": true,
+      "pass": 674969381,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.89.Versionlist.GMR V2.Model"
+      ]
+    },
+    "stock-006": {
+      "active": false,
+      "name": "Coach No.59 \"Grasshopper Level\"",
+      "refs": []
+    },
+    "stock-085": {
+      "track": "Right",
+      "name": "SRC 911",
+      "active": true,
+      "pass": 674969381,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.89.Versionlist.SRC 911.Model"
+      ]
+    },
+    "stock-087": {
+      "track": "Right",
+      "name": "SRC GW 90",
+      "active": true,
+      "pass": 20024605,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.5 SRC 90.Versionlist.GW 90.Model"
+      ]
+    },
+    "stock-002": {
+      "track": "Left",
+      "name": "AT&SF 576",
+      "active": true,
+      "pass": 20024735,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.Joke Engines.Versionlist.AT&SF 576.Model"
+      ]
+    },
+    "stock-075": {
+      "track": "Left",
+      "name": "SRC 7312 Snow",
+      "active": true,
+      "pass": 27097901,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.Christmas Engines.Versionlist.SRC 7312 Snow.Model"
+      ]
+    },
+    "stock-023": {
+      "track": "Right",
+      "name": "GMR V3 ",
+      "active": true,
+      "pass": 674969381,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.89.Versionlist.GMR V3.Model"
+      ]
+    },
+    "stock-088": {
+      "track": "Right",
+      "name": "SRC GW 90 2013",
+      "active": true,
+      "pass": 20024605,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.5 SRC 90.Versionlist.GW 90 2013.Model"
+      ]
+    },
+    "stock-067": {
+      "track": "Left",
+      "name": "SRC 475 (1993-1995)",
+      "active": true,
+      "pass": 27097680,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.475.Versionlist.SRC 475 (1993-1995).Model"
+      ]
+    },
+    "stock-021": {
+      "track": "Right",
+      "name": "GMR V1 ",
+      "active": true,
+      "pass": 674969381,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.89.Versionlist.GMR V1.Model"
+      ]
+    },
+    "stock-063": {
+      "track": "Left",
+      "active": true,
+      "name": "SRC 31 (60's)",
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Free.7312.Versionlist.SRC 31 (1960s).Model"
+      ]
+    },
+    "stock-018": {
+      "track": "Yard South",
+      "active": true,
+      "name": "Empty FlatCar Freight Set Paradise",
+      "refs": [
+        "Workspace.Spawners.Paradise Freight Spawner.ClickDetector.Script.ScreenGui.Free.Empties.Model"
+      ]
+    },
+    "stock-091": {
+      "track": "Left",
+      "name": "SilverStar",
+      "active": true,
+      "pass": 20024735,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.Joke Engines.Versionlist.SilverStar.Model"
+      ]
+    },
+    "stock-038": {
+      "track": "Left",
+      "active": true,
+      "name": "N&W 475 (2020-2021)",
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Free.475.Model"
+      ]
+    },
+    "stock-092": {
+      "track": "Left",
+      "name": "Slopeback 90",
+      "active": true,
+      "pass": 20024735,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.Joke Engines.Versionlist.Slopeback 90.Model"
+      ]
+    },
+    "stock-043": {
+      "track": "Left",
+      "name": "N&W M Class #475 repaired",
+      "active": true,
+      "pass": 100659579,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.The bite of 475.Versionlist.Excavated.Model"
+      ]
+    },
+    "stock-029": {
+      "track": "Station 1",
+      "active": true,
+      "name": "Hourly Coaches",
+      "refs": [
+        "Workspace.Spawners.Coach Spawner.ClickDetector.Script.ScreenGui.Free.Hourly.Model"
+      ]
+    },
+    "stock-072": {
+      "track": "Left",
+      "name": "SRC 475 (2014 2)",
+      "active": true,
+      "pass": 27097680,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.475.Versionlist.SRC 475 (2014 2).Model"
+      ]
+    },
+    "stock-039": {
+      "track": "Left",
+      "name": "N&W 475 Christmas Lights",
+      "active": true,
+      "pass": 27097901,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.Christmas Engines.Versionlist.N&W 475 Christmas Lights.Model"
+      ]
+    },
+    "stock-028": {
+      "track": "Yard Mid",
+      "active": true,
+      "name": "Hopper Freight",
+      "refs": [
+        "Workspace.Spawners.Freight Spawner.ClickDetector.Script.ScreenGui.Free.Hopper.Model"
+      ]
+    },
+    "stock-069": {
+      "track": "Left",
+      "name": "SRC 475 (2005-2012)",
+      "active": true,
+      "pass": 27097680,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.475.Versionlist.SRC 475 (2005-2012).Model"
+      ]
+    },
+    "stock-044": {
+      "active": false,
+      "name": "Open Car  #73 \"Pleasant  View\"",
+      "refs": []
+    },
+    "stock-033": {
+      "track": "Yard South",
+      "active": true,
+      "name": "Mixed Freight Set Paradise",
+      "refs": [
+        "Workspace.Spawners.Paradise Freight Spawner.ClickDetector.Script.ScreenGui.Free.Mixed.Model"
+      ]
+    },
+    "stock-080": {
+      "track": "Right",
+      "name": "SRC 90 1980s",
+      "active": true,
+      "pass": 20024605,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.5 SRC 90.Versionlist.SRC 90 1980s.Model"
+      ]
+    },
+    "stock-064": {
+      "track": "Left",
+      "active": true,
+      "name": "SRC 31 (80's)",
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Free.7312.Versionlist.SRC 31 (1980s).Model"
+      ]
+    },
+    "stock-074": {
+      "track": "Left",
+      "name": "SRC 7312 Christmas Lights",
+      "active": true,
+      "pass": 27097901,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.Christmas Engines.Versionlist.SRC 7312 Christmas Lights.Model"
+      ]
+    },
+    "stock-041": {
+      "track": "Left",
+      "name": "N&W Class J #611",
+      "active": true,
+      "pass": 24485976,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.2 611.Versionlist.N&W 611.Model"
+      ]
+    },
+    "stock-034": {
+      "track": "Left",
+      "name": "N&W \"382\" (2010)",
+      "active": true,
+      "pass": 27097680,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.475.Versionlist.N&W \"382\" (2010).Model"
+      ]
+    },
+    "stock-004": {
+      "track": "Yard Mid",
+      "active": true,
+      "name": "BoxCar Freight Set",
+      "refs": [
+        "Workspace.Spawners.Freight Spawner.ClickDetector.Script.ScreenGui.Free.Box.Model"
+      ]
+    },
+    "stock-070": {
+      "track": "Left",
+      "name": "SRC 475 (2013>2015-2016)",
+      "active": true,
+      "pass": 27097680,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.475.Versionlist.SRC 475 (2013>2015-2016).Model"
+      ]
+    },
+    "stock-098": {
+      "track": "Yard Mid",
+      "name": "Vintage Freight",
+      "active": true,
+      "pass": 865225237,
+      "refs": [
+        "Workspace.Spawners.Freight Spawner.ClickDetector.Script.ScreenGui.Gamepass.Vintage.Model"
+      ]
+    },
+    "stock-014": {
+      "active": false,
+      "name": "Coaches",
+      "refs": []
+    },
+    "stock-025": {
+      "track": "Right",
+      "name": "GMR V5",
+      "active": true,
+      "pass": 674969381,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.89.Versionlist.GMR V5.Model"
+      ]
+    },
+    "stock-060": {
+      "track": "Right",
+      "name": "SRC  90 13-23",
+      "active": true,
+      "pass": 20024605,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.5 SRC 90.Versionlist.SRC 90 13-23.Model"
+      ]
+    },
+    "stock-068": {
+      "track": "Left",
+      "name": "SRC 475 (1996-1998/2000-2004)",
+      "active": true,
+      "pass": 27097680,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.475.Versionlist.SRC 475 (1996-1998/2000-2004).Model"
+      ]
+    },
+    "stock-051": {
+      "track": "Left",
+      "name": "PRR 7002 1939",
+      "active": true,
+      "badge": 387140976444796,
+      "pass": 24061736,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.4 PRR 7002.Versionlist.PRR 7002 1939.Model",
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Reward.PRR 7002 1939.Model"
+      ]
+    },
+    "stock-013": {
+      "active": false,
+      "name": "Coach No.96 \"William McFarlan\"",
+      "refs": []
+    },
+    "stock-032": {
+      "track": "Yard South",
+      "active": true,
+      "name": "Mixed Freight Set",
+      "refs": [
+        "Workspace.Spawners.Freight Spawner.ClickDetector.Script.ScreenGui.Free.Mixed.Model"
+      ]
+    },
+    "stock-005": {
+      "active": false,
+      "name": "Cagney #3",
+      "refs": []
+    },
+    "stock-009": {
+      "active": false,
+      "name": "Coach No.70 \"Cherry Crest\"",
+      "refs": []
+    },
+    "stock-020": {
+      "track": "Yard South",
+      "active": true,
+      "name": "FlatCar Freight Set Paradise",
+      "refs": [
+        "Workspace.Spawners.Paradise Freight Spawner.ClickDetector.Script.ScreenGui.Free.Flatcar.Model"
+      ]
+    },
+    "stock-019": {
+      "track": "Yard South",
+      "active": true,
+      "name": "FlatCar Freight Set",
+      "refs": [
+        "Workspace.Spawners.Freight Spawner.ClickDetector.Script.ScreenGui.Free.Flatcar.Model"
+      ]
+    },
+    "stock-082": {
+      "track": "Right",
+      "name": "SRC 90 Egg",
+      "active": true,
+      "pass": 20024605,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.5 SRC 90.Versionlist.SRC 90 Egg.Model"
+      ]
+    },
+    "stock-003": {
+      "track": "Right",
+      "name": "Black Livery 89",
+      "active": true,
+      "pass": 674969381,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.89.Versionlist.Black Livery 89.Model"
+      ]
+    },
+    "stock-050": {
+      "track": "Left",
+      "name": "PRR 7002 1902",
+      "active": true,
+      "pass": 24061736,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.4 PRR 7002.Versionlist.PRR 7002 1902.Model"
+      ]
+    },
+    "stock-031": {
+      "track": "Right",
+      "name": "Lady",
+      "active": true,
+      "pass": 767935676,
+      "refs": [
+        "Workspace.Spawners.Engine spawner.ClickDetector.Script.ScreenGui.Gamepass.1 Thomas.Versionlist.Lady.Model"
+      ]
+    },
+    "stock-056": {
+      "track": "Station 2",
+      "name": "Pennsylvania Coach Set",
+      "active": true,
+      "pass": 27181100,
+      "refs": [
+        "Workspace.Spawners.Coach Spawner.ClickDetector.Script.ScreenGui.Gamepass.prr.Model"
+      ]
+    },
+    "stock-007": {
+      "active": false,
+      "name": "Coach No.62 \"Gobblers Knob\"",
+      "refs": []
+    },
+    "stock-026": {
+      "track": "Station 2",
+      "active": true,
+      "name": "Half Hourly Coaches",
+      "refs": [
+        "Workspace.Spawners.Coach Spawner.ClickDetector.Script.ScreenGui.Free.Half.Model"
+      ]
+    },
+    "stock-011": {
+      "active": false,
+      "name": "Coach No.72 \"Mill Creek\"",
+      "refs": []
+    }
+  },
+  "counts": {
+    "stock-042": {
+      "track": "Left",
+      "cosmetic": 3791,
+      "script": 16,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "N&W Class J #611 Snow",
+      "seats": 5,
+      "anchor": 5659,
+      "selected": true,
+      "parts": 5660,
+      "n": 8067
+    },
+    "stock-030": {
+      "track": "Left",
+      "cosmetic": 353,
+      "script": 5,
+      "localScript": 2,
+      "modules": 0,
+      "tagged": 0,
+      "name": "IV 475 (1999)",
+      "seats": 7,
+      "anchor": 932,
+      "selected": true,
+      "parts": 933,
+      "n": 1515
+    },
+    "stock-057": {
+      "track": "Right",
+      "cosmetic": 18,
+      "script": 7,
+      "localScript": 2,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Percy",
+      "seats": 4,
+      "anchor": 149,
+      "selected": true,
+      "parts": 149,
+      "n": 372
+    },
+    "stock-096": {
+      "track": "Left",
+      "cosmetic": 335,
+      "script": 5,
+      "localScript": 2,
+      "modules": 0,
+      "tagged": 0,
+      "name": "The bite of 475",
+      "seats": 7,
+      "anchor": 953,
+      "selected": true,
+      "parts": 954,
+      "n": 1566
+    },
+    "stock-093": {
+      "track": "Right",
+      "cosmetic": 112,
+      "script": 1,
+      "localScript": 0,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Strasburg Mavis",
+      "seats": 4,
+      "anchor": 367,
+      "selected": true,
+      "parts": 367,
+      "n": 526
+    },
+    "stock-040": {
+      "track": "Left",
+      "cosmetic": 349,
+      "script": 5,
+      "localScript": 2,
+      "modules": 0,
+      "tagged": 0,
+      "name": "N&W 475 Snow",
+      "seats": 7,
+      "anchor": 945,
+      "selected": true,
+      "parts": 946,
+      "n": 1534
+    },
+    "stock-037": {
+      "track": "Left",
+      "cosmetic": 354,
+      "script": 5,
+      "localScript": 2,
+      "modules": 0,
+      "tagged": 0,
+      "name": "N&W 475 (2019)",
+      "seats": 7,
+      "anchor": 922,
+      "selected": true,
+      "parts": 923,
+      "n": 1491
+    },
+    "stock-083": {
+      "track": "Right",
+      "cosmetic": 966,
+      "script": 4,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "SRC 90 Present Day",
+      "seats": 3,
+      "anchor": 1879,
+      "selected": true,
+      "parts": 1880,
+      "n": 2546
+    },
+    "stock-078": {
+      "track": "Left",
+      "cosmetic": 536,
+      "script": 5,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "SRC 89 Christmas Lights",
+      "seats": 4,
+      "anchor": 1510,
+      "selected": true,
+      "parts": 1511,
+      "n": 2070
+    },
+    "stock-081": {
+      "track": "Left",
+      "cosmetic": 561,
+      "script": 4,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "SRC 90 Christmas Lights",
+      "seats": 4,
+      "anchor": 1851,
+      "selected": true,
+      "parts": 1852,
+      "n": 2477
+    },
+    "stock-061": {
+      "track": "Station 3",
+      "cosmetic": 16,
+      "script": 1,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "SRC \"Cinder Catcher\" Lounge Car w/ regen ANTILAG",
+      "seats": 40,
+      "anchor": 136,
+      "selected": true,
+      "parts": 136,
+      "n": 202
+    },
+    "stock-036": {
+      "track": "Left",
+      "cosmetic": 352,
+      "script": 5,
+      "localScript": 2,
+      "modules": 0,
+      "tagged": 0,
+      "name": "N&W 475 (2017-2018)",
+      "seats": 7,
+      "anchor": 922,
+      "selected": true,
+      "parts": 923,
+      "n": 1492
+    },
+    "stock-024": {
+      "track": "Right",
+      "cosmetic": 543,
+      "script": 5,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "GMR V4",
+      "seats": 4,
+      "anchor": 1170,
+      "selected": true,
+      "parts": 1171,
+      "n": 1660
+    },
+    "stock-027": {
+      "track": "Left",
+      "cosmetic": 1842,
+      "script": 8,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Hello Dolly",
+      "seats": 3,
+      "anchor": 2915,
+      "selected": true,
+      "parts": 2916,
+      "n": 3628
+    },
+    "stock-046": {
+      "cosmetic": 0,
+      "script": 2,
+      "localScript": 0,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Open Car #99 \"Valley View\"",
+      "seats": 0,
+      "anchor": 587,
+      "selected": false,
+      "parts": 587,
+      "n": 678
+    },
+    "stock-071": {
+      "track": "Left",
+      "cosmetic": 354,
+      "script": 5,
+      "localScript": 2,
+      "modules": 0,
+      "tagged": 0,
+      "name": "SRC 475 (2014 1)",
+      "seats": 7,
+      "anchor": 922,
+      "selected": true,
+      "parts": 923,
+      "n": 1492
+    },
+    "stock-094": {
+      "track": "Right",
+      "cosmetic": 73,
+      "script": 9,
+      "localScript": 2,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Strasburg Thomas",
+      "seats": 5,
+      "anchor": 332,
+      "selected": true,
+      "parts": 332,
+      "n": 667
+    },
+    "stock-062": {
+      "track": "Left",
+      "cosmetic": 388,
+      "script": 4,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "SRC 31 (2000)",
+      "seats": 6,
+      "anchor": 916,
+      "selected": true,
+      "parts": 917,
+      "n": 1259
+    },
+    "stock-065": {
+      "track": "Right",
+      "cosmetic": 55,
+      "script": 0,
+      "localScript": 0,
+      "modules": 0,
+      "tagged": 0,
+      "name": "SRC 33",
+      "seats": 4,
+      "anchor": 221,
+      "selected": true,
+      "parts": 221,
+      "n": 336
+    },
+    "stock-045": {
+      "cosmetic": 0,
+      "script": 5,
+      "localScript": 0,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Open Car #99 \"Valley View\"",
+      "seats": 0,
+      "anchor": 584,
+      "selected": false,
+      "parts": 584,
+      "n": 683
+    },
+    "stock-052": {
+      "track": "Left",
+      "cosmetic": 1956,
+      "script": 5,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "PRR 8063",
+      "seats": 3,
+      "anchor": 2597,
+      "selected": true,
+      "parts": 2598,
+      "n": 2981
+    },
+    "stock-008": {
+      "cosmetic": 0,
+      "script": 5,
+      "localScript": 0,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Coach No.65 \"Walnut Hollow\"",
+      "seats": 0,
+      "anchor": 703,
+      "selected": false,
+      "parts": 703,
+      "n": 972
+    },
+    "stock-049": {
+      "track": "Right",
+      "cosmetic": 2246,
+      "script": 5,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "PRR 3730 K4",
+      "seats": 3,
+      "anchor": 2955,
+      "selected": true,
+      "parts": 2956,
+      "n": 3519
+    },
+    "stock-048": {
+      "track": "Left",
+      "cosmetic": 1904,
+      "script": 4,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "PRR 1223 Penn Special",
+      "seats": 3,
+      "anchor": 3383,
+      "selected": true,
+      "parts": 3384,
+      "n": 4178
+    },
+    "stock-015": {
+      "cosmetic": 0,
+      "script": 5,
+      "localScript": 0,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Combine No.60 \"Donald E.L. Hallock\"",
+      "seats": 0,
+      "anchor": 466,
+      "selected": false,
+      "parts": 466,
+      "n": 701
+    },
+    "stock-017": {
+      "track": "Right",
+      "cosmetic": 6,
+      "script": 7,
+      "localScript": 2,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Dummy Thomas",
+      "seats": 4,
+      "anchor": 136,
+      "selected": true,
+      "parts": 136,
+      "n": 354
+    },
+    "stock-086": {
+      "track": "Right",
+      "cosmetic": 588,
+      "script": 5,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "SRC Egg 89",
+      "seats": 4,
+      "anchor": 1215,
+      "selected": true,
+      "parts": 1216,
+      "n": 1728
+    },
+    "stock-054": {
+      "track": "Right",
+      "cosmetic": 784,
+      "script": 4,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "PRR 94",
+      "seats": 4,
+      "anchor": 1669,
+      "selected": true,
+      "parts": 1670,
+      "n": 2143
+    },
+    "stock-097": {
+      "track": "Right",
+      "cosmetic": 627,
+      "script": 5,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "USATC  89",
+      "seats": 4,
+      "anchor": 1355,
+      "selected": true,
+      "parts": 1356,
+      "n": 1907
+    },
+    "stock-001": {
+      "track": "Left",
+      "cosmetic": 368,
+      "script": 5,
+      "localScript": 2,
+      "modules": 0,
+      "tagged": 0,
+      "name": "N&W 475 (Excursion Livery W/ Whitewalls)",
+      "seats": 7,
+      "anchor": 941,
+      "selected": true,
+      "parts": 942,
+      "n": 1513
+    },
+    "stock-047": {
+      "track": "Left",
+      "cosmetic": 1882,
+      "script": 3,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "PRR 1223",
+      "seats": 3,
+      "anchor": 3343,
+      "selected": true,
+      "parts": 3344,
+      "n": 4124
+    },
+    "stock-101": {
+      "track": "Right",
+      "cosmetic": 519,
+      "script": 5,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Yellow V3 89",
+      "seats": 4,
+      "anchor": 1172,
+      "selected": true,
+      "parts": 1173,
+      "n": 1675
+    },
+    "stock-073": {
+      "track": "Left",
+      "cosmetic": 383,
+      "script": 4,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "SRC 7312",
+      "seats": 6,
+      "anchor": 893,
+      "selected": true,
+      "parts": 894,
+      "n": 1237
+    },
+    "stock-099": {
+      "track": "Right",
+      "cosmetic": 516,
+      "script": 5,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Yellow V1 89",
+      "seats": 4,
+      "anchor": 1164,
+      "selected": true,
+      "parts": 1165,
+      "n": 1663
+    },
+    "stock-066": {
+      "track": "Right",
+      "cosmetic": 92,
+      "script": 9,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "SRC 4",
+      "seats": 4,
+      "anchor": 543,
+      "selected": true,
+      "parts": 544,
+      "n": 1009
+    },
+    "stock-059": {
+      "track": "Right",
+      "cosmetic": 86,
+      "script": 9,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "RDG 1887",
+      "seats": 4,
+      "anchor": 505,
+      "selected": true,
+      "parts": 506,
+      "n": 970
+    },
+    "stock-095": {
+      "cosmetic": 0,
+      "script": 23,
+      "localScript": 5,
+      "modules": 1,
+      "tagged": 0,
+      "name": "Strasburg Thomas",
+      "seats": 5,
+      "anchor": 331,
+      "selected": false,
+      "parts": 331,
+      "n": 678
+    },
+    "stock-055": {
+      "cosmetic": 0,
+      "script": 10,
+      "localScript": 3,
+      "modules": 2,
+      "tagged": 0,
+      "name": "PRR Business Coach",
+      "seats": 15,
+      "anchor": 523,
+      "selected": false,
+      "parts": 523,
+      "n": 865
+    },
+    "stock-077": {
+      "track": "Right",
+      "cosmetic": 517,
+      "script": 5,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "SRC 89",
+      "seats": 4,
+      "anchor": 1077,
+      "selected": true,
+      "parts": 1078,
+      "n": 1625
+    },
+    "stock-010": {
+      "cosmetic": 0,
+      "script": 4,
+      "localScript": 0,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Coach No.72 \"Mill Creek\"",
+      "seats": 0,
+      "anchor": 401,
+      "selected": false,
+      "parts": 401,
+      "n": 625
+    },
+    "stock-089": {
+      "cosmetic": 0,
+      "script": 6,
+      "localScript": 0,
+      "modules": 0,
+      "tagged": 0,
+      "name": "SRC Vintage Set \"Rutland 9194\" Boxcar",
+      "seats": 2,
+      "anchor": 95,
+      "selected": false,
+      "parts": 95,
+      "n": 173
+    },
+    "stock-035": {
+      "track": "Left",
+      "cosmetic": 354,
+      "script": 5,
+      "localScript": 2,
+      "modules": 0,
+      "tagged": 0,
+      "name": "N&W \"382\" (2019)",
+      "seats": 7,
+      "anchor": 922,
+      "selected": true,
+      "parts": 923,
+      "n": 1496
+    },
+    "stock-076": {
+      "track": "Right",
+      "cosmetic": 112,
+      "script": 1,
+      "localScript": 0,
+      "modules": 0,
+      "tagged": 0,
+      "name": "SRC 8618",
+      "seats": 4,
+      "anchor": 369,
+      "selected": true,
+      "parts": 369,
+      "n": 536
+    },
+    "stock-084": {
+      "track": "Left",
+      "cosmetic": 561,
+      "script": 4,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "SRC 90 Snow",
+      "seats": 4,
+      "anchor": 1460,
+      "selected": true,
+      "parts": 1461,
+      "n": 2085
+    },
+    "stock-012": {
+      "cosmetic": 0,
+      "script": 4,
+      "localScript": 0,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Coach No.96 \"William McFarlan\"",
+      "seats": 0,
+      "anchor": 390,
+      "selected": false,
+      "parts": 390,
+      "n": 619
+    },
+    "stock-100": {
+      "track": "Right",
+      "cosmetic": 515,
+      "script": 5,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Yellow V2 89",
+      "seats": 4,
+      "anchor": 1112,
+      "selected": true,
+      "parts": 1113,
+      "n": 1615
+    },
+    "stock-090": {
+      "track": "Station 3",
+      "cosmetic": 31,
+      "script": 4,
+      "localScript": 4,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Santa Fe Coaches",
+      "seats": 15,
+      "anchor": 1474,
+      "selected": true,
+      "parts": 1478,
+      "n": 2263
+    },
+    "stock-053": {
+      "track": "Right",
+      "cosmetic": 55,
+      "script": 0,
+      "localScript": 0,
+      "modules": 0,
+      "tagged": 0,
+      "name": "PRR 9331",
+      "seats": 4,
+      "anchor": 228,
+      "selected": true,
+      "parts": 228,
+      "n": 342
+    },
+    "stock-079": {
+      "track": "Left",
+      "cosmetic": 536,
+      "script": 5,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "SRC 89 Snow",
+      "seats": 4,
+      "anchor": 1119,
+      "selected": true,
+      "parts": 1120,
+      "n": 1678
+    },
+    "stock-016": {
+      "cosmetic": 0,
+      "script": 5,
+      "localScript": 0,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Combine No.60 \"Donald E.L. Hallock\"",
+      "seats": 0,
+      "anchor": 466,
+      "selected": false,
+      "parts": 466,
+      "n": 701
+    },
+    "stock-058": {
+      "track": "Station 2",
+      "cosmetic": 6,
+      "script": 0,
+      "localScript": 0,
+      "modules": 8,
+      "tagged": 0,
+      "name": "Powhatan Arrow",
+      "seats": 10,
+      "anchor": 635,
+      "selected": true,
+      "parts": 635,
+      "n": 1086
+    },
+    "stock-022": {
+      "track": "Right",
+      "cosmetic": 543,
+      "script": 5,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "GMR V2",
+      "seats": 4,
+      "anchor": 1144,
+      "selected": true,
+      "parts": 1145,
+      "n": 1634
+    },
+    "stock-006": {
+      "cosmetic": 0,
+      "script": 6,
+      "localScript": 0,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Coach No.59 \"Grasshopper Level\"",
+      "seats": 0,
+      "anchor": 387,
+      "selected": false,
+      "parts": 387,
+      "n": 614
+    },
+    "stock-085": {
+      "track": "Right",
+      "cosmetic": 632,
+      "script": 5,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "SRC 911",
+      "seats": 4,
+      "anchor": 1210,
+      "selected": true,
+      "parts": 1211,
+      "n": 1763
+    },
+    "stock-087": {
+      "track": "Right",
+      "cosmetic": 969,
+      "script": 6,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "SRC GW 90",
+      "seats": 3,
+      "anchor": 1888,
+      "selected": true,
+      "parts": 1889,
+      "n": 2493
+    },
+    "stock-002": {
+      "track": "Left",
+      "cosmetic": 507,
+      "script": 5,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "AT&SF 576",
+      "seats": 4,
+      "anchor": 1072,
+      "selected": true,
+      "parts": 1073,
+      "n": 1617
+    },
+    "stock-075": {
+      "track": "Left",
+      "cosmetic": 381,
+      "script": 4,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "SRC 7312 Snow",
+      "seats": 6,
+      "anchor": 900,
+      "selected": true,
+      "parts": 901,
+      "n": 1248
+    },
+    "stock-023": {
+      "track": "Right",
+      "cosmetic": 541,
+      "script": 5,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "GMR V3 ",
+      "seats": 4,
+      "anchor": 1146,
+      "selected": true,
+      "parts": 1147,
+      "n": 1636
+    },
+    "stock-088": {
+      "track": "Right",
+      "cosmetic": 561,
+      "script": 4,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "SRC GW 90 2013",
+      "seats": 4,
+      "anchor": 1451,
+      "selected": true,
+      "parts": 1452,
+      "n": 2080
+    },
+    "stock-067": {
+      "track": "Left",
+      "cosmetic": 354,
+      "script": 5,
+      "localScript": 2,
+      "modules": 0,
+      "tagged": 0,
+      "name": "SRC 475 (1993-1995)",
+      "seats": 7,
+      "anchor": 932,
+      "selected": true,
+      "parts": 933,
+      "n": 1515
+    },
+    "stock-021": {
+      "track": "Right",
+      "cosmetic": 543,
+      "script": 5,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "GMR V1 ",
+      "seats": 4,
+      "anchor": 1122,
+      "selected": true,
+      "parts": 1123,
+      "n": 1612
+    },
+    "stock-063": {
+      "track": "Left",
+      "cosmetic": 412,
+      "script": 4,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "SRC 31 (60's)",
+      "seats": 6,
+      "anchor": 981,
+      "selected": true,
+      "parts": 982,
+      "n": 1344
+    },
+    "stock-018": {
+      "track": "Yard South",
+      "cosmetic": 0,
+      "script": 0,
+      "localScript": 0,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Empty FlatCar Freight Set Paradise",
+      "seats": 0,
+      "anchor": 111,
+      "selected": true,
+      "parts": 111,
+      "n": 284
+    },
+    "stock-091": {
+      "track": "Left",
+      "cosmetic": 473,
+      "script": 5,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "SilverStar",
+      "seats": 4,
+      "anchor": 1019,
+      "selected": true,
+      "parts": 1020,
+      "n": 1523
+    },
+    "stock-038": {
+      "track": "Left",
+      "cosmetic": 353,
+      "script": 5,
+      "localScript": 2,
+      "modules": 0,
+      "tagged": 0,
+      "name": "N&W 475 (2020-2021)",
+      "seats": 7,
+      "anchor": 924,
+      "selected": true,
+      "parts": 925,
+      "n": 1496
+    },
+    "stock-092": {
+      "track": "Left",
+      "cosmetic": 961,
+      "script": 6,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Slopeback 90",
+      "seats": 3,
+      "anchor": 2122,
+      "selected": true,
+      "parts": 2123,
+      "n": 2717
+    },
+    "stock-043": {
+      "track": "Left",
+      "cosmetic": 359,
+      "script": 5,
+      "localScript": 2,
+      "modules": 0,
+      "tagged": 0,
+      "name": "N&W M Class #475 repaired",
+      "seats": 7,
+      "anchor": 919,
+      "selected": true,
+      "parts": 920,
+      "n": 1486
+    },
+    "stock-029": {
+      "track": "Station 1",
+      "cosmetic": 85,
+      "script": 8,
+      "localScript": 8,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Hourly Coaches",
+      "seats": 299,
+      "anchor": 2038,
+      "selected": true,
+      "parts": 2038,
+      "n": 4044
+    },
+    "stock-072": {
+      "track": "Left",
+      "cosmetic": 355,
+      "script": 5,
+      "localScript": 2,
+      "modules": 0,
+      "tagged": 0,
+      "name": "SRC 475 (2014 2)",
+      "seats": 7,
+      "anchor": 922,
+      "selected": true,
+      "parts": 923,
+      "n": 1492
+    },
+    "stock-039": {
+      "track": "Left",
+      "cosmetic": 349,
+      "script": 5,
+      "localScript": 2,
+      "modules": 0,
+      "tagged": 0,
+      "name": "N&W 475 Christmas Lights",
+      "seats": 7,
+      "anchor": 1453,
+      "selected": true,
+      "parts": 1454,
+      "n": 2047
+    },
+    "stock-028": {
+      "track": "Yard Mid",
+      "cosmetic": 0,
+      "script": 0,
+      "localScript": 0,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Hopper Freight",
+      "seats": 0,
+      "anchor": 333,
+      "selected": true,
+      "parts": 336,
+      "n": 533
+    },
+    "stock-069": {
+      "track": "Left",
+      "cosmetic": 352,
+      "script": 5,
+      "localScript": 2,
+      "modules": 0,
+      "tagged": 0,
+      "name": "SRC 475 (2005-2012)",
+      "seats": 7,
+      "anchor": 924,
+      "selected": true,
+      "parts": 925,
+      "n": 1494
+    },
+    "stock-044": {
+      "cosmetic": 0,
+      "script": 5,
+      "localScript": 0,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Open Car  #73 \"Pleasant  View\"",
+      "seats": 32,
+      "anchor": 616,
+      "selected": false,
+      "parts": 616,
+      "n": 715
+    },
+    "stock-033": {
+      "track": "Yard South",
+      "cosmetic": 0,
+      "script": 3,
+      "localScript": 0,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Mixed Freight Set Paradise",
+      "seats": 0,
+      "anchor": 697,
+      "selected": true,
+      "parts": 697,
+      "n": 1660
+    },
+    "stock-080": {
+      "track": "Right",
+      "cosmetic": 971,
+      "script": 4,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "SRC 90 1980s",
+      "seats": 3,
+      "anchor": 1893,
+      "selected": true,
+      "parts": 1894,
+      "n": 2489
+    },
+    "stock-064": {
+      "track": "Left",
+      "cosmetic": 406,
+      "script": 4,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "SRC 31 (80's)",
+      "seats": 6,
+      "anchor": 968,
+      "selected": true,
+      "parts": 969,
+      "n": 1331
+    },
+    "stock-074": {
+      "track": "Left",
+      "cosmetic": 379,
+      "script": 4,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "SRC 7312 Christmas Lights",
+      "seats": 6,
+      "anchor": 1133,
+      "selected": true,
+      "parts": 1134,
+      "n": 1482
+    },
+    "stock-041": {
+      "track": "Left",
+      "cosmetic": 3791,
+      "script": 16,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "N&W Class J #611",
+      "seats": 5,
+      "anchor": 5648,
+      "selected": true,
+      "parts": 5649,
+      "n": 8056
+    },
+    "stock-034": {
+      "track": "Left",
+      "cosmetic": 358,
+      "script": 5,
+      "localScript": 2,
+      "modules": 0,
+      "tagged": 0,
+      "name": "N&W \"382\" (2010)",
+      "seats": 7,
+      "anchor": 924,
+      "selected": true,
+      "parts": 925,
+      "n": 1498
+    },
+    "stock-004": {
+      "track": "Yard Mid",
+      "cosmetic": 6,
+      "script": 0,
+      "localScript": 0,
+      "modules": 0,
+      "tagged": 0,
+      "name": "BoxCar Freight Set",
+      "seats": 0,
+      "anchor": 168,
+      "selected": true,
+      "parts": 168,
+      "n": 308
+    },
+    "stock-070": {
+      "track": "Left",
+      "cosmetic": 352,
+      "script": 5,
+      "localScript": 2,
+      "modules": 0,
+      "tagged": 0,
+      "name": "SRC 475 (2013>2015-2016)",
+      "seats": 7,
+      "anchor": 922,
+      "selected": true,
+      "parts": 923,
+      "n": 1493
+    },
+    "stock-098": {
+      "track": "Yard Mid",
+      "cosmetic": 6,
+      "script": 0,
+      "localScript": 0,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Vintage Freight",
+      "seats": 4,
+      "anchor": 1563,
+      "selected": true,
+      "parts": 1570,
+      "n": 2043
+    },
+    "stock-014": {
+      "cosmetic": 0,
+      "script": 18,
+      "localScript": 0,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Coaches",
+      "seats": 0,
+      "anchor": 213,
+      "selected": false,
+      "parts": 213,
+      "n": 349
+    },
+    "stock-025": {
+      "track": "Right",
+      "cosmetic": 543,
+      "script": 5,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "GMR V5",
+      "seats": 4,
+      "anchor": 1170,
+      "selected": true,
+      "parts": 1171,
+      "n": 1660
+    },
+    "stock-060": {
+      "track": "Right",
+      "cosmetic": 561,
+      "script": 4,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "SRC  90 13-23",
+      "seats": 4,
+      "anchor": 1448,
+      "selected": true,
+      "parts": 1449,
+      "n": 2057
+    },
+    "stock-068": {
+      "track": "Left",
+      "cosmetic": 353,
+      "script": 5,
+      "localScript": 2,
+      "modules": 0,
+      "tagged": 0,
+      "name": "SRC 475 (1996-1998/2000-2004)",
+      "seats": 7,
+      "anchor": 932,
+      "selected": true,
+      "parts": 933,
+      "n": 1515
+    },
+    "stock-051": {
+      "track": "Left",
+      "cosmetic": 1919,
+      "script": 5,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "PRR 7002 1939",
+      "seats": 4,
+      "anchor": 2558,
+      "selected": true,
+      "parts": 2559,
+      "n": 2948
+    },
+    "stock-013": {
+      "cosmetic": 0,
+      "script": 5,
+      "localScript": 0,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Coach No.96 \"William McFarlan\"",
+      "seats": 0,
+      "anchor": 387,
+      "selected": false,
+      "parts": 387,
+      "n": 617
+    },
+    "stock-032": {
+      "track": "Yard South",
+      "cosmetic": 4,
+      "script": 2,
+      "localScript": 0,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Mixed Freight Set",
+      "seats": 0,
+      "anchor": 947,
+      "selected": true,
+      "parts": 947,
+      "n": 1541
+    },
+    "stock-005": {
+      "cosmetic": 0,
+      "script": 9,
+      "localScript": 3,
+      "modules": 1,
+      "tagged": 0,
+      "name": "Cagney #3",
+      "seats": 2,
+      "anchor": 187,
+      "selected": false,
+      "parts": 187,
+      "n": 352
+    },
+    "stock-009": {
+      "cosmetic": 0,
+      "script": 5,
+      "localScript": 0,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Coach No.70 \"Cherry Crest\"",
+      "seats": 0,
+      "anchor": 376,
+      "selected": false,
+      "parts": 376,
+      "n": 602
+    },
+    "stock-020": {
+      "track": "Yard South",
+      "cosmetic": 0,
+      "script": 0,
+      "localScript": 0,
+      "modules": 0,
+      "tagged": 0,
+      "name": "FlatCar Freight Set Paradise",
+      "seats": 0,
+      "anchor": 171,
+      "selected": true,
+      "parts": 171,
+      "n": 482
+    },
+    "stock-019": {
+      "track": "Yard South",
+      "cosmetic": 0,
+      "script": 0,
+      "localScript": 0,
+      "modules": 0,
+      "tagged": 0,
+      "name": "FlatCar Freight Set",
+      "seats": 0,
+      "anchor": 232,
+      "selected": true,
+      "parts": 232,
+      "n": 663
+    },
+    "stock-082": {
+      "track": "Right",
+      "cosmetic": 971,
+      "script": 6,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "SRC 90 Egg",
+      "seats": 3,
+      "anchor": 1917,
+      "selected": true,
+      "parts": 1918,
+      "n": 2520
+    },
+    "stock-003": {
+      "track": "Right",
+      "cosmetic": 516,
+      "script": 5,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Black Livery 89",
+      "seats": 4,
+      "anchor": 1093,
+      "selected": true,
+      "parts": 1094,
+      "n": 1593
+    },
+    "stock-050": {
+      "track": "Left",
+      "cosmetic": 1808,
+      "script": 5,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "PRR 7002 1902",
+      "seats": 4,
+      "anchor": 2395,
+      "selected": true,
+      "parts": 2396,
+      "n": 2790
+    },
+    "stock-031": {
+      "track": "Right",
+      "cosmetic": 34,
+      "script": 3,
+      "localScript": 1,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Lady",
+      "seats": 4,
+      "anchor": 113,
+      "selected": true,
+      "parts": 113,
+      "n": 271
+    },
+    "stock-056": {
+      "track": "Station 2",
+      "cosmetic": 34,
+      "script": 5,
+      "localScript": 5,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Pennsylvania Coach Set",
+      "seats": 15,
+      "anchor": 1877,
+      "selected": true,
+      "parts": 1877,
+      "n": 3310
+    },
+    "stock-007": {
+      "cosmetic": 0,
+      "script": 5,
+      "localScript": 0,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Coach No.62 \"Gobblers Knob\"",
+      "seats": 0,
+      "anchor": 387,
+      "selected": false,
+      "parts": 387,
+      "n": 613
+    },
+    "stock-026": {
+      "track": "Station 2",
+      "cosmetic": 131,
+      "script": 5,
+      "localScript": 5,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Half Hourly Coaches",
+      "seats": 213,
+      "anchor": 1480,
+      "selected": true,
+      "parts": 1480,
+      "n": 2935
+    },
+    "stock-011": {
+      "cosmetic": 0,
+      "script": 6,
+      "localScript": 0,
+      "modules": 0,
+      "tagged": 0,
+      "name": "Coach No.72 \"Mill Creek\"",
+      "seats": 0,
+      "anchor": 401,
+      "selected": false,
+      "parts": 401,
+      "n": 627
+    }
+  },
+  "build": {
+    "couplingScripts": 534,
+    "duration": 10.598186599985638,
+    "csgSkipped": 180,
+    "mergedParts": 1477,
+    "bells": 26,
+    "particles": 1166,
+    "cab": 69,
+    "lights": 609,
+    "powered": 218,
+    "hinges": 310,
+    "incompleteRemoved": 1000,
+    "rolling": 164,
+    "noQuery": 36918,
+    "removedScripts": 1957,
+    "deleteButtons": 168,
+    "automatic": 31814,
+    "capped": 319,
+    "controllers": 110,
+    "unions": 57,
+    "parts": 105903,
+    "aligned": 2,
+    "noTouch": 60008,
+    "unionTriangles": 16572,
+    "truckClearance": 16,
+    "brokenProxy": 69,
+    "shadowless": 58526,
+    "weldScripts": 195,
+    "muted": 205,
+    "orphanChuff": 12,
+    "lightShadows": 594,
+    "whistles": 82,
+    "trim": 47515,
+    "surfaceGroups": 115,
+    "mouseGivers": 43,
+    "rotate": 839,
+    "wheelGuards": 23,
+    "trimCollision": 3088,
+    "instructions": 36,
+    "cylinderButtons": 94,
+    "bellScripts": 112,
+    "duplicateClanger": 9,
+    "speedSteam": 7,
+    "anchorAtSpawn": 8,
+    "pennants": 68,
+    "missingPennants": 20,
+    "ticketDoors": 3,
+    "unpowered": 42,
+    "bulbs": 741,
+    "pulses": 4,
+    "flags": 2,
+    "wheelClearance": 6,
+    "absentFlags": 3,
+    "berth": 3,
+    "specialConstraints": 16,
+    "absentCouplers": 8,
+    "scriptsBeforeFinalBinding": 833
+  }
+}

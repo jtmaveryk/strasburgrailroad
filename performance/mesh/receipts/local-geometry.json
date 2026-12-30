@@ -1,0 +1,86 @@
+[
+  {
+    "name": "RailGeometry",
+    "count": 923,
+    "input": 1886,
+    "pending": [
+      3242,
+      3455,
+      3793
+    ],
+    "bytes": 20995041,
+    "sha256": "bce6602716b28b77c08050a347c48fd59251ebacccf4c943c7eb40f73f1bee4a"
+  },
+  {
+    "name": "RailCoaches",
+    "count": 150,
+    "input": 184,
+    "pending": [
+      513
+    ],
+    "bytes": 7070081,
+    "sha256": "c8a636601287f9e50fbb33deb9f60721b05d882b1c3e8bb4ce32e2afa624eec7"
+  },
+  {
+    "name": "RailDisplays",
+    "count": 658,
+    "input": 770,
+    "pending": [
+      3242
+    ],
+    "bytes": 18533337,
+    "sha256": "7f5adb6e3b1cc7d64325465a482a7c42f0f38c2bc17002ce0e0a384fa93ebfcc"
+  },
+  {
+    "name": "RailFinishing",
+    "count": 80,
+    "input": 119,
+    "pending": [
+      2303
+    ],
+    "bytes": 2563972,
+    "sha256": "0d978f3e69b793284c17f6d260c4b0eb2b40ed765d70975b08b0e42012671cd2"
+  },
+  {
+    "name": "RailSurfaceCheck",
+    "count": 5,
+    "input": 39,
+    "pending": [
+      513
+    ],
+    "bytes": 122766,
+    "sha256": "c63c67a417b65653ab70a4568cd2a156d08c7ddc564c9d8fe94b6874f8a87e74"
+  },
+  {
+    "file": "RailSourceRead.rbxlx",
+    "length": 37872352,
+    "sha256": "f680ceb1c68966f7f8267196629c598047ca0f4d5a97b53758709fbafdd2720b",
+    "sets": [
+      {
+        "name": "Pack1",
+        "count": 659,
+        "bytes": 11759033,
+        "hash": "88bf0d73304fbdc9ce62773b3b1902d42bf3cc43523e18bbe67cf1fafeaeba56"
+      },
+      {
+        "name": "Pack2",
+        "count": 403,
+        "bytes": 6711931,
+        "hash": "0a522e98c492d65e99b96cd85f216d9c18d838925feb6bba62d5e8d00d915faa"
+      },
+      {
+        "name": "Pack3",
+        "count": 191,
+        "bytes": 3864931,
+        "hash": "f730c79df8d3a0ee30334ff2945626bfc30e7ef9bb5be0a8f933b5452be5fce9"
+      },
+      {
+        "name": "Supplement",
+        "count": 10,
+        "bytes": 52714,
+        "hash": "f3c8fd026e70e9bc89ba05309b91a16afd2e75ebf3c274b42f2910f3390d4ec1"
+      }
+    ],
+    "unmatched": 0
+  }
+]

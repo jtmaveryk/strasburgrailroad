@@ -1,0 +1,48 @@
+name: Project checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Repository and Luau
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+          lfs: ${{ github.event_name == 'workflow_dispatch' }}
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: '3.13'
+      - name: Check repository paths, links and LFS pointers
+        run: |
+          git lfs fsck --pointers HEAD
+          python -B tools/check_checkout.py --code-only
+      - name: Compile Luau without running game code
+        run: |
+          zip="$RUNNER_TEMP/luau.zip"
+          curl --fail --location --retry 3 -o "$zip" https://github.com/luau-lang/luau/releases/download/0.751/luau-ubuntu.zip
+          echo "5078ded062b0fbc9a9250974b4bcaa6cd10886c24ca4cefa75ef6ab6bd4af1e9  $zip" | sha256sum -c -
+          unzip -q "$zip" luau-compile -d "$RUNNER_TEMP"
+          chmod +x "$RUNNER_TEMP/luau-compile"
+          git ls-files -z -- '*.luau' | xargs -0 "$RUNNER_TEMP/luau-compile" --null
+      - name: Run offline tests
+        run: python -B -m unittest discover -s tools
+      - name: Verify downloaded assets and saved mesh reports
+        if: github.event_name == 'workflow_dispatch'
+        run: |
+          git lfs fsck --objects HEAD
+          python -B tools/check_checkout.py
+          python -B tools/mesh/verify_all.py --reports-only

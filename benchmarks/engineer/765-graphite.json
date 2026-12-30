@@ -1,0 +1,466 @@
+{
+  "placeId": 5690559708,
+  "stockId": "stock-765",
+  "date": "2026-12-23",
+  "scope": "Studio Edit and Play Solo, Rail Drive 765 only",
+  "archive": {
+    "beforeParts": 270,
+    "afterParts": 284,
+    "instances": 700,
+    "motors": 54,
+    "collisionParts": 31,
+    "meshAssets": 43,
+    "maps": 7,
+    "meshFaces": 204825
+  },
+  "edit": {
+    "Readback765": "43 meshes, 204825 authored triangles, 7 surface maps and 18 skin bones resolved",
+    "Controls765": "765 headlight, two-axis Mars travel, cab lights, cold and hot doors, switch permissions and welds passed",
+    "Cab765": "765 cab travel, drag projection, wheel datums, axle radii, welds and Rail Drive movement passed",
+    "Exterior765": "765 Rail Drive only, 54 motors, lamp travel, water connections, motion and welds passed",
+    "CabFinish765": "765 cab texture, separate continuous smoke and 9 exhaust bands checked on both variants.",
+    "Smokebox765": "765 three engineer and two fireman plates, whistle port, jet, four welds and bidirectional motion passed",
+    "Furnace765": "765 physical bed, welds, ignition, low/high draft, motion, shut-door burn, residual heat, burnout and travel passed",
+    "FurnaceMesh765": "Firebox throat and both door perforations clear",
+    "TenderLamp765": "765 tender beam, rear lens, readiness, reverse, neutral, forward, shutdown and RailTender welds passed",
+    "Paired765": "Two-second paired jets, fade, stop, restart, range, 90 outlets and 18 dynamo releases passed",
+    "Chain765": "765 chains, 402 route samples, 2.297 to 4.884 stud spans, 0.00031 stud maximum endpoint error",
+    "Graphite765": "120 deck hits, expected 120. Mismatches [] • 18/18 lid picks • 4 seats, 15 moving controls, reservoir, materials and independent rig welds",
+    "WaterHatches765": "Three 765 water lids, 150 pivot samples, separate open states, range, role, debounce, 40 studs each way and six water levels passed",
+    "CabLight765": "765 cab light available in crew first-person views only. H/L/M, C/K and F checked.",
+    "CabClearance765": "36909 cab surface samples and control poses clear of four seats with R6 and R15 reference rigs",
+    "MeshFinish765": "Four treads, two shortened footboards, five swept bars, sixteen sash faces and graphite on both faces of the smokebox passed"
+  },
+  "solo": {
+    "spawn": "StockFactory.spawn on stored Rail Drive unit in the engine house",
+    "seating": {
+      "Left relief seat": {
+        "rig": "R15",
+        "autoSat": true,
+        "weld": true,
+        "bodyParts": 15,
+        "rootOffset": "0.000 2.322 0.000",
+        "controls": "absent"
+      },
+      "Right relief seat": {
+        "rig": "R15",
+        "autoSat": true,
+        "weld": true,
+        "bodyParts": 15,
+        "rootOffset": "0.000 2.322 0.000",
+        "controls": "absent"
+      },
+      "FiremanSeat": {
+        "rig": "R15",
+        "autoSat": true,
+        "weld": true,
+        "bodyParts": 15,
+        "rootOffset": "0.000 2.459 0.000",
+        "controls": "hidden"
+      },
+      "Drive": {
+        "rig": "R15",
+        "autoSat": true,
+        "weld": true,
+        "bodyParts": 15,
+        "rootOffset": "0.000 2.484 0.000",
+        "controls": "hidden"
+      }
+    },
+    "clearance": {
+      "samples": 36909,
+      "rig": "R15 in Play Solo. Body-part transforms from the seated local avatar fitted back onto the stock template, sampled in Edit against the mesh surfaces and working control poses.",
+      "penetrationLimitStuds": 0.022,
+      "penetrations": []
+    },
+    "walk": {
+      "walking": [
+        [
+          "Chassis",
+          5.622173309326172,
+          5.139999866485596,
+          5.0277814865112305
+        ],
+        [
+          "Tender deck",
+          7.36187744140625,
+          6.885000228881836,
+          5.028393268585205
+        ],
+        [
+          "Cab floor",
+          7.33003044128418,
+          6.855000019073486,
+          5.02367639541626
+        ],
+        [
+          "Cylinders",
+          7.048978805541992,
+          6.570000171661377,
+          5.003421783447266
+        ],
+        [
+          "Drawbar cover",
+          4.759418487548828,
+          4.28000020980835,
+          5.01463508605957
+        ]
+      ],
+      "boxes": 31,
+      "standing": [
+        [
+          "Cab roof",
+          "Cab roof",
+          "Running",
+          3.78,
+          "Plastic"
+        ],
+        [
+          "Boiler crown",
+          "Boiler crown",
+          "Running",
+          3.82,
+          "Plastic"
+        ],
+        [
+          "Coal bunker",
+          "Coal bunker",
+          "Running",
+          3.82,
+          "Plastic"
+        ],
+        [
+          "Tender deck",
+          "Tender deck",
+          "Running",
+          3.82,
+          "Plastic"
+        ],
+        [
+          "Running board",
+          "Running board",
+          "Running",
+          3.82,
+          "Plastic"
+        ],
+        [
+          "Pilot beam",
+          "Pilot beam",
+          "Running",
+          3.82,
+          "Plastic"
+        ],
+        [
+          "Gangway",
+          "Gangway",
+          "Running",
+          3.82,
+          "Plastic"
+        ],
+        [
+          "Cab floor",
+          "Cab floor",
+          "Running",
+          3.82,
+          "Plastic"
+        ]
+      ]
+    },
+    "hatches": [
+      {
+        "id": 2,
+        "open": true,
+        "server": 103,
+        "client": 103,
+        "pass": true
+      },
+      {
+        "id": 1,
+        "open": true,
+        "server": 103,
+        "client": 103,
+        "pass": true
+      },
+      {
+        "id": 3,
+        "open": true,
+        "server": 103,
+        "client": 103,
+        "pass": true
+      },
+      {
+        "id": 1,
+        "open": false,
+        "server": 0,
+        "client": 0,
+        "pass": true
+      },
+      {
+        "id": 2,
+        "open": false,
+        "server": 0,
+        "client": 0,
+        "pass": true
+      },
+      {
+        "id": 3,
+        "open": false,
+        "server": 0,
+        "client": 0,
+        "pass": true
+      },
+      {
+        "id": 2,
+        "open": true,
+        "server": 103,
+        "client": 103,
+        "pass": true
+      },
+      {
+        "id": 2,
+        "open": false,
+        "server": 0,
+        "client": 0,
+        "pass": true
+      }
+    ],
+    "reserve": {
+      "scenario": "Set the reserve on the test clone before taking a working seat, then restore the unset, full default. Measured surface drop in studs along tank Y with center lid open.",
+      "observations": [
+        [
+          100,
+          0,
+          0,
+          true
+        ],
+        [
+          52,
+          -4.55,
+          -4.55,
+          true
+        ],
+        [
+          12,
+          -8.342,
+          -8.342,
+          true
+        ],
+        [
+          100,
+          0,
+          0,
+          true
+        ]
+      ]
+    },
+    "windows": [
+      {
+        "name": "Left",
+        "goal": true,
+        "delta": 2.79,
+        "ok": true
+      },
+      {
+        "name": "Left",
+        "goal": false,
+        "delta": -2.79,
+        "ok": true
+      },
+      {
+        "name": "Right",
+        "goal": true,
+        "delta": 2.79,
+        "ok": true
+      },
+      {
+        "name": "Right",
+        "goal": false,
+        "delta": -2.79,
+        "ok": true
+      }
+    ],
+    "lampDots": [
+      {
+        "globe": 1,
+        "before": false,
+        "after": true,
+        "serverMatch": true
+      },
+      {
+        "globe": 2,
+        "before": true,
+        "after": false,
+        "serverMatch": true
+      }
+    ],
+    "inputs": [
+      "C entered and exited crew camera",
+      "L toggled steady lamp",
+      "M toggled sweeping lamp",
+      "F opened and closed leaves",
+      "Clicking lever twice from FiremanSeat opened and closed leaves",
+      "J then K then P raised steam and air. Blower did not operate cab lamp."
+    ],
+    "whistle": {
+      "H": {
+        "active": true,
+        "activeFrames": 51,
+        "peakVerticalStuds": 1.204,
+        "released": true,
+        "finalDisplacement": 0
+      },
+      "N": {
+        "active": false,
+        "activeFrames": 0,
+        "peakVerticalStuds": 0,
+        "released": true,
+        "finalDisplacement": 0
+      }
+    },
+    "open": {
+      "rise": 258,
+      "peakCinders": 8,
+      "frames": 148,
+      "drift": 258,
+      "open": true,
+      "extrema": {
+        "spill": [
+          0.9337,
+          1.2399
+        ],
+        "rightLeaf": [
+          -0.553,
+          -0.553
+        ],
+        "flame2": [
+          1.0465,
+          1.5984
+        ],
+        "flame1": [
+          0.945,
+          1.5984
+        ],
+        "leftLeaf": [
+          0.553,
+          0.553
+        ],
+        "vertical": [
+          -0.0689,
+          0.0689
+        ],
+        "horizontal": [
+          -0.1445,
+          0.1445
+        ],
+        "coal": [
+          1.3073,
+          1.7317
+        ],
+        "flame3": [
+          0.8932,
+          1.7928
+        ]
+      }
+    },
+    "closed": {
+      "rise": 218,
+      "peakCinders": 7,
+      "frames": 146,
+      "drift": 218,
+      "open": false,
+      "extrema": {
+        "spill": [
+          0.0324,
+          0.0406
+        ],
+        "rightLeaf": [
+          0,
+          0
+        ],
+        "flame2": [
+          0.9619,
+          1.6949
+        ],
+        "flame1": [
+          0.9606,
+          1.7008
+        ],
+        "leftLeaf": [
+          0,
+          0
+        ],
+        "vertical": [
+          -0.0689,
+          0.0689
+        ],
+        "horizontal": [
+          -0.1445,
+          0.1445
+        ],
+        "coal": [
+          1.3492,
+          1.6855
+        ],
+        "flame3": [
+          1.0709,
+          1.7768
+        ]
+      }
+    },
+    "notes": "Rendering765 sampled the actual forward-light motor and firebox parts over two 2.5 s intervals. Rise and drift are counts of positive vertical and changed lateral steps in visible sparks, not unique particles. The first attempt to click a lid was obstructed by the engine-house roof. The first lamp click used the wrong top bar inset. Repeated using the deck sight line and on-screen button coordinates. The sample rows cover the resulting clicks.",
+    "scriptLog": {
+      "server": "0 entries",
+      "client": "0 entries",
+      "filter": "765, Berkshire motion, installer assets, StockControls, StockFactory and RailDrive90 errors or warnings in returned log history"
+    }
+  },
+  "save": {
+    "location": "TeamCreate",
+    "version": 6396,
+    "publishedByThisPass": false
+  },
+  "comparison": {
+    "checkedPairs": 100,
+    "frame": [
+      1296,
+      764
+    ],
+    "fieldOfView": 70,
+    "stationary": {
+      "pairsWithCentralMode": 98,
+      "measurements": 12001,
+      "exact": 11371,
+      "withinOnePixel": 11803
+    },
+    "moving": {
+      "firingview": {
+        "matched": 8,
+        "count": 9,
+        "shiftStuds": 2.695
+      },
+      "firingpan": {
+        "matched": 9,
+        "count": 9,
+        "shiftStuds": 2.695
+      }
+    },
+    "browser": {
+      "program": "Chrome in local headless mode",
+      "widths": [
+        1520,
+        1048,
+        768,
+        375,
+        320
+      ],
+      "sliders": true,
+      "keyboard": true,
+      "touchWidths": [
+        375,
+        320
+      ],
+      "downloads": "Original JPG byte-for-byte match for reservoir on embedded builds. The folder viewer opens both local JPGs in new tabs.",
+      "embeddedDecoded": 200
+    }
+  }
+}

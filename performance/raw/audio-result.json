@@ -1,0 +1,86 @@
+{
+  "Workspace": {
+    "reasons": {
+      "Access denied": 12
+    },
+    "archived": 12,
+    "missed": [
+      [
+        "Workspace.Man Made Objects.Locomotive.AnimatedBell Kit (Air Auto).Bell.Top.BL.BellLoop",
+        "rbxassetid://5708771274"
+      ],
+      [
+        "Workspace.Prop Wagon.Coupler.Coupler.SoundOpen",
+        "rbxassetid://247466938"
+      ],
+      [
+        "Workspace.Prop Wagon.Coupler.Coupler.SoundClose",
+        "rbxassetid://247466897"
+      ],
+      [
+        "Workspace.Prop Wagon.Coupler.Coupler.SoundOpen",
+        "rbxassetid://247466938"
+      ],
+      [
+        "Workspace.Prop Wagon.Coupler.Coupler.SoundClose",
+        "rbxassetid://247466897"
+      ],
+      [
+        "Workspace.Prop Wagon.Coupler.Coupler.SoundOpen",
+        "rbxassetid://247466938"
+      ],
+      [
+        "Workspace.Prop Wagon.Coupler.Coupler.SoundClose",
+        "rbxassetid://247466897"
+      ],
+      [
+        "Workspace.Prop Wagon.Coupler.Coupler.SoundClose",
+        "rbxassetid://247466897"
+      ],
+      [
+        "Workspace.Prop Wagon.Coupler.Coupler.SoundOpen",
+        "rbxassetid://247466938"
+      ]
+    ],
+    "ids": {
+      "188608071": 1,
+      "263097421": 1,
+      "5253867009": 10
+    }
+  },
+  "RailroadStock": {
+    "reasons": {
+      "Archived": 118,
+      "Invalid asset ID": 12,
+      "Access denied": 75
+    },
+    "archived": 205,
+    "missed": [
+      [
+        "ServerStorage.RailroadStock.PRR Business Coach.RecordPlayer.Loop",
+        "rbxassetid://6076305675"
+      ],
+      [
+        "ServerStorage.RailroadStock.PRR Business Coach.Part.Sound",
+        "rbxassetid://5656824237"
+      ]
+    ],
+    "ids": {
+      "0": 12,
+      "314002449": 2,
+      "1008576387": 21,
+      "2913172740": 5,
+      "6076305675": 2,
+      "7267358842": 4,
+      "6256944154": 4,
+      "5288671641": 5,
+      "6416718586": 5,
+      "4503199855": 2,
+      "5656824237": 25,
+      "5753460942": 28,
+      "6385941565": 9,
+      "5088463592": 68,
+      "6390925302": 13
+    }
+  }
+}

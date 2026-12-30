@@ -1,0 +1,467 @@
+{
+  "save": {
+    "location": "TeamCreate",
+    "status": "Saved",
+    "version": 6185,
+    "message": "Saved to Roblox."
+  },
+  "sources": {
+    "files": {
+      "MainController.server.luau": {
+        "hash": 3657716784,
+        "path": "Workspace.Man Made Objects.Railroad Crossing Signal (w/Gate).ControlBox.MainController",
+        "count": 4
+      },
+      "RankGUI.server.luau": {
+        "hash": 85480571,
+        "path": "Workspace.Running Scripts.RankGUI",
+        "count": 1
+      },
+      "SensorScript.server.luau": {
+        "hash": 2959328971,
+        "path": "Workspace.Man Made Objects.Signal.SensorScript",
+        "count": 1
+      },
+      "SpawnerMenu.client.luau": {
+        "hash": 173532695,
+        "path": "Workspace.Spawners.Paradise Freight Spawner.ClickDetector.Script.ScreenGui.LocalScript",
+        "count": 4
+      },
+      "StockKeys.client.luau": {
+        "hash": 144802852,
+        "path": "StarterPlayer.StarterPlayerScripts.StockKeys",
+        "count": 1
+      },
+      "Foliage.client.luau": {
+        "hash": 2167857949,
+        "path": "StarterGui.Foliage Hider.Frame.ImageButton.LocalScript",
+        "count": 1
+      },
+      "TruckParking.server.luau": {
+        "hash": 3902799213,
+        "path": "Workspace.Roads.Amish Truck.2018 Kenworth W900.Body.VehicleSeat.ATSGiver",
+        "count": 1
+      },
+      "RemainSeated.client.luau": {
+        "hash": 1364965324,
+        "path": "ServerStorage.RailroadStock.Hourly Coaches.squarian.Model.Control.RemainSeated",
+        "count": 24
+      },
+      "TruckReverse.server.luau": {
+        "hash": 670873424,
+        "path": "Workspace.Roads.Amish Truck.2018 Kenworth W900.Lights.Reverse.Part.Rev.Script",
+        "count": 1
+      },
+      "TruckLights.server.luau": {
+        "hash": 2457419484,
+        "path": "Workspace.Roads.Amish Truck.2018 Kenworth W900.Lights.HiBeams.Part.Lights.Script",
+        "count": 29
+      },
+      "Badge.server.luau": {
+        "hash": 1669184843,
+        "path": "Workspace.Badge Giver (open me).Script (click me)",
+        "count": 2
+      },
+      "RailroadTickets.server.luau": {
+        "hash": 1666520670,
+        "path": "ServerScriptService.RailroadTickets",
+        "count": 1
+      },
+      "RailroadEffects.client.luau": {
+        "hash": 2302411068,
+        "path": "StarterPlayer.StarterPlayerScripts.RailroadEffects",
+        "count": 1
+      },
+      "TrainRemote.server.luau": {
+        "hash": 3753566231,
+        "path": "ServerScriptService.TrainRemote",
+        "count": 1
+      },
+      "FlasherCircuitControl.server.luau": {
+        "hash": 2559487049,
+        "path": "Workspace.Man Made Objects.Railroad Crossing Signal (w/Gate).ControlBox.FlasherCircuit.FlasherCircuitControl",
+        "count": 4
+      },
+      "Whistle.client.luau": {
+        "hash": 1479092483,
+        "path": "ServerStorage.RailroadStock.SRC 7312 Christmas Lights.SRC 7312.Locomotive.GUI Drive.Drive.StockWhistle.LocalScript",
+        "count": 83
+      },
+      "Cab.client.luau": {
+        "hash": 3945072852,
+        "path": "ServerStorage.RailroadStock.PRR 9331.Body.GUI Drive.Drive.Car.Frame.LocalScript",
+        "count": 69
+      },
+      "BlinkScript.server.luau": {
+        "hash": 757986542,
+        "path": "Workspace.Man Made Objects.Signal.MasterScript.BlinkScript",
+        "count": 1
+      },
+      "ChatTag.client.luau": {
+        "hash": 726466963,
+        "path": "StarterPlayer.StarterPlayerScripts.ChatTag",
+        "count": 1
+      },
+      "StockPreview.luau": {
+        "hash": 2958803069,
+        "path": "ServerScriptService.StockPreview",
+        "count": 1
+      },
+      "Lamps.server.luau": {
+        "hash": 2476603547,
+        "path": "Workspace.Man Made Objects.Railroad Crossing Signal (w/Gate).Crossing Lights.Lights.Controller",
+        "count": 8
+      },
+      "Loading.client.luau": {
+        "hash": 1476313732,
+        "path": "StarterGui.ScreenGui.LocalScript",
+        "count": 1
+      },
+      "Travel.client.luau": {
+        "hash": 2963431428,
+        "path": "StarterGui.Fast Travel Menu.Travel",
+        "count": 1
+      },
+      "TruckSeat.server.luau": {
+        "hash": 501786998,
+        "path": "Workspace.Roads.Amish Truck.2018 Kenworth W900.Body.VehicleSeat.SeatPermission",
+        "count": 1
+      },
+      "FreecamScript.client.luau": {
+        "hash": 1536234690,
+        "path": "StarterGui.Freecam.FreecamScript",
+        "count": 1
+      },
+      "StockFactory.luau": {
+        "hash": 1466716970,
+        "path": "ServerScriptService.StockFactory",
+        "count": 1
+      },
+      "RailroadSpawners.server.luau": {
+        "hash": 627855578,
+        "path": "ServerScriptService.RailroadSpawners",
+        "count": 1
+      },
+      "EngineerEffects.client.luau": {
+        "hash": 3551369301,
+        "path": "StarterPlayer.StarterPlayerScripts.EngineerEffects",
+        "count": 1
+      },
+      "RouteFlags.client.luau": {
+        "hash": 978310861,
+        "path": "StarterPlayer.StarterPlayerScripts.RouteFlags",
+        "count": 1
+      },
+      "StockRetirement.luau": {
+        "hash": 1262082846,
+        "path": "ServerScriptService.StockRetirement",
+        "count": 1
+      },
+      "EngineerCab.client.luau": {
+        "hash": 467904395,
+        "path": "ServerStorage.RailroadStock.90 (Engineer V2).Model.Locomotive.GUI Drive.Drive.Car.Frame.LocalScript",
+        "count": 1
+      },
+      "NightLighting.client.luau": {
+        "hash": 271750889,
+        "path": "StarterPlayer.StarterPlayerScripts.NightLighting",
+        "count": 1
+      },
+      "Sprint.client.luau": {
+        "hash": 104702642,
+        "path": "StarterPlayer.StarterPlayerScripts.Sprint",
+        "count": 1
+      },
+      "StockControls.luau": {
+        "hash": 1700579270,
+        "path": "ServerScriptService.StockControls",
+        "count": 1
+      },
+      "RemoteCab.client.luau": {
+        "hash": 202225800,
+        "path": "ServerScriptService.TrainRemote.Train Remote.RemoteCab",
+        "count": 1
+      },
+      "CrossingOccupancy.server.luau": {
+        "hash": 2974495164,
+        "path": "Workspace.Man Made Objects.Railroad Crossing Signal (w/Gate).CrossingOccupancy",
+        "count": 4
+      },
+      "StockEngineer.luau": {
+        "hash": 2686264494,
+        "path": "ServerScriptService.StockEngineer",
+        "count": 1
+      },
+      "StockRig.luau": {
+        "hash": 64508522,
+        "path": "ServerScriptService.StockRig",
+        "count": 1
+      }
+    },
+    "missing": []
+  },
+  "pilot": [
+    [
+      "U",
+      "Fold",
+      3.18,
+      3.18,
+      3.18,
+      18,
+      18,
+      true,
+      true
+    ],
+    [
+      "Q",
+      "RevDn",
+      3.18,
+      3.18,
+      3.18,
+      26,
+      26,
+      true,
+      true
+    ],
+    [
+      "E",
+      "RevUp",
+      3.18,
+      3.18,
+      3.18,
+      26,
+      26,
+      true,
+      true
+    ],
+    [
+      "H",
+      "Whistle",
+      3.18,
+      3.18,
+      3.18,
+      25,
+      25,
+      true,
+      true
+    ],
+    [
+      "B",
+      "Bell",
+      3.18,
+      3.18,
+      3.18,
+      25,
+      25,
+      true,
+      true
+    ],
+    [
+      "X",
+      "Sand",
+      3.18,
+      3.18,
+      3.18,
+      25,
+      25,
+      true,
+      true
+    ],
+    [
+      "V",
+      "Drain",
+      3.18,
+      3.18,
+      3.18,
+      25,
+      25,
+      true,
+      true
+    ],
+    [
+      "Z",
+      "Emergency",
+      3.18,
+      3.18,
+      3.18,
+      25,
+      25,
+      true,
+      true
+    ],
+    [
+      "C",
+      "View",
+      3.18,
+      3.18,
+      3.18,
+      28,
+      28,
+      true,
+      true
+    ],
+    [
+      "J",
+      "Fire",
+      3.18,
+      3.18,
+      3.18,
+      22,
+      22,
+      true,
+      true
+    ],
+    [
+      "K",
+      "Blower",
+      3.18,
+      3.18,
+      3.18,
+      22,
+      22,
+      true,
+      true
+    ],
+    [
+      "P",
+      "Pump",
+      3.18,
+      3.18,
+      3.18,
+      22,
+      22,
+      true,
+      true
+    ],
+    [
+      "C",
+      "View",
+      3.18,
+      3.18,
+      3.18,
+      25,
+      25,
+      true,
+      true
+    ],
+    [
+      "Z",
+      "Emergency",
+      3.18,
+      3.18,
+      3.18,
+      25,
+      25,
+      true,
+      true
+    ]
+  ],
+  "standard": [
+    [
+      "U",
+      "Fold",
+      3.18,
+      3.18,
+      3.18,
+      18,
+      18,
+      true,
+      true
+    ],
+    [
+      "Q",
+      "RevDn",
+      3.18,
+      3.18,
+      3.18,
+      26,
+      26,
+      true,
+      true
+    ],
+    [
+      "E",
+      "RevUp",
+      3.18,
+      3.18,
+      3.18,
+      26,
+      26,
+      true,
+      true
+    ],
+    [
+      "H",
+      "Horn",
+      3.18,
+      3.18,
+      3.18,
+      30,
+      30,
+      true,
+      true
+    ],
+    [
+      "B",
+      "Bell",
+      3.18,
+      3.18,
+      3.18,
+      30,
+      30,
+      true,
+      true
+    ]
+  ],
+  "layout": {
+    "coverage": 16.247388424512458,
+    "screenX": 1296,
+    "clipped": [],
+    "panels": {
+      "Frame": [
+        443,
+        545,
+        409,
+        91
+      ],
+      "Driver": [
+        21,
+        403,
+        248,
+        233
+      ],
+      "Steam": [
+        1027,
+        371,
+        248,
+        265
+      ]
+    },
+    "screenY": 764
+  },
+  "columns": [
+    "key",
+    "button",
+    "leftPx",
+    "topPx",
+    "bottomPx",
+    "widthPx",
+    "heightPx",
+    "letterFits",
+    "captionFits"
+  ],
+  "client": {
+    "other": [],
+    "audio": [],
+    "unresolved": [],
+    "loads": 0,
+    "count": 0
+  },
+  "server": {
+    "other": [],
+    "audio": [],
+    "unresolved": [],
+    "loads": 0,
+    "count": 0
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "save": {
+    "location": "TeamCreate",
+    "status": "Saved",
+    "version": 6187,
+    "message": "Saved to Roblox."
+  },
+  "group": 445190,
+  "meshes": [
+    {
+      "ok": true,
+      "name": "Strasburg Railroad Valley View Open Car Trim",
+      "new": "rbxassetid://103270803646077&version=1",
+      "colors": 134,
+      "faces": 4090,
+      "old": "rbxassetid://120903378261788"
+    },
+    {
+      "ok": true,
+      "name": "Strasburg Railroad Pleasant View Open Car Trim",
+      "new": "rbxassetid://138203841185233&version=1",
+      "colors": 134,
+      "faces": 4090,
+      "old": "rbxassetid://88899972256952"
+    }
+  ],
+  "changes": {
+    "bodies": 3,
+    "ranges": {
+      "6": 16,
+      "8.5": 97,
+      "3.5": 24
+    }
+  },
+  "notes": "Original dark end trim restored. Previous mesh and lamp range stored as PreTrimMesh and PreSpillRange."
+}

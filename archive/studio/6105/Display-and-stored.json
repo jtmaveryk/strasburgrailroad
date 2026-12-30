@@ -1,0 +1,645 @@
+{
+  "file": "Display-and-stored.rbxm",
+  "sha256": "0E839E9C7230BEE064D16C71F1185174F701BF260A8110AE376E6D8DB0D263F8",
+  "bytes": 19866943,
+  "descendants": 19175,
+  "entries": [
+    {
+      "descendants": 73,
+      "name": "Brickman 44ft Gondola (6.4 Untouched)",
+      "id": "brickman-1",
+      "mode": "buried",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 73,
+      "name": "Brickman 44ft Gondola (6.4 Untouched)",
+      "id": "brickman-2",
+      "mode": "buried",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 73,
+      "name": "Brickman 44ft Gondola (6.4 Untouched)",
+      "id": "brickman-3",
+      "mode": "buried",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 73,
+      "name": "Brickman 44ft Gondola (6.4 Untouched)",
+      "id": "brickman-4",
+      "mode": "buried",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 73,
+      "name": "Brickman 44ft Gondola (6.4 Untouched)",
+      "id": "brickman-5",
+      "mode": "buried",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 16,
+      "name": "PRR N5B (Needs Logos)",
+      "id": "caboose-01",
+      "mode": "display",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 16,
+      "name": "UP N5B",
+      "id": "caboose-02",
+      "mode": "display",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 16,
+      "name": "PRR N5B (Needs Logos)",
+      "id": "caboose-03",
+      "mode": "display",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 26,
+      "name": "DRGW N5B (Done)",
+      "id": "caboose-04",
+      "mode": "display",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 16,
+      "name": "Santa Fe N5B",
+      "id": "caboose-05",
+      "mode": "display",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 16,
+      "name": "Santa Fe N5B",
+      "id": "caboose-06",
+      "mode": "display",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 16,
+      "name": "PRR N5B (Needs Logos)",
+      "id": "caboose-07",
+      "mode": "display",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 16,
+      "name": "Southern N5B",
+      "id": "caboose-08",
+      "mode": "display",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 221,
+      "name": "Model",
+      "id": "caboose-09",
+      "mode": "display",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 18,
+      "name": "NP N5B (Needs Logos)",
+      "id": "caboose-10",
+      "mode": "display",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 26,
+      "name": "Model",
+      "id": "caboose-11",
+      "mode": "display",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 16,
+      "name": "Southern N5B",
+      "id": "caboose-12",
+      "mode": "display",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 16,
+      "name": "UP N5B",
+      "id": "caboose-13",
+      "mode": "display",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 243,
+      "name": "Model",
+      "id": "caboose-14",
+      "mode": "display",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 15,
+      "name": "Alaska N5B",
+      "id": "caboose-15",
+      "mode": "display",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 157,
+      "name": "Bay Window Caboose",
+      "id": "caboose-16",
+      "mode": "display",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 117,
+      "name": "Model",
+      "id": "caboose-17",
+      "mode": "display",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 16,
+      "name": "Southern N5B",
+      "id": "caboose-18",
+      "mode": "display",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 16,
+      "name": "Model",
+      "id": "caboose-19",
+      "mode": "display",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 16,
+      "name": "Southern N5B",
+      "id": "caboose-20",
+      "mode": "display",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 16,
+      "name": "Model",
+      "id": "caboose-21",
+      "mode": "display",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 13,
+      "name": "UP N5B",
+      "id": "caboose-22",
+      "mode": "display",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 221,
+      "name": "Model",
+      "id": "caboose-23",
+      "mode": "display",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 145,
+      "name": "Model",
+      "id": "caboose-24",
+      "mode": "display",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 16,
+      "name": "UP N5B",
+      "id": "caboose-25",
+      "mode": "display",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 16,
+      "name": "UP N5B",
+      "id": "caboose-26",
+      "mode": "display",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 128,
+      "name": "CrankyCar",
+      "id": "cranky-car",
+      "mode": "functional",
+      "parent": "Workspace"
+    },
+    {
+      "descendants": 232,
+      "name": "Dead SW-9",
+      "id": "dead-sw9",
+      "mode": "display",
+      "parent": "Workspace.Man Made Objects"
+    },
+    {
+      "descendants": 43,
+      "name": "Model",
+      "id": "detached-cab",
+      "mode": "buried",
+      "parent": "Workspace.Man Made Objects"
+    },
+    {
+      "descendants": 591,
+      "name": "lengthy hopper",
+      "id": "hopper-1",
+      "mode": "display",
+      "parent": "Workspace.Hoppers Static"
+    },
+    {
+      "descendants": 591,
+      "name": "lengthy hopper",
+      "id": "hopper-2",
+      "mode": "display",
+      "parent": "Workspace.Hoppers Static"
+    },
+    {
+      "descendants": 591,
+      "name": "lengthy hopper",
+      "id": "hopper-3",
+      "mode": "display",
+      "parent": "Workspace.Hoppers Static"
+    },
+    {
+      "descendants": 591,
+      "name": "lengthy hopper",
+      "id": "hopper-4",
+      "mode": "display",
+      "parent": "Workspace.Hoppers Static"
+    },
+    {
+      "descendants": 591,
+      "name": "lengthy hopper",
+      "id": "hopper-5",
+      "mode": "display",
+      "parent": "Workspace.Hoppers Static"
+    },
+    {
+      "descendants": 15,
+      "name": "Metroliner",
+      "id": "metroliner",
+      "mode": "meshed",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 0,
+      "name": "a5_switcherlowpoly",
+      "id": "mini-a5-switcher",
+      "mode": "meshed",
+      "parent": "Workspace.Man Made Objects.Model"
+    },
+    {
+      "descendants": 0,
+      "name": "hi_cube_boxcar_1lowpoly",
+      "id": "mini-boxcar",
+      "mode": "meshed",
+      "parent": "Workspace.Man Made Objects.Model"
+    },
+    {
+      "descendants": 0,
+      "name": "coveredhopperstandardlowpoly",
+      "id": "mini-covered-hopper",
+      "mode": "meshed",
+      "parent": "Workspace.Man Made Objects.Model"
+    },
+    {
+      "descendants": 0,
+      "name": "attx_flatcar_1lowpoly",
+      "id": "mini-flatcar",
+      "mode": "meshed",
+      "parent": "Workspace.Man Made Objects.Model"
+    },
+    {
+      "descendants": 0,
+      "name": "k4_tenderlowpoly",
+      "id": "mini-k4-tender",
+      "mode": "meshed",
+      "parent": "Workspace.Man Made Objects.Model"
+    },
+    {
+      "descendants": 0,
+      "name": "Boxcar",
+      "id": "motel-boxcar",
+      "mode": "meshed",
+      "parent": "Workspace.Red Caboose Motel.Motel"
+    },
+    {
+      "descendants": 10,
+      "name": "CB&SRR Commuter - East",
+      "id": "motel-commuter-east",
+      "mode": "meshed",
+      "parent": "Workspace.Red Caboose Motel"
+    },
+    {
+      "descendants": 24,
+      "name": "CB&SRR Commuter - West",
+      "id": "motel-commuter-west",
+      "mode": "meshed",
+      "parent": "Workspace.Red Caboose Motel"
+    },
+    {
+      "descendants": 329,
+      "name": "Adler",
+      "id": "museum-adler",
+      "mode": "stored",
+      "parent": "ServerStorage.Museum Interior"
+    },
+    {
+      "descendants": 362,
+      "name": "Model",
+      "id": "museum-coach",
+      "mode": "stored",
+      "parent": "ServerStorage.Museum Interior"
+    },
+    {
+      "descendants": 232,
+      "name": "LO&S #10 Self - Propelled Car",
+      "id": "museum-los-10",
+      "mode": "stored",
+      "parent": "ServerStorage.Museum Interior"
+    },
+    {
+      "descendants": 673,
+      "name": "Model",
+      "id": "museum-luxury-of-paradise",
+      "mode": "stored",
+      "parent": "ServerStorage.Museum Interior"
+    },
+    {
+      "descendants": 165,
+      "name": "Strasburg Parlor #88",
+      "id": "museum-parlor-88",
+      "mode": "stored",
+      "parent": "ServerStorage.Museum Interior"
+    },
+    {
+      "descendants": 76,
+      "name": "Model",
+      "id": "museum-porta",
+      "mode": "functional",
+      "parent": "ServerStorage.Museum Interior"
+    },
+    {
+      "descendants": 582,
+      "name": "PRR 1223",
+      "id": "museum-prr-1223",
+      "mode": "stored",
+      "parent": "ServerStorage.Museum Interior"
+    },
+    {
+      "descendants": 658,
+      "name": "PRR #7002",
+      "id": "museum-prr-7002",
+      "mode": "stored",
+      "parent": "ServerStorage.Museum Interior"
+    },
+    {
+      "descendants": 181,
+      "name": "Model",
+      "id": "museum-prr-car-1",
+      "mode": "stored",
+      "parent": "ServerStorage.Museum Interior"
+    },
+    {
+      "descendants": 181,
+      "name": "Model",
+      "id": "museum-prr-car-2",
+      "mode": "stored",
+      "parent": "ServerStorage.Museum Interior"
+    },
+    {
+      "descendants": 338,
+      "name": "Model",
+      "id": "museum-speeders",
+      "mode": "stored",
+      "parent": "ServerStorage.Museum Interior"
+    },
+    {
+      "descendants": 271,
+      "name": "Model",
+      "id": "museum-src-33",
+      "mode": "stored",
+      "parent": "ServerStorage.Museum Interior"
+    },
+    {
+      "descendants": 364,
+      "name": "SRR #31",
+      "id": "museum-srr-31",
+      "mode": "stored",
+      "parent": "ServerStorage.Museum Interior"
+    },
+    {
+      "descendants": 511,
+      "name": "SRR #89",
+      "id": "museum-srr-89",
+      "mode": "stored",
+      "parent": "ServerStorage.Museum Interior"
+    },
+    {
+      "descendants": 1306,
+      "name": "SRR #90",
+      "id": "museum-srr-90",
+      "mode": "stored",
+      "parent": "ServerStorage.Museum Interior"
+    },
+    {
+      "descendants": 757,
+      "name": "Model",
+      "id": "museum-steam-1",
+      "mode": "stored",
+      "parent": "ServerStorage.Museum Interior"
+    },
+    {
+      "descendants": 792,
+      "name": "Model",
+      "id": "museum-steam-2",
+      "mode": "stored",
+      "parent": "ServerStorage.Museum Interior"
+    },
+    {
+      "descendants": 154,
+      "name": "Strasburg Coach #20",
+      "id": "museum-strasburg-20",
+      "mode": "stored",
+      "parent": "ServerStorage.Museum Interior"
+    },
+    {
+      "descendants": 152,
+      "name": "Strasburg Coach #62",
+      "id": "museum-strasburg-62",
+      "mode": "stored",
+      "parent": "ServerStorage.Museum Interior"
+    },
+    {
+      "descendants": 557,
+      "name": "N&W Heavy Coal Hopper",
+      "id": "nw-hopper",
+      "mode": "display",
+      "parent": "Workspace.Man Made Objects"
+    },
+    {
+      "descendants": 1,
+      "name": "Boxcar",
+      "id": "original-boxcar",
+      "mode": "original",
+      "parent": "ServerStorage.Red Caboose Motel [Original].Model"
+    },
+    {
+      "descendants": 39,
+      "name": "CB&SRR Commuter",
+      "id": "original-commuter-east",
+      "mode": "original",
+      "parent": "ServerStorage.Red Caboose Motel [Original]"
+    },
+    {
+      "descendants": 40,
+      "name": "CB&SRR Commuter",
+      "id": "original-commuter-west",
+      "mode": "original",
+      "parent": "ServerStorage.Red Caboose Motel [Original]"
+    },
+    {
+      "descendants": 142,
+      "name": "PRR #1361 (Optimized)",
+      "id": "prr-1361",
+      "mode": "meshed",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 168,
+      "name": "PRR #3750",
+      "id": "prr-3750",
+      "mode": "meshed",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 146,
+      "name": "PRR #460",
+      "id": "prr-460",
+      "mode": "meshed",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 146,
+      "name": "PRR #5711 + #5809 (Optimized)",
+      "id": "prr-5711-5809",
+      "mode": "meshed",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 133,
+      "name": "PRR #6755 (Optimized)",
+      "id": "prr-6755",
+      "mode": "meshed",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 152,
+      "name": "SRC Vintage Set \"Rutland 9194\" Boxcar",
+      "id": "rutland-9194",
+      "mode": "display",
+      "parent": "Workspace"
+    },
+    {
+      "descendants": 23,
+      "name": "Model",
+      "id": "scrap-truck-1",
+      "mode": "display",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 19,
+      "name": "Model",
+      "id": "scrap-truck-2",
+      "mode": "display",
+      "parent": "Workspace.Scenery"
+    },
+    {
+      "descendants": 151,
+      "name": "SRC 7312",
+      "id": "src-7312-tender",
+      "mode": "functional",
+      "parent": "Workspace"
+    },
+    {
+      "descendants": 633,
+      "name": "Model",
+      "id": "template-3",
+      "mode": "functional",
+      "parent": "ServerStorage"
+    },
+    {
+      "descendants": 429,
+      "name": "AEM-7",
+      "id": "template-aem7",
+      "mode": "stored",
+      "parent": "ServerStorage"
+    },
+    {
+      "descendants": 172,
+      "name": "Amtrak Engine",
+      "id": "template-amtrak",
+      "mode": "stored",
+      "parent": "ServerStorage"
+    },
+    {
+      "descendants": 386,
+      "name": "Model",
+      "id": "unnamed-coach",
+      "mode": "display",
+      "parent": "Workspace"
+    },
+    {
+      "descendants": 184,
+      "name": "Prop Wagon",
+      "id": "wagon-1",
+      "mode": "display",
+      "parent": "Workspace"
+    },
+    {
+      "descendants": 184,
+      "name": "Prop Wagon",
+      "id": "wagon-2",
+      "mode": "display",
+      "parent": "Workspace"
+    },
+    {
+      "descendants": 971,
+      "name": "Coach No.65 \"Walnut Hollow\"",
+      "id": "walnut-hollow",
+      "mode": "display",
+      "parent": "Workspace"
+    },
+    {
+      "descendants": 775,
+      "name": "Locomotive",
+      "id": "yard-locomotive",
+      "mode": "display",
+      "parent": "Workspace.Man Made Objects"
+    },
+    {
+      "descendants": 120,
+      "name": "Tender",
+      "id": "yard-tender",
+      "mode": "display",
+      "parent": "Workspace.Man Made Objects"
+    },
+    {
+      "descendants": 62,
+      "name": "Model",
+      "id": "yard-truck-1",
+      "mode": "display",
+      "parent": "Workspace"
+    },
+    {
+      "descendants": 62,
+      "name": "Model",
+      "id": "yard-truck-2",
+      "mode": "display",
+      "parent": "Workspace"
+    }
+  ]
+}

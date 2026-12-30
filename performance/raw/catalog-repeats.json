@@ -1,0 +1,1604 @@
+{
+  "note": "Four templates with the highest worst-gap observations in the first complete comparison. Three fresh pairs per model, reverse order in rounds one and three. Spikes are [ms since start, Heartbeat gap in ms]. A gap can include time before the script started. Do not remove original observations.",
+  "pairs": [
+    {
+      "before": {
+        "spin": 0.8547767400741577,
+        "worst": 89.89217877388,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1969,
+        "mass": 1295545.3724812865,
+        "scripts": 26,
+        "collision": 910,
+        "parts": 1880,
+        "errors": {
+          "CL is not a valid member of UnionOperation \"Workspace.SRC 90 Present Day.Model.Locomotive.AnimatedBell Kit (Manual).Bell.Clanger.Union\"": 1
+        },
+        "create": 61.88739999925019,
+        "over32": 8,
+        "spikes": [
+          [
+            91,
+            89.89217877388
+          ],
+          [
+            259,
+            62.98971176147461
+          ],
+          [
+            332,
+            43.253298848867416
+          ],
+          [
+            437,
+            32.06972777843475
+          ],
+          [
+            472,
+            34.0740866959095
+          ],
+          [
+            1084,
+            33.93563628196716
+          ],
+          [
+            1622,
+            36.99536621570587
+          ],
+          [
+            2615,
+            32.04160928726196
+          ]
+        ],
+        "axles": 0,
+        "drives": {
+          "GOING": [
+            0,
+            255000000,
+            -674.9677734375,
+            7.4229888916015625,
+            -23.180652618408203
+          ],
+          "Drive": [
+            18,
+            255000000,
+            -690.1701049804688,
+            11.677334785461426,
+            -17.991453170776367
+          ]
+        },
+        "hinges": 32,
+        "seats": 3,
+        "low": 0.5146355628967285,
+        "moving": 0.027925344184041023,
+        "name": "SRC 90 Present Day",
+        "high": 0.6884117126464844,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      },
+      "name": "SRC 90 Present Day",
+      "id": "stock-083",
+      "round": 1,
+      "first": "after",
+      "after": {
+        "spin": 0,
+        "worst": 59.010110795497894,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1916,
+        "mass": 1295545.3119344115,
+        "scripts": 3,
+        "collision": 424,
+        "parts": 1880,
+        "create": 584.2713000020012,
+        "over32": 3,
+        "spikes": [
+          [
+            66,
+            37.09758445620537
+          ],
+          [
+            372,
+            59.010110795497894
+          ],
+          [
+            676,
+            41.93434119224548
+          ]
+        ],
+        "axles": 0,
+        "drives": {
+          "GOING": [
+            0,
+            255000000,
+            -674.864990234375,
+            7.4267377853393555,
+            -23.18520736694336
+          ],
+          "Drive": [
+            18,
+            255000000,
+            -690.0650024414062,
+            11.682596206665039,
+            -17.990575790405273
+          ]
+        },
+        "hinges": 32,
+        "seats": 3,
+        "low": 0.5184628963470459,
+        "moving": 0,
+        "name": "SRC 90 Present Day",
+        "high": 0.6894924640655518,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      }
+    },
+    {
+      "before": {
+        "spin": 0.09017762541770935,
+        "worst": 157.84111618995667,
+        "wheels": 16,
+        "anchored": 3,
+        "welds": 6113,
+        "mass": 586940.6389099248,
+        "scripts": 40,
+        "collision": 72,
+        "parts": 5932,
+        "errors": {
+          "Workspace.N&W Class J #611 Snow.Model.Engine.GUI Drive.Drive.Script:65: attempt to index nil with 'PlayerGui'": 4,
+          "Workspace.N&W Class J #611 Snow.Model.Engine.Hit.Script:3: attempt to index nil with 'Enabled'": 4
+        },
+        "create": 106.20019999987562,
+        "over32": 9,
+        "spikes": [
+          [
+            158,
+            157.84111618995667
+          ],
+          [
+            208,
+            44.23711076378822
+          ],
+          [
+            1190,
+            88.96902948617935
+          ],
+          [
+            1234,
+            43.85694861412048
+          ],
+          [
+            1345,
+            111.321359872818
+          ],
+          [
+            1491,
+            36.10209748148918
+          ],
+          [
+            1761,
+            78.07926833629608
+          ],
+          [
+            1804,
+            42.788587510585785
+          ],
+          [
+            1918,
+            103.55591028928757
+          ]
+        ],
+        "axles": 0,
+        "drives": {
+          "GOING": [
+            0,
+            5000000000,
+            -662.8444213867188,
+            6.583827018737793,
+            -48.61569595336914
+          ],
+          "Drive": [
+            9,
+            5000000000,
+            -687.1555786132812,
+            12.943462371826172,
+            -43.017005920410156
+          ]
+        },
+        "hinges": 43,
+        "seats": 5,
+        "low": 0.8109719753265381,
+        "moving": 2.3718903064727783,
+        "name": "N&W Class J #611 Snow",
+        "high": 0.9449210166931152,
+        "broken": 1,
+        "roots": 35,
+        "loose": 0,
+        "motors": 4
+      },
+      "name": "N&W Class J #611 Snow",
+      "id": "stock-042",
+      "round": 1,
+      "first": "after",
+      "after": {
+        "spin": 0,
+        "worst": 97.74600714445114,
+        "wheels": 16,
+        "anchored": 3,
+        "welds": 5627,
+        "mass": 586940.654440511,
+        "scripts": 17,
+        "collision": 72,
+        "parts": 5660,
+        "create": 1258.6633000028087,
+        "over32": 7,
+        "spikes": [
+          [
+            53,
+            54.09525707364082
+          ],
+          [
+            164,
+            97.74600714445114
+          ],
+          [
+            674,
+            68.12319904565811
+          ],
+          [
+            754,
+            47.06965386867523
+          ],
+          [
+            960,
+            34.03427079319954
+          ],
+          [
+            1298,
+            49.322281032800674
+          ],
+          [
+            1379,
+            61.98131665587425
+          ]
+        ],
+        "axles": 0,
+        "drives": {
+          "GOING": [
+            0,
+            5000000000,
+            -662.85107421875,
+            6.5515522956848145,
+            -48.6076545715332
+          ],
+          "Drive": [
+            9,
+            5000000000,
+            -687.1544189453125,
+            12.918006896972656,
+            -42.983089447021484
+          ]
+        },
+        "hinges": 43,
+        "seats": 5,
+        "low": 0.8051955699920654,
+        "moving": 0,
+        "name": "N&W Class J #611 Snow",
+        "high": 0.937371015548706,
+        "broken": 1,
+        "roots": 35,
+        "loose": 0,
+        "motors": 4
+      }
+    },
+    {
+      "before": {
+        "spin": 8.125287055969238,
+        "worst": 242.00958013534546,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1969,
+        "mass": 1295545.3724812865,
+        "scripts": 26,
+        "collision": 910,
+        "parts": 1880,
+        "errors": {
+          "CL is not a valid member of UnionOperation \"Workspace.SRC 90 Present Day.Model.Locomotive.AnimatedBell Kit (Manual).Bell.Clanger.Union\"": 1
+        },
+        "create": 37.05439999976079,
+        "over32": 6,
+        "spikes": [
+          [
+            41,
+            242.00958013534546
+          ],
+          [
+            67,
+            67.02505052089691
+          ],
+          [
+            134,
+            64.00767713785172
+          ],
+          [
+            1049,
+            32.437752932310104
+          ],
+          [
+            1574,
+            41.249245405197144
+          ],
+          [
+            2581,
+            32.07932785153389
+          ]
+        ],
+        "axles": 0,
+        "drives": {
+          "GOING": [
+            0,
+            255000000,
+            -674.9683837890625,
+            7.423849105834961,
+            -23.181222915649414
+          ],
+          "Drive": [
+            18,
+            255000000,
+            -690.1702880859375,
+            11.680145263671875,
+            -17.992448806762695
+          ]
+        },
+        "hinges": 32,
+        "seats": 3,
+        "low": 0.5130681991577148,
+        "moving": 0.23172646760940552,
+        "name": "SRC 90 Present Day",
+        "high": 0.6883327960968018,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      },
+      "after": {
+        "spin": 0,
+        "worst": 54.596930742263794,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1916,
+        "mass": 1295545.3119344115,
+        "scripts": 3,
+        "collision": 424,
+        "parts": 1880,
+        "create": 588.7296999972023,
+        "over32": 2,
+        "spikes": [
+          [
+            69,
+            35.852041095495224
+          ],
+          [
+            359,
+            54.596930742263794
+          ]
+        ],
+        "axles": 0,
+        "drives": {
+          "GOING": [
+            0,
+            255000000,
+            -674.864990234375,
+            7.4267377853393555,
+            -23.185209274291992
+          ],
+          "Drive": [
+            18,
+            255000000,
+            -690.0650024414062,
+            11.682588577270508,
+            -17.990577697753906
+          ]
+        },
+        "hinges": 32,
+        "seats": 3,
+        "low": 0.5184705257415771,
+        "moving": 0,
+        "name": "SRC 90 Present Day",
+        "high": 0.6894924640655518,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      },
+      "id": "stock-083",
+      "round": 2,
+      "first": "before",
+      "name": "SRC 90 Present Day"
+    },
+    {
+      "before": {
+        "spin": 0.14051586389541626,
+        "worst": 158.19419920444489,
+        "wheels": 16,
+        "anchored": 3,
+        "welds": 6113,
+        "mass": 586940.6389099248,
+        "scripts": 40,
+        "collision": 72,
+        "parts": 5932,
+        "errors": {
+          "Workspace.N&W Class J #611 Snow.Model.Engine.GUI Drive.Drive.Script:65: attempt to index nil with 'PlayerGui'": 4,
+          "Workspace.N&W Class J #611 Snow.Model.Engine.Hit.Script:3: attempt to index nil with 'Enabled'": 4
+        },
+        "create": 105.45170000114013,
+        "over32": 7,
+        "spikes": [
+          [
+            158,
+            158.19419920444489
+          ],
+          [
+            1178,
+            75.93350112438202
+          ],
+          [
+            1211,
+            33.0219566822052
+          ],
+          [
+            1309,
+            98.38495403528214
+          ],
+          [
+            1754,
+            86.7990106344223
+          ],
+          [
+            1799,
+            45.50178721547127
+          ],
+          [
+            1941,
+            129.73430752754211
+          ]
+        ],
+        "axles": 0,
+        "drives": {
+          "GOING": [
+            0,
+            5000000000,
+            -662.8394165039062,
+            6.583553791046143,
+            -48.630218505859375
+          ],
+          "Drive": [
+            9,
+            5000000000,
+            -687.1530151367188,
+            12.943097114562988,
+            -43.042198181152344
+          ]
+        },
+        "hinges": 43,
+        "seats": 5,
+        "low": 0.809128999710083,
+        "moving": 0.7874007225036621,
+        "name": "N&W Class J #611 Snow",
+        "high": 0.9447050094604492,
+        "broken": 1,
+        "roots": 35,
+        "loose": 0,
+        "motors": 4
+      },
+      "after": {
+        "spin": 0,
+        "worst": 141.73667132854462,
+        "wheels": 16,
+        "anchored": 3,
+        "welds": 5627,
+        "mass": 586940.654440511,
+        "scripts": 17,
+        "collision": 72,
+        "parts": 5660,
+        "create": 1135.7723999972222,
+        "over32": 6,
+        "spikes": [
+          [
+            49,
+            141.73667132854462
+          ],
+          [
+            54,
+            53.40664088726044
+          ],
+          [
+            154,
+            96.97182476520538
+          ],
+          [
+            407,
+            50.08520185947418
+          ],
+          [
+            1175,
+            51.132626831531525
+          ],
+          [
+            1231,
+            45.96076160669327
+          ]
+        ],
+        "axles": 0,
+        "drives": {
+          "GOING": [
+            0,
+            5000000000,
+            -662.85107421875,
+            6.5515522956848145,
+            -48.6076545715332
+          ],
+          "Drive": [
+            9,
+            5000000000,
+            -687.1544189453125,
+            12.918006896972656,
+            -42.983089447021484
+          ]
+        },
+        "hinges": 43,
+        "seats": 5,
+        "low": 0.8051955699920654,
+        "moving": 0,
+        "name": "N&W Class J #611 Snow",
+        "high": 0.937371015548706,
+        "broken": 1,
+        "roots": 35,
+        "loose": 0,
+        "motors": 4
+      },
+      "id": "stock-042",
+      "round": 2,
+      "first": "before",
+      "name": "N&W Class J #611 Snow"
+    },
+    {
+      "before": {
+        "spin": 9.7849702835083,
+        "worst": 54.9357607960701,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1969,
+        "mass": 1295545.3724812865,
+        "scripts": 26,
+        "collision": 910,
+        "parts": 1880,
+        "errors": {
+          "CL is not a valid member of UnionOperation \"Workspace.SRC 90 Present Day.Model.Locomotive.AnimatedBell Kit (Manual).Bell.Clanger.Union\"": 1
+        },
+        "create": 37.142700002732454,
+        "over32": 5,
+        "spikes": [
+          [
+            55,
+            54.9357607960701
+          ],
+          [
+            1051,
+            33.99813175201416
+          ],
+          [
+            1576,
+            43.200165033340454
+          ],
+          [
+            1634,
+            32.91584923863411
+          ],
+          [
+            2565,
+            32.05151855945587
+          ]
+        ],
+        "axles": 0,
+        "drives": {
+          "GOING": [
+            0,
+            255000000,
+            -674.9681396484375,
+            7.423967361450195,
+            -23.181215286254883
+          ],
+          "Drive": [
+            18,
+            255000000,
+            -690.1699829101562,
+            11.680617332458496,
+            -17.992427825927734
+          ]
+        },
+        "hinges": 32,
+        "seats": 3,
+        "low": 0.5127065181732178,
+        "moving": 0.2603280246257782,
+        "name": "SRC 90 Present Day",
+        "high": 0.6883187294006348,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      },
+      "name": "SRC 90 Present Day",
+      "id": "stock-083",
+      "round": 3,
+      "first": "after",
+      "after": {
+        "spin": 0,
+        "worst": 41.1359965801239,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1916,
+        "mass": 1295545.3119344115,
+        "scripts": 3,
+        "collision": 424,
+        "parts": 1880,
+        "create": 610.3273000007903,
+        "over32": 2,
+        "spikes": [
+          [
+            81,
+            41.1359965801239
+          ],
+          [
+            376,
+            33.063195645809174
+          ]
+        ],
+        "axles": 0,
+        "drives": {
+          "GOING": [
+            0,
+            255000000,
+            -674.864990234375,
+            7.4267377853393555,
+            -23.185209274291992
+          ],
+          "Drive": [
+            18,
+            255000000,
+            -690.0650024414062,
+            11.682588577270508,
+            -17.990577697753906
+          ]
+        },
+        "hinges": 32,
+        "seats": 3,
+        "low": 0.5184705257415771,
+        "moving": 0,
+        "name": "SRC 90 Present Day",
+        "high": 0.6894924640655518,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      }
+    },
+    {
+      "before": {
+        "spin": 0.23032206296920776,
+        "worst": 180.89140951633453,
+        "wheels": 16,
+        "anchored": 3,
+        "welds": 6113,
+        "mass": 586940.6389099248,
+        "scripts": 40,
+        "collision": 72,
+        "parts": 5932,
+        "errors": {
+          "Workspace.N&W Class J #611 Snow.Model.Engine.GUI Drive.Drive.Script:65: attempt to index nil with 'PlayerGui'": 4,
+          "Workspace.N&W Class J #611 Snow.Model.Engine.Hit.Script:3: attempt to index nil with 'Enabled'": 4
+        },
+        "create": 107.82639999888488,
+        "over32": 10,
+        "spikes": [
+          [
+            119,
+            147.9574590921402
+          ],
+          [
+            181,
+            180.89140951633453
+          ],
+          [
+            417,
+            132.92501866817474
+          ],
+          [
+            1178,
+            74.31377470493317
+          ],
+          [
+            1211,
+            33.04623439908028
+          ],
+          [
+            1303,
+            91.93423390388489
+          ],
+          [
+            1552,
+            33.308420330286026
+          ],
+          [
+            1751,
+            81.88466727733612
+          ],
+          [
+            1796,
+            44.938936829566956
+          ],
+          [
+            2005,
+            115.43627083301544
+          ]
+        ],
+        "axles": 0,
+        "drives": {
+          "GOING": [
+            0,
+            5000000000,
+            -662.8353271484375,
+            6.583908557891846,
+            -48.619468688964844
+          ],
+          "Drive": [
+            9,
+            5000000000,
+            -687.1474609375,
+            12.944905281066895,
+            -43.026817321777344
+          ]
+        },
+        "hinges": 43,
+        "seats": 5,
+        "low": 0.8102164268493652,
+        "moving": 0.2152118682861328,
+        "name": "N&W Class J #611 Snow",
+        "high": 0.9455394744873047,
+        "broken": 1,
+        "roots": 35,
+        "loose": 0,
+        "motors": 4
+      },
+      "name": "N&W Class J #611 Snow",
+      "id": "stock-042",
+      "round": 3,
+      "first": "after",
+      "after": {
+        "spin": 0,
+        "worst": 101.66475921869278,
+        "wheels": 16,
+        "anchored": 3,
+        "welds": 5627,
+        "mass": 586940.654440511,
+        "scripts": 17,
+        "collision": 72,
+        "parts": 5660,
+        "create": 1210.7637999979488,
+        "over32": 6,
+        "spikes": [
+          [
+            52,
+            52.02433466911316
+          ],
+          [
+            168,
+            101.66475921869278
+          ],
+          [
+            331,
+            47.95089736580849
+          ],
+          [
+            462,
+            42.888373136520386
+          ],
+          [
+            1255,
+            56.121353060007095
+          ],
+          [
+            1324,
+            58.74700844287872
+          ]
+        ],
+        "axles": 0,
+        "drives": {
+          "GOING": [
+            0,
+            5000000000,
+            -662.85107421875,
+            6.5515522956848145,
+            -48.6076545715332
+          ],
+          "Drive": [
+            9,
+            5000000000,
+            -687.1544189453125,
+            12.918006896972656,
+            -42.983089447021484
+          ]
+        },
+        "hinges": 43,
+        "seats": 5,
+        "low": 0.8051955699920654,
+        "moving": 0,
+        "name": "N&W Class J #611 Snow",
+        "high": 0.937371015548706,
+        "broken": 1,
+        "roots": 35,
+        "loose": 0,
+        "motors": 4
+      }
+    },
+    {
+      "before": {
+        "spin": 4.903181076049805,
+        "worst": 53.12187597155571,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1914,
+        "mass": 1298132.8215512633,
+        "scripts": 26,
+        "collision": 909,
+        "parts": 1894,
+        "errors": {
+          "Workspace.SRC 90 1980s.90 with ultra coal.Locomotive.GUI Drive.GOING.Script:2: attempt to index nil with 'Destroy'": 6,
+          "CL is not a valid member of UnionOperation \"Workspace.SRC 90 1980s.90 with ultra coal.Locomotive.AnimatedBell Kit (Manual).Bell.Clanger.Union\"": 1
+        },
+        "create": 34.83280000000377,
+        "over32": 4,
+        "spikes": [
+          [
+            53,
+            53.12187597155571
+          ],
+          [
+            1054,
+            38.08422386646271
+          ],
+          [
+            1591,
+            39.02285546064377
+          ],
+          [
+            3188,
+            38.61662000417709
+          ]
+        ],
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            18,
+            255000000,
+            -693.9214477539062,
+            11.677720069885254,
+            -18.063018798828125
+          ],
+          "GOING": [
+            0,
+            255000000,
+            -678.724609375,
+            7.420570373535156,
+            -23.2659969329834
+          ]
+        },
+        "hinges": 32,
+        "seats": 3,
+        "low": 0.5090811252593994,
+        "moving": 0.13292501866817474,
+        "name": "SRC 90 1980s",
+        "high": 0.6886885166168213,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      },
+      "name": "SRC 90 1980s",
+      "id": "stock-080",
+      "round": 1,
+      "first": "after",
+      "after": {
+        "spin": 1.5972498655319214,
+        "worst": 43.1620217859745,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1862,
+        "mass": 1298132.6672543883,
+        "scripts": 3,
+        "collision": 423,
+        "parts": 1894,
+        "create": 567.7131000011286,
+        "over32": 2,
+        "spikes": [
+          [
+            63,
+            34.1096855700016
+          ],
+          [
+            309,
+            43.1620217859745
+          ]
+        ],
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            18,
+            255000000,
+            -693.8702392578125,
+            11.68625545501709,
+            -18.081092834472656
+          ],
+          "GOING": [
+            0,
+            255000000,
+            -678.67236328125,
+            7.424673557281494,
+            -23.277341842651367
+          ]
+        },
+        "hinges": 32,
+        "seats": 3,
+        "low": 0.5091326236724854,
+        "moving": 0.044758737087249756,
+        "name": "SRC 90 1980s",
+        "high": 0.6863832473754883,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      }
+    },
+    {
+      "before": {
+        "spin": 4.626448154449463,
+        "worst": 59.99742075800896,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1880,
+        "mass": 1175176.7151523344,
+        "scripts": 218,
+        "collision": 717,
+        "parts": 1852,
+        "errors": {
+          "CL is not a valid member of UnionOperation \"Workspace.SRC 90 Christmas Lights.GWoC 90.ex. GW 90.AnimatedBell Kit (Manual).Bell.Clanger.Union\"": 1
+        },
+        "create": 39.45039999962319,
+        "over32": 3,
+        "spikes": [
+          [
+            60,
+            59.99742075800896
+          ],
+          [
+            1051,
+            33.60920026898384
+          ],
+          [
+            1587,
+            35.11805459856987
+          ]
+        ],
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            18,
+            255000000,
+            -689.1799926757812,
+            11.680747985839844,
+            -43.20722198486328
+          ],
+          "GOING": [
+            0,
+            255000000,
+            -674.0039672851562,
+            7.426148414611816,
+            -48.472991943359375
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.5210633277893066,
+        "moving": 0.12454120069742203,
+        "name": "SRC 90 Christmas Lights",
+        "high": 0.6848361492156982,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      },
+      "name": "SRC 90 Christmas Lights",
+      "id": "stock-081",
+      "round": 1,
+      "first": "after",
+      "after": {
+        "spin": 1.4980194568634033,
+        "worst": 58.0429770052433,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1824,
+        "mass": 1175179.0901530497,
+        "scripts": 3,
+        "collision": 585,
+        "parts": 1852,
+        "create": 622.9662999976426,
+        "over32": 2,
+        "spikes": [
+          [
+            74,
+            40.529537945985794
+          ],
+          [
+            327,
+            58.0429770052433
+          ]
+        ],
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            18,
+            255000000,
+            -689.0992431640625,
+            11.67934799194336,
+            -43.17772674560547
+          ],
+          "GOING": [
+            0,
+            255000000,
+            -673.9191284179688,
+            7.426231384277344,
+            -48.43276596069336
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.5233356952667236,
+        "moving": 0.04545411095023155,
+        "name": "SRC 90 Christmas Lights",
+        "high": 0.6868875026702881,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      }
+    },
+    {
+      "before": {
+        "spin": 0.035310208797454834,
+        "worst": 53.529269993305206,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1914,
+        "mass": 1298132.8215512633,
+        "scripts": 26,
+        "collision": 909,
+        "parts": 1894,
+        "errors": {
+          "Workspace.SRC 90 1980s.90 with ultra coal.Locomotive.GUI Drive.GOING.Script:2: attempt to index nil with 'Destroy'": 6,
+          "CL is not a valid member of UnionOperation \"Workspace.SRC 90 1980s.90 with ultra coal.Locomotive.AnimatedBell Kit (Manual).Bell.Clanger.Union\"": 1
+        },
+        "create": 34.580600000481354,
+        "over32": 3,
+        "spikes": [
+          [
+            52,
+            53.529269993305206
+          ],
+          [
+            1051,
+            36.55465319752693
+          ],
+          [
+            1573,
+            40.149640291929245
+          ]
+        ],
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            18,
+            255000000,
+            -693.921630859375,
+            11.67651081085205,
+            -18.062528610229492
+          ],
+          "GOING": [
+            0,
+            255000000,
+            -678.724609375,
+            7.42020845413208,
+            -23.26568031311035
+          ]
+        },
+        "hinges": 32,
+        "seats": 3,
+        "low": 0.5101137161254883,
+        "moving": 0.020421946421265602,
+        "name": "SRC 90 1980s",
+        "high": 0.6887257099151611,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      },
+      "after": {
+        "spin": 3.704435110092163,
+        "worst": 60.04374474287033,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1862,
+        "mass": 1298132.6672543883,
+        "scripts": 3,
+        "collision": 423,
+        "parts": 1894,
+        "create": 572.5840999984939,
+        "over32": 1,
+        "spikes": [
+          [
+            360,
+            60.04374474287033
+          ]
+        ],
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            18,
+            255000000,
+            -693.8702392578125,
+            11.686174392700195,
+            -18.08101463317871
+          ],
+          "GOING": [
+            0,
+            255000000,
+            -678.67236328125,
+            7.424657821655273,
+            -23.277307510375977
+          ]
+        },
+        "hinges": 32,
+        "seats": 3,
+        "low": 0.5091476440429688,
+        "moving": 0.10036182403564453,
+        "name": "SRC 90 1980s",
+        "high": 0.6863832473754883,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      },
+      "id": "stock-080",
+      "round": 2,
+      "first": "before",
+      "name": "SRC 90 1980s"
+    },
+    {
+      "before": {
+        "spin": 9.610380172729492,
+        "worst": 69.29586082696915,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1880,
+        "mass": 1175176.7151523344,
+        "scripts": 218,
+        "collision": 717,
+        "parts": 1852,
+        "errors": {
+          "Workspace.SRC 90 Christmas Lights.GWoC 90.ex. GW 90.GUI Drive.GOING.Script:2: attempt to index nil with 'Destroy'": 7,
+          "CL is not a valid member of UnionOperation \"Workspace.SRC 90 Christmas Lights.GWoC 90.ex. GW 90.AnimatedBell Kit (Manual).Bell.Clanger.Union\"": 1
+        },
+        "create": 47.333000002254266,
+        "over32": 4,
+        "spikes": [
+          [
+            69,
+            69.29586082696915
+          ],
+          [
+            235,
+            33.8718555867672
+          ],
+          [
+            1068,
+            35.01797467470169
+          ],
+          [
+            1604,
+            37.01228275895119
+          ]
+        ],
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            18,
+            255000000,
+            -689.1802978515625,
+            11.6831693649292,
+            -43.205780029296875
+          ],
+          "GOING": [
+            0,
+            255000000,
+            -674.0050048828125,
+            7.426785469055176,
+            -48.472206115722656
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.5180959701538086,
+        "moving": 0.265878289937973,
+        "name": "SRC 90 Christmas Lights",
+        "high": 0.6847751140594482,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      },
+      "after": {
+        "spin": 0,
+        "worst": 39.019811898469925,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1824,
+        "mass": 1175179.0901530497,
+        "scripts": 3,
+        "collision": 585,
+        "parts": 1852,
+        "create": 539.2071000023861,
+        "over32": 2,
+        "spikes": [
+          [
+            69,
+            36.05977073311806
+          ],
+          [
+            389,
+            39.019811898469925
+          ]
+        ],
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            18,
+            255000000,
+            -689.0986328125,
+            11.679668426513672,
+            -43.1776237487793
+          ],
+          "GOING": [
+            0,
+            255000000,
+            -673.9185180664062,
+            7.426566123962402,
+            -48.43270492553711
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.5237090587615967,
+        "moving": 0,
+        "name": "SRC 90 Christmas Lights",
+        "high": 0.6868948936462402,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      },
+      "id": "stock-081",
+      "round": 2,
+      "first": "before",
+      "name": "SRC 90 Christmas Lights"
+    },
+    {
+      "before": {
+        "spin": 0.966501772403717,
+        "worst": 56.84393271803856,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1914,
+        "mass": 1298132.8215512633,
+        "scripts": 26,
+        "collision": 909,
+        "parts": 1894,
+        "errors": {
+          "Workspace.SRC 90 1980s.90 with ultra coal.Locomotive.GUI Drive.GOING.Script:2: attempt to index nil with 'Destroy'": 6,
+          "CL is not a valid member of UnionOperation \"Workspace.SRC 90 1980s.90 with ultra coal.Locomotive.AnimatedBell Kit (Manual).Bell.Clanger.Union\"": 1
+        },
+        "create": 36.85410000252887,
+        "over32": 3,
+        "spikes": [
+          [
+            57,
+            56.84393271803856
+          ],
+          [
+            1053,
+            36.11296787858009
+          ],
+          [
+            1587,
+            36.86172142624855
+          ]
+        ],
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            18,
+            255000000,
+            -693.9208984375,
+            11.681102752685547,
+            -18.064367294311523
+          ],
+          "GOING": [
+            0,
+            255000000,
+            -678.7241821289062,
+            7.4229841232299805,
+            -23.26675796508789
+          ]
+        },
+        "hinges": 32,
+        "seats": 3,
+        "low": 0.5104408264160156,
+        "moving": 0.03304518014192581,
+        "name": "SRC 90 1980s",
+        "high": 0.6886563301086426,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      },
+      "name": "SRC 90 1980s",
+      "id": "stock-080",
+      "round": 3,
+      "first": "after",
+      "after": {
+        "spin": 3.4618382453918457,
+        "worst": 51.96141079068184,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1862,
+        "mass": 1298132.6672543883,
+        "scripts": 3,
+        "collision": 423,
+        "parts": 1894,
+        "create": 575.7391000006464,
+        "over32": 2,
+        "spikes": [
+          [
+            69,
+            35.9809547662735
+          ],
+          [
+            336,
+            51.96141079068184
+          ]
+        ],
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            18,
+            255000000,
+            -693.8703002929688,
+            11.686017036437988,
+            -18.080835342407227
+          ],
+          "GOING": [
+            0,
+            255000000,
+            -678.6724243164062,
+            7.424617767333984,
+            -23.277217864990234
+          ]
+        },
+        "hinges": 32,
+        "seats": 3,
+        "low": 0.509171724319458,
+        "moving": 0.09232335537672043,
+        "name": "SRC 90 1980s",
+        "high": 0.6863832473754883,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      }
+    },
+    {
+      "before": {
+        "spin": 9.245361328125,
+        "worst": 66.90730154514313,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1880,
+        "mass": 1175176.7151523344,
+        "scripts": 218,
+        "collision": 717,
+        "parts": 1852,
+        "errors": {
+          "Workspace.SRC 90 Christmas Lights.GWoC 90.ex. GW 90.GUI Drive.GOING.Script:2: attempt to index nil with 'Destroy'": 7,
+          "CL is not a valid member of UnionOperation \"Workspace.SRC 90 Christmas Lights.GWoC 90.ex. GW 90.AnimatedBell Kit (Manual).Bell.Clanger.Union\"": 1
+        },
+        "create": 45.438999997713836,
+        "over32": 5,
+        "spikes": [
+          [
+            67,
+            66.90730154514313
+          ],
+          [
+            217,
+            33.1401526927948
+          ],
+          [
+            1068,
+            35.08869186043739
+          ],
+          [
+            1587,
+            36.96821630001068
+          ],
+          [
+            2615,
+            33.10302644968033
+          ]
+        ],
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            18,
+            255000000,
+            -689.179931640625,
+            11.681497573852539,
+            -43.206321716308594
+          ],
+          "GOING": [
+            0,
+            255000000,
+            -674.0042114257812,
+            7.426385879516602,
+            -48.47246170043945
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.5198652744293213,
+        "moving": 0.25349003076553345,
+        "name": "SRC 90 Christmas Lights",
+        "high": 0.6847665309906006,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      },
+      "name": "SRC 90 Christmas Lights",
+      "id": "stock-081",
+      "round": 3,
+      "first": "after",
+      "after": {
+        "spin": 0,
+        "worst": 35.92454269528389,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1824,
+        "mass": 1175179.0901530497,
+        "scripts": 3,
+        "collision": 585,
+        "parts": 1852,
+        "create": 555.6720000022324,
+        "over32": 2,
+        "spikes": [
+          [
+            69,
+            35.92454269528389
+          ],
+          [
+            335,
+            32.919742166996
+          ]
+        ],
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            18,
+            255000000,
+            -689.0986328125,
+            11.679668426513672,
+            -43.1776237487793
+          ],
+          "GOING": [
+            0,
+            255000000,
+            -673.9185180664062,
+            7.426566123962402,
+            -48.43270492553711
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.5237090587615967,
+        "moving": 0,
+        "name": "SRC 90 Christmas Lights",
+        "high": 0.6868948936462402,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      }
+    }
+  ],
+  "summaryColumns": [
+    "name",
+    "original [median worst gap ms, maximum gap ms, total over 32ms]",
+    "updated [median worst gap ms, maximum gap ms, total over 32ms]"
+  ],
+  "summary": [
+    [
+      "SRC 90 Present Day",
+      [
+        89.89217877388,
+        242.00958013534546,
+        19
+      ],
+      [
+        54.596930742263794,
+        59.010110795497894,
+        7
+      ]
+    ],
+    [
+      "N&W Class J #611 Snow",
+      [
+        158.19419920444489,
+        180.89140951633453,
+        26
+      ],
+      [
+        101.66475921869278,
+        141.73667132854462,
+        19
+      ]
+    ],
+    [
+      "SRC 90 1980s",
+      [
+        53.529269993305206,
+        56.84393271803856,
+        10
+      ],
+      [
+        51.96141079068184,
+        60.04374474287033,
+        5
+      ]
+    ],
+    [
+      "SRC 90 Christmas Lights",
+      [
+        66.90730154514313,
+        69.29586082696915,
+        12
+      ],
+      [
+        39.019811898469925,
+        58.0429770052433,
+        6
+      ]
+    ]
+  ]
+}

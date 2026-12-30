@@ -1,0 +1,577 @@
+{
+  "note": "All full paired spawns in order. Before each pair the track was empty. Captures are server-side. Studio client rendering was intermittent in this long session. Errors count matching Roblox server MessageError and infinite yield events during measured setup and the next 3.25 seconds. The same message can repeat. Script count includes enabled server scripts in each model after initialization only. Peak costs are frame gaps during a spawn window. Before times cover clone and insert. After times include setup and intentional waits.",
+  "order": [
+    "stock-041",
+    "stock-042",
+    "stock-083",
+    "stock-029",
+    "stock-026",
+    "stock-090",
+    "stock-032",
+    "stock-033",
+    "stock-018",
+    "stock-020",
+    "stock-004",
+    "stock-001",
+    "stock-002",
+    "stock-003",
+    "stock-017",
+    "stock-019",
+    "stock-021",
+    "stock-022",
+    "stock-023",
+    "stock-024",
+    "stock-025",
+    "stock-027",
+    "stock-028",
+    "stock-030",
+    "stock-031",
+    "stock-034",
+    "stock-035",
+    "stock-036",
+    "stock-037",
+    "stock-038",
+    "stock-039",
+    "stock-040",
+    "stock-043",
+    "stock-047",
+    "stock-048",
+    "stock-049",
+    "stock-050",
+    "stock-051",
+    "stock-052",
+    "stock-053",
+    "stock-054",
+    "stock-056",
+    "stock-057",
+    "stock-058",
+    "stock-059",
+    "stock-060",
+    "stock-061",
+    "stock-062",
+    "stock-063",
+    "stock-064",
+    "stock-065",
+    "stock-066",
+    "stock-067",
+    "stock-068",
+    "stock-069",
+    "stock-070",
+    "stock-071",
+    "stock-072",
+    "stock-073",
+    "stock-074",
+    "stock-075",
+    "stock-076",
+    "stock-077",
+    "stock-078",
+    "stock-079",
+    "stock-080",
+    "stock-081",
+    "stock-082",
+    "stock-084",
+    "stock-085",
+    "stock-086",
+    "stock-087",
+    "stock-088",
+    "stock-091",
+    "stock-092",
+    "stock-093",
+    "stock-094",
+    "stock-096",
+    "stock-097",
+    "stock-098",
+    "stock-099",
+    "stock-100",
+    "stock-101"
+  ],
+  "summary": {
+    "before": {
+      "parts": {
+        "sum": 107289,
+        "mean": 1292.6385542168675,
+        "median": 1093,
+        "p95": 3061,
+        "peak": 5932
+      },
+      "collision": {
+        "sum": 21178,
+        "mean": 255.15662650602408,
+        "median": 149,
+        "p95": 915,
+        "peak": 1159
+      },
+      "welds": {
+        "sum": 110057,
+        "mean": 1325.987951807229,
+        "median": 1134,
+        "p95": 3073,
+        "peak": 6113
+      },
+      "scripts": {
+        "sum": 3183,
+        "mean": 38.34939759036145,
+        "median": 28,
+        "p95": 126,
+        "peak": 277
+      },
+      "seats": {
+        "sum": 928,
+        "mean": 11.180722891566266,
+        "median": 4,
+        "p95": 15,
+        "peak": 299
+      },
+      "motors": {
+        "sum": 234,
+        "mean": 2.819277108433735,
+        "median": 3,
+        "p95": 5,
+        "peak": 5
+      },
+      "wheels": {
+        "sum": 861,
+        "mean": 10.373493975903614,
+        "median": 6,
+        "p95": 28,
+        "peak": 111
+      },
+      "roots": {
+        "sum": 2322,
+        "mean": 27.97590361445783,
+        "median": 28,
+        "p95": 38,
+        "peak": 65
+      },
+      "loose": {
+        "sum": 0,
+        "mean": 0,
+        "median": 0,
+        "p95": 0,
+        "peak": 0
+      },
+      "axles": {
+        "sum": 839,
+        "mean": 10.108433734939759,
+        "median": 12,
+        "p95": 38,
+        "peak": 70
+      },
+      "hinges": {
+        "sum": 2425,
+        "mean": 29.216867469879517,
+        "median": 32,
+        "p95": 47,
+        "peak": 65
+      },
+      "broken": {
+        "sum": 266,
+        "mean": 3.2048192771084336,
+        "median": 2,
+        "p95": 8,
+        "peak": 10
+      },
+      "anchored": {
+        "sum": 6,
+        "mean": 0.07228915662650602,
+        "median": 0,
+        "p95": 0,
+        "peak": 3
+      },
+      "over32": {
+        "sum": 136,
+        "mean": 1.6385542168674698,
+        "median": 1,
+        "p95": 6,
+        "peak": 12
+      },
+      "create": {
+        "sum": 2422.502799981885,
+        "mean": 29.186780722673312,
+        "median": 25.799999999435386,
+        "p95": 60.829400001239264,
+        "peak": 103.10949999984587
+      },
+      "worst": {
+        "sum": 4023.8131191581488,
+        "mean": 48.47967613443553,
+        "median": 38.99075835943222,
+        "p95": 114.48000371456146,
+        "peak": 282.2462320327759
+      },
+      "spin": {
+        "sum": 63.942443925374846,
+        "mean": 0.7703908906671668,
+        "median": 0,
+        "p95": 3.5583877563476562,
+        "peak": 35.2532844543457
+      },
+      "moving": {
+        "sum": 130.89615170424804,
+        "mean": 1.57706206872588,
+        "median": 0,
+        "p95": 3.2664029598236084,
+        "peak": 108.2698745727539
+      },
+      "issues": 60,
+      "messages": 386,
+      "byName": [
+        "N&W Class J #611",
+        "SRC 90 Present Day",
+        "Half Hourly Coaches",
+        "Hourly Coaches",
+        "N&W Class J #611 Snow",
+        "N&W 475 (Excursion Livery W/ Whitewalls)",
+        "Black Livery 89",
+        "GMR V3 ",
+        "GMR V4",
+        "GMR V2",
+        "GMR V1 ",
+        "IV 475 (1999)",
+        "GMR V5",
+        "Lady",
+        "N&W \"382\" (2010)",
+        "N&W 475 (2019)",
+        "N&W 475 (2020-2021)",
+        "N&W \"382\" (2019)",
+        "N&W 475 (2017-2018)",
+        "N&W 475 Christmas Lights",
+        "N&W M Class #475 repaired",
+        "N&W 475 Snow",
+        "PRR 3730 K4",
+        "PRR 7002 1939",
+        "PRR 7002 1902",
+        "PRR 8063",
+        "PRR 9331",
+        "Percy",
+        "RDG 1887",
+        "Pennsylvania Coach Set",
+        "Powhatan Arrow",
+        "SRC 31 (2000)",
+        "SRC 31 (80's)",
+        "SRC  90 13-23",
+        "SRC 475 (1996-1998/2000-2004)",
+        "SRC 475 (1993-1995)",
+        "SRC 475 (2005-2012)",
+        "SRC 4",
+        "SRC 475 (2013>2015-2016)",
+        "SRC 475 (2014 1)",
+        "SRC 7312 Christmas Lights",
+        "SRC 475 (2014 2)",
+        "SRC 89 Christmas Lights",
+        "SRC 8618",
+        "SRC 89 Snow",
+        "SRC 90 Egg",
+        "SRC 911",
+        "SRC 90 1980s",
+        "SRC 90 Christmas Lights",
+        "SRC 90 Snow",
+        "SRC GW 90",
+        "SRC Egg 89",
+        "SRC GW 90 2013",
+        "Slopeback 90",
+        "The bite of 475",
+        "USATC  89",
+        "Strasburg Mavis",
+        "Yellow V2 89",
+        "Yellow V3 89",
+        "Yellow V1 89"
+      ],
+      "worstNames": [
+        [
+          "PRR 7002 1939",
+          282.2462320327759,
+          4
+        ],
+        [
+          "N&W Class J #611 Snow",
+          154.34619784355164,
+          8
+        ],
+        [
+          "Slopeback 90",
+          135.47857105731964,
+          12
+        ],
+        [
+          "Half Hourly Coaches",
+          129.05775010585785,
+          3
+        ],
+        [
+          "N&W Class J #611",
+          114.48000371456146,
+          8
+        ],
+        [
+          "SRC 90 Egg",
+          101.91987454891205,
+          4
+        ]
+      ]
+    },
+    "after": {
+      "parts": {
+        "sum": 105813,
+        "mean": 1274.855421686747,
+        "median": 1073,
+        "p95": 2956,
+        "peak": 5660
+      },
+      "collision": {
+        "sum": 18090,
+        "mean": 217.95180722891567,
+        "median": 149,
+        "p95": 665,
+        "peak": 1159
+      },
+      "welds": {
+        "sum": 104624,
+        "mean": 1260.5301204819277,
+        "median": 1062,
+        "p95": 2936,
+        "peak": 5627
+      },
+      "scripts": {
+        "sum": 377,
+        "mean": 4.542168674698795,
+        "median": 4,
+        "p95": 10,
+        "peak": 17
+      },
+      "seats": {
+        "sum": 928,
+        "mean": 11.180722891566266,
+        "median": 4,
+        "p95": 15,
+        "peak": 299
+      },
+      "motors": {
+        "sum": 234,
+        "mean": 2.819277108433735,
+        "median": 3,
+        "p95": 5,
+        "peak": 5
+      },
+      "wheels": {
+        "sum": 861,
+        "mean": 10.373493975903614,
+        "median": 6,
+        "p95": 28,
+        "peak": 111
+      },
+      "roots": {
+        "sum": 2322,
+        "mean": 27.97590361445783,
+        "median": 28,
+        "p95": 38,
+        "peak": 65
+      },
+      "loose": {
+        "sum": 0,
+        "mean": 0,
+        "median": 0,
+        "p95": 0,
+        "peak": 0
+      },
+      "axles": {
+        "sum": 839,
+        "mean": 10.108433734939759,
+        "median": 12,
+        "p95": 38,
+        "peak": 70
+      },
+      "hinges": {
+        "sum": 2425,
+        "mean": 29.216867469879517,
+        "median": 32,
+        "p95": 47,
+        "peak": 65
+      },
+      "broken": {
+        "sum": 266,
+        "mean": 3.2048192771084336,
+        "median": 2,
+        "p95": 8,
+        "peak": 10
+      },
+      "anchored": {
+        "sum": 6,
+        "mean": 0.07228915662650602,
+        "median": 0,
+        "p95": 0,
+        "peak": 3
+      },
+      "over32": {
+        "sum": 81,
+        "mean": 0.9759036144578314,
+        "median": 0,
+        "p95": 6,
+        "peak": 9
+      },
+      "create": {
+        "sum": 35006.46049998613,
+        "mean": 421.7645843371823,
+        "median": 453.3149999988382,
+        "p95": 704.9712000007275,
+        "peak": 1111.989499997435
+      },
+      "worst": {
+        "sum": 3415.1880275458097,
+        "mean": 41.146843705371204,
+        "median": 26.082081720232964,
+        "p95": 110.17419397830963,
+        "peak": 296.360045671463
+      },
+      "spin": {
+        "sum": 25.757934227578517,
+        "mean": 0.3103365569587773,
+        "median": 0,
+        "p95": 2.2789196968078613,
+        "peak": 6.367903232574463
+      },
+      "moving": {
+        "sum": 26.703864503710065,
+        "mean": 0.32173330727361527,
+        "median": 0,
+        "p95": 2.1810648441314697,
+        "peak": 8.592702865600586
+      },
+      "issues": 0,
+      "messages": 0,
+      "byName": [],
+      "worstNames": [
+        [
+          "SRC 90 Present Day",
+          296.360045671463,
+          3
+        ],
+        [
+          "N&W Class J #611 Snow",
+          202.12477445602417,
+          7
+        ],
+        [
+          "SRC 90 1980s",
+          178.33901941776276,
+          9
+        ],
+        [
+          "SRC 90 Christmas Lights",
+          150.075763463974,
+          7
+        ],
+        [
+          "N&W Class J #611",
+          110.17419397830963,
+          6
+        ],
+        [
+          "Hourly Coaches",
+          106.29819333553314,
+          3
+        ]
+      ]
+    },
+    "higher": 17,
+    "moreGaps": 9,
+    "fewerGaps": 48,
+    "columns": 83
+  },
+  "increasedSlowFrameCounts": [
+    [
+      "stock-022",
+      "GMR V2",
+      1,
+      2,
+      43,
+      37
+    ],
+    [
+      "stock-050",
+      "PRR 7002 1902",
+      1,
+      2,
+      60,
+      47
+    ],
+    [
+      "stock-052",
+      "PRR 8063",
+      2,
+      3,
+      63,
+      44
+    ],
+    [
+      "stock-056",
+      "Pennsylvania Coach Set",
+      1,
+      2,
+      66,
+      62
+    ],
+    [
+      "stock-080",
+      "SRC 90 1980s",
+      4,
+      9,
+      46,
+      178
+    ],
+    [
+      "stock-081",
+      "SRC 90 Christmas Lights",
+      3,
+      7,
+      59,
+      150
+    ],
+    [
+      "stock-094",
+      "Strasburg Thomas",
+      0,
+      1,
+      25,
+      37
+    ],
+    [
+      "stock-093",
+      "Strasburg Mavis",
+      0,
+      2,
+      22,
+      34
+    ],
+    [
+      "stock-101",
+      "Yellow V3 89",
+      1,
+      6,
+      39,
+      42
+    ]
+  ],
+  "massException": [
+    [
+      {
+        "path": "ServerStorage.FleetWork.Baseline.PRR 3730 K4.K4 Base.Front Truck.Part",
+        "position": "-647.6929321289062, 3.3174571990966797, -23.450237274169922",
+        "transparency": 0,
+        "anchored": false,
+        "canCollide": false,
+        "mass": 10400
+      }
+    ],
+    [
+      {
+        "path": "ServerStorage.RailroadStock.PRR 3730 K4.K4 Base.Front Truck.Part",
+        "position": "-647.6929321289062, 3.3174571990966797, -23.450237274169922",
+        "transparency": 0,
+        "anchored": true,
+        "canCollide": false,
+        "mass": 10400
+      }
+    ]
+  ]
+}

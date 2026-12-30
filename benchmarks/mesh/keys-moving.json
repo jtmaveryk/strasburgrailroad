@@ -1,0 +1,1347 @@
+{
+  "stock-083": {
+    "seat": {
+      "y": 7.423555374145508,
+      "seat": "Drive",
+      "source": "RailroadStock",
+      "maxSpeed": 18,
+      "id": "stock-083",
+      "anchored": false,
+      "caption": "GWoC 2-10-0",
+      "name": "SRC 90 Present Day"
+    },
+    "gui": {
+      "controls": {
+        "RevUp": [
+          1139,
+          316
+        ],
+        "ThrDn": [
+          1217,
+          386
+        ],
+        "ThrUp": [
+          1217,
+          316
+        ],
+        "RevDn": [
+          1139,
+          386
+        ]
+      },
+      "seat": "Drive",
+      "caption": "GWoC 2-10-0"
+    },
+    "idle": {
+      "direction": 0,
+      "whistle": "Whistle",
+      "horns": 0,
+      "clanger": false,
+      "volume": 2,
+      "switch": false,
+      "bells": 0,
+      "bell": "Switch",
+      "steam": false,
+      "panel": true,
+      "id": "stock-083",
+      "proxySpeed": 0,
+      "occupied": true,
+      "owner": true,
+      "top": false,
+      "loops": 0,
+      "events": [],
+      "offset": 0.00067138671875,
+      "speed": 0.008429042063653469,
+      "velocity": 0.00146484375,
+      "fx": 0,
+      "motors": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "forward": {
+      "run": {
+        "direction": 1,
+        "whistle": "Whistle",
+        "horns": 0,
+        "clanger": false,
+        "volume": 2,
+        "switch": false,
+        "bells": 0,
+        "bell": "Switch",
+        "steam": false,
+        "panel": true,
+        "id": "stock-083",
+        "proxySpeed": 2.25,
+        "occupied": true,
+        "owner": true,
+        "top": false,
+        "loops": 0,
+        "events": {
+          "Power": 2
+        },
+        "offset": 9.37042236328125,
+        "speed": 7.175785541534424,
+        "velocity": 7.17578125,
+        "fx": 0,
+        "motors": [
+          -2.25,
+          -2.25,
+          -2.25,
+          -2.25,
+          -2.25
+        ]
+      },
+      "both": {
+        "direction": 1,
+        "whistle": "Whistle",
+        "horns": 0,
+        "clanger": true,
+        "volume": 6,
+        "switch": true,
+        "bells": 0,
+        "bell": "Switch",
+        "steam": true,
+        "panel": true,
+        "id": "stock-083",
+        "proxySpeed": 2.25,
+        "occupied": true,
+        "owner": true,
+        "top": true,
+        "loops": 1,
+        "events": {
+          "SteamOn": 1,
+          "Hold": 1,
+          "Power": 2,
+          "LoopOn": 1,
+          "B": 1
+        },
+        "offset": 36.0478515625,
+        "speed": 7.191410541534424,
+        "velocity": 7.19140625,
+        "fx": 1,
+        "motors": [
+          -2.25,
+          -2.25,
+          -2.25,
+          -2.25,
+          -2.25
+        ]
+      },
+      "bell": {
+        "direction": 1,
+        "whistle": "Whistle",
+        "horns": 0,
+        "clanger": true,
+        "volume": 6,
+        "switch": true,
+        "bells": 0,
+        "bell": "Switch",
+        "steam": false,
+        "panel": true,
+        "id": "stock-083",
+        "proxySpeed": 2.25,
+        "occupied": true,
+        "owner": true,
+        "top": true,
+        "loops": 1,
+        "events": {
+          "SteamOn": 1,
+          "Hold": 1,
+          "Power": 2,
+          "Release": 1,
+          "SteamOff": 1,
+          "LoopOn": 1,
+          "B": 1
+        },
+        "offset": 38.16961669921875,
+        "speed": 7.191606044769287,
+        "velocity": 7.191601753234863,
+        "fx": 0,
+        "motors": [
+          -2.25,
+          -2.25,
+          -2.25,
+          -2.25,
+          -2.25
+        ]
+      },
+      "off": {
+        "direction": 1,
+        "whistle": "Whistle",
+        "horns": 0,
+        "clanger": false,
+        "volume": 6,
+        "switch": false,
+        "bells": 0,
+        "bell": "Switch",
+        "steam": false,
+        "panel": true,
+        "id": "stock-083",
+        "proxySpeed": 2.25,
+        "occupied": true,
+        "owner": true,
+        "top": false,
+        "loops": 0,
+        "events": {
+          "SteamOn": 1,
+          "SteamOff": 1,
+          "Hold": 1,
+          "Power": 2,
+          "Release": 1,
+          "LoopOff": 1,
+          "LoopOn": 1,
+          "B": 2
+        },
+        "offset": 41.2030029296875,
+        "speed": 7.190303802490234,
+        "velocity": 7.190299987792969,
+        "fx": 0,
+        "motors": [
+          -2.25,
+          -2.25,
+          -2.25,
+          -2.25,
+          -2.25
+        ]
+      },
+      "stopped": {
+        "direction": 1,
+        "whistle": "Whistle",
+        "horns": 0,
+        "clanger": false,
+        "volume": 6,
+        "switch": false,
+        "bells": 0,
+        "bell": "Switch",
+        "steam": false,
+        "panel": true,
+        "id": "stock-083",
+        "proxySpeed": 0,
+        "occupied": true,
+        "owner": true,
+        "top": false,
+        "loops": 0,
+        "events": {
+          "SteamOn": 1,
+          "SteamOff": 1,
+          "Hold": 1,
+          "Power": 3,
+          "Release": 1,
+          "LoopOff": 1,
+          "LoopOn": 1,
+          "B": 2
+        },
+        "offset": 42.16693115234375,
+        "speed": 0.007827743887901306,
+        "velocity": 0.00048828125,
+        "fx": 0,
+        "motors": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "reverse": {
+      "run": {
+        "direction": -1,
+        "whistle": "Whistle",
+        "horns": 0,
+        "clanger": false,
+        "volume": 6,
+        "switch": false,
+        "bells": 0,
+        "bell": "Switch",
+        "steam": false,
+        "panel": true,
+        "id": "stock-083",
+        "proxySpeed": 2.25,
+        "occupied": true,
+        "owner": true,
+        "top": false,
+        "loops": 0,
+        "events": {
+          "SteamOn": 1,
+          "SteamOff": 1,
+          "Hold": 1,
+          "Power": 6,
+          "Release": 1,
+          "LoopOff": 1,
+          "LoopOn": 1,
+          "B": 2
+        },
+        "offset": 38.1248779296875,
+        "speed": 7.179710388183594,
+        "velocity": -7.179687023162842,
+        "fx": 0,
+        "motors": [
+          2.25,
+          2.25,
+          2.25,
+          2.25,
+          2.25
+        ]
+      },
+      "both": {
+        "direction": -1,
+        "whistle": "Whistle",
+        "horns": 0,
+        "clanger": true,
+        "volume": 5.955673694610596,
+        "switch": true,
+        "bells": 0,
+        "bell": "Switch",
+        "steam": true,
+        "panel": true,
+        "id": "stock-083",
+        "proxySpeed": 2.25,
+        "occupied": true,
+        "owner": true,
+        "top": true,
+        "loops": 1,
+        "events": {
+          "SteamOn": 2,
+          "SteamOff": 1,
+          "Hold": 2,
+          "Power": 6,
+          "Release": 1,
+          "LoopOff": 1,
+          "LoopOn": 2,
+          "B": 3
+        },
+        "offset": 35.2501220703125,
+        "speed": 7.1757917404174805,
+        "velocity": -7.17578125,
+        "fx": 1,
+        "motors": [
+          2.25,
+          2.25,
+          2.25,
+          2.25,
+          2.25
+        ]
+      },
+      "bell": {
+        "direction": -1,
+        "whistle": "Whistle",
+        "horns": 0,
+        "clanger": true,
+        "volume": 6,
+        "switch": true,
+        "bells": 0,
+        "bell": "Switch",
+        "steam": false,
+        "panel": true,
+        "id": "stock-083",
+        "proxySpeed": 2.25,
+        "occupied": true,
+        "owner": true,
+        "top": true,
+        "loops": 1,
+        "events": {
+          "SteamOn": 2,
+          "SteamOff": 2,
+          "Hold": 2,
+          "Power": 6,
+          "Release": 2,
+          "LoopOff": 1,
+          "LoopOn": 2,
+          "B": 3
+        },
+        "offset": 33.2373046875,
+        "speed": 7.18921422958374,
+        "velocity": -7.187520503997803,
+        "fx": 0,
+        "motors": [
+          2.25,
+          2.25,
+          2.25,
+          2.25,
+          2.25
+        ]
+      },
+      "off": {
+        "direction": -1,
+        "whistle": "Whistle",
+        "horns": 0,
+        "clanger": false,
+        "volume": 6,
+        "switch": false,
+        "bells": 0,
+        "bell": "Switch",
+        "steam": false,
+        "panel": true,
+        "id": "stock-083",
+        "proxySpeed": 2.25,
+        "occupied": true,
+        "owner": true,
+        "top": false,
+        "loops": 0,
+        "events": {
+          "SteamOn": 2,
+          "SteamOff": 2,
+          "Hold": 2,
+          "Power": 6,
+          "Release": 2,
+          "LoopOff": 2,
+          "LoopOn": 2,
+          "B": 4
+        },
+        "offset": 30.3880615234375,
+        "speed": 7.18950080871582,
+        "velocity": -7.189499855041504,
+        "fx": 0,
+        "motors": [
+          2.25,
+          2.25,
+          2.25,
+          2.25,
+          2.25
+        ]
+      },
+      "stopped": {
+        "direction": -1,
+        "whistle": "Whistle",
+        "horns": 0,
+        "clanger": false,
+        "volume": 6,
+        "switch": false,
+        "bells": 0,
+        "bell": "Switch",
+        "steam": false,
+        "panel": true,
+        "id": "stock-083",
+        "proxySpeed": 0,
+        "occupied": true,
+        "owner": true,
+        "top": false,
+        "loops": 0,
+        "events": {
+          "SteamOn": 2,
+          "SteamOff": 2,
+          "Hold": 2,
+          "Power": 7,
+          "Release": 2,
+          "LoopOff": 2,
+          "LoopOn": 2,
+          "B": 4
+        },
+        "offset": 24.9376220703125,
+        "speed": 0.007789556868374348,
+        "velocity": 0,
+        "fx": 0,
+        "motors": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "exit": {
+      "source": "RailroadStock",
+      "deltaZ": -0.00315093994140625,
+      "step": "remove",
+      "cleaned": true,
+      "hasPanel": true,
+      "speed": 0.0079744728282094,
+      "reset": true,
+      "cleared": true,
+      "id": "stock-083",
+      "distance": 24.9376220703125,
+      "occupied": true,
+      "supports": 0,
+      "y": 7.422090530395508,
+      "secure": true,
+      "maxSpeed": 0,
+      "throttle": -1,
+      "owner": "driver",
+      "velocityX": 0,
+      "signedX": 24.9376220703125,
+      "motors": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "after": {
+      "panel": false,
+      "type": "Custom",
+      "subject": "Humanoid",
+      "avatar": true,
+      "sitting": false
+    }
+  },
+  "stock-053": {
+    "seat": {
+      "y": 14.186955451965332,
+      "seat": "Drive",
+      "source": "RailroadStock",
+      "maxSpeed": 41.327362060546875,
+      "id": "stock-053",
+      "anchored": false,
+      "caption": "Strasburg Railroad 44 Tonner 33",
+      "name": "PRR 9331"
+    },
+    "gui": {
+      "controls": {
+        "RevUp": [
+          1139,
+          316
+        ],
+        "ThrDn": [
+          1217,
+          386
+        ],
+        "ThrUp": [
+          1217,
+          316
+        ],
+        "RevDn": [
+          1139,
+          386
+        ]
+      },
+      "seat": "Drive",
+      "caption": "Strasburg Railroad 44 Tonner 33"
+    },
+    "idle": {
+      "direction": 0,
+      "whistle": "Horn",
+      "velocity": 0.0000032703974284231663,
+      "speed": 0.015625,
+      "bells": 0,
+      "bell": "Bell",
+      "steam": false,
+      "offset": 0.00006103515625,
+      "id": "stock-053",
+      "proxySpeed": 0,
+      "occupied": true,
+      "loops": 0,
+      "events": [],
+      "fx": 0,
+      "panel": true,
+      "owner": true,
+      "horns": 0,
+      "motors": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "forward": {
+      "run": {
+        "direction": 1,
+        "whistle": "Horn",
+        "velocity": 5.41765832901001,
+        "speed": 5.424131393432617,
+        "bells": 0,
+        "bell": "Bell",
+        "steam": false,
+        "offset": 2.8192138671875,
+        "id": "stock-053",
+        "proxySpeed": 5.165920257568359,
+        "occupied": true,
+        "loops": 0,
+        "events": {
+          "Power": 2
+        },
+        "fx": 0,
+        "panel": true,
+        "owner": true,
+        "horns": 0,
+        "motors": [
+          2.792389392852783,
+          2.792389392852783,
+          2.792389392852783,
+          2.792389392852783
+        ]
+      },
+      "both": {
+        "direction": 1,
+        "whistle": "Horn",
+        "velocity": 5.341238975524902,
+        "speed": 5.348156452178955,
+        "bells": 2,
+        "bell": "Bell",
+        "steam": false,
+        "offset": 5.0247802734375,
+        "id": "stock-053",
+        "proxySpeed": 5.165920257568359,
+        "occupied": true,
+        "loops": 0,
+        "events": {
+          "Hold": 1,
+          "Power": 2,
+          "HornOn": 1,
+          "BellOn": 2,
+          "B": 1
+        },
+        "fx": 0,
+        "panel": true,
+        "owner": true,
+        "horns": 1,
+        "motors": [
+          2.792389392852783,
+          2.792389392852783,
+          2.792389392852783,
+          2.792389392852783
+        ]
+      },
+      "bell": {
+        "direction": 1,
+        "whistle": "Horn",
+        "velocity": 5.328235149383545,
+        "speed": 5.339242935180664,
+        "bells": 2,
+        "bell": "Bell",
+        "steam": false,
+        "offset": 6.66790771484375,
+        "id": "stock-053",
+        "proxySpeed": 5.165920257568359,
+        "occupied": true,
+        "loops": 0,
+        "events": {
+          "HornOff": 1,
+          "Hold": 1,
+          "Power": 2,
+          "Release": 1,
+          "HornOn": 1,
+          "BellOn": 2,
+          "B": 1
+        },
+        "fx": 0,
+        "panel": true,
+        "owner": true,
+        "horns": 0,
+        "motors": [
+          2.792389392852783,
+          2.792389392852783,
+          2.792389392852783,
+          2.792389392852783
+        ]
+      },
+      "off": {
+        "direction": 1,
+        "whistle": "Horn",
+        "velocity": 5.2941460609436035,
+        "speed": 5.363091468811035,
+        "bells": 0,
+        "bell": "Bell",
+        "steam": false,
+        "offset": 8.9044189453125,
+        "id": "stock-053",
+        "proxySpeed": 5.165920257568359,
+        "occupied": true,
+        "loops": 0,
+        "events": {
+          "BellOff": 2,
+          "HornOff": 1,
+          "Hold": 1,
+          "Power": 2,
+          "Release": 1,
+          "HornOn": 1,
+          "BellOn": 2,
+          "B": 2
+        },
+        "fx": 0,
+        "panel": true,
+        "owner": true,
+        "horns": 0,
+        "motors": [
+          2.792389392852783,
+          2.792389392852783,
+          2.792389392852783,
+          2.792389392852783
+        ]
+      },
+      "stopped": {
+        "direction": 1,
+        "whistle": "Horn",
+        "velocity": 0.00048828125,
+        "speed": 0.015640251338481903,
+        "bells": 0,
+        "bell": "Bell",
+        "steam": false,
+        "offset": 13.25201416015625,
+        "id": "stock-053",
+        "proxySpeed": 0,
+        "occupied": true,
+        "loops": 0,
+        "events": {
+          "BellOff": 2,
+          "HornOff": 1,
+          "Hold": 1,
+          "Power": 3,
+          "Release": 1,
+          "HornOn": 1,
+          "BellOn": 2,
+          "B": 2
+        },
+        "fx": 0,
+        "panel": true,
+        "owner": true,
+        "horns": 0,
+        "motors": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "reverse": {
+      "run": {
+        "direction": -1,
+        "whistle": "Horn",
+        "velocity": -5.545286655426025,
+        "speed": 5.55264139175415,
+        "bells": 0,
+        "bell": "Bell",
+        "steam": false,
+        "offset": 10.56475830078125,
+        "id": "stock-053",
+        "proxySpeed": 5.165920257568359,
+        "occupied": true,
+        "loops": 0,
+        "events": {
+          "BellOff": 2,
+          "HornOff": 1,
+          "Hold": 1,
+          "Power": 6,
+          "Release": 1,
+          "HornOn": 1,
+          "BellOn": 2,
+          "B": 2
+        },
+        "fx": 0,
+        "panel": true,
+        "owner": true,
+        "horns": 0,
+        "motors": [
+          -2.792389392852783,
+          -2.792389392852783,
+          -2.792389392852783,
+          -2.792389392852783
+        ]
+      },
+      "both": {
+        "direction": -1,
+        "whistle": "Horn",
+        "velocity": -5.452042102813721,
+        "speed": 5.452876091003418,
+        "bells": 2,
+        "bell": "Bell",
+        "steam": false,
+        "offset": 8.33648681640625,
+        "id": "stock-053",
+        "proxySpeed": 5.165920257568359,
+        "occupied": true,
+        "loops": 0,
+        "events": {
+          "BellOff": 2,
+          "HornOff": 1,
+          "Hold": 2,
+          "Power": 6,
+          "Release": 1,
+          "HornOn": 2,
+          "BellOn": 4,
+          "B": 3
+        },
+        "fx": 0,
+        "panel": true,
+        "owner": true,
+        "horns": 1,
+        "motors": [
+          -2.792389392852783,
+          -2.792389392852783,
+          -2.792389392852783,
+          -2.792389392852783
+        ]
+      },
+      "bell": {
+        "direction": -1,
+        "whistle": "Horn",
+        "velocity": -5.417186260223389,
+        "speed": 5.430728435516357,
+        "bells": 2,
+        "bell": "Bell",
+        "steam": false,
+        "offset": 6.73828125,
+        "id": "stock-053",
+        "proxySpeed": 5.165920257568359,
+        "occupied": true,
+        "loops": 0,
+        "events": {
+          "BellOff": 2,
+          "HornOff": 2,
+          "Hold": 2,
+          "Power": 6,
+          "Release": 2,
+          "HornOn": 2,
+          "BellOn": 4,
+          "B": 3
+        },
+        "fx": 0,
+        "panel": true,
+        "owner": true,
+        "horns": 0,
+        "motors": [
+          -2.792389392852783,
+          -2.792389392852783,
+          -2.792389392852783,
+          -2.792389392852783
+        ]
+      },
+      "off": {
+        "direction": -1,
+        "whistle": "Horn",
+        "velocity": -5.310764312744141,
+        "speed": 5.315315246582031,
+        "bells": 0,
+        "bell": "Bell",
+        "steam": false,
+        "offset": 4.509521484375,
+        "id": "stock-053",
+        "proxySpeed": 5.165920257568359,
+        "occupied": true,
+        "loops": 0,
+        "events": {
+          "BellOff": 4,
+          "HornOff": 2,
+          "Hold": 2,
+          "Power": 6,
+          "Release": 2,
+          "HornOn": 2,
+          "BellOn": 4,
+          "B": 4
+        },
+        "fx": 0,
+        "panel": true,
+        "owner": true,
+        "horns": 0,
+        "motors": [
+          -2.792389392852783,
+          -2.792389392852783,
+          -2.792389392852783,
+          -2.792389392852783
+        ]
+      },
+      "stopped": {
+        "direction": -1,
+        "whistle": "Horn",
+        "velocity": -0.00048828125,
+        "speed": 0.012226547114551067,
+        "bells": 0,
+        "bell": "Bell",
+        "steam": false,
+        "offset": 0.15045166015625,
+        "id": "stock-053",
+        "proxySpeed": 0,
+        "occupied": true,
+        "loops": 0,
+        "events": {
+          "BellOff": 4,
+          "HornOff": 2,
+          "Hold": 2,
+          "Power": 7,
+          "Release": 2,
+          "HornOn": 2,
+          "BellOn": 4,
+          "B": 4
+        },
+        "fx": 0,
+        "panel": true,
+        "owner": true,
+        "horns": 0,
+        "motors": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "exit": {
+      "source": "RailroadStock",
+      "deltaZ": 0.010675430297851562,
+      "step": "remove",
+      "cleaned": true,
+      "hasPanel": true,
+      "speed": 0.012226547114551067,
+      "reset": true,
+      "cleared": true,
+      "id": "stock-053",
+      "distance": 0.15178902447223663,
+      "occupied": true,
+      "supports": 0,
+      "y": 14.173723220825195,
+      "secure": true,
+      "maxSpeed": 0,
+      "throttle": -1,
+      "owner": "driver",
+      "velocityX": -0.00048828125,
+      "signedX": 0.15045166015625,
+      "motors": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "after": {
+      "panel": false,
+      "type": "Custom",
+      "subject": "Humanoid",
+      "avatar": true,
+      "sitting": false
+    }
+  },
+  "stock-041": {
+    "seat": {
+      "y": 6.551529884338379,
+      "seat": "Drive",
+      "source": "RailroadStock",
+      "maxSpeed": 9,
+      "id": "stock-041",
+      "anchored": false,
+      "caption": "N&W Class J #611",
+      "name": "N&W Class J #611"
+    },
+    "gui": {
+      "controls": {
+        "RevUp": [
+          1139,
+          316
+        ],
+        "ThrDn": [
+          1217,
+          386
+        ],
+        "ThrUp": [
+          1217,
+          316
+        ],
+        "RevDn": [
+          1139,
+          386
+        ]
+      },
+      "seat": "Drive",
+      "caption": "N&W Class J #611"
+    },
+    "idle": {
+      "direction": 0,
+      "whistle": "Whistle",
+      "velocity": 0,
+      "volume": 2,
+      "speed": 0.00048828125,
+      "bells": 0,
+      "bell": "Bell",
+      "steam": false,
+      "offset": 0,
+      "id": "stock-041",
+      "proxySpeed": 0,
+      "occupied": true,
+      "loops": 0,
+      "events": [],
+      "fx": 0,
+      "owner": true,
+      "panel": true,
+      "horns": 0,
+      "motors": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "forward": {
+      "run": {
+        "direction": 1,
+        "whistle": "Whistle",
+        "velocity": 8.679388046264648,
+        "volume": 2,
+        "speed": 8.679393768310547,
+        "bells": 0,
+        "bell": "Bell",
+        "steam": false,
+        "offset": 4.27545166015625,
+        "id": "stock-041",
+        "proxySpeed": 1.125,
+        "occupied": true,
+        "loops": 0,
+        "events": {
+          "Power": 2
+        },
+        "fx": 0,
+        "owner": true,
+        "panel": true,
+        "horns": 0,
+        "motors": [
+          -2.231102705001831,
+          -2.231102705001831,
+          -2.231102705001831,
+          -2.231102705001831
+        ]
+      },
+      "both": {
+        "direction": 1,
+        "whistle": "Whistle",
+        "velocity": 8.679381370544434,
+        "volume": 0.6000000238418579,
+        "speed": 8.67938232421875,
+        "bells": 2,
+        "bell": "Bell",
+        "steam": true,
+        "offset": 7.906982421875,
+        "id": "stock-041",
+        "proxySpeed": 1.125,
+        "occupied": true,
+        "loops": 0,
+        "events": {
+          "SteamOn": 1,
+          "Hold": 1,
+          "Power": 2,
+          "BellOn": 2,
+          "B": 1
+        },
+        "fx": 1,
+        "owner": true,
+        "panel": true,
+        "horns": 0,
+        "motors": [
+          -2.231102705001831,
+          -2.231102705001831,
+          -2.231102705001831,
+          -2.231102705001831
+        ]
+      },
+      "bell": {
+        "direction": 1,
+        "whistle": "Whistle",
+        "velocity": 8.690135955810547,
+        "volume": 0.6000000238418579,
+        "speed": 8.690141677856445,
+        "bells": 2,
+        "bell": "Bell",
+        "steam": false,
+        "offset": 10.7135009765625,
+        "id": "stock-041",
+        "proxySpeed": 1.125,
+        "occupied": true,
+        "loops": 0,
+        "events": {
+          "SteamOn": 1,
+          "Hold": 1,
+          "Power": 2,
+          "Release": 1,
+          "BellOn": 2,
+          "SteamOff": 1,
+          "B": 1
+        },
+        "fx": 0,
+        "owner": true,
+        "panel": true,
+        "horns": 0,
+        "motors": [
+          -2.231102705001831,
+          -2.231102705001831,
+          -2.231102705001831,
+          -2.231102705001831
+        ]
+      },
+      "off": {
+        "direction": 1,
+        "whistle": "Whistle",
+        "velocity": 8.704524040222168,
+        "volume": 0.6000000238418579,
+        "speed": 8.7045316696167,
+        "bells": 0,
+        "bell": "Bell",
+        "steam": false,
+        "offset": 14.28839111328125,
+        "id": "stock-041",
+        "proxySpeed": 1.125,
+        "occupied": true,
+        "loops": 0,
+        "events": {
+          "SteamOn": 1,
+          "BellOff": 2,
+          "Hold": 1,
+          "Power": 2,
+          "Release": 1,
+          "BellOn": 2,
+          "SteamOff": 1,
+          "B": 2
+        },
+        "fx": 0,
+        "owner": true,
+        "panel": true,
+        "horns": 0,
+        "motors": [
+          -2.231102705001831,
+          -2.231102705001831,
+          -2.231102705001831,
+          -2.231102705001831
+        ]
+      },
+      "stopped": {
+        "direction": 1,
+        "whistle": "Whistle",
+        "velocity": -0.00004256314423400909,
+        "volume": 0.6000000238418579,
+        "speed": 0.0017815919127315283,
+        "bells": 0,
+        "bell": "Bell",
+        "steam": false,
+        "offset": 21.525390625,
+        "id": "stock-041",
+        "proxySpeed": 0,
+        "occupied": true,
+        "loops": 0,
+        "events": {
+          "SteamOn": 1,
+          "BellOff": 2,
+          "Hold": 1,
+          "Power": 3,
+          "Release": 1,
+          "BellOn": 2,
+          "SteamOff": 1,
+          "B": 2
+        },
+        "fx": 0,
+        "owner": true,
+        "panel": true,
+        "horns": 0,
+        "motors": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "reverse": {
+      "run": {
+        "direction": -1,
+        "whistle": "Whistle",
+        "velocity": -8.703125,
+        "volume": 0.6000000238418579,
+        "speed": 8.703125,
+        "bells": 0,
+        "bell": "Bell",
+        "steam": false,
+        "offset": 17.1917724609375,
+        "id": "stock-041",
+        "proxySpeed": 1.125,
+        "occupied": true,
+        "loops": 0,
+        "events": {
+          "SteamOn": 1,
+          "BellOff": 2,
+          "Hold": 1,
+          "Power": 6,
+          "Release": 1,
+          "BellOn": 2,
+          "SteamOff": 1,
+          "B": 2
+        },
+        "fx": 0,
+        "owner": true,
+        "panel": true,
+        "horns": 0,
+        "motors": [
+          2.231102705001831,
+          2.231102705001831,
+          2.231102705001831,
+          2.231102705001831
+        ]
+      },
+      "both": {
+        "direction": -1,
+        "whistle": "Whistle",
+        "velocity": -8.708227157592773,
+        "volume": 0.6000000238418579,
+        "speed": 8.70822811126709,
+        "bells": 2,
+        "bell": "Bell",
+        "steam": true,
+        "offset": 13.62481689453125,
+        "id": "stock-041",
+        "proxySpeed": 1.125,
+        "occupied": true,
+        "loops": 0,
+        "events": {
+          "SteamOn": 2,
+          "BellOff": 2,
+          "Hold": 2,
+          "Power": 6,
+          "Release": 1,
+          "BellOn": 4,
+          "SteamOff": 1,
+          "B": 3
+        },
+        "fx": 1,
+        "owner": true,
+        "panel": true,
+        "horns": 0,
+        "motors": [
+          2.231102705001831,
+          2.231102705001831,
+          2.231102705001831,
+          2.231102705001831
+        ]
+      },
+      "bell": {
+        "direction": -1,
+        "whistle": "Whistle",
+        "velocity": -8.703125,
+        "volume": 0.6000000238418579,
+        "speed": 8.703125,
+        "bells": 2,
+        "bell": "Bell",
+        "steam": false,
+        "offset": 10.92608642578125,
+        "id": "stock-041",
+        "proxySpeed": 1.125,
+        "occupied": true,
+        "loops": 0,
+        "events": {
+          "SteamOn": 2,
+          "BellOff": 2,
+          "Hold": 2,
+          "Power": 6,
+          "Release": 2,
+          "BellOn": 4,
+          "SteamOff": 2,
+          "B": 3
+        },
+        "fx": 0,
+        "owner": true,
+        "panel": true,
+        "horns": 0,
+        "motors": [
+          2.231102705001831,
+          2.231102705001831,
+          2.231102705001831,
+          2.231102705001831
+        ]
+      },
+      "off": {
+        "direction": -1,
+        "whistle": "Whistle",
+        "velocity": -8.703125,
+        "volume": 0.6000000238418579,
+        "speed": 8.703125953674316,
+        "bells": 0,
+        "bell": "Bell",
+        "steam": false,
+        "offset": 7.1031494140625,
+        "id": "stock-041",
+        "proxySpeed": 1.125,
+        "occupied": true,
+        "loops": 0,
+        "events": {
+          "SteamOn": 2,
+          "BellOff": 4,
+          "Hold": 2,
+          "Power": 6,
+          "Release": 2,
+          "BellOn": 4,
+          "SteamOff": 2,
+          "B": 4
+        },
+        "fx": 0,
+        "owner": true,
+        "panel": true,
+        "horns": 0,
+        "motors": [
+          2.231102705001831,
+          2.231102705001831,
+          2.231102705001831,
+          2.231102705001831
+        ]
+      },
+      "stopped": {
+        "direction": -1,
+        "whistle": "Whistle",
+        "velocity": 0,
+        "volume": 0.6000000238418579,
+        "speed": 0.0006334539502859116,
+        "bells": 0,
+        "bell": "Bell",
+        "steam": false,
+        "offset": -0.1796875,
+        "id": "stock-041",
+        "proxySpeed": 0,
+        "occupied": true,
+        "loops": 0,
+        "events": {
+          "SteamOn": 2,
+          "BellOff": 4,
+          "Hold": 2,
+          "Power": 7,
+          "Release": 2,
+          "BellOn": 4,
+          "SteamOff": 2,
+          "B": 4
+        },
+        "fx": 0,
+        "owner": true,
+        "panel": true,
+        "horns": 0,
+        "motors": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "exit": {
+      "source": "RailroadStock",
+      "deltaZ": 0.000030517578125,
+      "step": "remove",
+      "cleaned": true,
+      "hasPanel": true,
+      "speed": 0.00007760668086120859,
+      "reset": true,
+      "cleared": true,
+      "id": "stock-041",
+      "distance": 0.1796877235174179,
+      "occupied": true,
+      "supports": 3,
+      "y": 6.551819324493408,
+      "secure": true,
+      "maxSpeed": 0,
+      "throttle": -1,
+      "owner": "driver",
+      "velocityX": 0,
+      "signedX": -0.1796875,
+      "motors": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "after": {
+      "panel": false,
+      "type": "Custom",
+      "subject": "Humanoid",
+      "avatar": true,
+      "sitting": false
+    }
+  }
+}

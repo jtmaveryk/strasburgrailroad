@@ -1,0 +1,249 @@
+{
+  "note": "Button activation through arrival including a 0.7s follow-up for terrain and foliage. Timing samples are informal transition observations. The graphics viewport had intermittent pauses, so do not use them as a rendering comparison.",
+  "floors": [
+    [
+      "East Stras",
+      "Workspace.Meshes/platform (2)",
+      23.945873260498047,
+      1
+    ],
+    [
+      "Leaman",
+      "Workspace.Terrain",
+      18.366870880126953,
+      0.9992378950119019
+    ],
+    [
+      "Engine House",
+      "Workspace.Man Made Objects.Part",
+      1.6388838291168213,
+      1
+    ],
+    [
+      "Esbenshade",
+      "Workspace.Man Made Objects.Part",
+      11.936643600463867,
+      1
+    ],
+    [
+      "Groffs",
+      "Workspace.Terrain",
+      8.671356201171875,
+      0.9994491934776306
+    ],
+    [
+      "Carpenters",
+      "Workspace.Terrain",
+      8.847171783447266,
+      0.9998388290405273
+    ],
+    [
+      "Gift Shop",
+      "Workspace.Man Made Objects.Model.Union",
+      4.099999904632568,
+      1
+    ],
+    [
+      "Red Cab",
+      "Workspace.Man Made Objects.Part",
+      6.93519401550293,
+      1
+    ],
+    [
+      "Paradise Yard",
+      "Workspace.Part",
+      3.654207229614258,
+      0.9999863505363464
+    ]
+  ],
+  "trips": [
+    {
+      "trees": 131,
+      "floor": "Workspace.Meshes/platform (2)",
+      "rootY": 5.0775580406188965,
+      "id": "East Stras",
+      "startDistance": 957.4246215820312,
+      "hidden": 131,
+      "moveError": 0.03406333923339844,
+      "success": true,
+      "over32": 0,
+      "feedback": "East Strasburg Station",
+      "worst": 24.171100929379463,
+      "travelMs": 69.1220999979123
+    },
+    {
+      "trees": 410,
+      "floor": "Workspace.Terrain",
+      "rootY": 10.615614891052246,
+      "id": "Leaman",
+      "startDistance": 20825.49609375,
+      "hidden": 410,
+      "moveError": 0.02043914794921875,
+      "success": true,
+      "over32": 4,
+      "feedback": "Leaman Place Jct.",
+      "worst": 154.63000535964966,
+      "travelMs": 141.95200000176555
+    },
+    {
+      "trees": 450,
+      "floor": "Workspace.Man Made Objects.Part",
+      "rootY": 5.023597717285156,
+      "id": "Engine House",
+      "startDistance": 19856.953125,
+      "hidden": 450,
+      "moveError": 1.4979329109191895,
+      "success": true,
+      "over32": 10,
+      "feedback": "Engine House",
+      "worst": 68.38220357894897,
+      "travelMs": 219.4381000008434
+    },
+    {
+      "trees": 396,
+      "floor": "Workspace.Man Made Objects.Part",
+      "rootY": 32.086936950683594,
+      "id": "Esbenshade",
+      "startDistance": 9253.4052734375,
+      "hidden": 396,
+      "moveError": 0.15328216552734375,
+      "success": true,
+      "over32": 8,
+      "feedback": "Esbenshade Rd.",
+      "worst": 54.884400218725204,
+      "travelMs": 212.85469999929774
+    },
+    {
+      "trees": 1447,
+      "floor": "Workspace.Terrain",
+      "rootY": 20.35212516784668,
+      "id": "Groffs",
+      "startDistance": 5331.931640625,
+      "hidden": 0,
+      "moveError": 0.02043914794921875,
+      "success": true,
+      "over32": 2,
+      "feedback": "Groff's Grove",
+      "worst": 43.353501707315445,
+      "travelMs": 132.91229999958887
+    },
+    {
+      "trees": 904,
+      "floor": "Workspace.Terrain",
+      "rootY": 45.17630386352539,
+      "id": "Carpenters",
+      "startDistance": 1982.174072265625,
+      "hidden": 0,
+      "moveError": 0.22481155395507812,
+      "success": true,
+      "over32": 2,
+      "feedback": "Carpenter's Graveyard",
+      "worst": 52.488598972558975,
+      "travelMs": 100.00769999896875
+    },
+    {
+      "trees": 529,
+      "floor": "Workspace.Man Made Objects.Model.Union",
+      "rootY": 5.073481559753418,
+      "id": "Gift Shop",
+      "startDistance": 16651.701171875,
+      "hidden": 0,
+      "moveError": 0.053989410400390625,
+      "success": true,
+      "over32": 7,
+      "feedback": "(NEW!) Gift Shop",
+      "worst": 58.358900249004364,
+      "travelMs": 209.53649999864865
+    },
+    {
+      "trees": 606,
+      "floor": "Workspace.Man Made Objects.Part",
+      "rootY": 32.088279724121094,
+      "id": "Red Cab",
+      "startDistance": 3533.285888671875,
+      "hidden": 0,
+      "moveError": 0.010219573974609375,
+      "success": true,
+      "over32": 3,
+      "feedback": "Red Caboose Motel",
+      "worst": 41.65169969201088,
+      "travelMs": 134.16750000033062
+    },
+    {
+      "trees": 242,
+      "floor": "Workspace.Part",
+      "rootY": 14.485308647155762,
+      "id": "Paradise Yard",
+      "startDistance": 16025.6533203125,
+      "hidden": 0,
+      "moveError": 0.24482345581054688,
+      "success": true,
+      "over32": 6,
+      "feedback": "Paradise Yard",
+      "worst": 72.07509875297546,
+      "travelMs": 91.7327999995905
+    }
+  ],
+  "missingFloor": {
+    "displacement": 0,
+    "protected": true,
+    "retry": true,
+    "menuVisible": true
+  },
+  "freecamFields": [
+    "camera type",
+    "travel panel",
+    "travel toggle",
+    "foliage button",
+    "focus distance",
+    "FOV",
+    "camera position"
+  ],
+  "freecam": [
+    [
+      "Enum.CameraType.Custom",
+      true,
+      true,
+      true,
+      12.499999046325684,
+      70,
+      "-701.6903686523438, 17.588645935058594, -56.17445755004883"
+    ],
+    [
+      "Enum.CameraType.Scriptable",
+      false,
+      false,
+      false,
+      2.34877347946167,
+      70,
+      "-701.6903686523438, 17.588645935058594, -56.17445755004883"
+    ],
+    [
+      "Enum.CameraType.Custom",
+      true,
+      true,
+      true,
+      12.499999046325684,
+      70,
+      "-701.6903686523438, 17.588645935058594, -56.17445755004883"
+    ],
+    [
+      "Enum.CameraType.Scriptable",
+      false,
+      false,
+      false,
+      2.34877347946167,
+      70,
+      "-701.6903686523438, 17.588645935058594, -56.17445755004883"
+    ],
+    [
+      "Enum.CameraType.Custom",
+      false,
+      true,
+      true,
+      12.499999046325684,
+      70,
+      "-701.6903686523438, 17.588645935058594, -56.17445755004883"
+    ]
+  ]
+}

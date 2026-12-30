@@ -1,0 +1,68 @@
+{
+  "studioSave": 6303,
+  "published": false,
+  "assembly": {
+    "ok": 84,
+    "engines": 70,
+    "cars": 65,
+    "errors": [],
+    "remaining": 0,
+    "assets": {
+      "rbxassetid://609907656": true,
+      "rbxassetid://6186597741": true,
+      "rbxassetid://835766850": true,
+      "rbxassetid://6391405059": true,
+      "rbxassetid://7924530736": true,
+      "rbxassetid://756687000": true,
+      "rbxassetid://2420177429": true,
+      "rbxassetid://7272826509": true,
+      "rbxassetid://6399857353": true,
+      "rbxassetid://6170672536": true,
+      "rbxassetid://5656031987": true,
+      "rbxassetid://6873638769": true,
+      "rbxassetid://8643192872": true,
+      "rbxassetid://10332067327": true,
+      "rbxassetid://5614547874": true,
+      "rbxassetid://10473425863": true,
+      "rbxassetid://6158788348": true,
+      "rbxassetid://6436711573": true,
+      "rbxassetid://5768808377": true,
+      "rbxassetid://7924528507": true,
+      "rbxassetid://10397453663": true,
+      "rbxassetid://10473439349": true,
+      "rbxassetid://7168228414": true,
+      "rbxassetid://6169121503": true,
+      "rbxassetid://96125727929974": true,
+      "rbxassetid://6909356441": true,
+      "rbxassetid://6370153586": true,
+      "rbxassetid://10347371920": true,
+      "rbxassetid://10473443537": true,
+      "rbxassetid://5594798314": true,
+      "rbxassetid://8260404234": true,
+      "rbxassetid://600920493": true,
+      "rbxassetid://5753465565": true,
+      "rbxassetid://2699907223": true,
+      "rbxassetid://6093190887": true
+    },
+    "loose": 0,
+    "crew": 60
+  },
+  "motion": {
+    "ok": 70,
+    "noRotation": [],
+    "errors": []
+  },
+  "pickup": {
+    "ok": 14,
+    "errors": []
+  },
+  "signalAssetsMissingAfterThreeSeconds": [],
+  "manualChecks": [
+    "Lead+ engine and coach menu selection",
+    "Rank 249 legacy-only coach menu and Hourly spawn",
+    "Legacy 765 spawn",
+    "Rail Drive 8618 start, air charge, horn, bell, reverse and emergency stop",
+    "Rail Drive 475 startup, whistle, bell, reverse, emergency stop and separate fireman seat ignition",
+    "Train directory labels for 90, 475 and 765 in both modes"
+  ]
+}

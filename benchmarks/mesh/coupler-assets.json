@@ -1,0 +1,24 @@
+[
+  {
+    "offset": [
+      -0.09000000357627869,
+      0.03299999237060547,
+      2.3450000286102295
+    ],
+    "name": "Strasburg Railroad Coupler Head and Drawbar V2",
+    "id": "rbxassetid://108915446255113&version=1",
+    "group": 445190,
+    "triangles": 644
+  },
+  {
+    "offset": [
+      0.2849999964237213,
+      0.013500005006790161,
+      0.19499999284744263
+    ],
+    "name": "Strasburg Railroad Moving Coupler Knuckle",
+    "id": "rbxassetid://75530025042169&version=1",
+    "group": 445190,
+    "triangles": 320
+  }
+]

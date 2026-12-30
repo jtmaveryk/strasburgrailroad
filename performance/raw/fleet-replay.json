@@ -1,0 +1,2087 @@
+{
+  "summary": "Two consecutive ten-train tests in the same Studio Play session on the same map. Both use server-only templates. Original onboard scripts run on clones from the rollback library, followed by new clones from StockFactory. The original library remained in ServerStorage, and caches were warm in the second leg. No replication-storage savings can be attributed to this replay. Read memory for the entire Studio process separately from the SceneAnalysisService category totals.",
+  "original": {
+    "setup": [
+      25364,
+      64,
+      9441.90234375,
+      104205,
+      true,
+      "1296, 764",
+      "Enum.QualityLevel.Level21"
+    ],
+    "created": [
+      {
+        "over32": 10,
+        "create": 92.05049999945913,
+        "name": "N&W Class J #611",
+        "worst": 107.56900906562805
+      },
+      {
+        "over32": 9,
+        "create": 39.3036999994365,
+        "name": "SRC 90 Present Day",
+        "worst": 64.03151154518127
+      },
+      {
+        "over32": 14,
+        "create": 74.2233999990276,
+        "name": "Hourly Coaches",
+        "worst": 120.73873728513718
+      },
+      {
+        "over32": 7,
+        "create": 51.92639999950188,
+        "name": "Half Hourly Coaches",
+        "worst": 86.62769943475723
+      },
+      {
+        "over32": 4,
+        "create": 34.381800000119256,
+        "name": "Santa Fe Coaches",
+        "worst": 66.34960323572159
+      },
+      {
+        "over32": 0,
+        "create": 4.950800001097377,
+        "name": "BoxCar Freight Set",
+        "worst": 26.994194835424423
+      },
+      {
+        "over32": 1,
+        "create": 20.1256000000285,
+        "name": "Mixed Freight Set",
+        "worst": 35.197913646698
+      },
+      {
+        "over32": 0,
+        "create": 3.9490000017394777,
+        "name": "Empty FlatCar Freight Set Paradise",
+        "worst": 22.07559160888195
+      },
+      {
+        "over32": 0,
+        "create": 19.013000000995817,
+        "name": "Mixed Freight Set Paradise",
+        "worst": 31.92640095949173
+      },
+      {
+        "over32": 0,
+        "create": 5.7806999975582585,
+        "name": "FlatCar Freight Set Paradise",
+        "worst": 25.36812424659729
+      }
+    ],
+    "client": [
+      {
+        "view": "engines",
+        "tri": 2805889,
+        "instances": 141324,
+        "draw": 2231,
+        "mem": 9582.7890625,
+        "frames": 164,
+        "fps": 46.6688595272634,
+        "moving": 6670,
+        "peak": 24.054499343037605,
+        "p95": 23.083899170160294,
+        "rx": 3.865206480026245,
+        "median": 21.594099700450897,
+        "gpu": 5.546464119106531,
+        "cpu": 19.229600206017494,
+        "world": 62032
+      },
+      {
+        "view": "yard",
+        "tri": 8220088,
+        "instances": 141324,
+        "draw": 4985,
+        "mem": 9595.56640625,
+        "frames": 143,
+        "fps": 40.73990621403381,
+        "moving": 8550,
+        "peak": 28.810299932956696,
+        "p95": 26.408100500702858,
+        "rx": 3.577054262161255,
+        "median": 24.785000830888748,
+        "gpu": 8.204863406717777,
+        "cpu": 22.323500365018845,
+        "world": 62032
+      }
+    ],
+    "server": {
+      "moving95": 7027,
+      "mem": 9599.375,
+      "movingPeak": 7027,
+      "step": 19.527127966284752,
+      "heartbeatPeak": 1.8159575993195176,
+      "heartbeat95": 1.7676603747531772,
+      "contactsPeak": 5637,
+      "physicsPeak": 4.285565111786127,
+      "tx95": 5.07794189453125,
+      "world": 96615,
+      "physics95": 4.070973489433527,
+      "stock": [
+        {
+          "total": 14443,
+          "anchored": 3,
+          "hinges": 43,
+          "welds": 6102,
+          "collidable": 72,
+          "scripts": 37,
+          "position": "-649.1717529296875, 4.787342071533203, -48.2784423828125",
+          "name": "N&W Class J #611",
+          "parts": 5921
+        },
+        {
+          "total": 4464,
+          "anchored": 0,
+          "hinges": 32,
+          "welds": 1969,
+          "collidable": 910,
+          "scripts": 22,
+          "position": "-683.4179077148438, 11.2611083984375, -23.25151824951172",
+          "name": "SRC 90 Present Day",
+          "parts": 1880
+        },
+        {
+          "total": 6275,
+          "anchored": 0,
+          "hinges": 65,
+          "welds": 2063,
+          "collidable": 447,
+          "scripts": 100,
+          "position": "156.25100708007812, 10.28499984741211, -19.650999069213867",
+          "name": "Hourly Coaches",
+          "parts": 2038
+        },
+        {
+          "total": 4579,
+          "anchored": 0,
+          "hinges": 50,
+          "welds": 1513,
+          "collidable": 332,
+          "scripts": 77,
+          "position": "293.91900634765625, 10.396000862121582, 18.988000869750977",
+          "name": "Half Hourly Coaches",
+          "parts": 1480
+        },
+        {
+          "total": 3778,
+          "anchored": 0,
+          "hinges": 41,
+          "welds": 1482,
+          "collidable": 854,
+          "scripts": 36,
+          "position": "248.5148468017578, 10.125665664672852, 36.795379638671875",
+          "name": "Santa Fe Coaches",
+          "parts": 1478
+        },
+        {
+          "total": 512,
+          "anchored": 0,
+          "hinges": 0,
+          "welds": 168,
+          "collidable": 38,
+          "scripts": 28,
+          "position": "-1036.1317138671875, 10.809083938598633, 42.022518157958984",
+          "name": "BoxCar Freight Set",
+          "parts": 168
+        },
+        {
+          "total": 2528,
+          "anchored": 0,
+          "hinges": 0,
+          "welds": 947,
+          "collidable": 732,
+          "scripts": 30,
+          "position": "-1095.2529296875, 12.717529296875, 92.06570434570312",
+          "name": "Mixed Freight Set",
+          "parts": 947
+        },
+        {
+          "total": 422,
+          "anchored": 0,
+          "hinges": 6,
+          "welds": 111,
+          "collidable": 54,
+          "scripts": 21,
+          "position": "-16650.064453125, 18.85282325744629, 8972.078125",
+          "name": "Empty FlatCar Freight Set Paradise",
+          "parts": 111
+        },
+        {
+          "total": 2407,
+          "anchored": 0,
+          "hinges": 0,
+          "welds": 697,
+          "collidable": 435,
+          "scripts": 38,
+          "position": "-17115.982421875, 18.509361267089844, 9213.9091796875",
+          "name": "Mixed Freight Set Paradise",
+          "parts": 697
+        },
+        {
+          "total": 689,
+          "anchored": 0,
+          "hinges": 8,
+          "welds": 171,
+          "collidable": 86,
+          "scripts": 28,
+          "position": "-17137.474609375, 13.200769424438477, 9333.15625",
+          "name": "FlatCar Freight Set Paradise",
+          "parts": 171
+        }
+      ],
+      "physics": 3.64394742064178,
+      "txPeak": 5.394357204437256,
+      "moving": 7027,
+      "contacts95": 5637,
+      "contacts": 5637,
+      "stepPeak": 24.988524615764618,
+      "step95": 22.004708647727966,
+      "heartbeat": 1.662536058574915,
+      "instances": 515209,
+      "tx": 4.442481517791748
+    },
+    "clientMemory": {
+      "stats": {
+        "InstanceComposition": {
+          "categories": [
+            [
+              "3D Objects",
+              34559
+            ],
+            [
+              "Physics",
+              15895
+            ],
+            [
+              "UI",
+              908
+            ],
+            [
+              "Lights",
+              428
+            ],
+            [
+              "PostProcessing",
+              6
+            ],
+            [
+              "Scripts",
+              858
+            ],
+            [
+              "Audio",
+              173
+            ],
+            [
+              "Animation",
+              30
+            ],
+            [
+              "Values",
+              812
+            ],
+            [
+              "Character",
+              99
+            ],
+            [
+              "Textures",
+              7437
+            ],
+            [
+              "Meshes",
+              983
+            ],
+            [
+              "Particles",
+              76
+            ],
+            [
+              "Services & Storage",
+              112
+            ],
+            [
+              "Misc",
+              12
+            ],
+            [
+              "Unclassified",
+              4
+            ]
+          ],
+          "size": 62392
+        },
+        "ScriptMemory": {
+          "categories": [
+            [
+              "Players",
+              952874
+            ],
+            [
+              "Workspace",
+              100498
+            ]
+          ],
+          "size": 1367174
+        },
+        "AudioMemory": {
+          "categories": [
+            [
+              "CoreGui.RobloxGui.ShutterSound",
+              101868
+            ],
+            [
+              "PluginGuiService.PluginGui.SwiftScript.sounds",
+              1749476
+            ],
+            [
+              "SoundService",
+              10922
+            ],
+            [
+              "Workspace.Hourly Coaches.squarian.Model.Union.Sound",
+              451584
+            ],
+            [
+              "Workspace.JTmaveryk.HumanoidRootPart",
+              2727072
+            ],
+            [
+              "Workspace.Man Made Objects.People SFX.People SFX (East Stras. Station).People",
+              483872
+            ],
+            [
+              "Workspace.Mixed Freight Set.Model.Box Car?.Switch Part.Sound",
+              0
+            ],
+            [
+              "Workspace.N&W Class J #611.Model.Engine.GUI Drive.Drive.Bell1",
+              791776
+            ],
+            [
+              "Workspace.N&W Class J #611.Model.Engine.GUI Drive.Whistle.Sound",
+              1501488
+            ],
+            [
+              "Workspace.N&W Class J #611.Model.Engine.Part.Sound",
+              1332224
+            ],
+            [
+              "Workspace.N&W Class J #611.Model.Engine.Sounds.Sound",
+              456704
+            ],
+            [
+              "Workspace.N&W Class J #611.Model.Engine.Union.Sound",
+              0
+            ],
+            [
+              "Workspace.N&W Class J #611.Model.Engine.en2.Sound",
+              734208
+            ],
+            [
+              "Workspace.N&W Class J #611.Model.Model.6 Wheeled Passenger Tender Truck W/Connector.Truck Sounds.Sound",
+              426212
+            ],
+            [
+              "Workspace.Part",
+              4227344
+            ],
+            [
+              "Workspace.SRC 90 Present Day.Model.Locomotive.AnimatedBell Kit (Manual).Bell.Operator.Clicker.Click",
+              147456
+            ],
+            [
+              "Workspace.SRC 90 Present Day.Model.Locomotive.AnimatedBell Kit (Manual).Bell.Top.BL.BellLoop",
+              787968
+            ],
+            [
+              "Workspace.SRC 90 Present Day.Model.Locomotive.Comprerp Soos.Loop",
+              0
+            ],
+            [
+              "Workspace.SRC 90 Present Day.Model.Locomotive.GUI Drive.Drive",
+              5836740
+            ],
+            [
+              "Workspace.SRC 90 Present Day.Model.Locomotive.GUI Drive.Whistle.Sound",
+              593152
+            ],
+            [
+              "Workspace.SRC 90 Present Day.Model.Locomotive.Idle_Smoke.Loop",
+              886784
+            ],
+            [
+              "Workspace.SRC 90 Present Day.Model.Locomotive.Sounds.Sound",
+              691712
+            ]
+          ],
+          "size": 27109668
+        },
+        "UnparentedInstances": {
+          "categories": [
+            [
+              "Players.JTmaveryk.Backpack.ROBLOXInteraction",
+              1
+            ],
+            [
+              "Players.JTmaveryk.PlayerGui.Freecam.FreecamScript",
+              1
+            ],
+            [
+              "Players.JTmaveryk.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+              3
+            ],
+            [
+              "Players.JTmaveryk.PlayerScripts.PlayerModule.CameraModule.MouseLockController",
+              1
+            ],
+            [
+              "Players.JTmaveryk.PlayerScripts.PlayerModule.ControlModule.ClickToMoveDisplay",
+              4
+            ],
+            [
+              "Workspace.JTmaveryk.Animate",
+              27
+            ]
+          ],
+          "size": 37
+        },
+        "AnimationMemory": {
+          "categories": [
+            [
+              "http://www.roblox.com/asset/?id=10921307241",
+              43726
+            ],
+            [
+              "rbxassetid://507766388",
+              1170893
+            ],
+            [
+              "rbxassetid://507768375",
+              20572
+            ]
+          ],
+          "size": 1235191
+        }
+      },
+      "memory": {
+        "LuaHeap": 1009.450439453125,
+        "GraphicsTextureCharacter": 22.077987670898438,
+        "BaseParts": 1491.8814697265625,
+        "Internal": 8474.9091796875,
+        "GraphicsParts": 44.95689392089844,
+        "Sounds": 266.2667541503906,
+        "StreamingSounds": 0,
+        "GraphicsSlimModels": 0,
+        "GraphicsTerrain": 109.83248901367188,
+        "GraphicsMeshParts": 5.8194580078125,
+        "GraphicsSolidModels": 0.9480819702148438,
+        "Script": 309.7679138183594,
+        "Animation": 15.7059326171875,
+        "HttpCache": 0.1754302978515625,
+        "GeometryCSG": 0,
+        "Navigation": 0,
+        "Gui": 234.47305297851562,
+        "TerrainVoxels": 170.95526123046875,
+        "PhysicsCollision": 2.4751129150390625,
+        "GraphicsParticles": 12.803871154785156,
+        "Instances": 728.1149291992188,
+        "Signals": 233.33042907714844,
+        "GraphicsSpatialHash": 6.55322265625,
+        "GraphicsTexture": 292.2028503417969
+      },
+      "process": 9599.6875
+    },
+    "serverMemory": {
+      "stats": {
+        "InstanceComposition": {
+          "categories": [
+            [
+              "3D Objects",
+              294176
+            ],
+            [
+              "Physics",
+              50867
+            ],
+            [
+              "UI",
+              9015
+            ],
+            [
+              "Lights",
+              2022
+            ],
+            [
+              "PostProcessing",
+              6
+            ],
+            [
+              "Scripts",
+              6330
+            ],
+            [
+              "Audio",
+              2808
+            ],
+            [
+              "Animation",
+              31
+            ],
+            [
+              "Values",
+              3909
+            ],
+            [
+              "Character",
+              99
+            ],
+            [
+              "Textures",
+              51243
+            ],
+            [
+              "Meshes",
+              10275
+            ],
+            [
+              "Particles",
+              2513
+            ],
+            [
+              "Services & Storage",
+              554
+            ],
+            [
+              "Misc",
+              11
+            ],
+            [
+              "Unclassified",
+              4
+            ]
+          ],
+          "size": 433863
+        },
+        "ScriptMemory": {
+          "categories": [
+            [
+              "ServerScriptService",
+              109890
+            ],
+            [
+              "Workspace",
+              509955
+            ]
+          ],
+          "size": 2024612
+        },
+        "AudioMemory": {
+          "categories": [
+            [
+              "PluginGuiService.PluginGui.SwiftScript.sounds",
+              0
+            ],
+            [
+              "ServerStorage.Model.Whistle.Sound",
+              0
+            ],
+            [
+              "ServerStorage.Museum Interior.Amish Truck.2018 Kenworth W900.Body.VehicleSeat",
+              0
+            ],
+            [
+              "ServerStorage.Museum Interior.Model.Model.Model.Chuffing Sounds",
+              0
+            ],
+            [
+              "ServerStorage.Museum Interior.Model.Model.Model.Whistle",
+              0
+            ],
+            [
+              "ServerStorage.Museum Interior.Model.SRC 33.AHandle",
+              0
+            ],
+            [
+              "ServerStorage.Museum Interior.Model.Strasburg Music.Sound",
+              0
+            ],
+            [
+              "ServerStorage.Museum Interior.PRR #7002.Model.Chuffing Sounds.Sound",
+              0
+            ],
+            [
+              "ServerStorage.Museum Interior.PRR #7002.Model.Whistle.Sound",
+              0
+            ],
+            [
+              "ServerStorage.Museum Interior.PRR 1223.Locomotive.Whistle.Sound",
+              0
+            ],
+            [
+              "ServerStorage.Museum Interior.SRR #31.Model.Model.Chuffing Sounds.Sound",
+              0
+            ],
+            [
+              "ServerStorage.Museum Interior.SRR #31.Model.Model.Whistle.Sound",
+              0
+            ],
+            [
+              "ServerStorage.Museum Interior.SRR #89.Model.Whistle.Loop",
+              0
+            ],
+            [
+              "ServerStorage.Museum Interior.SRR #90.Model.Whistle.Sound",
+              0
+            ],
+            [
+              "SoundService",
+              0
+            ],
+            [
+              "Workspace.Man Made Objects.People SFX.People SFX (East Stras. Station).People",
+              0
+            ],
+            [
+              "Workspace.Man Made Objects.Railroad Crossing Signal (w/Gate).GS Type 2 E-BEll.Sounder",
+              0
+            ],
+            [
+              "Workspace.Part",
+              0
+            ],
+            [
+              "Workspace.Scenery.Handle",
+              0
+            ],
+            [
+              "http://www.roblox.com/asset/?id=158009247",
+              0
+            ],
+            [
+              "http://www.roblox.com/asset/?id=158009259",
+              0
+            ],
+            [
+              "http://www.roblox.com/asset/?id=160248302",
+              0
+            ]
+          ],
+          "size": 0
+        },
+        "UnparentedInstances": {
+          "categories": [
+            [
+              "(unknown)",
+              1
+            ],
+            [
+              "Workspace.CrankyCar.Cranky Car.VehicleSeat2 By NWSpacek.VehicleSeat2Module",
+              12
+            ],
+            [
+              "Workspace.Man Made Objects.Model.Model.RegenScript",
+              18
+            ],
+            [
+              "Workspace.Model.Advanced Weld 2",
+              2
+            ],
+            [
+              "Workspace.SRC 90 Present Day.Model.Locomotive.AnimatedBell Kit (Manual).Bell.Clanger.Weld",
+              1
+            ]
+          ],
+          "size": 34
+        },
+        "AnimationMemory": {
+          "categories": [
+            [
+              "http://www.roblox.com/asset/?id=10921307241",
+              43726
+            ],
+            [
+              "rbxassetid://507766388",
+              1170893
+            ],
+            [
+              "rbxassetid://507768375",
+              20572
+            ]
+          ],
+          "size": 1235191
+        }
+      },
+      "memory": {
+        "LuaHeap": 1009.450439453125,
+        "GraphicsTextureCharacter": 22.077987670898438,
+        "BaseParts": 1491.8814697265625,
+        "Internal": 8474.9091796875,
+        "GraphicsParts": 44.95689392089844,
+        "Sounds": 266.2667541503906,
+        "StreamingSounds": 0,
+        "GraphicsSlimModels": 0,
+        "GraphicsTerrain": 109.83248901367188,
+        "GraphicsMeshParts": 5.8194580078125,
+        "GraphicsSolidModels": 0.9480819702148438,
+        "Script": 309.7679138183594,
+        "Animation": 15.7059326171875,
+        "HttpCache": 0.1754302978515625,
+        "GeometryCSG": 0,
+        "Navigation": 0,
+        "Gui": 234.47305297851562,
+        "TerrainVoxels": 170.95526123046875,
+        "PhysicsCollision": 2.4751129150390625,
+        "GraphicsParticles": 12.803871154785156,
+        "Instances": 728.1149291992188,
+        "Signals": 233.33042907714844,
+        "GraphicsSpatialHash": 6.55322265625,
+        "GraphicsTexture": 292.2028503417969
+      },
+      "process": 9599.8046875
+    },
+    "integrity": {
+      "SRC 90 Present Day": {
+        "wheels": 3,
+        "anchored": 0,
+        "hinges": 32,
+        "motors": 5,
+        "mass": 1295545.3724812865,
+        "max": 692897.8125,
+        "driver": [
+          [
+            "Drive",
+            18,
+            255000000,
+            "Part",
+            11.677828788757324
+          ],
+          [
+            "GOING",
+            0,
+            255000000,
+            "Part",
+            7.423181533813477
+          ]
+        ],
+        "height": [
+          0.5143506526947021,
+          0.688396692276001
+        ],
+        "roots": 38,
+        "loose": 0,
+        "parts": 1880
+      },
+      "Half Hourly Coaches": {
+        "wheels": 90,
+        "anchored": 0,
+        "hinges": 50,
+        "motors": 0,
+        "mass": 805834.9557800293,
+        "max": 49062.2109375,
+        "driver": [],
+        "height": [
+          0.27608513832092285,
+          3.3447656631469727
+        ],
+        "roots": 51,
+        "loose": 0,
+        "parts": 1480
+      },
+      "Hourly Coaches": {
+        "wheels": 111,
+        "anchored": 0,
+        "hinges": 65,
+        "motors": 0,
+        "mass": 1030456.8159484863,
+        "max": 70497.5390625,
+        "driver": [],
+        "height": [
+          0.3774256706237793,
+          3.310532569885254
+        ],
+        "roots": 65,
+        "loose": 0,
+        "parts": 2038
+      },
+      "FlatCar Freight Set Paradise": {
+        "wheels": 16,
+        "anchored": 0,
+        "hinges": 8,
+        "motors": 0,
+        "mass": 1005413.78125,
+        "max": 272552.78125,
+        "driver": [],
+        "height": [
+          5.424010276794434,
+          6.184179782867432
+        ],
+        "roots": 12,
+        "loose": 0,
+        "parts": 171
+      },
+      "Mixed Freight Set Paradise": {
+        "wheels": 20,
+        "anchored": 0,
+        "hinges": 0,
+        "motors": 0,
+        "mass": 82646.12286376953,
+        "max": 15563.734375,
+        "driver": [],
+        "height": [
+          6.473750591278076,
+          6.50083065032959
+        ],
+        "roots": 35,
+        "loose": 0,
+        "parts": 697
+      },
+      "Santa Fe Coaches": {
+        "wheels": 53,
+        "anchored": 0,
+        "hinges": 41,
+        "motors": 0,
+        "mass": 354564.37145996094,
+        "max": 30712.693359375,
+        "driver": [],
+        "height": [
+          0.5683455467224121,
+          3.3980817794799805
+        ],
+        "roots": 32,
+        "loose": 0,
+        "parts": 1478
+      },
+      "Mixed Freight Set": {
+        "wheels": 16,
+        "anchored": 0,
+        "hinges": 0,
+        "motors": 0,
+        "mass": 62214.257080078125,
+        "max": 15563.734375,
+        "driver": [],
+        "height": [
+          0.7191629409790039,
+          0.7235996723175049
+        ],
+        "roots": 28,
+        "loose": 0,
+        "parts": 947
+      },
+      "BoxCar Freight Set": {
+        "wheels": 6,
+        "anchored": 0,
+        "hinges": 0,
+        "motors": 0,
+        "mass": 231588.38403320312,
+        "max": 76032.109375,
+        "driver": [],
+        "height": [
+          0.7722005844116211,
+          0.7827730178833008
+        ],
+        "roots": 4,
+        "loose": 0,
+        "parts": 168
+      },
+      "N&W Class J #611": {
+        "wheels": 16,
+        "anchored": 3,
+        "hinges": 43,
+        "motors": 4,
+        "mass": 586386.4045349248,
+        "max": 368083.1875,
+        "driver": [
+          [
+            "Drive",
+            9,
+            5000000000,
+            "Drive",
+            12.857536315917969
+          ],
+          [
+            "GOING",
+            0,
+            5000000000,
+            "Drive",
+            6.53392219543457
+          ]
+        ],
+        "height": [
+          0.8055517077445984,
+          0.9279158115386963
+        ],
+        "roots": 35,
+        "loose": 0,
+        "parts": 5921
+      },
+      "Empty FlatCar Freight Set Paradise": {
+        "wheels": 12,
+        "anchored": 0,
+        "hinges": 6,
+        "motors": 0,
+        "mass": 385442.40234375,
+        "max": 74444.859375,
+        "driver": [],
+        "height": [
+          10.328076362609863,
+          11.507963180541992
+        ],
+        "roots": 9,
+        "loose": 0,
+        "parts": 111
+      }
+    }
+  },
+  "optimized": {
+    "setup": [
+      25376,
+      64,
+      9527.75390625,
+      104219,
+      true,
+      "1296, 764",
+      "Enum.QualityLevel.Level21"
+    ],
+    "created": [
+      {
+        "over32": 5,
+        "create": 1190.5084999998508,
+        "name": "N&W Class J #611",
+        "worst": 86.59866452217102
+      },
+      {
+        "over32": 2,
+        "create": 586.8092000018805,
+        "name": "SRC 90 Present Day",
+        "worst": 48.98681864142418
+      },
+      {
+        "over32": 6,
+        "create": 994.5471999999427,
+        "name": "Hourly Coaches",
+        "worst": 95.00080347061157
+      },
+      {
+        "over32": 2,
+        "create": 556.2800999978208,
+        "name": "Half Hourly Coaches",
+        "worst": 34.06677767634392
+      },
+      {
+        "over32": 1,
+        "create": 637.524100002338,
+        "name": "Santa Fe Coaches",
+        "worst": 58.325912803411484
+      },
+      {
+        "over32": 0,
+        "create": 56.15130000296631,
+        "name": "BoxCar Freight Set",
+        "worst": 20.006660372018814
+      },
+      {
+        "over32": 1,
+        "create": 499.5688000017253,
+        "name": "Mixed Freight Set",
+        "worst": 43.21134462952614
+      },
+      {
+        "over32": 0,
+        "create": 51.746799999818904,
+        "name": "Empty FlatCar Freight Set Paradise",
+        "worst": 20.55569551885128
+      },
+      {
+        "over32": 0,
+        "create": 469.69560000070487,
+        "name": "Mixed Freight Set Paradise",
+        "worst": 20.056596025824547
+      },
+      {
+        "over32": 0,
+        "create": 56.23149999883026,
+        "name": "FlatCar Freight Set Paradise",
+        "worst": 19.85994540154934
+      }
+    ],
+    "client": [
+      {
+        "view": "engines",
+        "tri": 2637774,
+        "instances": 139471,
+        "draw": 2260,
+        "mem": 9588.79296875,
+        "frames": 177,
+        "fps": 50.31921139901616,
+        "moving": 1899,
+        "peak": 23.51759932935238,
+        "p95": 21.234599873423576,
+        "rx": 2.5508835315704346,
+        "median": 19.791100174188614,
+        "gpu": 4.926400259137154,
+        "cpu": 16.491800546646118,
+        "world": 60563
+      },
+      {
+        "view": "yard",
+        "tri": 6744751,
+        "instances": 139471,
+        "draw": 4894,
+        "mem": 9596,
+        "frames": 161,
+        "fps": 45.76185132659717,
+        "moving": 1899,
+        "peak": 25.442499667406082,
+        "p95": 23.34420010447502,
+        "rx": 2.409039258956909,
+        "median": 21.702799946069717,
+        "gpu": 7.130816113203764,
+        "cpu": 18.86500045657158,
+        "world": 60563
+      }
+    ],
+    "server": {
+      "moving95": 376,
+      "mem": 9585.3203125,
+      "movingPeak": 376,
+      "step": 17.962001264095306,
+      "heartbeatPeak": 1.7726108198985457,
+      "heartbeat95": 1.7078608507290483,
+      "contactsPeak": 4162,
+      "physicsPeak": 1.8436259124428034,
+      "tx95": 3.0193259716033936,
+      "world": 95023,
+      "physics95": 1.7175173852592707,
+      "stock": [
+        {
+          "total": 13668,
+          "anchored": 3,
+          "hinges": 43,
+          "welds": 5616,
+          "collidable": 72,
+          "scripts": 16,
+          "position": "-649.1717529296875, 5.222342014312744, -48.38844299316406",
+          "name": "N&W Class J #611",
+          "parts": 5649
+        },
+        {
+          "total": 4387,
+          "anchored": 0,
+          "hinges": 32,
+          "welds": 1916,
+          "collidable": 424,
+          "scripts": 2,
+          "position": "-683.4179077148438, 11.2611083984375, -23.25151824951172",
+          "name": "SRC 90 Present Day",
+          "parts": 1880
+        },
+        {
+          "total": 6037,
+          "anchored": 0,
+          "hinges": 65,
+          "welds": 1973,
+          "collidable": 447,
+          "scripts": 8,
+          "position": "156.25100708007812, 10.28499984741211, -19.650999069213867",
+          "name": "Hourly Coaches",
+          "parts": 2038
+        },
+        {
+          "total": 4379,
+          "anchored": 0,
+          "hinges": 50,
+          "welds": 1429,
+          "collidable": 332,
+          "scripts": 5,
+          "position": "293.91900634765625, 10.396000862121582, 18.988000869750977",
+          "name": "Half Hourly Coaches",
+          "parts": 1480
+        },
+        {
+          "total": 3713,
+          "anchored": 0,
+          "hinges": 41,
+          "welds": 1449,
+          "collidable": 854,
+          "scripts": 4,
+          "position": "248.5148468017578, 10.125665664672852, 36.795379638671875",
+          "name": "Santa Fe Coaches",
+          "parts": 1478
+        },
+        {
+          "total": 480,
+          "anchored": 0,
+          "hinges": 0,
+          "welds": 164,
+          "collidable": 38,
+          "scripts": 0,
+          "position": "-1036.1317138671875, 10.809083938598633, 42.022518157958984",
+          "name": "BoxCar Freight Set",
+          "parts": 168
+        },
+        {
+          "total": 2468,
+          "anchored": 0,
+          "hinges": 0,
+          "welds": 919,
+          "collidable": 732,
+          "scripts": 2,
+          "position": "-1095.2529296875, 12.717529296875, 92.06570434570312",
+          "name": "Mixed Freight Set",
+          "parts": 947
+        },
+        {
+          "total": 392,
+          "anchored": 0,
+          "hinges": 6,
+          "welds": 102,
+          "collidable": 54,
+          "scripts": 0,
+          "position": "-16650.064453125, 18.85282325744629, 8972.078125",
+          "name": "Empty FlatCar Freight Set Paradise",
+          "parts": 111
+        },
+        {
+          "total": 2332,
+          "anchored": 0,
+          "hinges": 0,
+          "welds": 662,
+          "collidable": 435,
+          "scripts": 3,
+          "position": "-17115.982421875, 18.509361267089844, 9213.9091796875",
+          "name": "Mixed Freight Set Paradise",
+          "parts": 697
+        },
+        {
+          "total": 649,
+          "anchored": 0,
+          "hinges": 8,
+          "welds": 159,
+          "collidable": 86,
+          "scripts": 0,
+          "position": "-17137.474609375, 13.200769424438477, 9333.15625",
+          "name": "FlatCar Freight Set Paradise",
+          "parts": 171
+        }
+      ],
+      "physics": 1.5568629605695605,
+      "txPeak": 3.2435319423675537,
+      "moving": 373,
+      "contacts95": 4162,
+      "contacts": 4154,
+      "stepPeak": 23.13910610973835,
+      "step95": 19.00359056890011,
+      "heartbeat": 1.4654083643108606,
+      "instances": 513170,
+      "tx": 2.41018009185791
+    },
+    "clientMemory": {
+      "stats": {
+        "InstanceComposition": {
+          "categories": [
+            [
+              "3D Objects",
+              34284
+            ],
+            [
+              "Physics",
+              15116
+            ],
+            [
+              "UI",
+              908
+            ],
+            [
+              "Lights",
+              428
+            ],
+            [
+              "PostProcessing",
+              6
+            ],
+            [
+              "Scripts",
+              474
+            ],
+            [
+              "Audio",
+              173
+            ],
+            [
+              "Animation",
+              30
+            ],
+            [
+              "Values",
+              775
+            ],
+            [
+              "Character",
+              99
+            ],
+            [
+              "Textures",
+              7437
+            ],
+            [
+              "Meshes",
+              983
+            ],
+            [
+              "Particles",
+              76
+            ],
+            [
+              "Services & Storage",
+              112
+            ],
+            [
+              "Misc",
+              12
+            ],
+            [
+              "Unclassified",
+              4
+            ]
+          ],
+          "size": 60917
+        },
+        "ScriptMemory": {
+          "categories": [
+            [
+              "Players",
+              1790116
+            ],
+            [
+              "Workspace",
+              100498
+            ]
+          ],
+          "size": 2437736
+        },
+        "AudioMemory": {
+          "categories": [
+            [
+              "CoreGui.RobloxGui.ShutterSound",
+              101868
+            ],
+            [
+              "PluginGuiService.PluginGui.SwiftScript.sounds",
+              1749476
+            ],
+            [
+              "SoundService",
+              10922
+            ],
+            [
+              "Workspace.Hourly Coaches.squarian.Model.Union.Sound",
+              451584
+            ],
+            [
+              "Workspace.JTmaveryk.HumanoidRootPart",
+              2727072
+            ],
+            [
+              "Workspace.Man Made Objects.People SFX.People SFX (East Stras. Station).People",
+              483872
+            ],
+            [
+              "Workspace.N&W Class J #611.Model.Engine.GUI Drive.Drive.Bell2",
+              791776
+            ],
+            [
+              "Workspace.N&W Class J #611.Model.Engine.GUI Drive.Whistle.Sound",
+              1501488
+            ],
+            [
+              "Workspace.N&W Class J #611.Model.Engine.Part.Sound",
+              1332224
+            ],
+            [
+              "Workspace.N&W Class J #611.Model.Engine.Sounds.Sound",
+              456704
+            ],
+            [
+              "Workspace.N&W Class J #611.Model.Engine.en2.Sound",
+              734208
+            ],
+            [
+              "Workspace.N&W Class J #611.Model.Model.6 Wheeled Passenger Tender Truck W/Connector.Truck Sounds.Sound",
+              426212
+            ],
+            [
+              "Workspace.Part",
+              4227344
+            ],
+            [
+              "Workspace.SRC 90 Present Day.Model.Locomotive.AnimatedBell Kit (Manual).Bell.Operator.Clicker.Click",
+              147456
+            ],
+            [
+              "Workspace.SRC 90 Present Day.Model.Locomotive.AnimatedBell Kit (Manual).Bell.Top.BL.BellLoop",
+              787968
+            ],
+            [
+              "Workspace.SRC 90 Present Day.Model.Locomotive.GUI Drive.Drive",
+              5836740
+            ],
+            [
+              "Workspace.SRC 90 Present Day.Model.Locomotive.GUI Drive.Whistle.Sound",
+              593152
+            ],
+            [
+              "Workspace.SRC 90 Present Day.Model.Locomotive.Idle_Smoke.Loop",
+              886784
+            ],
+            [
+              "Workspace.SRC 90 Present Day.Model.Locomotive.Sounds.Sound",
+              691712
+            ],
+            [
+              "Workspace.Scenery.PRR #460.Native details.Coupler.Sound",
+              26496
+            ],
+            [
+              "http://www.roblox.com/asset/?id=158009247",
+              17506
+            ],
+            [
+              "http://www.roblox.com/asset/?id=158009259",
+              17682
+            ]
+          ],
+          "size": 27109668
+        },
+        "UnparentedInstances": {
+          "categories": [
+            [
+              "Players.JTmaveryk.Backpack.ROBLOXInteraction",
+              1
+            ],
+            [
+              "Players.JTmaveryk.PlayerGui.Freecam.FreecamScript",
+              1
+            ],
+            [
+              "Players.JTmaveryk.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+              3
+            ],
+            [
+              "Players.JTmaveryk.PlayerScripts.PlayerModule.CameraModule.MouseLockController",
+              1
+            ],
+            [
+              "Players.JTmaveryk.PlayerScripts.PlayerModule.ControlModule.ClickToMoveDisplay",
+              4
+            ],
+            [
+              "Workspace.JTmaveryk.Animate",
+              27
+            ]
+          ],
+          "size": 37
+        },
+        "AnimationMemory": {
+          "categories": [
+            [
+              "http://www.roblox.com/asset/?id=10921307241",
+              43726
+            ],
+            [
+              "rbxassetid://507766388",
+              1170893
+            ],
+            [
+              "rbxassetid://507768375",
+              20572
+            ]
+          ],
+          "size": 1235191
+        }
+      },
+      "memory": {
+        "LuaHeap": 999.4658203125,
+        "GraphicsTextureCharacter": 22.077987670898438,
+        "BaseParts": 1490.245361328125,
+        "Internal": 8458.3232421875,
+        "GraphicsParts": 45.16455841064453,
+        "Sounds": 266.92889404296875,
+        "StreamingSounds": 0,
+        "GraphicsSlimModels": 0,
+        "GraphicsTerrain": 109.81600952148438,
+        "GraphicsMeshParts": 5.7545166015625,
+        "GraphicsSolidModels": 0.9480819702148438,
+        "Script": 309.31488037109375,
+        "Animation": 15.702880859375,
+        "HttpCache": 0.1787567138671875,
+        "GeometryCSG": 0,
+        "Navigation": 0,
+        "Gui": 234.43536376953125,
+        "TerrainVoxels": 171.09503173828125,
+        "PhysicsCollision": 2.0436477661132812,
+        "GraphicsParticles": 12.227058410644531,
+        "Instances": 727.6851806640625,
+        "Signals": 232.00515747070312,
+        "GraphicsSpatialHash": 6.46923828125,
+        "GraphicsTexture": 292.2503662109375
+      },
+      "process": 9599.625
+    },
+    "serverMemory": {
+      "stats": {
+        "InstanceComposition": {
+          "categories": [
+            [
+              "3D Objects",
+              293904
+            ],
+            [
+              "Physics",
+              50035
+            ],
+            [
+              "UI",
+              9015
+            ],
+            [
+              "Lights",
+              2022
+            ],
+            [
+              "PostProcessing",
+              6
+            ],
+            [
+              "Scripts",
+              5879
+            ],
+            [
+              "Audio",
+              2808
+            ],
+            [
+              "Animation",
+              31
+            ],
+            [
+              "Values",
+              3872
+            ],
+            [
+              "Character",
+              99
+            ],
+            [
+              "Textures",
+              51243
+            ],
+            [
+              "Meshes",
+              10275
+            ],
+            [
+              "Particles",
+              2513
+            ],
+            [
+              "Services & Storage",
+              554
+            ],
+            [
+              "Misc",
+              11
+            ],
+            [
+              "Unclassified",
+              4
+            ]
+          ],
+          "size": 432271
+        },
+        "ScriptMemory": {
+          "categories": [
+            [
+              "ServerScriptService",
+              112636
+            ],
+            [
+              "Workspace",
+              284469
+            ]
+          ],
+          "size": 1189863
+        },
+        "AudioMemory": {
+          "categories": [
+            [
+              "PluginGuiService.PluginGui.SwiftScript.sounds",
+              0
+            ],
+            [
+              "ServerStorage.Model.Whistle.Sound",
+              0
+            ],
+            [
+              "ServerStorage.Museum Interior.Amish Truck.2018 Kenworth W900.Body.VehicleSeat",
+              0
+            ],
+            [
+              "ServerStorage.Museum Interior.Model.Model.Model.Chuffing Sounds",
+              0
+            ],
+            [
+              "ServerStorage.Museum Interior.Model.Model.Model.Whistle",
+              0
+            ],
+            [
+              "ServerStorage.Museum Interior.Model.SRC 33.AHandle",
+              0
+            ],
+            [
+              "ServerStorage.Museum Interior.Model.Strasburg Music.Sound",
+              0
+            ],
+            [
+              "ServerStorage.Museum Interior.PRR #7002.Model.Chuffing Sounds.Sound",
+              0
+            ],
+            [
+              "ServerStorage.Museum Interior.PRR #7002.Model.Whistle.Sound",
+              0
+            ],
+            [
+              "ServerStorage.Museum Interior.PRR 1223.Locomotive.Whistle.Sound",
+              0
+            ],
+            [
+              "ServerStorage.Museum Interior.SRR #31.Model.Model.Chuffing Sounds.Sound",
+              0
+            ],
+            [
+              "ServerStorage.Museum Interior.SRR #31.Model.Model.Whistle.Sound",
+              0
+            ],
+            [
+              "ServerStorage.Museum Interior.SRR #89.Model.Whistle.Loop",
+              0
+            ],
+            [
+              "ServerStorage.Museum Interior.SRR #90.Model.Whistle.Sound",
+              0
+            ],
+            [
+              "SoundService",
+              0
+            ],
+            [
+              "Workspace.Man Made Objects.People SFX.People SFX (East Stras. Station).People",
+              0
+            ],
+            [
+              "Workspace.Man Made Objects.Railroad Crossing Signal (w/Gate).GS Type 2 E-BEll.Sounder",
+              0
+            ],
+            [
+              "Workspace.Part",
+              0
+            ],
+            [
+              "Workspace.Scenery.Handle",
+              0
+            ],
+            [
+              "http://www.roblox.com/asset/?id=158009247",
+              0
+            ],
+            [
+              "http://www.roblox.com/asset/?id=158009259",
+              0
+            ],
+            [
+              "http://www.roblox.com/asset/?id=160248302",
+              0
+            ]
+          ],
+          "size": 0
+        },
+        "UnparentedInstances": {
+          "categories": [
+            [
+              "(unknown)",
+              1
+            ],
+            [
+              "Workspace.CrankyCar.Cranky Car.VehicleSeat2 By NWSpacek.VehicleSeat2Module",
+              12
+            ],
+            [
+              "Workspace.Man Made Objects.Model.Model.RegenScript",
+              18
+            ],
+            [
+              "Workspace.Model.Advanced Weld 2",
+              1
+            ]
+          ],
+          "size": 32
+        },
+        "AnimationMemory": {
+          "categories": [
+            [
+              "http://www.roblox.com/asset/?id=10921307241",
+              43726
+            ],
+            [
+              "rbxassetid://507766388",
+              1170893
+            ],
+            [
+              "rbxassetid://507768375",
+              20572
+            ]
+          ],
+          "size": 1235191
+        }
+      },
+      "memory": {
+        "LuaHeap": 999.4658203125,
+        "GraphicsTextureCharacter": 22.077987670898438,
+        "BaseParts": 1490.245361328125,
+        "Internal": 8458.3232421875,
+        "GraphicsParts": 45.16455841064453,
+        "Sounds": 266.92889404296875,
+        "StreamingSounds": 0,
+        "GraphicsSlimModels": 0,
+        "GraphicsTerrain": 109.81600952148438,
+        "GraphicsMeshParts": 5.7545166015625,
+        "GraphicsSolidModels": 0.9480819702148438,
+        "Script": 309.31488037109375,
+        "Animation": 15.702880859375,
+        "HttpCache": 0.1787567138671875,
+        "GeometryCSG": 0,
+        "Navigation": 0,
+        "Gui": 234.43536376953125,
+        "TerrainVoxels": 171.09503173828125,
+        "PhysicsCollision": 2.0436477661132812,
+        "GraphicsParticles": 12.227058410644531,
+        "Instances": 727.6851806640625,
+        "Signals": 232.00515747070312,
+        "GraphicsSpatialHash": 6.46923828125,
+        "GraphicsTexture": 292.2503662109375
+      },
+      "process": 9593.90234375
+    },
+    "integrity": {
+      "SRC 90 Present Day": {
+        "wheels": 3,
+        "anchored": 0,
+        "hinges": 32,
+        "motors": 5,
+        "mass": 1295545.3119344115,
+        "max": 692897.8125,
+        "driver": [
+          [
+            "Drive",
+            18,
+            255000000,
+            "Part",
+            11.68264102935791
+          ],
+          [
+            "GOING",
+            0,
+            255000000,
+            "Part",
+            7.426753997802734
+          ]
+        ],
+        "height": [
+          0.5184357166290283,
+          0.6894924640655518
+        ],
+        "roots": 38,
+        "loose": 0,
+        "parts": 1880
+      },
+      "Half Hourly Coaches": {
+        "wheels": 90,
+        "anchored": 0,
+        "hinges": 50,
+        "motors": 0,
+        "mass": 805834.9596862793,
+        "max": 49062.2109375,
+        "driver": [],
+        "height": [
+          0.27620792388916016,
+          3.3447628021240234
+        ],
+        "roots": 51,
+        "loose": 0,
+        "parts": 1480
+      },
+      "Hourly Coaches": {
+        "wheels": 111,
+        "anchored": 0,
+        "hinges": 65,
+        "motors": 0,
+        "mass": 1030456.8139953613,
+        "max": 70497.5390625,
+        "driver": [],
+        "height": [
+          0.3919942378997803,
+          3.3075644969940186
+        ],
+        "roots": 65,
+        "loose": 0,
+        "parts": 2038
+      },
+      "FlatCar Freight Set Paradise": {
+        "wheels": 16,
+        "anchored": 0,
+        "hinges": 8,
+        "motors": 0,
+        "mass": 1005413.78125,
+        "max": 272552.78125,
+        "driver": [],
+        "height": [
+          5.424098491668701,
+          6.184184551239014
+        ],
+        "roots": 12,
+        "loose": 0,
+        "parts": 171
+      },
+      "Mixed Freight Set Paradise": {
+        "wheels": 20,
+        "anchored": 0,
+        "hinges": 0,
+        "motors": 0,
+        "mass": 82646.12677001953,
+        "max": 15563.734375,
+        "driver": [],
+        "height": [
+          6.473233222961426,
+          6.501243591308594
+        ],
+        "roots": 35,
+        "loose": 0,
+        "parts": 697
+      },
+      "Santa Fe Coaches": {
+        "wheels": 53,
+        "anchored": 0,
+        "hinges": 41,
+        "motors": 0,
+        "mass": 354564.38122558594,
+        "max": 30712.693359375,
+        "driver": [],
+        "height": [
+          0.5804996490478516,
+          3.3845365047454834
+        ],
+        "roots": 32,
+        "loose": 0,
+        "parts": 1478
+      },
+      "Mixed Freight Set": {
+        "wheels": 16,
+        "anchored": 0,
+        "hinges": 0,
+        "motors": 0,
+        "mass": 62214.259033203125,
+        "max": 15563.734375,
+        "driver": [],
+        "height": [
+          0.7191702127456665,
+          0.7236783504486084
+        ],
+        "roots": 28,
+        "loose": 0,
+        "parts": 947
+      },
+      "BoxCar Freight Set": {
+        "wheels": 6,
+        "anchored": 0,
+        "hinges": 0,
+        "motors": 0,
+        "mass": 231588.38403320312,
+        "max": 76032.109375,
+        "driver": [],
+        "height": [
+          0.7740182876586914,
+          0.783912181854248
+        ],
+        "roots": 4,
+        "loose": 0,
+        "parts": 168
+      },
+      "N&W Class J #611": {
+        "wheels": 16,
+        "anchored": 3,
+        "hinges": 43,
+        "motors": 4,
+        "mass": 586386.404440511,
+        "max": 368083.1875,
+        "driver": [
+          [
+            "Drive",
+            9,
+            5000000000,
+            "Drive",
+            12.91797924041748
+          ],
+          [
+            "GOING",
+            0,
+            5000000000,
+            "Drive",
+            6.5515289306640625
+          ]
+        ],
+        "height": [
+          0.8051734566688538,
+          0.9373390674591064
+        ],
+        "roots": 35,
+        "loose": 0,
+        "parts": 5649
+      },
+      "Empty FlatCar Freight Set Paradise": {
+        "wheels": 12,
+        "anchored": 0,
+        "hinges": 6,
+        "motors": 0,
+        "mass": 385442.40234375,
+        "max": 74444.859375,
+        "driver": [],
+        "height": [
+          10.311656951904297,
+          11.507976531982422
+        ],
+        "roots": 9,
+        "loose": 0,
+        "parts": 111
+      }
+    }
+  },
+  "afterCleanup": {
+    "stats": {
+      "InstanceComposition": {
+        "categories": [
+          [
+            "3D Objects",
+            20271
+          ],
+          [
+            "Physics",
+            482
+          ],
+          [
+            "UI",
+            685
+          ],
+          [
+            "Lights",
+            171
+          ],
+          [
+            "PostProcessing",
+            6
+          ],
+          [
+            "Scripts",
+            400
+          ],
+          [
+            "Audio",
+            52
+          ],
+          [
+            "Animation",
+            30
+          ],
+          [
+            "Values",
+            546
+          ],
+          [
+            "Character",
+            99
+          ],
+          [
+            "Textures",
+            2578
+          ],
+          [
+            "Meshes",
+            294
+          ],
+          [
+            "Particles",
+            10
+          ],
+          [
+            "Services & Storage",
+            78
+          ],
+          [
+            "Misc",
+            12
+          ],
+          [
+            "Unclassified",
+            4
+          ]
+        ],
+        "size": 25718
+      },
+      "ScriptMemory": {
+        "categories": [
+          [
+            "Players",
+            1230253
+          ],
+          [
+            "Workspace",
+            104107
+          ]
+        ],
+        "size": 1635510
+      },
+      "AudioMemory": {
+        "categories": [
+          [
+            "CoreGui.RobloxGui.ShutterSound",
+            101868
+          ],
+          [
+            "PluginGuiService.PluginGui.SwiftScript.sounds",
+            1749476
+          ],
+          [
+            "SoundService",
+            10922
+          ],
+          [
+            "Workspace.Coach No.65 \"Walnut Hollow\".Connect.Sound",
+            247680
+          ],
+          [
+            "Workspace.JTmaveryk.HumanoidRootPart",
+            2727072
+          ],
+          [
+            "Workspace.Man Made Objects.People SFX.People SFX (East Stras. Station).People",
+            483872
+          ],
+          [
+            "Workspace.Part",
+            4227344
+          ],
+          [
+            "Workspace.Scenery.PRR #3750.Native details.Horn.Sound",
+            1043712
+          ],
+          [
+            "Workspace.Scenery.PRR #460.Native details.Coupler.Sound",
+            26496
+          ],
+          [
+            "http://www.roblox.com/asset/?id=158009247",
+            17506
+          ],
+          [
+            "http://www.roblox.com/asset/?id=158009259",
+            17682
+          ],
+          [
+            "rbxasset://sounds/uuhhh.mp3",
+            14654
+          ],
+          [
+            "rbxassetid://416062921",
+            1729648
+          ]
+        ],
+        "size": 12397932
+      },
+      "UnparentedInstances": {
+        "categories": [
+          [
+            "Players.JTmaveryk.Backpack.ROBLOXInteraction",
+            1
+          ],
+          [
+            "Players.JTmaveryk.PlayerGui.Freecam.FreecamScript",
+            1
+          ],
+          [
+            "Players.JTmaveryk.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+            3
+          ],
+          [
+            "Players.JTmaveryk.PlayerScripts.PlayerModule.CameraModule.MouseLockController",
+            1
+          ],
+          [
+            "Players.JTmaveryk.PlayerScripts.PlayerModule.ControlModule.ClickToMoveDisplay",
+            4
+          ],
+          [
+            "Workspace.JTmaveryk.Animate",
+            27
+          ]
+        ],
+        "size": 37
+      },
+      "AnimationMemory": {
+        "categories": [
+          [
+            "http://www.roblox.com/asset/?id=10921307241",
+            43726
+          ],
+          [
+            "rbxassetid://507766388",
+            1170893
+          ],
+          [
+            "rbxassetid://507768375",
+            20572
+          ]
+        ],
+        "size": 1235191
+      }
+    },
+    "memory": {
+      "LuaHeap": 1006.64013671875,
+      "GraphicsTextureCharacter": 22.077987670898438,
+      "BaseParts": 1448.46826171875,
+      "Internal": 8427.4052734375,
+      "GraphicsParts": 27.6585693359375,
+      "Sounds": 250.49383544921875,
+      "StreamingSounds": 0,
+      "GraphicsSlimModels": 0,
+      "GraphicsTerrain": 109.81600952148438,
+      "GraphicsMeshParts": 5.7618408203125,
+      "GraphicsSolidModels": 0.9480819702148438,
+      "Script": 309.2447509765625,
+      "Animation": 15.700927734375,
+      "HttpCache": 0.1844024658203125,
+      "GeometryCSG": 0,
+      "Navigation": 0,
+      "Gui": 234.27694702148438,
+      "TerrainVoxels": 170.99468994140625,
+      "PhysicsCollision": 1.78857421875,
+      "GraphicsParticles": 11.957496643066406,
+      "Instances": 713.5571899414062,
+      "Signals": 218.627685546875,
+      "GraphicsSpatialHash": 5.46337890625,
+      "GraphicsTexture": 284.5796203613281
+    },
+    "process": 9537.52734375
+  }
+}

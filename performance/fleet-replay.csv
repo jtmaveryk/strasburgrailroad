@@ -1,0 +1,207 @@
+section,scope,metric,unit,original,optimized,change_optimized_minus_original,change_percent_of_original,note
+Client camera,Engine house exterior,Frame rate,FPS,46.668859527,50.319211399,3.650351872,7.821815,Both legs used server-only stock. The updated leg ran second with warm caches.
+Client camera,Engine house exterior,Median draw calls,count,2231,2260,29,1.299866,
+Client camera,Engine house exterior,Median triangles,count,2805889,2637774,-168115,-5.991506,
+Client camera,Engine house exterior,Median frame,ms,21.5940997,19.791100174,-1.802999526,-8.349501,
+Client camera,Engine house exterior,P95 frame,ms,23.08389917,21.234599873,-1.849299297,-8.011209,
+Client camera,Engine house exterior,Worst frame,ms,24.054499343,23.517599329,-0.536900014,-2.232015,
+Client camera,Engine house exterior,Median render CPU,ms,19.229600206,16.491800547,-2.737799659,-14.237424,
+Client camera,Engine house exterior,Median render GPU,ms,5.546464119,4.926400259,-0.62006386,-11.179444,
+Client camera,Engine house exterior,Median receive rate,KB/s,3.86520648,2.550883532,-1.314322948,-34.003952,
+Client camera,Engine house exterior,Frames sampled,count,164,177,13,7.926829,
+Client camera,Engine house exterior,Workspace descendants,count,62032,60563,-1469,-2.368133,
+Client camera,Engine house exterior,Instances,count,141324,139471,-1853,-1.311171,
+Client camera,Engine house exterior,Moving primitives,count,6670,1899,-4771,-71.529235,
+Client camera,Engine house exterior,Studio process memory,MB,9582.7890625,9588.79296875,6.00390625,0.062653,
+Client camera,Yard,Frame rate,FPS,40.739906214,45.761851327,5.021945113,12.326845,Both legs used server-only stock. The updated leg ran second with warm caches.
+Client camera,Yard,Median draw calls,count,4985,4894,-91,-1.825476,
+Client camera,Yard,Median triangles,count,8220088,6744751,-1475337,-17.947947,
+Client camera,Yard,Median frame,ms,24.785000831,21.702799946,-3.082200885,-12.435751,
+Client camera,Yard,P95 frame,ms,26.408100501,23.344200104,-3.063900396,-11.602123,
+Client camera,Yard,Worst frame,ms,28.810299933,25.442499667,-3.367800266,-11.68957,
+Client camera,Yard,Median render CPU,ms,22.323500365,18.865000457,-3.458499908,-15.492642,
+Client camera,Yard,Median render GPU,ms,8.204863407,7.130816113,-1.074047294,-13.090374,
+Client camera,Yard,Median receive rate,KB/s,3.577054262,2.409039259,-1.168015003,-32.652985,
+Client camera,Yard,Frames sampled,count,143,161,18,12.587413,
+Client camera,Yard,Workspace descendants,count,62032,60563,-1469,-2.368133,
+Client camera,Yard,Instances,count,141324,139471,-1853,-1.311171,
+Client camera,Yard,Moving primitives,count,8550,1899,-6651,-77.789474,
+Client camera,Yard,Studio process memory,MB,9595.56640625,9596,0.43359375,0.004519,
+Server,Median,Physics step,ms,3.643947421,1.556862961,-2.08708446,-57.275373,
+Server,P95,Physics step,ms,4.070973489,1.717517385,-2.353456104,-57.810647,
+Server,Peak,Physics step,ms,4.285565112,1.843625912,-2.441939199,-56.980565,
+Server,Median,Heartbeat time,ms,1.662536059,1.465408364,-0.197127694,-11.857048,
+Server,P95,Heartbeat time,ms,1.767660375,1.707860851,-0.059799524,-3.382976,
+Server,Peak,Heartbeat time,ms,1.815957599,1.77261082,-0.043346779,-2.386993,
+Server,Median,Heartbeat interval,ms,19.527127966,17.962001264,-1.565126702,-8.01514,
+Server,P95,Heartbeat interval,ms,22.004708648,19.003590569,-3.001118079,-13.638527,
+Server,Peak,Heartbeat interval,ms,24.988524616,23.13910611,-1.849418506,-7.401071,
+Server,Median,Physics contacts,count,5637,4154,-1483,-26.30832,
+Server,P95,Physics contacts,count,5637,4162,-1475,-26.166401,
+Server,Peak,Physics contacts,count,5637,4162,-1475,-26.166401,
+Server,Median,Moving primitives,count,7027,373,-6654,-94.691903,
+Server,P95,Moving primitives,count,7027,376,-6651,-94.64921,
+Server,Peak,Moving primitives,count,7027,376,-6651,-94.64921,
+Server,Median,Send rate,KB/s,4.442481518,2.410180092,-2.032301426,-45.746987,
+Server,P95,Send rate,KB/s,5.077941895,3.019325972,-2.058615923,-40.54036,
+Server,Peak,Send rate,KB/s,5.394357204,3.243531942,-2.150825262,-39.871762,
+Server,Snapshot,Workspace descendants,count,96615,95023,-1592,-1.647777,
+Server,Snapshot,Instances,count,515209,513170,-2039,-0.395762,
+Server,Snapshot,Studio process memory,MB,9599.375,9585.3203125,-14.0546875,-0.146413,
+Fleet,Ten trains,Enabled onboard server scripts,count,417,40,-377,-90.407674,Counts only enabled Scripts in the spawned models. Shared controllers are outside them.
+Fleet,Ten trains,Parts,count,14891,14619,-272,-1.826607,
+Fleet,Ten trains,Welds,count,15223,14389,-834,-5.478552,
+Fleet,Ten trains,Collidable parts,count,3960,3474,-486,-12.272727,
+Fleet,Ten trains,Anchored parts,count,3,3,0,0.0,
+Fleet,Ten trains,Hinge constraints,count,245,245,0,0.0,
+Fleet,Ten trains,Instances including models,count,40097,38505,-1592,-3.970372,
+Fleet,Ten trains,Assembly roots,count,309,309,0,0.0,
+Fleet,Ten trains,Loose roots,count,0,0,0,,Percentage undefined at zero baseline.
+Fleet,Ten trains,Powered hinges,count,9,9,0,0.0,
+Fleet,Ten trains,Wheel markers,count,343,343,0,0.0,
+Spawn summary,Ten trains,Longest Heartbeat gap,ms,120.738737285,95.000803471,-25.737933815,-21.317047,Heartbeat intervals during each spawn call and about 3.1 seconds afterward.
+Spawn summary,Ten trains,Median of worst gaps,ms,49.614712596,38.639061153,-10.975651443,-22.121768,Heartbeat intervals during each spawn call and about 3.1 seconds afterward.
+Spawn summary,Ten trains,Gaps over 32 ms,count,45,17,-28,-62.222222,Heartbeat intervals during each spawn call and about 3.1 seconds afterward.
+Spawn summary,Ten trains,Median spawn call,ms,27.2537,527.92445,500.67075,1837.074416,Original call deferred assembly. Updated call includes setup and waits.
+Scene analysis,Client,ScriptMemory,bytes,1367174,2437736,1070562,78.304737,SceneAnalysisService total
+Scene ScriptMemory,Client,Players,bytes,952874,1790116,837242,87.864922,Category snapshot
+Scene ScriptMemory,Client,Workspace,bytes,100498,100498,0,0.0,Category snapshot
+Scene analysis,Client,AudioMemory,bytes,27109668,27109668,0,0.0,SceneAnalysisService total
+Scene analysis,Client,AnimationMemory,bytes,1235191,1235191,0,0.0,SceneAnalysisService total
+Scene analysis,Client,InstanceComposition,count,62392,60917,-1475,-2.364085,SceneAnalysisService total
+Scene InstanceComposition,Client,3D Objects,count,34559,34284,-275,-0.795741,Category snapshot
+Scene InstanceComposition,Client,Physics,count,15895,15116,-779,-4.900912,Category snapshot
+Scene InstanceComposition,Client,UI,count,908,908,0,0.0,Category snapshot
+Scene InstanceComposition,Client,Lights,count,428,428,0,0.0,Category snapshot
+Scene InstanceComposition,Client,PostProcessing,count,6,6,0,0.0,Category snapshot
+Scene InstanceComposition,Client,Scripts,count,858,474,-384,-44.755245,Category snapshot
+Scene InstanceComposition,Client,Audio,count,173,173,0,0.0,Category snapshot
+Scene InstanceComposition,Client,Animation,count,30,30,0,0.0,Category snapshot
+Scene InstanceComposition,Client,Values,count,812,775,-37,-4.55665,Category snapshot
+Scene InstanceComposition,Client,Character,count,99,99,0,0.0,Category snapshot
+Scene InstanceComposition,Client,Textures,count,7437,7437,0,0.0,Category snapshot
+Scene InstanceComposition,Client,Meshes,count,983,983,0,0.0,Category snapshot
+Scene InstanceComposition,Client,Particles,count,76,76,0,0.0,Category snapshot
+Scene InstanceComposition,Client,Services & Storage,count,112,112,0,0.0,Category snapshot
+Scene InstanceComposition,Client,Misc,count,12,12,0,0.0,Category snapshot
+Scene InstanceComposition,Client,Unclassified,count,4,4,0,0.0,Category snapshot
+Scene analysis,Client,UnparentedInstances,count,37,37,0,0.0,SceneAnalysisService total
+Process,Client sample,Total Studio memory,MB,9599.6875,9599.625,-0.0625,-0.000651,Same process at different times.
+Scene analysis,Server,ScriptMemory,bytes,2024612,1189863,-834749,-41.230073,SceneAnalysisService total
+Scene ScriptMemory,Server,ServerScriptService,bytes,109890,112636,2746,2.498862,Category snapshot
+Scene ScriptMemory,Server,Workspace,bytes,509955,284469,-225486,-44.216843,Category snapshot
+Scene analysis,Server,AudioMemory,bytes,0,0,0,,SceneAnalysisService total Percentage undefined at zero baseline.
+Scene analysis,Server,AnimationMemory,bytes,1235191,1235191,0,0.0,SceneAnalysisService total
+Scene analysis,Server,InstanceComposition,count,433863,432271,-1592,-0.366936,SceneAnalysisService total
+Scene InstanceComposition,Server,3D Objects,count,294176,293904,-272,-0.092462,Category snapshot
+Scene InstanceComposition,Server,Physics,count,50867,50035,-832,-1.635638,Category snapshot
+Scene InstanceComposition,Server,UI,count,9015,9015,0,0.0,Category snapshot
+Scene InstanceComposition,Server,Lights,count,2022,2022,0,0.0,Category snapshot
+Scene InstanceComposition,Server,PostProcessing,count,6,6,0,0.0,Category snapshot
+Scene InstanceComposition,Server,Scripts,count,6330,5879,-451,-7.124803,Category snapshot
+Scene InstanceComposition,Server,Audio,count,2808,2808,0,0.0,Category snapshot
+Scene InstanceComposition,Server,Animation,count,31,31,0,0.0,Category snapshot
+Scene InstanceComposition,Server,Values,count,3909,3872,-37,-0.946534,Category snapshot
+Scene InstanceComposition,Server,Character,count,99,99,0,0.0,Category snapshot
+Scene InstanceComposition,Server,Textures,count,51243,51243,0,0.0,Category snapshot
+Scene InstanceComposition,Server,Meshes,count,10275,10275,0,0.0,Category snapshot
+Scene InstanceComposition,Server,Particles,count,2513,2513,0,0.0,Category snapshot
+Scene InstanceComposition,Server,Services & Storage,count,554,554,0,0.0,Category snapshot
+Scene InstanceComposition,Server,Misc,count,11,11,0,0.0,Category snapshot
+Scene InstanceComposition,Server,Unclassified,count,4,4,0,0.0,Category snapshot
+Scene analysis,Server,UnparentedInstances,count,34,32,-2,-5.882353,SceneAnalysisService total
+Process,Server sample,Total Studio memory,MB,9599.8046875,9593.90234375,-5.90234375,-0.061484,Same process at different times.
+Memory tag,Studio,Animation,MB,15.705932617,15.702880859,-0.003051758,-0.019431,Same reading on both sides. Do not add memory tags.
+Memory tag,Studio,BaseParts,MB,1491.881469727,1490.245361328,-1.636108398,-0.109667,Same reading on both sides. Do not add memory tags.
+Memory tag,Studio,GeometryCSG,MB,0,0,0,,Same reading on both sides. Do not add memory tags. Percentage undefined at zero baseline.
+Memory tag,Studio,GraphicsMeshParts,MB,5.819458008,5.754516602,-0.064941406,-1.115936,Same reading on both sides. Do not add memory tags.
+Memory tag,Studio,GraphicsParticles,MB,12.803871155,12.227058411,-0.576812744,-4.504987,Same reading on both sides. Do not add memory tags.
+Memory tag,Studio,GraphicsParts,MB,44.956893921,45.164558411,0.20766449,0.461919,Same reading on both sides. Do not add memory tags.
+Memory tag,Studio,GraphicsSlimModels,MB,0,0,0,,Same reading on both sides. Do not add memory tags. Percentage undefined at zero baseline.
+Memory tag,Studio,GraphicsSolidModels,MB,0.94808197,0.94808197,0.0,0.0,Same reading on both sides. Do not add memory tags.
+Memory tag,Studio,GraphicsSpatialHash,MB,6.553222656,6.469238281,-0.083984375,-1.281574,Same reading on both sides. Do not add memory tags.
+Memory tag,Studio,GraphicsTerrain,MB,109.832489014,109.816009521,-0.016479492,-0.015004,Same reading on both sides. Do not add memory tags.
+Memory tag,Studio,GraphicsTexture,MB,292.202850342,292.250366211,0.047515869,0.016261,Same reading on both sides. Do not add memory tags.
+Memory tag,Studio,GraphicsTextureCharacter,MB,22.077987671,22.077987671,0.0,0.0,Same reading on both sides. Do not add memory tags.
+Memory tag,Studio,Gui,MB,234.473052979,234.43536377,-0.037689209,-0.016074,Same reading on both sides. Do not add memory tags.
+Memory tag,Studio,HttpCache,MB,0.175430298,0.178756714,0.003326416,1.896147,Same reading on both sides. Do not add memory tags.
+Memory tag,Studio,Instances,MB,728.114929199,727.685180664,-0.429748535,-0.059022,Same reading on both sides. Do not add memory tags.
+Memory tag,Studio,Internal,MB,8474.909179688,8458.323242188,-16.5859375,-0.195706,Same reading on both sides. Do not add memory tags.
+Memory tag,Studio,LuaHeap,MB,1009.450439453,999.465820312,-9.984619141,-0.989114,Same reading on both sides. Do not add memory tags.
+Memory tag,Studio,Navigation,MB,0,0,0,,Same reading on both sides. Do not add memory tags. Percentage undefined at zero baseline.
+Memory tag,Studio,PhysicsCollision,MB,2.475112915,2.043647766,-0.431465149,-17.43214,Same reading on both sides. Do not add memory tags.
+Memory tag,Studio,Script,MB,309.767913818,309.314880371,-0.453033447,-0.146249,Same reading on both sides. Do not add memory tags.
+Memory tag,Studio,Signals,MB,233.330429077,232.005157471,-1.325271606,-0.567981,Same reading on both sides. Do not add memory tags.
+Memory tag,Studio,Sounds,MB,266.26675415,266.928894043,0.662139893,0.248675,Same reading on both sides. Do not add memory tags.
+Memory tag,Studio,StreamingSounds,MB,0,0,0,,Same reading on both sides. Do not add memory tags. Percentage undefined at zero baseline.
+Memory tag,Studio,TerrainVoxels,MB,170.95526123,171.095031738,0.139770508,0.081759,Same reading on both sides. Do not add memory tags.
+Per model,N&W Class J #611,Longest Heartbeat gap,ms,107.569009066,86.598664522,-20.970344543,-19.494783,Heartbeat intervals during each spawn call and about 3.1 seconds afterward.
+Per model,N&W Class J #611,Gaps over 32 ms,count,10,5,-5,-50.0,Heartbeat intervals during each spawn call and about 3.1 seconds afterward.
+Per model,N&W Class J #611,Spawn call elapsed,ms,92.050499999,1190.5085,1098.458,1193.321057,Original call deferred assembly. Updated call includes setup and waits.
+Per model,N&W Class J #611,Enabled onboard server scripts,count,37,16,-21,-56.756757,Counts only enabled Scripts in the spawned models. Shared controllers are outside them.
+Per model,N&W Class J #611,Parts,count,5921,5649,-272,-4.593819,
+Per model,N&W Class J #611,Welds,count,6102,5616,-486,-7.964602,
+Per model,N&W Class J #611,Collidable parts,count,72,72,0,0.0,
+Per model,SRC 90 Present Day,Longest Heartbeat gap,ms,64.031511545,48.986818641,-15.044692904,-23.495764,Heartbeat intervals during each spawn call and about 3.1 seconds afterward.
+Per model,SRC 90 Present Day,Gaps over 32 ms,count,9,2,-7,-77.777778,Heartbeat intervals during each spawn call and about 3.1 seconds afterward.
+Per model,SRC 90 Present Day,Spawn call elapsed,ms,39.303699999,586.809200002,547.505500002,1393.012617,Original call deferred assembly. Updated call includes setup and waits.
+Per model,SRC 90 Present Day,Enabled onboard server scripts,count,22,2,-20,-90.909091,Counts only enabled Scripts in the spawned models. Shared controllers are outside them.
+Per model,SRC 90 Present Day,Parts,count,1880,1880,0,0.0,
+Per model,SRC 90 Present Day,Welds,count,1969,1916,-53,-2.691722,
+Per model,SRC 90 Present Day,Collidable parts,count,910,424,-486,-53.406593,
+Per model,Hourly Coaches,Longest Heartbeat gap,ms,120.738737285,95.000803471,-25.737933815,-21.317047,Heartbeat intervals during each spawn call and about 3.1 seconds afterward.
+Per model,Hourly Coaches,Gaps over 32 ms,count,14,6,-8,-57.142857,Heartbeat intervals during each spawn call and about 3.1 seconds afterward.
+Per model,Hourly Coaches,Spawn call elapsed,ms,74.223399999,994.5472,920.323800001,1239.93754,Original call deferred assembly. Updated call includes setup and waits.
+Per model,Hourly Coaches,Enabled onboard server scripts,count,100,8,-92,-92.0,Counts only enabled Scripts in the spawned models. Shared controllers are outside them.
+Per model,Hourly Coaches,Parts,count,2038,2038,0,0.0,
+Per model,Hourly Coaches,Welds,count,2063,1973,-90,-4.362579,
+Per model,Hourly Coaches,Collidable parts,count,447,447,0,0.0,
+Per model,Half Hourly Coaches,Longest Heartbeat gap,ms,86.627699435,34.066777676,-52.560921758,-60.674498,Heartbeat intervals during each spawn call and about 3.1 seconds afterward.
+Per model,Half Hourly Coaches,Gaps over 32 ms,count,7,2,-5,-71.428571,Heartbeat intervals during each spawn call and about 3.1 seconds afterward.
+Per model,Half Hourly Coaches,Spawn call elapsed,ms,51.9264,556.280099998,504.353699998,971.285704,Original call deferred assembly. Updated call includes setup and waits.
+Per model,Half Hourly Coaches,Enabled onboard server scripts,count,77,5,-72,-93.506494,Counts only enabled Scripts in the spawned models. Shared controllers are outside them.
+Per model,Half Hourly Coaches,Parts,count,1480,1480,0,0.0,
+Per model,Half Hourly Coaches,Welds,count,1513,1429,-84,-5.551884,
+Per model,Half Hourly Coaches,Collidable parts,count,332,332,0,0.0,
+Per model,Santa Fe Coaches,Longest Heartbeat gap,ms,66.349603236,58.325912803,-8.023690432,-12.09305,Heartbeat intervals during each spawn call and about 3.1 seconds afterward.
+Per model,Santa Fe Coaches,Gaps over 32 ms,count,4,1,-3,-75.0,Heartbeat intervals during each spawn call and about 3.1 seconds afterward.
+Per model,Santa Fe Coaches,Spawn call elapsed,ms,34.3818,637.524100002,603.142300002,1754.24876,Original call deferred assembly. Updated call includes setup and waits.
+Per model,Santa Fe Coaches,Enabled onboard server scripts,count,36,4,-32,-88.888889,Counts only enabled Scripts in the spawned models. Shared controllers are outside them.
+Per model,Santa Fe Coaches,Parts,count,1478,1478,0,0.0,
+Per model,Santa Fe Coaches,Welds,count,1482,1449,-33,-2.226721,
+Per model,Santa Fe Coaches,Collidable parts,count,854,854,0,0.0,
+Per model,BoxCar Freight Set,Longest Heartbeat gap,ms,26.994194835,20.006660372,-6.987534463,-25.885323,Heartbeat intervals during each spawn call and about 3.1 seconds afterward.
+Per model,BoxCar Freight Set,Gaps over 32 ms,count,0,0,0,,Heartbeat intervals during each spawn call and about 3.1 seconds afterward. Percentage undefined at zero baseline.
+Per model,BoxCar Freight Set,Spawn call elapsed,ms,4.950800001,56.151300003,51.200500002,1034.186394,Original call deferred assembly. Updated call includes setup and waits.
+Per model,BoxCar Freight Set,Enabled onboard server scripts,count,28,0,-28,-100.0,Counts only enabled Scripts in the spawned models. Shared controllers are outside them.
+Per model,BoxCar Freight Set,Parts,count,168,168,0,0.0,
+Per model,BoxCar Freight Set,Welds,count,168,164,-4,-2.380952,
+Per model,BoxCar Freight Set,Collidable parts,count,38,38,0,0.0,
+Per model,Mixed Freight Set,Longest Heartbeat gap,ms,35.197913647,43.21134463,8.013430983,22.766778,Heartbeat intervals during each spawn call and about 3.1 seconds afterward.
+Per model,Mixed Freight Set,Gaps over 32 ms,count,1,1,0,0.0,Heartbeat intervals during each spawn call and about 3.1 seconds afterward.
+Per model,Mixed Freight Set,Spawn call elapsed,ms,20.1256,499.568800002,479.443200002,2382.255436,Original call deferred assembly. Updated call includes setup and waits.
+Per model,Mixed Freight Set,Enabled onboard server scripts,count,30,2,-28,-93.333333,Counts only enabled Scripts in the spawned models. Shared controllers are outside them.
+Per model,Mixed Freight Set,Parts,count,947,947,0,0.0,
+Per model,Mixed Freight Set,Welds,count,947,919,-28,-2.956705,
+Per model,Mixed Freight Set,Collidable parts,count,732,732,0,0.0,
+Per model,Empty FlatCar Freight Set Paradise,Longest Heartbeat gap,ms,22.075591609,20.555695519,-1.51989609,-6.884962,Heartbeat intervals during each spawn call and about 3.1 seconds afterward.
+Per model,Empty FlatCar Freight Set Paradise,Gaps over 32 ms,count,0,0,0,,Heartbeat intervals during each spawn call and about 3.1 seconds afterward. Percentage undefined at zero baseline.
+Per model,Empty FlatCar Freight Set Paradise,Spawn call elapsed,ms,3.949000002,51.7468,47.797799998,1210.37731,Original call deferred assembly. Updated call includes setup and waits.
+Per model,Empty FlatCar Freight Set Paradise,Enabled onboard server scripts,count,21,0,-21,-100.0,Counts only enabled Scripts in the spawned models. Shared controllers are outside them.
+Per model,Empty FlatCar Freight Set Paradise,Parts,count,111,111,0,0.0,
+Per model,Empty FlatCar Freight Set Paradise,Welds,count,111,102,-9,-8.108108,
+Per model,Empty FlatCar Freight Set Paradise,Collidable parts,count,54,54,0,0.0,
+Per model,Mixed Freight Set Paradise,Longest Heartbeat gap,ms,31.926400959,20.056596026,-11.869804934,-37.17865,Heartbeat intervals during each spawn call and about 3.1 seconds afterward.
+Per model,Mixed Freight Set Paradise,Gaps over 32 ms,count,0,0,0,,Heartbeat intervals during each spawn call and about 3.1 seconds afterward. Percentage undefined at zero baseline.
+Per model,Mixed Freight Set Paradise,Spawn call elapsed,ms,19.013000001,469.695600001,450.6826,2370.391837,Original call deferred assembly. Updated call includes setup and waits.
+Per model,Mixed Freight Set Paradise,Enabled onboard server scripts,count,38,3,-35,-92.105263,Counts only enabled Scripts in the spawned models. Shared controllers are outside them.
+Per model,Mixed Freight Set Paradise,Parts,count,697,697,0,0.0,
+Per model,Mixed Freight Set Paradise,Welds,count,697,662,-35,-5.021521,
+Per model,Mixed Freight Set Paradise,Collidable parts,count,435,435,0,0.0,
+Per model,FlatCar Freight Set Paradise,Longest Heartbeat gap,ms,25.368124247,19.859945402,-5.508178845,-21.712992,Heartbeat intervals during each spawn call and about 3.1 seconds afterward.
+Per model,FlatCar Freight Set Paradise,Gaps over 32 ms,count,0,0,0,,Heartbeat intervals during each spawn call and about 3.1 seconds afterward. Percentage undefined at zero baseline.
+Per model,FlatCar Freight Set Paradise,Spawn call elapsed,ms,5.780699998,56.231499999,50.450800001,872.745516,Original call deferred assembly. Updated call includes setup and waits.
+Per model,FlatCar Freight Set Paradise,Enabled onboard server scripts,count,28,0,-28,-100.0,Counts only enabled Scripts in the spawned models. Shared controllers are outside them.
+Per model,FlatCar Freight Set Paradise,Parts,count,171,171,0,0.0,
+Per model,FlatCar Freight Set Paradise,Welds,count,171,159,-12,-7.017544,
+Per model,FlatCar Freight Set Paradise,Collidable parts,count,86,86,0,0.0,

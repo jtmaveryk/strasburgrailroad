@@ -1,0 +1,26 @@
+{
+  "rbxassetid://95582722899750": {
+    "group": 445190,
+    "faces": 7928,
+    "name": "Strasburg Railroad Rail Drive Lounge Car Body A",
+    "uri": "rbxassetid://138115447314502&version=1"
+  },
+  "rbxassetid://70605879144240": {
+    "group": 445190,
+    "faces": 3072,
+    "name": "Strasburg Railroad Rail Drive Open Air Coach Truck",
+    "uri": "rbxassetid://132596007068028&version=1"
+  },
+  "rbxassetid://85103320701825": {
+    "group": 445190,
+    "faces": 7046,
+    "name": "Strasburg Railroad Rail Drive Lounge Car Body B",
+    "uri": "rbxassetid://129932220340818&version=1"
+  },
+  "rbxassetid://124320308528826": {
+    "group": 445190,
+    "faces": 3072,
+    "name": "Strasburg Railroad Rail Drive Observation Truck",
+    "uri": "rbxassetid://96942220821012&version=1"
+  }
+}

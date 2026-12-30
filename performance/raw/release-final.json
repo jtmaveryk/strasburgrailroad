@@ -1,0 +1,240 @@
+{
+  "audit": {
+    "other": [],
+    "streaming": true,
+    "policy": "Enum.StreamOutBehavior.Opportunistic",
+    "tools": {
+      "First_Class_Ticket": true,
+      "Presidents_Car_Ticket": true
+    },
+    "refs": 86,
+    "models": 101,
+    "target": 1024,
+    "world": 55573,
+    "loader": true,
+    "work": [],
+    "selected": 83,
+    "min": 256,
+    "replicated": 63
+  },
+  "sources": {
+    "files": {
+      "MainController.server.luau": {
+        "hash": 3657716784,
+        "path": "Workspace.Man Made Objects.Railroad Crossing Signal (w/Gate).ControlBox.MainController",
+        "count": 4
+      },
+      "Badge.server.luau": {
+        "hash": 1669184843,
+        "path": "Workspace.Badge Giver (open me).Script (click me)",
+        "count": 2
+      },
+      "RailroadTickets.server.luau": {
+        "hash": 1666520670,
+        "path": "ServerScriptService.RailroadTickets",
+        "count": 1
+      },
+      "StockFactory.luau": {
+        "hash": 4266830101,
+        "path": "ServerScriptService.StockFactory",
+        "count": 1
+      },
+      "SensorScript.server.luau": {
+        "hash": 2959328971,
+        "path": "Workspace.Man Made Objects.Signal.SensorScript",
+        "count": 1
+      },
+      "SpawnerMenu.client.luau": {
+        "hash": 3028367416,
+        "path": "Workspace.Spawners.Paradise Freight Spawner.ClickDetector.Script.ScreenGui.LocalScript",
+        "count": 4
+      },
+      "Whistle.client.luau": {
+        "hash": 1479092483,
+        "path": "ServerStorage.RailroadStock.SRC 7312 Christmas Lights.SRC 7312.Locomotive.GUI Drive.Drive.StockWhistle.LocalScript",
+        "count": 82
+      },
+      "Cab.client.luau": {
+        "hash": 2118115523,
+        "path": "ServerStorage.RailroadStock.PRR 9331.Body.GUI Drive.Drive.Car.Frame.LocalScript",
+        "count": 69
+      },
+      "Loading.client.luau": {
+        "hash": 1476313732,
+        "path": "StarterGui.ScreenGui.LocalScript",
+        "count": 1
+      },
+      "BlinkScript.server.luau": {
+        "hash": 757986542,
+        "path": "Workspace.Man Made Objects.Signal.MasterScript.BlinkScript",
+        "count": 1
+      },
+      "ChatTag.client.luau": {
+        "hash": 726466963,
+        "path": "StarterPlayer.StarterPlayerScripts.ChatTag",
+        "count": 1
+      },
+      "FlasherCircuitControl.server.luau": {
+        "hash": 2559487049,
+        "path": "Workspace.Man Made Objects.Railroad Crossing Signal (w/Gate).ControlBox.FlasherCircuit.FlasherCircuitControl",
+        "count": 4
+      },
+      "Lamps.server.luau": {
+        "hash": 2476603547,
+        "path": "Workspace.Man Made Objects.Railroad Crossing Signal (w/Gate).Crossing Lights.Lights.Controller",
+        "count": 8
+      },
+      "Travel.client.luau": {
+        "hash": 2963431428,
+        "path": "StarterGui.Fast Travel Menu.Travel",
+        "count": 1
+      },
+      "FreecamScript.client.luau": {
+        "hash": 57025206,
+        "path": "StarterGui.Freecam.FreecamScript",
+        "count": 1
+      },
+      "TruckSeat.server.luau": {
+        "hash": 501786998,
+        "path": "Workspace.Roads.Amish Truck.2018 Kenworth W900.Body.VehicleSeat.SeatPermission",
+        "count": 1
+      },
+      "Foliage.client.luau": {
+        "hash": 2167857949,
+        "path": "StarterGui.Foliage Hider.Frame.ImageButton.LocalScript",
+        "count": 1
+      },
+      "RailroadEffects.client.luau": {
+        "hash": 2416871872,
+        "path": "StarterPlayer.StarterPlayerScripts.RailroadEffects",
+        "count": 1
+      },
+      "RailroadSpawners.server.luau": {
+        "hash": 2697420652,
+        "path": "ServerScriptService.RailroadSpawners",
+        "count": 1
+      },
+      "RouteFlags.client.luau": {
+        "hash": 978310861,
+        "path": "StarterPlayer.StarterPlayerScripts.RouteFlags",
+        "count": 1
+      },
+      "StockControls.luau": {
+        "hash": 1582952861,
+        "path": "ServerScriptService.StockControls",
+        "count": 1
+      },
+      "StockRetirement.luau": {
+        "hash": 1359409009,
+        "path": "ServerScriptService.StockRetirement",
+        "count": 1
+      },
+      "StockRig.luau": {
+        "hash": 1116062256,
+        "path": "ServerScriptService.StockRig",
+        "count": 1
+      },
+      "TruckReverse.server.luau": {
+        "hash": 670873424,
+        "path": "Workspace.Roads.Amish Truck.2018 Kenworth W900.Lights.Reverse.Part.Rev.Script",
+        "count": 1
+      },
+      "Sprint.client.luau": {
+        "hash": 104702642,
+        "path": "StarterPlayer.StarterPlayerScripts.Sprint",
+        "count": 1
+      },
+      "RankGUI.server.luau": {
+        "hash": 85480571,
+        "path": "Workspace.Running Scripts.RankGUI",
+        "count": 1
+      },
+      "StockPreview.luau": {
+        "hash": 4261225691,
+        "path": "ServerScriptService.StockPreview",
+        "count": 1
+      },
+      "TruckLights.server.luau": {
+        "hash": 2457419484,
+        "path": "Workspace.Roads.Amish Truck.2018 Kenworth W900.Lights.HiBeams.Part.Lights.Script",
+        "count": 29
+      },
+      "TruckParking.server.luau": {
+        "hash": 3902799213,
+        "path": "Workspace.Roads.Amish Truck.2018 Kenworth W900.Body.VehicleSeat.ATSGiver",
+        "count": 1
+      },
+      "CrossingOccupancy.server.luau": {
+        "hash": 2974495164,
+        "path": "Workspace.Man Made Objects.Railroad Crossing Signal (w/Gate).CrossingOccupancy",
+        "count": 4
+      }
+    },
+    "missing": []
+  },
+  "controllers": {
+    "StockPreview": {
+      "count": 1,
+      "hash": 4261225691
+    },
+    "StockRetirement": {
+      "count": 1,
+      "hash": 1359409009
+    },
+    "Whistle": {
+      "count": 82,
+      "hash": 1479092483
+    },
+    "StockControls": {
+      "count": 1,
+      "hash": 1582952861
+    },
+    "Menu": {
+      "count": 4,
+      "hash": 3028367416
+    },
+    "StockRig": {
+      "count": 1,
+      "hash": 1116062256
+    },
+    "RailroadTickets": {
+      "count": 1,
+      "hash": 1666520670
+    },
+    "RailroadSpawners": {
+      "count": 1,
+      "hash": 2697420652
+    },
+    "RailroadEffects": {
+      "count": 1,
+      "hash": 2416871872
+    },
+    "StockFactory": {
+      "count": 1,
+      "hash": 4266830101
+    },
+    "Cab": {
+      "count": 69,
+      "hash": 2118115523
+    }
+  },
+  "details": {
+    "autoPark": true,
+    "invalid": [],
+    "place": 5690559708,
+    "muteTotal": 217,
+    "parkingEnabled": true,
+    "loader": true,
+    "missing": [],
+    "version": 6041,
+    "gameId": 2011016935,
+    "shovelScripts": 3,
+    "workRemoved": true,
+    "ambient": 12,
+    "fleet": 205
+  },
+  "version": 6085,
+  "rollback": 6058,
+  "unpublished": true,
+  "detailsNote": "The Edit audit ran immediately before saving. Its version field is the place version reported by Studio at audit time. The top-level version is the save receipt."
+}

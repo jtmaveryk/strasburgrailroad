@@ -1,0 +1,20 @@
+{
+  "name": "StrasburgPilot",
+  "servePlaceIds": [0],
+  "tree": {
+    "$className": "DataModel",
+    "$ignoreUnknownInstances": true,
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "$ignoreUnknownInstances": true,
+      "StockPreview": {
+        "$path": "src/StockPreview.luau",
+        "$ignoreUnknownInstances": true
+      },
+      "StockRig": {
+        "$path": "src/StockRig.luau",
+        "$ignoreUnknownInstances": true
+      }
+    }
+  }
+}

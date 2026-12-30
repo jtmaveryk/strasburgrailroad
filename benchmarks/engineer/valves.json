@@ -1,0 +1,588 @@
+{
+  "save": {
+    "location": "TeamCreate",
+    "status": "Saved",
+    "version": 6171,
+    "message": "Saved to Roblox."
+  },
+  "sources": {
+    "files": {
+      "MainController.server.luau": {
+        "hash": 3657716784,
+        "path": "Workspace.Man Made Objects.Railroad Crossing Signal (w/Gate).ControlBox.MainController",
+        "count": 4
+      },
+      "RankGUI.server.luau": {
+        "hash": 85480571,
+        "path": "Workspace.Running Scripts.RankGUI",
+        "count": 1
+      },
+      "SensorScript.server.luau": {
+        "hash": 2959328971,
+        "path": "Workspace.Man Made Objects.Signal.SensorScript",
+        "count": 1
+      },
+      "SpawnerMenu.client.luau": {
+        "hash": 1640022399,
+        "path": "Workspace.Spawners.Paradise Freight Spawner.ClickDetector.Script.ScreenGui.LocalScript",
+        "count": 4
+      },
+      "StockKeys.client.luau": {
+        "hash": 144802852,
+        "path": "StarterPlayer.StarterPlayerScripts.StockKeys",
+        "count": 1
+      },
+      "Foliage.client.luau": {
+        "hash": 2167857949,
+        "path": "StarterGui.Foliage Hider.Frame.ImageButton.LocalScript",
+        "count": 1
+      },
+      "TruckParking.server.luau": {
+        "hash": 3902799213,
+        "path": "Workspace.Roads.Amish Truck.2018 Kenworth W900.Body.VehicleSeat.ATSGiver",
+        "count": 1
+      },
+      "RemainSeated.client.luau": {
+        "hash": 1364965324,
+        "path": "ServerStorage.RailroadStock.Hourly Coaches.squarian.Model.Control.RemainSeated",
+        "count": 24
+      },
+      "TruckReverse.server.luau": {
+        "hash": 670873424,
+        "path": "Workspace.Roads.Amish Truck.2018 Kenworth W900.Lights.Reverse.Part.Rev.Script",
+        "count": 1
+      },
+      "TruckLights.server.luau": {
+        "hash": 2457419484,
+        "path": "Workspace.Roads.Amish Truck.2018 Kenworth W900.Lights.HiBeams.Part.Lights.Script",
+        "count": 29
+      },
+      "Badge.server.luau": {
+        "hash": 1669184843,
+        "path": "Workspace.Badge Giver (open me).Script (click me)",
+        "count": 2
+      },
+      "RailroadTickets.server.luau": {
+        "hash": 1666520670,
+        "path": "ServerScriptService.RailroadTickets",
+        "count": 1
+      },
+      "RailroadEffects.client.luau": {
+        "hash": 2302411068,
+        "path": "StarterPlayer.StarterPlayerScripts.RailroadEffects",
+        "count": 1
+      },
+      "Whistle.client.luau": {
+        "hash": 1479092483,
+        "path": "ServerStorage.RailroadStock.SRC 7312 Christmas Lights.SRC 7312.Locomotive.GUI Drive.Drive.StockWhistle.LocalScript",
+        "count": 83
+      },
+      "BlinkScript.server.luau": {
+        "hash": 757986542,
+        "path": "Workspace.Man Made Objects.Signal.MasterScript.BlinkScript",
+        "count": 1
+      },
+      "ChatTag.client.luau": {
+        "hash": 726466963,
+        "path": "StarterPlayer.StarterPlayerScripts.ChatTag",
+        "count": 1
+      },
+      "StockPreview.luau": {
+        "hash": 2958803069,
+        "path": "ServerScriptService.StockPreview",
+        "count": 1
+      },
+      "Lamps.server.luau": {
+        "hash": 2476603547,
+        "path": "Workspace.Man Made Objects.Railroad Crossing Signal (w/Gate).Crossing Lights.Lights.Controller",
+        "count": 8
+      },
+      "Cab.client.luau": {
+        "hash": 3227198280,
+        "path": "ServerStorage.RailroadStock.PRR 9331.Body.GUI Drive.Drive.Car.Frame.LocalScript",
+        "count": 70
+      },
+      "Loading.client.luau": {
+        "hash": 1476313732,
+        "path": "StarterGui.ScreenGui.LocalScript",
+        "count": 1
+      },
+      "TruckSeat.server.luau": {
+        "hash": 501786998,
+        "path": "Workspace.Roads.Amish Truck.2018 Kenworth W900.Body.VehicleSeat.SeatPermission",
+        "count": 1
+      },
+      "StockFactory.luau": {
+        "hash": 1466716970,
+        "path": "ServerScriptService.StockFactory",
+        "count": 1
+      },
+      "Travel.client.luau": {
+        "hash": 2963431428,
+        "path": "StarterGui.Fast Travel Menu.Travel",
+        "count": 1
+      },
+      "RailroadSpawners.server.luau": {
+        "hash": 627855578,
+        "path": "ServerScriptService.RailroadSpawners",
+        "count": 1
+      },
+      "FreecamScript.client.luau": {
+        "hash": 1536234690,
+        "path": "StarterGui.Freecam.FreecamScript",
+        "count": 1
+      },
+      "FlasherCircuitControl.server.luau": {
+        "hash": 2559487049,
+        "path": "Workspace.Man Made Objects.Railroad Crossing Signal (w/Gate).ControlBox.FlasherCircuit.FlasherCircuitControl",
+        "count": 4
+      },
+      "StockRetirement.luau": {
+        "hash": 1359409009,
+        "path": "ServerScriptService.StockRetirement",
+        "count": 1
+      },
+      "EngineerEffects.client.luau": {
+        "hash": 973523648,
+        "path": "StarterPlayer.StarterPlayerScripts.EngineerEffects",
+        "count": 1
+      },
+      "NightLighting.client.luau": {
+        "hash": 271750889,
+        "path": "StarterPlayer.StarterPlayerScripts.NightLighting",
+        "count": 1
+      },
+      "Sprint.client.luau": {
+        "hash": 104702642,
+        "path": "StarterPlayer.StarterPlayerScripts.Sprint",
+        "count": 1
+      },
+      "RouteFlags.client.luau": {
+        "hash": 978310861,
+        "path": "StarterPlayer.StarterPlayerScripts.RouteFlags",
+        "count": 1
+      },
+      "StockControls.luau": {
+        "hash": 2771402787,
+        "path": "ServerScriptService.StockControls",
+        "count": 1
+      },
+      "CrossingOccupancy.server.luau": {
+        "hash": 2974495164,
+        "path": "Workspace.Man Made Objects.Railroad Crossing Signal (w/Gate).CrossingOccupancy",
+        "count": 4
+      },
+      "StockEngineer.luau": {
+        "hash": 3131693840,
+        "path": "ServerScriptService.StockEngineer",
+        "count": 1
+      },
+      "StockRig.luau": {
+        "hash": 64508522,
+        "path": "ServerScriptService.StockRig",
+        "count": 1
+      }
+    },
+    "missing": []
+  },
+  "simulation": {
+    "low": [
+      [
+        60,
+        0,
+        48,
+        100
+      ],
+      [
+        131.45,
+        1,
+        99.9,
+        2
+      ],
+      [
+        136.9,
+        0,
+        96.47,
+        0
+      ],
+      [
+        160,
+        0,
+        98,
+        0
+      ]
+    ],
+    "idle": [
+      [
+        6.1,
+        1,
+        99.9,
+        0
+      ],
+      [
+        11.5,
+        0,
+        96.48,
+        0
+      ],
+      [
+        63.35,
+        1,
+        99.9,
+        0
+      ],
+      [
+        68.75,
+        0,
+        96.48,
+        0
+      ],
+      [
+        70,
+        0,
+        96.56,
+        0
+      ]
+    ],
+    "hotCruise": [
+      [
+        8,
+        0,
+        98.15,
+        99
+      ],
+      [
+        9.7,
+        1,
+        99.93,
+        90
+      ],
+      [
+        10,
+        2,
+        100,
+        69
+      ],
+      [
+        12.35,
+        0,
+        96.43,
+        8
+      ],
+      [
+        22,
+        0,
+        97.75,
+        5
+      ]
+    ],
+    "hot": [
+      [
+        5,
+        0,
+        97.79,
+        93
+      ],
+      [
+        7.2,
+        1,
+        99.9,
+        84
+      ],
+      [
+        14.2,
+        0,
+        96.48,
+        0
+      ],
+      [
+        23,
+        0,
+        97.07,
+        0
+      ]
+    ],
+    "highSpeed": [
+      [
+        35,
+        0,
+        62.02,
+        100
+      ]
+    ]
+  },
+  "play": {
+    "idle": [
+      [
+        0,
+        0,
+        100,
+        false,
+        false,
+        false,
+        true,
+        0,
+        0
+      ],
+      [
+        6.03,
+        1,
+        100,
+        false,
+        false,
+        false,
+        true,
+        0,
+        0
+      ],
+      [
+        6.12,
+        1,
+        100,
+        true,
+        false,
+        true,
+        true,
+        1.44,
+        0.06
+      ],
+      [
+        6.75,
+        1,
+        99,
+        true,
+        false,
+        true,
+        true,
+        1.39,
+        0.9
+      ],
+      [
+        8.28,
+        1,
+        98,
+        true,
+        false,
+        true,
+        true,
+        1.32,
+        1.12
+      ],
+      [
+        9.9,
+        1,
+        97,
+        true,
+        false,
+        true,
+        true,
+        1.32,
+        1.41
+      ],
+      [
+        11.43,
+        0,
+        96,
+        false,
+        false,
+        true,
+        true,
+        0.37,
+        1.63
+      ],
+      [
+        11.52,
+        0,
+        97,
+        false,
+        false,
+        true,
+        true,
+        0.11,
+        0.01
+      ],
+      [
+        11.79,
+        0,
+        97,
+        false,
+        false,
+        false,
+        true,
+        0,
+        0
+      ]
+    ],
+    "hot": [
+      [
+        0,
+        0,
+        97,
+        false,
+        false,
+        false,
+        true,
+        0,
+        0,
+        0.1
+      ],
+      [
+        0.37,
+        0,
+        98,
+        false,
+        false,
+        false,
+        true,
+        0,
+        0,
+        0.1
+      ],
+      [
+        1.27,
+        0,
+        99,
+        false,
+        false,
+        false,
+        true,
+        0,
+        0,
+        0.1
+      ],
+      [
+        2.29,
+        0,
+        100,
+        false,
+        false,
+        false,
+        true,
+        0,
+        0,
+        0
+      ],
+      [
+        2.66,
+        1,
+        100,
+        false,
+        false,
+        false,
+        true,
+        0,
+        0,
+        0
+      ],
+      [
+        2.75,
+        1,
+        100,
+        true,
+        false,
+        true,
+        true,
+        1.51,
+        0.14,
+        0
+      ],
+      [
+        2.92,
+        2,
+        100,
+        true,
+        false,
+        true,
+        true,
+        1.71,
+        0.37,
+        0
+      ],
+      [
+        3.01,
+        2,
+        100,
+        true,
+        true,
+        true,
+        true,
+        2.23,
+        0.49,
+        0
+      ],
+      [
+        3.36,
+        2,
+        99,
+        true,
+        true,
+        true,
+        true,
+        1.91,
+        0.95,
+        0
+      ],
+      [
+        4.05,
+        2,
+        98,
+        true,
+        true,
+        true,
+        true,
+        1.69,
+        0.18,
+        0
+      ],
+      [
+        4.61,
+        2,
+        97,
+        true,
+        true,
+        true,
+        true,
+        1.68,
+        0.9,
+        0
+      ],
+      [
+        5.23,
+        0,
+        96,
+        true,
+        true,
+        true,
+        true,
+        1.68,
+        0.02,
+        0
+      ],
+      [
+        5.31,
+        0,
+        96,
+        false,
+        false,
+        true,
+        true,
+        0.48,
+        0.11,
+        0
+      ],
+      [
+        5.77,
+        0,
+        97,
+        false,
+        false,
+        false,
+        true,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "columns": "seconds, valves, pressure percent, jet1, jet2, playing, loaded, volume, playback position, optional speed in studs/s"
+}

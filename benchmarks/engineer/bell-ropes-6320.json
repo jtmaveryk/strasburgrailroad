@@ -1,0 +1,63 @@
+{
+  "developmentSave": 6320,
+  "mode": "Studio Play Solo",
+  "fleet": {
+    "animated": 25,
+    "ropes": 71,
+    "errors": [],
+    "fixed": 21,
+    "passed": 70,
+    "without": 24
+  },
+  "motion": {
+    "ok": 70,
+    "noRotation": [],
+    "errors": []
+  },
+  "client": {
+    "SRC 90 Present Day": {
+      "visible": true,
+      "swing": 1.3258056640625,
+      "active": true,
+      "asset": "rbxassetid://6391405059",
+      "guideDrift": 0,
+      "wraps": 1,
+      "enabled": true,
+      "jump": 0.0863037109375,
+      "reset": 0
+    },
+    "GMR V4": {
+      "visible": true,
+      "swing": 1.6209716796875,
+      "active": true,
+      "asset": "rbxassetid://609907656",
+      "guideDrift": 0,
+      "wraps": 1,
+      "enabled": true,
+      "jump": 0.13720703125,
+      "reset": 0
+    },
+    "SRC 4": {
+      "visible": true,
+      "swing": 0.7257080078125,
+      "active": true,
+      "asset": "rbxassetid://600920493",
+      "guideDrift": 0,
+      "wraps": 1,
+      "enabled": true,
+      "jump": 0.09600830078125,
+      "reset": 0
+    },
+    "SRC 90 Snow": {
+      "visible": true,
+      "swing": 1.3583984375,
+      "active": true,
+      "asset": "rbxassetid://6391405059",
+      "guideDrift": 0,
+      "wraps": 1,
+      "enabled": true,
+      "jump": 0.0885009765625,
+      "reset": 0
+    }
+  }
+}

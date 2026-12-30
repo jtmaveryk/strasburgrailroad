@@ -1,0 +1,27 @@
+{
+  "cleaned": true,
+  "sweeps": 16,
+  "checks": {
+    "boardFirst": true,
+    "reboardingReset": true,
+    "incomingRope": true,
+    "exitFirst": true,
+    "standingAtDeadline": true,
+    "oneAtDeadline": true,
+    "exitSecond": true,
+    "ownerRemained": true,
+    "occupiedAtFirstDeadline": true,
+    "boardSecond": true,
+    "moving": true,
+    "emptyRegistry": true,
+    "secondNextSweep": true,
+    "independentExpiry": true,
+    "rotating": true,
+    "standingReset": true,
+    "neverBoarded": true,
+    "beforeFirstExpiry": true
+  },
+  "maxDeleted": 1,
+  "passed": true,
+  "virtualSeconds": 3900
+}

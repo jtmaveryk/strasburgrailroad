@@ -1,0 +1,739 @@
+{
+  "studioVersion": 6322,
+  "mode": "Play Solo client",
+  "test": "Parked Rail Drive engines in batches of seven. Each client bell ran for 2.45 seconds of sampling after startup. Lengths and displacements are in studs.",
+  "variants": 70,
+  "withCord": 46,
+  "sections": 71,
+  "cabControlGMRV4": {
+    "lengthError": 0.0000010728836059570312,
+    "ranges": [
+      1.6798324584960938,
+      0.05627632141113281,
+      0.06182289123535156
+    ],
+    "frames": 96,
+    "travel": 1.1850001811981201
+  },
+  "measurements": [
+    {
+      "id": "stock-001",
+      "frames": 81,
+      "travel": 0.6224052906036377,
+      "feedRange": 0.10191965103149414,
+      "spanRanges": [
+        0.102
+      ],
+      "maxLengthError": 9.5367431640625e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-002",
+      "frames": 81,
+      "travel": 1.0950143337249756,
+      "feedRange": 1.710231065750122,
+      "spanRanges": [
+        0.058,
+        1.652
+      ],
+      "maxLengthError": 7.152557373046875e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-003",
+      "frames": 81,
+      "travel": 1.4376698732376099,
+      "feedRange": 1.6373953819274902,
+      "spanRanges": [
+        0.059,
+        1.579
+      ],
+      "maxLengthError": 7.152557373046875e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-017",
+      "sections": 0
+    },
+    {
+      "id": "stock-021",
+      "sections": 0
+    },
+    {
+      "id": "stock-022",
+      "sections": 0
+    },
+    {
+      "id": "stock-023",
+      "sections": 0
+    },
+    {
+      "id": "stock-024",
+      "frames": 98,
+      "travel": 1.1850001811981201,
+      "feedRange": 1.7972100973129272,
+      "spanRanges": [
+        0.062,
+        0.056,
+        1.679
+      ],
+      "maxLengthError": 9.5367431640625e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-025",
+      "frames": 98,
+      "travel": 1.1850553750991821,
+      "feedRange": 1.7971493005752563,
+      "spanRanges": [
+        0.056,
+        1.679,
+        0.062
+      ],
+      "maxLengthError": 9.5367431640625e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-027",
+      "sections": 0
+    },
+    {
+      "id": "stock-030",
+      "frames": 98,
+      "travel": 0.6227189898490906,
+      "feedRange": 0.10191750526428223,
+      "spanRanges": [
+        0.102
+      ],
+      "maxLengthError": 9.5367431640625e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-031",
+      "sections": 0
+    },
+    {
+      "id": "stock-034",
+      "frames": 98,
+      "travel": 0.6227941513061523,
+      "feedRange": 0.10191750526428223,
+      "spanRanges": [
+        0.102
+      ],
+      "maxLengthError": 9.5367431640625e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-035",
+      "sections": 0
+    },
+    {
+      "id": "stock-036",
+      "frames": 93,
+      "travel": 0.6227480173110962,
+      "feedRange": 0.10192537307739258,
+      "spanRanges": [
+        0.102
+      ],
+      "maxLengthError": 9.5367431640625e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-037",
+      "sections": 0
+    },
+    {
+      "id": "stock-038",
+      "frames": 93,
+      "travel": 0.6224052906036377,
+      "feedRange": 0.10191965103149414,
+      "spanRanges": [
+        0.102
+      ],
+      "maxLengthError": 9.5367431640625e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-039",
+      "frames": 93,
+      "travel": 0.6224002242088318,
+      "feedRange": 0.10191965103149414,
+      "spanRanges": [
+        0.102
+      ],
+      "maxLengthError": 9.5367431640625e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-040",
+      "frames": 93,
+      "travel": 0.6224002242088318,
+      "feedRange": 0.10191965103149414,
+      "spanRanges": [
+        0.102
+      ],
+      "maxLengthError": 9.5367431640625e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-041",
+      "sections": 0
+    },
+    {
+      "id": "stock-042",
+      "sections": 0
+    },
+    {
+      "id": "stock-043",
+      "frames": 101,
+      "travel": 0.6223282814025879,
+      "feedRange": 0.10191965103149414,
+      "spanRanges": [
+        0.102
+      ],
+      "maxLengthError": 9.5367431640625e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-047",
+      "frames": 101,
+      "travel": 0.595376193523407,
+      "feedRange": 0.10499858856201172,
+      "spanRanges": [
+        0.105
+      ],
+      "maxLengthError": 9.5367431640625e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-048",
+      "frames": 101,
+      "travel": 0.5953728556632996,
+      "feedRange": 0.10499858856201172,
+      "spanRanges": [
+        0.105
+      ],
+      "maxLengthError": 9.5367431640625e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-049",
+      "frames": 101,
+      "travel": 0.663005530834198,
+      "feedRange": 0.10477137565612793,
+      "spanRanges": [
+        0.105
+      ],
+      "maxLengthError": 9.5367431640625e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-050",
+      "frames": 101,
+      "travel": 0.6346197128295898,
+      "feedRange": 0.10497164726257324,
+      "spanRanges": [
+        0.105
+      ],
+      "maxLengthError": 9.5367431640625e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-051",
+      "frames": 101,
+      "travel": 0.6345967054367065,
+      "feedRange": 0.10497164726257324,
+      "spanRanges": [
+        0.105
+      ],
+      "maxLengthError": 9.5367431640625e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-052",
+      "frames": 101,
+      "travel": 0.6346044540405273,
+      "feedRange": 0.10497164726257324,
+      "spanRanges": [
+        0.105
+      ],
+      "maxLengthError": 9.5367431640625e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-053",
+      "sections": 0
+    },
+    {
+      "id": "stock-054",
+      "sections": 0
+    },
+    {
+      "id": "stock-057",
+      "sections": 0
+    },
+    {
+      "id": "stock-059",
+      "frames": 90,
+      "travel": 0.9688506722450256,
+      "feedRange": 0.712188720703125,
+      "spanRanges": [
+        0.712
+      ],
+      "maxLengthError": 2.384185791015625e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-060",
+      "frames": 90,
+      "travel": 1.108417272567749,
+      "feedRange": 1.483789324760437,
+      "spanRanges": [
+        1.389,
+        0.095
+      ],
+      "maxLengthError": 7.152557373046875e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-062",
+      "sections": 0
+    },
+    {
+      "id": "stock-063",
+      "sections": 0
+    },
+    {
+      "id": "stock-064",
+      "sections": 0
+    },
+    {
+      "id": "stock-065",
+      "sections": 0
+    },
+    {
+      "id": "stock-066",
+      "frames": 79,
+      "travel": 0.9676403403282166,
+      "feedRange": 0.7108931541442871,
+      "spanRanges": [
+        0.711
+      ],
+      "maxLengthError": 2.384185791015625e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-067",
+      "frames": 79,
+      "travel": 0.6227061152458191,
+      "feedRange": 0.10175609588623047,
+      "spanRanges": [
+        0.102
+      ],
+      "maxLengthError": 9.5367431640625e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-068",
+      "frames": 79,
+      "travel": 0.6226826906204224,
+      "feedRange": 0.10191798210144043,
+      "spanRanges": [
+        0.102
+      ],
+      "maxLengthError": 9.5367431640625e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-069",
+      "frames": 79,
+      "travel": 0.6228834986686707,
+      "feedRange": 0.10191750526428223,
+      "spanRanges": [
+        0.102
+      ],
+      "maxLengthError": 9.5367431640625e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-070",
+      "frames": 79,
+      "travel": 0.6227685809135437,
+      "feedRange": 0.10174989700317383,
+      "spanRanges": [
+        0.102
+      ],
+      "maxLengthError": 9.5367431640625e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-071",
+      "frames": 94,
+      "travel": 0.6227331757545471,
+      "feedRange": 0.10192537307739258,
+      "spanRanges": [
+        0.102
+      ],
+      "maxLengthError": 9.5367431640625e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-072",
+      "frames": 94,
+      "travel": 0.6221567988395691,
+      "feedRange": 0.10193634033203125,
+      "spanRanges": [
+        0.102
+      ],
+      "maxLengthError": 9.5367431640625e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-073",
+      "sections": 0
+    },
+    {
+      "id": "stock-074",
+      "sections": 0
+    },
+    {
+      "id": "stock-075",
+      "sections": 0
+    },
+    {
+      "id": "stock-076",
+      "sections": 0
+    },
+    {
+      "id": "stock-077",
+      "frames": 94,
+      "travel": 1.0962315797805786,
+      "feedRange": 1.710744857788086,
+      "spanRanges": [
+        1.653,
+        0.058
+      ],
+      "maxLengthError": 7.152557373046875e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-078",
+      "frames": 94,
+      "travel": 1.0959712266921997,
+      "feedRange": 1.7107447385787964,
+      "spanRanges": [
+        0.058,
+        1.653
+      ],
+      "maxLengthError": 7.152557373046875e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-079",
+      "frames": 94,
+      "travel": 1.0959712266921997,
+      "feedRange": 1.7107447385787964,
+      "spanRanges": [
+        0.058,
+        1.653
+      ],
+      "maxLengthError": 7.152557373046875e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-080",
+      "frames": 94,
+      "travel": 1.0986316204071045,
+      "feedRange": 1.4514145851135254,
+      "spanRanges": [
+        0.095,
+        1.356
+      ],
+      "maxLengthError": 7.152557373046875e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-081",
+      "frames": 94,
+      "travel": 1.1084154844284058,
+      "feedRange": 1.4837676286697388,
+      "spanRanges": [
+        0.095,
+        1.388
+      ],
+      "maxLengthError": 7.152557373046875e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-082",
+      "frames": 94,
+      "travel": 1.0988198518753052,
+      "feedRange": 1.451483130455017,
+      "spanRanges": [
+        0.095,
+        1.356
+      ],
+      "maxLengthError": 7.152557373046875e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-103",
+      "frames": 94,
+      "travel": 1.0986298322677612,
+      "feedRange": 1.4514145851135254,
+      "spanRanges": [
+        0.095,
+        1.356
+      ],
+      "maxLengthError": 7.152557373046875e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-084",
+      "frames": 94,
+      "travel": 1.1084154844284058,
+      "feedRange": 1.4837676286697388,
+      "spanRanges": [
+        1.388,
+        0.095
+      ],
+      "maxLengthError": 7.152557373046875e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-085",
+      "frames": 94,
+      "travel": 1.0966192483901978,
+      "feedRange": 1.7105752229690552,
+      "spanRanges": [
+        0.058,
+        1.653
+      ],
+      "maxLengthError": 7.152557373046875e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-086",
+      "frames": 94,
+      "travel": 1.4398562908172607,
+      "feedRange": 1.6378004550933838,
+      "spanRanges": [
+        1.579,
+        0.059
+      ],
+      "maxLengthError": 7.152557373046875e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-087",
+      "frames": 94,
+      "travel": 1.0983481407165527,
+      "feedRange": 1.45101797580719,
+      "spanRanges": [
+        0.095,
+        1.356
+      ],
+      "maxLengthError": 7.152557373046875e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-088",
+      "frames": 94,
+      "travel": 1.1077667474746704,
+      "feedRange": 1.4833664894104004,
+      "spanRanges": [
+        1.388,
+        0.095
+      ],
+      "maxLengthError": 7.152557373046875e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-091",
+      "frames": 94,
+      "travel": 1.0964494943618774,
+      "feedRange": 1.7106881141662598,
+      "spanRanges": [
+        1.653,
+        0.058
+      ],
+      "maxLengthError": 7.152557373046875e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-092",
+      "frames": 94,
+      "travel": 1.098366141319275,
+      "feedRange": 1.4509570598602295,
+      "spanRanges": [
+        1.356,
+        0.095
+      ],
+      "maxLengthError": 7.152557373046875e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-093",
+      "sections": 0
+    },
+    {
+      "id": "stock-094",
+      "sections": 0
+    },
+    {
+      "id": "stock-096",
+      "frames": 83,
+      "travel": 0.6218683123588562,
+      "feedRange": 0.10191965103149414,
+      "spanRanges": [
+        0.102
+      ],
+      "maxLengthError": 9.5367431640625e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-097",
+      "frames": 83,
+      "travel": 1.094093918800354,
+      "feedRange": 1.7082887887954712,
+      "spanRanges": [
+        1.65,
+        0.058
+      ],
+      "maxLengthError": 7.152557373046875e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-099",
+      "frames": 83,
+      "travel": 1.4371144771575928,
+      "feedRange": 1.635359525680542,
+      "spanRanges": [
+        1.576,
+        0.059
+      ],
+      "maxLengthError": 7.152557373046875e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-100",
+      "frames": 83,
+      "travel": 1.4370120763778687,
+      "feedRange": 1.635359764099121,
+      "spanRanges": [
+        1.576,
+        0.059
+      ],
+      "maxLengthError": 7.152557373046875e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-101",
+      "frames": 83,
+      "travel": 1.4370530843734741,
+      "feedRange": 1.635401725769043,
+      "spanRanges": [
+        1.576,
+        0.059
+      ],
+      "maxLengthError": 7.152557373046875e-7,
+      "maxOverstretch": 0,
+      "resetError": 0,
+      "audio": true
+    },
+    {
+      "id": "stock-765",
+      "sections": 0
+    }
+  ]
+}

@@ -1,0 +1,755 @@
+{
+  "title": "Strasburg Railroad static and stored train inventory",
+  "dateUTC": "2026-12-19",
+  "placeId": 5690559708,
+  "mode": "Studio Edit. Read-only snapshot before this conversion pass.",
+  "scope": {
+    "included": "Train displays, rolling stock, miniature trains, detached rail trucks, a separate cab, underground stock and stored examples. Yard salvage is separate.",
+    "excluded": "ServerStorage.RailroadStock, unrelated scenery, roads, track, spawners, ordinary road vehicles and display buildings.",
+    "scannedBasePartsOutsideCatalog": {
+      "Workspace": 34032,
+      "ServerStorage": 7779
+    },
+    "additionalZeroBasePartScopes": [
+      "StarterPlayer",
+      "Lighting",
+      "ServerScriptService",
+      "StarterPack",
+      "MaterialService",
+      "StarterGui",
+      "Teams",
+      "SoundService",
+      "ReplicatedFirst",
+      "ReplicatedStorage"
+    ],
+    "method": "Checked child groups, train names and component markers across descendants. Reviewed generic models by size, location, part names, controls and matching assets. Some unnamed props remain ambiguous and are excluded below.",
+    "measurement": "BasePart counts include each root BasePart once. Visible means Transparency below 1, independent of camera, streaming and occlusion. CSG includes PartOperation. Mesh asset counts are distinct within each root. Omitted counts are zero. These are inventory counts, not measured FPS, triangles or draw calls."
+  },
+  "selection": {
+    "path": "tools/mesh/StaticTargets.luau",
+    "returns": [
+      "roots",
+      "metadata",
+      "scrapAxles"
+    ],
+    "identity": "The script requires the correct direct parent, class, name and bounding center or pivot within 0.35 studs. A retained root carrying its unique StaticDisplayId may move or be renamed within the same parent. The selector does not assign attributes.",
+    "validation": {
+      "matched": 91,
+      "baseParts": 12695,
+      "axles": 61,
+      "selectionMs": 8.4,
+      "duplicateOrNestedRoots": 0,
+      "taggedRoots": 0,
+      "matchingPartCounts": 91,
+      "repeatedSiblingNames": 52,
+      "genericModelNames": 24,
+      "nearestSameNameCenterStuds": 16.5
+    },
+    "handling": {
+      "display": "Anchored Workspace displays. Preserve existing rig and interactive parts.",
+      "meshed": "Existing imported, color-split or low-poly display geometry. Preserve the multipart details and colliders.",
+      "functional": "Vehicles with moving parts or working controls. Treat as a rig, including the parked handcar.",
+      "stored": "ServerStorage examples or templates. They add no static render load while stored.",
+      "buried": "Gondolas or a detached cab mostly below the surface. Avoid conflating these with the visible hoppers.",
+      "original": "Earlier Red Caboose Motel originals retained in ServerStorage. Preserve for rollback."
+    },
+    "preserve": "Keep seats, lights, triggers, couplers, gliders, collision, attachments, interactive parts, animation rigs, scripts and labels. Do not merge a whole group just because it is anchored.",
+    "notes": [
+      "The 44 display roots contain 24 enabled script instances, seven click detectors and seven seats. Enabled does not imply executing in the current context.",
+      "Of those display roots, five repeated lengthy hopper models contain 2,780 parts. The 26 cabooses contain 1,222 parts. Walnut Hollow contains 703. These three groups account for 4,705 of 6,993 display parts.",
+      "Studio GetChildren order is never used for identity. Positional identity tolerates orientation-preserving conversions keeping the same center or pivot. Duplicate or missing roots abort selection.",
+      "The two Pennsylvania-lettered cars are provisionally grouped under freight. Their exact subtype remains unverified.",
+      "A group may contain more than one vehicle. The paired PRR diesels and grouped museum speeders are examples."
+    ]
+  },
+  "totals": {
+    "selected": {
+      "roots": 91,
+      "classes": {
+        "Part": 7668,
+        "MeshPart": 761,
+        "UnionOperation": 4043,
+        "WedgePart": 165,
+        "VehicleSeat": 2,
+        "Seat": 56
+      },
+      "counts": {
+        "visible": 10945,
+        "castsShadow": 11467,
+        "visibleMesh": 760,
+        "attachments": 601,
+        "collidable": 6317,
+        "csg": 4043,
+        "joints": 2440,
+        "markings": 1389,
+        "parts": 12695,
+        "legacyMesh": 561,
+        "interactions": 43,
+        "effects": 135,
+        "enabledScripts": 85,
+        "unanchored": 275,
+        "modules": 21,
+        "disabledScripts": 5
+      }
+    },
+    "workspace": {
+      "roots": 66,
+      "classes": {
+        "Part": 4879,
+        "MeshPart": 523,
+        "UnionOperation": 2497,
+        "WedgePart": 25,
+        "VehicleSeat": 1,
+        "Seat": 7
+      },
+      "counts": {
+        "visible": 7278,
+        "castsShadow": 6704,
+        "visibleMesh": 523,
+        "attachments": 174,
+        "collidable": 4958,
+        "csg": 2497,
+        "joints": 246,
+        "markings": 665,
+        "parts": 7932,
+        "legacyMesh": 172,
+        "interactions": 10,
+        "effects": 50,
+        "enabledScripts": 29,
+        "unanchored": 1,
+        "modules": 1,
+        "disabledScripts": 3
+      }
+    },
+    "serverStorage": {
+      "roots": 25,
+      "classes": {
+        "Part": 2789,
+        "MeshPart": 238,
+        "WedgePart": 140,
+        "UnionOperation": 1546,
+        "Seat": 49,
+        "VehicleSeat": 1
+      },
+      "counts": {
+        "visible": 3667,
+        "interactions": 33,
+        "castsShadow": 4763,
+        "legacyMesh": 389,
+        "markings": 724,
+        "visibleMesh": 237,
+        "joints": 2194,
+        "modules": 20,
+        "enabledScripts": 56,
+        "collidable": 1359,
+        "csg": 1546,
+        "disabledScripts": 2,
+        "effects": 85,
+        "attachments": 427,
+        "parts": 4763,
+        "unanchored": 274
+      }
+    },
+    "includingIndividualScrapAxles": 12756,
+    "byMode": {
+      "display": {
+        "roots": 44,
+        "classes": {
+          "Part": 4437,
+          "MeshPart": 356,
+          "UnionOperation": 2170,
+          "WedgePart": 23,
+          "Seat": 7
+        },
+        "counts": {
+          "visible": 6582,
+          "castsShadow": 5896,
+          "visibleMesh": 356,
+          "attachments": 127,
+          "collidable": 4646,
+          "csg": 2170,
+          "joints": 213,
+          "markings": 459,
+          "parts": 6993,
+          "legacyMesh": 98,
+          "interactions": 7,
+          "effects": 30,
+          "enabledScripts": 24,
+          "disabledScripts": 3
+        }
+      },
+      "functional": {
+        "roots": 4,
+        "classes": {
+          "Part": 241,
+          "MeshPart": 38,
+          "WedgePart": 8,
+          "UnionOperation": 193,
+          "VehicleSeat": 2
+        },
+        "counts": {
+          "visible": 391,
+          "castsShadow": 480,
+          "visibleMesh": 38,
+          "attachments": 82,
+          "interactions": 5,
+          "unanchored": 275,
+          "collidable": 140,
+          "csg": 193,
+          "enabledScripts": 9,
+          "joints": 302,
+          "markings": 35,
+          "parts": 482,
+          "modules": 1,
+          "legacyMesh": 26,
+          "effects": 3
+        }
+      },
+      "meshed": {
+        "roots": 14,
+        "classes": {
+          "MeshPart": 135,
+          "Part": 235,
+          "UnionOperation": 76
+        },
+        "counts": {
+          "visible": 306,
+          "castsShadow": 317,
+          "visibleMesh": 135,
+          "parts": 446,
+          "legacyMesh": 74,
+          "effects": 20,
+          "collidable": 62,
+          "csg": 76,
+          "attachments": 7,
+          "joints": 5,
+          "markings": 133,
+          "interactions": 1
+        }
+      },
+      "buried": {
+        "roots": 6,
+        "classes": {
+          "Part": 127,
+          "UnionOperation": 158
+        },
+        "counts": {
+          "visible": 208,
+          "markings": 53,
+          "collidable": 193,
+          "castsShadow": 285,
+          "csg": 158,
+          "attachments": 20,
+          "joints": 20,
+          "parts": 285
+        }
+      },
+      "stored": {
+        "roots": 20,
+        "classes": {
+          "Part": 2602,
+          "MeshPart": 231,
+          "WedgePart": 134,
+          "UnionOperation": 1393,
+          "Seat": 49
+        },
+        "counts": {
+          "visible": 3378,
+          "interactions": 30,
+          "castsShadow": 4409,
+          "legacyMesh": 363,
+          "markings": 709,
+          "visibleMesh": 230,
+          "joints": 1900,
+          "modules": 20,
+          "enabledScripts": 52,
+          "collidable": 1235,
+          "csg": 1393,
+          "disabledScripts": 2,
+          "effects": 82,
+          "attachments": 365,
+          "parts": 4409
+        }
+      },
+      "original": {
+        "roots": 3,
+        "classes": {
+          "Part": 26,
+          "UnionOperation": 53,
+          "MeshPart": 1
+        },
+        "counts": {
+          "visible": 80,
+          "collidable": 41,
+          "castsShadow": 80,
+          "csg": 53,
+          "parts": 80,
+          "visibleMesh": 1
+        }
+      }
+    },
+    "byCategory": {
+      "hopper": {
+        "roots": 8,
+        "parts": 3559,
+        "visible": 3398,
+        "meshParts": 204,
+        "csg": 244,
+        "unanchored": 0
+      },
+      "boxcar": {
+        "roots": 3,
+        "parts": 93,
+        "visible": 73,
+        "meshParts": 4,
+        "csg": 63,
+        "unanchored": 0
+      },
+      "coach": {
+        "roots": 11,
+        "parts": 1959,
+        "visible": 1721,
+        "meshParts": 84,
+        "csg": 991,
+        "unanchored": 0
+      },
+      "bogie": {
+        "roots": 4,
+        "parts": 144,
+        "visible": 125,
+        "meshParts": 20,
+        "csg": 89,
+        "unanchored": 0
+      },
+      "tender": {
+        "roots": 2,
+        "parts": 216,
+        "visible": 199,
+        "meshParts": 6,
+        "csg": 94,
+        "unanchored": 1
+      },
+      "handcar": {
+        "roots": 1,
+        "parts": 91,
+        "visible": 81,
+        "meshParts": 29,
+        "csg": 41,
+        "unanchored": 0
+      },
+      "steam": {
+        "roots": 14,
+        "parts": 3904,
+        "visible": 3063,
+        "meshParts": 280,
+        "csg": 1090,
+        "unanchored": 253
+      },
+      "diesel": {
+        "roots": 3,
+        "parts": 450,
+        "visible": 394,
+        "meshParts": 35,
+        "csg": 168,
+        "unanchored": 0
+      },
+      "miniature": {
+        "roots": 5,
+        "parts": 5,
+        "visible": 5,
+        "meshParts": 5,
+        "csg": 0,
+        "unanchored": 0
+      },
+      "electric": {
+        "roots": 3,
+        "parts": 359,
+        "visible": 350,
+        "meshParts": 29,
+        "csg": 280,
+        "unanchored": 0
+      },
+      "gondola": {
+        "roots": 5,
+        "parts": 245,
+        "visible": 170,
+        "meshParts": 0,
+        "csg": 140,
+        "unanchored": 0
+      },
+      "caboose": {
+        "roots": 26,
+        "parts": 1222,
+        "visible": 1067,
+        "meshParts": 1,
+        "csg": 695,
+        "unanchored": 0
+      },
+      "freight": {
+        "roots": 2,
+        "parts": 140,
+        "visible": 80,
+        "meshParts": 42,
+        "csg": 26,
+        "unanchored": 0
+      },
+      "selfPropelled": {
+        "roots": 1,
+        "parts": 120,
+        "visible": 87,
+        "meshParts": 7,
+        "csg": 53,
+        "unanchored": 0
+      },
+      "speeders": {
+        "roots": 1,
+        "parts": 127,
+        "visible": 82,
+        "meshParts": 13,
+        "csg": 44,
+        "unanchored": 0
+      },
+      "speeder": {
+        "roots": 1,
+        "parts": 21,
+        "visible": 12,
+        "meshParts": 2,
+        "csg": 7,
+        "unanchored": 21
+      },
+      "steamCab": {
+        "roots": 1,
+        "parts": 40,
+        "visible": 38,
+        "meshParts": 0,
+        "csg": 18,
+        "unanchored": 0
+      }
+    },
+    "byView": {
+      "Hoppers": {
+        "roots": 5,
+        "parts": 2780,
+        "visible": 2685,
+        "meshParts": 130,
+        "csg": 130,
+        "unanchored": 0
+      },
+      "Wagons": {
+        "roots": 2,
+        "parts": 228,
+        "visible": 178,
+        "meshParts": 48,
+        "csg": 90,
+        "unanchored": 0
+      },
+      "Vintage": {
+        "roots": 3,
+        "parts": 911,
+        "visible": 854,
+        "meshParts": 53,
+        "csg": 648,
+        "unanchored": 1
+      },
+      "Coach": {
+        "roots": 1,
+        "parts": 309,
+        "visible": 297,
+        "meshParts": 18,
+        "csg": 235,
+        "unanchored": 0
+      },
+      "SW9": {
+        "roots": 5,
+        "parts": 1079,
+        "visible": 1046,
+        "meshParts": 83,
+        "csg": 391,
+        "unanchored": 0
+      },
+      "UndergroundEast": {
+        "roots": 1,
+        "parts": 91,
+        "visible": 81,
+        "meshParts": 29,
+        "csg": 41,
+        "unanchored": 0
+      },
+      "NW": {
+        "roots": 1,
+        "parts": 551,
+        "visible": 535,
+        "meshParts": 26,
+        "csg": 24,
+        "unanchored": 0
+      },
+      "Miniatures": {
+        "roots": 5,
+        "parts": 5,
+        "visible": 5,
+        "meshParts": 5,
+        "csg": 0,
+        "unanchored": 0
+      },
+      "PRR": {
+        "roots": 5,
+        "parts": 394,
+        "visible": 267,
+        "meshParts": 104,
+        "csg": 66,
+        "unanchored": 0
+      },
+      "Metroliner": {
+        "roots": 1,
+        "parts": 13,
+        "visible": 13,
+        "meshParts": 7,
+        "csg": 0,
+        "unanchored": 0
+      },
+      "UndergroundWest": {
+        "roots": 5,
+        "parts": 245,
+        "visible": 170,
+        "meshParts": 0,
+        "csg": 140,
+        "unanchored": 0
+      },
+      "CaboosesSouth": {
+        "roots": 7,
+        "parts": 121,
+        "visible": 121,
+        "meshParts": 0,
+        "csg": 117,
+        "unanchored": 0
+      },
+      "Cabooses": {
+        "roots": 12,
+        "parts": 733,
+        "visible": 630,
+        "meshParts": 1,
+        "csg": 378,
+        "unanchored": 0
+      },
+      "CaboosesNorth": {
+        "roots": 7,
+        "parts": 368,
+        "visible": 316,
+        "meshParts": 0,
+        "csg": 200,
+        "unanchored": 0
+      },
+      "TruckPair": {
+        "roots": 2,
+        "parts": 30,
+        "visible": 21,
+        "meshParts": 0,
+        "csg": 9,
+        "unanchored": 0
+      },
+      "Motel": {
+        "roots": 6,
+        "parts": 114,
+        "visible": 101,
+        "meshParts": 20,
+        "csg": 63,
+        "unanchored": 0
+      },
+      "MuseumNorth": {
+        "roots": 8,
+        "parts": 2342,
+        "visible": 1734,
+        "meshParts": 154,
+        "csg": 639,
+        "unanchored": 0
+      },
+      "MuseumSouth": {
+        "roots": 11,
+        "parts": 1742,
+        "visible": 1319,
+        "meshParts": 57,
+        "csg": 481,
+        "unanchored": 21
+      },
+      "Template": {
+        "roots": 1,
+        "parts": 253,
+        "visible": 197,
+        "meshParts": 4,
+        "csg": 93,
+        "unanchored": 253
+      },
+      "Amtrak": {
+        "roots": 2,
+        "parts": 346,
+        "visible": 337,
+        "meshParts": 22,
+        "csg": 280,
+        "unanchored": 0
+      },
+      "DetachedCab": {
+        "roots": 1,
+        "parts": 40,
+        "visible": 38,
+        "meshParts": 0,
+        "csg": 18,
+        "unanchored": 0
+      }
+    },
+    "displayPartsByScope": {
+      "Hoppers": 2780,
+      "Cabooses": 1222,
+      "WalnutHollow": 703,
+      "Other": 2288
+    }
+  },
+  "scrap": {
+    "id": "yard-scrap",
+    "path": "Workspace.Man Made Objects.Yard scrap",
+    "view": "Axles",
+    "center": [
+      -2170.879,
+      3.218,
+      78.917
+    ],
+    "parts": 66,
+    "selectedAxles": 61,
+    "excludedUnnamedUnions": 5,
+    "handling": "Third result only. Exact Axle UnionOperations around 9 × 3.9 × 3.9 studs. Five ambiguous rusty pieces remain outside the selector."
+  },
+  "exclusions": [
+    "Workspace.Hand Carts contains 330 track and collider parts. AI AMTRAK contains 45 rails and ties. Neither contains a train.",
+    "The miniature display returns only its five train MeshParts. All three rail_straight pieces remain outside the selector.",
+    "The live and archived Red Caboose Motel return only their car sections. The building, sign and other sections are excluded.",
+    "The speeder display contains 12 short bundled MeshRail pieces stacked as a load on a car. Its surrounding museum track is excluded.",
+    "Amish Truck, semi truck, Chevrolet truck, moving road vehicles and the detached centerbeam load are excluded. Empty Valve Gear models have no geometry.",
+    "An unidentified blue metal shell at (-983, 2, -233) and two structures with seats sharing the same decal in museum storage and Scenery have no corroborating rolling-stock components. They are excluded."
+  ],
+  "cameraProtocol": {
+    "fovDegrees": 70,
+    "aspect": "16:9",
+    "construction": "CFrame.lookAt(Vector3.new(table.unpack(position)), Vector3.new(table.unpack(target))) or CFrame.new(table.unpack(cframe)).",
+    "validation": "Compared target centers to the view frustum and cast direct rays in Edit. A noHit ray reached the center without contact. These checks cannot guarantee streamed visibility or framing of every edge. No camera was moved.",
+    "usage": "Benchmark primary views with identical streaming focus, quality, warmup and sampling. Keep alternate and below-ground views separate. Storage-only coordinates are for a separate isolated staging test and have no live Workspace ray result. The stored motel originals share their live placements. The view field groups alternatives under the same metadata view. Use label to distinguish shots. The Axles target is the center of the entire scrap pile."
+  },
+  "cameras": [
+    {"label":"PRR","view":"PRR","use":"primary","position":[547,55,-72],"target":[493,9,-174],"cframe":[547,55,-72,0.8837879300117493,-0.17323359847068787,0.4346367120742798,0,0.9289337396621704,0.3702460825443268,-0.4678877294063568,-0.32721900939941406,0.820980429649353],"ids":["prr-1361","prr-6755","prr-460","prr-5711-5809","prr-3750"],"centerRays":{"self":2,"noHit":3,"other":0}},
+    {"label":"Metroliner","view":"Metroliner","use":"primary","position":[1042,32,-209],"target":[1078,10,-270],"cframe":[1042,32,-209,0.8612074851989746,0.15075866878032684,-0.48537978529930115,0,0.954995334148407,0.2966209650039673,0.5082535743713379,-0.2554521858692169,0.8224490880966187],"ids":["metroliner"],"centerRays":{"self":1,"noHit":0,"other":0}},
+    {"label":"Vintage","view":"Vintage","use":"primary","position":[-524,38,32],"target":[-508,10,-44],"cframe":[-524,38,32,0.9785498380661011,0.06986868381500244,-0.1938006430864334,0,0.9407320022583008,0.3391511142253876,0.20601049065589905,-0.331876277923584,0.9205530285835266],"ids":["rutland-9194","walnut-hollow","src-7312-tender"],"centerRays":{"self":3,"noHit":0,"other":0}},
+    {"label":"Coach","view":"Coach","use":"primary","position":[1466,31,50],"target":[1498,11,1],"cframe":[1466,31,50,0.8372704982757568,0.1768210381269455,-0.5174093246459961,0,0.9462689161300659,0.32338082790374756,0.5467888712882996,-0.2707572281360626,0.7922830581665039],"ids":["unnamed-coach"],"centerRays":{"self":1,"noHit":0,"other":0}},
+    {"label":"SW9","view":"SW9","use":"primary","position":[-1689,35,-31],"target":[-1628,10,-79],"cframe":[-1689,35,-31,0.6183903217315674,0.24092423915863037,-0.7480300068855286,0,0.9518482089042664,0.3065696656703949,0.7858710885047913,-0.18957971036434174,0.588613748550415],"ids":["yard-truck-1","yard-truck-2","yard-locomotive","yard-tender","dead-sw9"],"centerRays":{"self":5,"noHit":0,"other":0}},
+    {"label":"Hoppers","view":"Hoppers","use":"primary","position":[-1848,39,50],"target":[-2007,9,110],"cframe":[-1848,39,50,-0.35305726528167725,-0.16264571249485016,0.9213560223579407,0,0.9847737550735474,0.17384076118469238,-0.9356017112731934,0.06137574464082718,-0.34768152236938477],"ids":["hopper-1","hopper-2","hopper-3","hopper-4","hopper-5"],"centerRays":{"self":5,"noHit":0,"other":0}},
+    {"label":"HoppersBroad","view":"Hoppers","use":"alternate","position":[-1948,50,247],"target":[-2007,9,110],"cframe":[-1948,50,247,0.918450117111206,-0.10483117401599884,0.3813920021057129,0,0.9642387628555298,0.26503512263298035,-0.3955368995666504,-0.2434215396642685,0.8856051564216614],"ids":["hopper-1","hopper-2","hopper-3","hopper-4","hopper-5"],"centerRays":{"self":5,"noHit":0,"other":0}},
+    {"label":"NW","view":"NW","use":"primary","position":[-19786,39,5624],"target":[-19835,14,5671],"cframe":[-19786,39,5624,-0.6922252178192139,-0.24936027824878693,0.6772323846817017,0,0.9384088516235352,0.34552672505378723,-0.7216815948486328,0.23918230831623077,-0.649590253829956],"ids":["nw-hopper"],"centerRays":{"self":1,"noHit":0,"other":0}},
+    {"label":"Wagons","view":"Wagons","use":"primary","position":[-19520,52,6224],"target":[-19591,17,6280],"cframe":[-19520,52,6224,-0.6192857027053833,-0.2834126651287079,0.7322311997413635,0,0.9325816631317139,0.3609590232372284,-0.7851657867431641,0.22353675961494446,-0.5775344371795654],"ids":["wagon-1","wagon-2"],"centerRays":{"self":2,"noHit":0,"other":0}},
+    {"label":"Motel","view":"Motel","use":"primary","position":[-4029,104,25],"target":[-4027,37,139],"cframe":[-4029,104,25,-0.9998461604118347,0.008886906318366528,-0.015123331919312477,0,0.8621625900268555,0.50663161277771,0.01754116080701351,0.5065536499023438,-0.8620299100875854],"ids":["motel-commuter-east","motel-commuter-west","motel-boxcar"],"centerRays":{"self":2,"noHit":1,"other":0}},
+    {"label":"TruckPair","view":"TruckPair","use":"primary","position":[-1161,26,-180],"target":[-1170,6,-166],"cframe":[-1161,26,-180,-0.8411784172058105,-0.41566002368927,0.3458980917930603,0,0.6396545171737671,0.7686623930931091,-0.5407575964927673,0.6465821862220764,-0.538063645362854],"ids":["scrap-truck-1","scrap-truck-2"],"centerRays":{"self":1,"noHit":1,"other":0}},
+    {"label":"Axles","view":"Axles","use":"primary","position":[-2223,27,33],"target":[-2171,3,79],"cframe":[-2223,27,33,-0.6625738739967346,0.24471190571784973,-0.7078925967216492,0,0.9451212882995605,0.32671964168548584,0.7489966154098511,0.21647590398788452,-0.6262126564979553],"ids":["yard-scrap"],"centerRays":{"self":0,"noHit":1,"other":0}},
+    {"label":"Miniatures","view":"Miniatures","use":"primary","position":[-433,19,-224],"target":[-422,3,-258],"cframe":[-433,19,-224,0.9514445066452026,0.12578999996185303,-0.28094518184661865,0,0.9126921892166138,0.4086475372314453,0.30782029032707214,-0.38880544900894165,0.8683760166168213],"ids":["mini-covered-hopper","mini-boxcar","mini-k4-tender","mini-a5-switcher","mini-flatcar"],"centerRays":{"self":5,"noHit":0,"other":0}},
+    {"label":"CaboosesSouth","view":"CaboosesSouth","use":"primary","position":[-4070,198,258],"target":[-4057,37,331],"cframe":[-4070,198,258,-0.9845108389854431,0.1592467874288559,-0.07334105670452118,0,0.41831764578819275,0.9083007574081421,0.17532384395599365,0.894231915473938,-0.41183823347091675],"ids":["caboose-01","caboose-02","caboose-03","caboose-04","caboose-05","caboose-06","caboose-07"],"centerRays":{"self":7,"noHit":0,"other":0}},
+    {"label":"Cabooses","view":"Cabooses","use":"primary","position":[-4080,186,500],"target":[-4055,37,537],"cframe":[-4080,186,500,-0.8285889625549316,0.5362914800643921,-0.16072268784046173,0,0.2870779037475586,0.9579072594642639,0.5598574280738831,0.7937113642692566,-0.23786957561969757],"ids":["caboose-08","caboose-09","caboose-10","caboose-11","caboose-12","caboose-13","caboose-14","caboose-15","caboose-16","caboose-17","caboose-18","caboose-19"],"centerRays":{"self":12,"noHit":0,"other":0}},
+    {"label":"CaboosesNorth","view":"CaboosesNorth","use":"primary","position":[-4050,222,848],"target":[-4059,37,753],"cframe":[-4050,222,848,0.9955424070358276,-0.0838206559419632,0.043235767632722855,0,0.4584209620952606,0.8887352347373962,-0.09431454539299011,-0.8847736120223999,0.4563775360584259],"ids":["caboose-20","caboose-21","caboose-22","caboose-23","caboose-24","caboose-25","caboose-26"],"centerRays":{"self":7,"noHit":0,"other":0}},
+    {"label":"CaboosesClose","view":"Cabooses","use":"alternate","position":[-4018,74,430],"target":[-4069,36,585],"cframe":[-4018,74,430,-0.949901819229126,-0.07088911533355713,0.30440300703048706,0,0.9739389419555664,0.22681009769439697,-0.31254830956459045,0.2154473215341568,-0.9251464605331421],"ids":["caboose-08","caboose-09","caboose-10","caboose-11","caboose-12","caboose-13","caboose-14","caboose-15","caboose-16","caboose-17","caboose-18","caboose-19"],"centerRays":{"self":12,"noHit":0,"other":0},"offscreen":["caboose-08","caboose-10"]},
+    {"label":"UndergroundWest","view":"UndergroundWest","use":"belowGround","position":[-2015,-17,-76],"target":[-2015,-21,110],"cframe":[-2015,-17,-76,-1,0,0,0,0.9997689127922058,0.02150040678679943,0,0.02150040678679943,-0.9997689127922058],"ids":["brickman-1","brickman-2","brickman-3","brickman-4","brickman-5"],"centerRays":{"self":5,"noHit":0,"other":0}},
+    {"label":"UndergroundEast","view":"UndergroundEast","use":"belowGround","position":[-316,-8,-10],"target":[-290,-19,-20],"cframe":[-316,-8,-10,0.35897907614707947,0.34279853105545044,-0.868114709854126,0,0.9301106333732605,0.3672793209552765,0.9333455562591553,-0.1318455934524536,0.33389028906822205],"ids":["cranky-car"],"centerRays":{"self":1,"noHit":0,"other":0}},
+    {"label":"MuseumNorth","view":"MuseumNorth","use":"storageOnly","position":[251,44,-370],"target":[363,9,-536],"cframe":[251,44,-370,0.8289644718170166,0.09629583358764648,-0.5509492754936218,0,0.9850670695304871,0.17217165231704712,0.5593013167381287,-0.1427241861820221,0.8165855407714844],"ids":["museum-srr-89","museum-srr-31","museum-prr-car-1","museum-steam-1","museum-steam-2","museum-prr-car-2","museum-prr-7002","museum-srr-90"]},
+    {"label":"MuseumSouth","view":"MuseumSouth","use":"storageOnly","position":[518,42,-602],"target":[379,9,-436],"cframe":[518,42,-602,-0.766704797744751,-0.09673464298248291,0.634670078754425,0,0.988582968711853,0.15067707002162933,-0.6419997811317444,0.11552483588457108,-0.7579513192176819],"ids":["museum-prr-1223","museum-strasburg-20","museum-strasburg-62","museum-los-10","museum-adler","museum-speeders","museum-src-33","museum-porta","museum-coach","museum-parlor-88","museum-luxury-of-paradise"]},
+    {"label":"Template","view":"Template","use":"storageOnly","position":[-27,-4,-73],"target":[-17,-11,-90],"cframe":[-27,-4,-73,0.8619341850280762,0.16958452761173248,-0.47781848907470703,0,0.9424053430557251,0.3344729244709015,0.5070201754570007,-0.28829365968704224,0.8122913837432861],"ids":["template-3"]},
+    {"label":"Amtrak","view":"Amtrak","use":"storageOnly","position":[557,47,-359],"target":[634,12,-361],"cframe":[557,47,-359,0.025965269654989243,0.4135478436946869,-0.9101120829582214,0,0.9104190468788147,0.4136873185634613,0.9996628761291504,-0.010741502977907658,0.023639274761080742],"ids":["template-aem7","template-amtrak"]},
+    {"label":"HoppersFull","view":"Hoppers","use":"alternate","position":[-2006,64,286],"target":[-2007,9,110],"cframe":[-2006,64,286,0.9999839067459106,-0.0016946920659393072,0.005423101596534252,0,0.954481303691864,0.298270583152771,-0.005681727081537247,-0.2982657849788666,0.9544658660888672],"ids":["hopper-1","hopper-2","hopper-3","hopper-4","hopper-5"],"centerRays":{"self":5,"noHit":0,"other":0}},
+    {"label":"DetachedCab","view":"DetachedCab","use":"belowGround","position":[-650,-8,-121],"target":[-653.477,-4.472,-102.386],"cframe":[-650,-8,-121,-0.9829975962638855,0.033631619065999985,0.18051214516162872,0,0.983083188533783,-0.18316040933132172,-0.18361839652061462,-0.18004624545574188,-0.9663683772087097],"ids":["detached-cab"],"centerRays":{"self":1,"noHit":0,"other":0}}
+  ],
+  "roots": [
+    {"i":1,"id":"hopper-1","mode":"display","category":"hopper","view":"Hoppers","fullPath":"Workspace.Hoppers Static.lengthy hopper","rootClass":"Model","center":[-2136.059,9.408,109.98],"pivot":[-2136.056,9.408,109.98],"orientedSize":[14.712,17.74,65.404],"worldMin":[-2168.76,0.54,102.62],"worldMax":[-2103.36,18.28,117.34],"sameNameSiblingsIncludingSelf":5,"nextSameNameCenterStuds":64.67,"descendants":591,"classes":{"Part":504,"MeshPart":26,"UnionOperation":26},"counts":{"visible":537,"castsShadow":536,"visibleMesh":26,"attachments":2,"collidable":503,"csg":26,"joints":6,"markings":20,"parts":556},"uniqueMeshAssets":2},
+    {"i":2,"id":"hopper-2","mode":"display","category":"hopper","view":"Hoppers","fullPath":"Workspace.Hoppers Static.lengthy hopper","rootClass":"Model","center":[-2071.433,9.408,109.98],"pivot":[-2071.431,9.408,109.98],"orientedSize":[14.712,17.74,65.404],"worldMin":[-2104.14,0.54,102.62],"worldMax":[-2038.73,18.28,117.34],"sameNameSiblingsIncludingSelf":5,"nextSameNameCenterStuds":64.63,"descendants":591,"classes":{"Part":504,"MeshPart":26,"UnionOperation":26},"counts":{"visible":537,"castsShadow":536,"visibleMesh":26,"attachments":2,"collidable":503,"csg":26,"joints":6,"markings":20,"parts":556},"uniqueMeshAssets":2},
+    {"i":3,"id":"hopper-3","mode":"display","category":"hopper","view":"Hoppers","fullPath":"Workspace.Hoppers Static.lengthy hopper","rootClass":"Model","center":[-2006.77,9.408,110.034],"pivot":[-2006.768,9.408,110.034],"orientedSize":[14.712,17.74,65.404],"worldMin":[-2039.47,0.54,102.68],"worldMax":[-1974.07,18.28,117.39],"sameNameSiblingsIncludingSelf":5,"nextSameNameCenterStuds":64.63,"descendants":591,"classes":{"Part":504,"MeshPart":26,"UnionOperation":26},"counts":{"visible":537,"castsShadow":536,"visibleMesh":26,"joints":6,"collidable":503,"csg":26,"attachments":2,"markings":20,"parts":556},"uniqueMeshAssets":2},
+    {"i":4,"id":"hopper-4","mode":"display","category":"hopper","view":"Hoppers","fullPath":"Workspace.Hoppers Static.lengthy hopper","rootClass":"Model","center":[-1942.094,9.408,110.034],"pivot":[-1942.092,9.408,110.034],"orientedSize":[14.712,17.74,65.404],"worldMin":[-1974.8,0.54,102.68],"worldMax":[-1909.39,18.28,117.39],"sameNameSiblingsIncludingSelf":5,"nextSameNameCenterStuds":64.67,"descendants":591,"classes":{"Part":504,"MeshPart":26,"UnionOperation":26},"counts":{"visible":537,"castsShadow":536,"visibleMesh":26,"attachments":2,"collidable":503,"csg":26,"joints":6,"markings":20,"parts":556},"uniqueMeshAssets":2},
+    {"i":5,"id":"hopper-5","mode":"display","category":"hopper","view":"Hoppers","fullPath":"Workspace.Hoppers Static.lengthy hopper","rootClass":"Model","center":[-1877.425,9.408,110.034],"pivot":[-1877.422,9.408,110.034],"orientedSize":[14.712,17.74,65.404],"worldMin":[-1910.13,0.54,102.68],"worldMax":[-1844.72,18.28,117.39],"sameNameSiblingsIncludingSelf":5,"nextSameNameCenterStuds":64.69,"descendants":591,"classes":{"Part":504,"MeshPart":26,"UnionOperation":26},"counts":{"visible":537,"castsShadow":536,"visibleMesh":26,"joints":6,"collidable":503,"csg":26,"attachments":2,"markings":20,"parts":556},"uniqueMeshAssets":2},
+    {"i":6,"id":"wagon-1","mode":"display","category":"hopper","view":"Wagons","fullPath":"Workspace.Prop Wagon","rootClass":"Model","center":[-19612.709,17.364,6250.907],"pivot":[-19612.709,17.224,6250.908],"orientedSize":[14.8,21.973,77.204],"worldMin":[-19639.56,6.37,6218.16],"worldMax":[-19585.87,28.08,6283.63],"sameNameSiblingsIncludingSelf":2,"nextSameNameCenterStuds":76.4,"descendants":184,"classes":{"Part":43,"MeshPart":24,"WedgePart":2,"UnionOperation":45},"counts":{"visible":89,"castsShadow":114,"legacyMesh":10,"visibleMesh":24,"joints":30,"interactions":2,"collidable":27,"csg":45,"effects":4,"attachments":8,"parts":114},"uniqueMeshAssets":1,"controls":{"ClickDetector on Coupler":2}},
+    {"i":7,"id":"wagon-2","mode":"display","category":"hopper","view":"Wagons","fullPath":"Workspace.Prop Wagon","rootClass":"Model","center":[-19567.268,17.364,6312.324],"pivot":[-19567.268,17.224,6312.324],"orientedSize":[14.8,21.973,77.204],"worldMin":[-19594.12,6.37,6279.58],"worldMax":[-19540.43,28.08,6345.05],"sameNameSiblingsIncludingSelf":2,"nextSameNameCenterStuds":76.36,"descendants":184,"classes":{"WedgePart":2,"MeshPart":24,"Part":43,"UnionOperation":45},"counts":{"visible":89,"castsShadow":114,"legacyMesh":10,"visibleMesh":24,"joints":30,"interactions":2,"collidable":27,"csg":45,"effects":4,"attachments":8,"parts":114},"uniqueMeshAssets":1,"controls":{"ClickDetector on Coupler":2}},
+    {"i":8,"id":"rutland-9194","mode":"display","category":"boxcar","view":"Vintage","fullPath":"Workspace.SRC Vintage Set \"Rutland 9194\" Boxcar","rootClass":"Model","center":[-541.34,10.032,-48.352],"pivot":[-541.34,11.1,-48.352],"orientedSize":[15.05,23,60.325],"worldMin":[-571.5,-1.47,-55.88],"worldMax":[-511.18,21.53,-40.83],"sameNameSiblingsIncludingSelf":1,"descendants":152,"classes":{"Part":26,"MeshPart":2,"UnionOperation":63},"counts":{"visible":71,"castsShadow":91,"visibleMesh":2,"attachments":8,"collidable":8,"csg":63,"joints":23,"markings":28,"parts":91},"uniqueMeshAssets":1},
+    {"i":9,"id":"unnamed-coach","mode":"display","category":"coach","view":"Coach","fullPath":"Workspace.Model","rootClass":"Model","center":[1498.275,10.549,0.713],"pivot":[1498.275,10.549,0.713],"orientedSize":[97.5,19.187,14.848],"worldMin":[1449.52,0.96,-6.71],"worldMax":[1547.02,20.14,8.14],"sameNameSiblingsIncludingSelf":90,"nextSameNameCenterStuds":354.85,"descendants":386,"classes":{"Part":56,"MeshPart":18,"UnionOperation":235},"counts":{"visible":297,"castsShadow":306,"legacyMesh":10,"visibleMesh":18,"attachments":22,"enabledScripts":2,"collidable":25,"csg":235,"markings":20,"joints":10,"parts":309},"uniqueMeshAssets":2,"controls":{"Script AntiCheat":2},"note":"Two AntiCheat scripts and wheel hinges. Preserve scripts and connected parts."},
+    {"i":10,"id":"walnut-hollow","mode":"display","category":"coach","view":"Vintage","fullPath":"Workspace.Coach No.65 \"Walnut Hollow\"","rootClass":"Model","center":[-463.28,10.519,-48.247],"pivot":[-463.28,10.519,-48.247],"orientedSize":[97.5,19.378,13.766],"worldMin":[-512.03,0.83,-55.13],"worldMax":[-414.53,20.21,-41.36],"sameNameSiblingsIncludingSelf":1,"descendants":971,"classes":{"Part":122,"MeshPart":48,"UnionOperation":533},"counts":{"visible":682,"castsShadow":681,"legacyMesh":27,"visibleMesh":48,"joints":13,"interactions":2,"enabledScripts":5,"collidable":231,"csg":533,"effects":14,"markings":171,"attachments":24,"parts":703},"uniqueMeshAssets":13,"controls":{"Script Script":4,"ClickDetector on Connect":2,"Script Fix":1},"note":"Five enabled scripts and two Connect click detectors. Keep moving bogies and seats separate."},
+    {"i":11,"id":"yard-truck-1","mode":"display","category":"bogie","view":"SW9","fullPath":"Workspace.Model","rootClass":"Model","center":[-1632.075,2.728,-81.81],"pivot":[-1631.689,2.946,-81.321],"orientedSize":[6.031,10.488,18.463],"worldMin":[-1637.76,-0.54,-92.25],"worldMax":[-1626.01,5.96,-71.53],"sameNameSiblingsIncludingSelf":90,"nextSameNameCenterStuds":19.51,"descendants":62,"classes":{"Part":7,"MeshPart":10,"UnionOperation":40},"counts":{"visible":52,"collidable":6,"castsShadow":57,"attachments":3,"csg":40,"visibleMesh":10,"parts":57},"uniqueMeshAssets":2},
+    {"i":12,"id":"yard-truck-2","mode":"display","category":"bogie","view":"SW9","fullPath":"Workspace.Model","rootClass":"Model","center":[-1617.263,2.9,-94.47],"pivot":[-1617.513,3.126,-93.901],"orientedSize":[6.031,10.488,18.463],"worldMin":[-1627.51,-0.2,-103.45],"worldMax":[-1606.71,6.02,-85.18],"sameNameSiblingsIncludingSelf":90,"nextSameNameCenterStuds":19.48,"descendants":62,"classes":{"Part":7,"MeshPart":10,"UnionOperation":40},"counts":{"visible":52,"collidable":6,"castsShadow":57,"csg":40,"attachments":3,"visibleMesh":10,"parts":57},"uniqueMeshAssets":2},
+    {"i":13,"id":"src-7312-tender","mode":"functional","category":"tender","view":"Vintage","fullPath":"Workspace.SRC 7312","rootClass":"Model","center":[-554.536,7.726,-23.258],"pivot":[-554.536,7.726,-23.258],"orientedSize":[27.331,14.71,12.417],"worldMin":[-568.2,0.37,-29.47],"worldMax":[-540.87,15.09,-17.05],"sameNameSiblingsIncludingSelf":1,"descendants":151,"classes":{"Part":60,"MeshPart":3,"WedgePart":2,"UnionOperation":52},"counts":{"visible":101,"castsShadow":115,"visibleMesh":3,"attachments":7,"interactions":1,"unanchored":1,"collidable":47,"csg":52,"enabledScripts":1,"joints":7,"markings":15,"parts":117},"uniqueMeshAssets":2,"controls":{"Script Script":1,"ClickDetector on Delete":1},"note":"One loose Delete part and a click-to-delete script. Inspect it separately from the anchored tender."},
+    {"i":14,"id":"cranky-car","mode":"functional","category":"handcar","view":"UndergroundEast","fullPath":"Workspace.CrankyCar","rootClass":"Model","center":[-289.616,-18.844,-19.581],"pivot":[-289.616,-19.094,-19.581],"orientedSize":[32.971,17.455,12.6],"worldMin":[-306.1,-27.57,-25.88],"worldMax":[-273.13,-10.12,-13.28],"sameNameSiblingsIncludingSelf":1,"descendants":128,"classes":{"Part":20,"MeshPart":29,"VehicleSeat":1,"UnionOperation":41},"counts":{"visible":81,"castsShadow":91,"visibleMesh":29,"attachments":13,"modules":1,"enabledScripts":4,"collidable":10,"csg":41,"interactions":1,"markings":5,"joints":1,"parts":91},"uniqueMeshAssets":4,"controls":{"Script Advanced Weld 2":1,"ModuleScript VehicleSeat2Module":1,"Script Script":1,"LocalScript DriveScriptLocal":1,"VehicleSeat Driver":1,"Script VehicleSeat2 By NWSpacek":1,"ClickDetector on Delete":1},"note":"Buried vehicle with driver, seat, delete and welding scripts."},
+    {"i":15,"id":"nw-hopper","mode":"display","category":"hopper","view":"NW","fullPath":"Workspace.Man Made Objects.N&W Heavy Coal Hopper","rootClass":"Model","center":[-19835.043,13.84,5670.89],"pivot":[-19835.045,13.84,5670.89],"orientedSize":[71.072,20.969,15.861],"worldMin":[-19861.21,3.36,5644.28],"worldMax":[-19806.43,24.32,5697.79],"sameNameSiblingsIncludingSelf":1,"descendants":557,"classes":{"Part":501,"MeshPart":26,"UnionOperation":24},"counts":{"visible":535,"collidable":501,"castsShadow":551,"csg":24,"visibleMesh":26,"parts":551},"uniqueMeshAssets":2},
+    {"i":16,"id":"yard-locomotive","mode":"display","category":"steam","view":"SW9","fullPath":"Workspace.Man Made Objects.Locomotive","rootClass":"Model","center":[-1624.895,11.446,-66.859],"pivot":[-1624.906,11.488,-66.887],"orientedSize":[13.6,21.09,46.105],"worldMin":[-1647.3,0.9,-81.29],"worldMax":[-1601.18,21.99,-53.35],"sameNameSiblingsIncludingSelf":1,"descendants":775,"classes":{"Part":457,"MeshPart":39,"WedgePart":5,"UnionOperation":135},"counts":{"visible":617,"castsShadow":625,"legacyMesh":12,"visibleMesh":39,"attachments":26,"effects":1,"enabledScripts":2,"collidable":609,"csg":135,"disabledScripts":3,"markings":62,"joints":21,"parts":636},"uniqueMeshAssets":16,"controls":{"disabled Script AnimatedHinges":1,"Script Debounce":1,"disabled Script Swing":1,"Script Weld":1,"disabled Script (READ ME)":1},"note":"Preserve bell kit and moving linkages, attachments, rods and script targets."},
+    {"i":17,"id":"yard-tender","mode":"display","category":"tender","view":"SW9","fullPath":"Workspace.Man Made Objects.Tender","rootClass":"Model","center":[-1609.663,6.7,-45.494],"pivot":[-1621.936,1.899,-43.269],"orientedSize":[13.206,12.419,27.133],"worldMin":[-1623.05,-0.67,-54.46],"worldMax":[-1594.99,13.41,-37.41],"sameNameSiblingsIncludingSelf":1,"descendants":120,"classes":{"Part":52,"MeshPart":3,"WedgePart":2,"UnionOperation":42},"counts":{"visible":98,"castsShadow":97,"visibleMesh":3,"attachments":5,"enabledScripts":1,"collidable":99,"csg":42,"joints":1,"markings":14,"parts":99},"uniqueMeshAssets":2,"controls":{"Script Welding":1},"note":"Preserve weld script and existing joints."},
+    {"i":18,"id":"dead-sw9","mode":"display","category":"diesel","view":"SW9","fullPath":"Workspace.Man Made Objects.Dead SW-9","rootClass":"Model","center":[-1635.392,11.957,-101.425],"pivot":[-1635.651,11.596,-100.87],"orientedSize":[60.963,19.154,13.81],"worldMin":[-1662.33,2.19,-122.73],"worldMax":[-1608.54,21.57,-80.24],"sameNameSiblingsIncludingSelf":1,"descendants":232,"classes":{"Part":73,"MeshPart":21,"WedgePart":2,"UnionOperation":134},"counts":{"visible":227,"collidable":72,"castsShadow":230,"csg":134,"visibleMesh":21,"parts":230},"uniqueMeshAssets":7},
+    {"i":19,"id":"mini-covered-hopper","mode":"meshed","category":"miniature","view":"Miniatures","fullPath":"Workspace.Man Made Objects.Model.coveredhopperstandardlowpoly","rootClass":"MeshPart","center":[-433.495,3.336,-260.144],"pivot":[-433.495,3.336,-260.144],"orientedSize":[18.768,4.926,3.336],"worldMin":[-443.02,0.87,-263.26],"worldMax":[-423.97,5.8,-257.03],"sameNameSiblingsIncludingSelf":1,"descendants":0,"classes":{"MeshPart":1},"counts":{"visible":1,"castsShadow":1,"visibleMesh":1,"parts":1},"uniqueMeshAssets":1},
+    {"i":20,"id":"mini-boxcar","mode":"meshed","category":"miniature","view":"Miniatures","fullPath":"Workspace.Man Made Objects.Model.hi_cube_boxcar_1lowpoly","rootClass":"MeshPart","center":[-390.449,3.705,-253.326],"pivot":[-390.449,3.705,-253.326],"orientedSize":[22.778,5.632,3.7],"worldMin":[-401.99,0.89,-256.94],"worldMax":[-378.91,6.52,-249.72],"sameNameSiblingsIncludingSelf":1,"descendants":0,"classes":{"MeshPart":1},"counts":{"visible":1,"castsShadow":1,"visibleMesh":1,"parts":1},"uniqueMeshAssets":1},
+    {"i":21,"id":"mini-k4-tender","mode":"meshed","category":"miniature","view":"Miniatures","fullPath":"Workspace.Man Made Objects.Model.k4_tenderlowpoly","rootClass":"MeshPart","center":[-448.505,3.323,-262.521],"pivot":[-448.505,3.323,-262.521],"orientedSize":[12.282,4.799,3.887],"worldMin":[-454.87,0.92,-265.4],"worldMax":[-442.14,5.72,-259.64],"sameNameSiblingsIncludingSelf":1,"descendants":0,"classes":{"MeshPart":1},"counts":{"visible":1,"castsShadow":1,"visibleMesh":1,"parts":1},"uniqueMeshAssets":1},
+    {"i":22,"id":"mini-a5-switcher","mode":"meshed","category":"miniature","view":"Miniatures","fullPath":"Workspace.Man Made Objects.Model.a5_switcherlowpoly","rootClass":"MeshPart","center":[-458.706,3.572,-264.137],"pivot":[-458.706,3.572,-264.137],"orientedSize":[11.705,5.339,3.68],"worldMin":[-464.77,0.9,-266.87],"worldMax":[-452.64,6.24,-261.4],"sameNameSiblingsIncludingSelf":1,"descendants":0,"classes":{"MeshPart":1},"counts":{"visible":1,"castsShadow":1,"visibleMesh":1,"parts":1},"uniqueMeshAssets":1},
+    {"i":23,"id":"mini-flatcar","mode":"meshed","category":"miniature","view":"Miniatures","fullPath":"Workspace.Man Made Objects.Model.attx_flatcar_1lowpoly","rootClass":"MeshPart","center":[-412.935,1.665,-256.888],"pivot":[-412.935,1.665,-256.888],"orientedSize":[23.193,1.559,3.673],"worldMin":[-424.68,0.89,-260.52],"worldMax":[-401.19,2.44,-253.26],"sameNameSiblingsIncludingSelf":1,"descendants":0,"classes":{"MeshPart":1},"counts":{"visible":1,"castsShadow":1,"visibleMesh":1,"parts":1},"uniqueMeshAssets":1},
+    {"i":24,"id":"prr-1361","mode":"meshed","category":"steam","view":"PRR","fullPath":"Workspace.Scenery.PRR #1361 (Optimized)","rootClass":"Model","center":[565.915,8.714,-147.864],"pivot":[565.913,8.379,-147.864],"orientedSize":[11.401,14.779,75.573],"worldMin":[528.55,1.32,-159.23],"worldMax":[603.27,16.1,-136.14],"sameNameSiblingsIncludingSelf":1,"descendants":142,"classes":{"Part":49,"MeshPart":37,"UnionOperation":4},"counts":{"visible":59,"castsShadow":59,"legacyMesh":4,"visibleMesh":37,"effects":5,"collidable":21,"csg":4,"attachments":7,"joints":5,"markings":26,"parts":90},"uniqueMeshAssets":32,"attributes":{"RBX_ReimportId":"6f37d080-be47-49ff-bede-914ba99f9f31","StationPivot":"565.912537, 8.37858486, -147.864029, -0.182233393, 0, -0.983255267, 0, 1, 0, 0.983255386, 0, -0.182233542"},"note":"Imported K4 mesh set and original details."},
+    {"i":25,"id":"prr-6755","mode":"meshed","category":"steam","view":"PRR","fullPath":"Workspace.Scenery.PRR #6755 (Optimized)","rootClass":"Model","center":[583.655,8.754,-171.114],"pivot":[583.641,8.39,-171.033],"orientedSize":[11.147,14.771,88.146],"worldMin":[540.1,1.37,-183.59],"worldMax":[627.15,16.14,-158.08],"sameNameSiblingsIncludingSelf":1,"descendants":133,"classes":{"Part":44,"MeshPart":24,"UnionOperation":12},"counts":{"visible":44,"castsShadow":34,"legacyMesh":8,"visibleMesh":24,"effects":2,"collidable":13,"csg":12,"markings":33,"parts":80},"uniqueMeshAssets":24,"attributes":{"RBX_ReimportId":"f35e8895-4a56-45ef-9bdf-c60e660e4751","StationPivot":"583.641296, 8.38981438, -171.0327, -0.182212636, 0, -0.983259141, 0, 1, 0, 0.983259141, 0, -0.182212636"},"note":"Imported M1 mesh set, collision and original details."},
+    {"i":26,"id":"prr-460","mode":"meshed","category":"steam","view":"PRR","fullPath":"Workspace.Scenery.PRR #460","rootClass":"Model","center":[423.658,8.538,-200.218],"pivot":[423.662,8.137,-200.266],"orientedSize":[10.776,14.602,66.953],"worldMin":[390.55,1.24,-211.01],"worldMax":[456.78,15.84,-189.28],"sameNameSiblingsIncludingSelf":1,"descendants":146,"classes":{"Part":42,"MeshPart":15,"UnionOperation":19},"counts":{"visible":66,"castsShadow":76,"legacyMesh":17,"visibleMesh":15,"effects":6,"interactions":1,"csg":19,"markings":18,"parts":76},"uniqueMeshAssets":15,"controls":{"ClickDetector on Coupler":1},"attributes":{"SourceModelAsset":"137458983635276"},"note":"PRR mesh nodes and native details. Preserve the coupler ClickDetector."},
+    {"i":27,"id":"prr-5711-5809","mode":"meshed","category":"diesel","view":"PRR","fullPath":"Workspace.Scenery.PRR #5711 + #5809 (Optimized)","rootClass":"Model","center":[451.171,8.799,-169.277],"pivot":[451.174,8.572,-169.276],"orientedSize":[15.392,130.675,10.815],"worldMin":[386.69,1.08,-186.46],"worldMax":[515.66,16.52,-152.05],"sameNameSiblingsIncludingSelf":1,"descendants":146,"classes":{"Part":44,"MeshPart":10,"UnionOperation":8},"counts":{"visible":24,"markings":28,"collidable":10,"castsShadow":23,"legacyMesh":26,"csg":8,"visibleMesh":10,"parts":62},"uniqueMeshAssets":10,"attributes":{"RBX_ReimportId":"8ac6c2fe-3e55-4ca0-b771-83572a9e6184","StationPivot":"451.174408, 8.57226849, -169.27626, -0.000325996865, 0.982426107, 0.186652005, 1, 0.00034285037, -5.80133019e-05, -0.00012098749, 0.186651975, -0.982426107"},"note":"Imported twin engine set, separate collision and original details."},
+    {"i":28,"id":"prr-3750","mode":"meshed","category":"steam","view":"PRR","fullPath":"Workspace.Scenery.PRR #3750","rootClass":"Model","center":[498.151,8.641,-186.54],"pivot":[498.164,8.241,-186.633],"orientedSize":[11.379,14.527,74.237],"worldMin":[461.48,1.38,-198.09],"worldMax":[534.86,15.9,-175.1],"sameNameSiblingsIncludingSelf":1,"descendants":168,"classes":{"Part":45,"MeshPart":18,"UnionOperation":23},"counts":{"visible":74,"effects":7,"csg":23,"castsShadow":86,"legacyMesh":18,"markings":27,"visibleMesh":18,"parts":86},"uniqueMeshAssets":18,"attributes":{"SourceModelAsset":"90365381002324"},"note":"PRR mesh nodes and native details."},
+    {"i":29,"id":"metroliner","mode":"meshed","category":"electric","view":"Metroliner","fullPath":"Workspace.Scenery.Metroliner","rootClass":"Model","center":[1077.505,10.704,-270.436],"pivot":[1080.006,12.079,-268.185],"orientedSize":[13.336,19.091,104.199],"worldMin":[1035.02,1.16,-311.02],"worldMax":[1119.99,20.25,-229.85],"sameNameSiblingsIncludingSelf":1,"descendants":15,"classes":{"Part":6,"MeshPart":7},"counts":{"visible":13,"castsShadow":13,"legacyMesh":1,"markings":1,"visibleMesh":7,"parts":13},"uniqueMeshAssets":7,"note":"Seven MeshParts with six native parts. No optimization marker observed."},
+    {"i":30,"id":"brickman-1","mode":"buried","category":"gondola","view":"UndergroundWest","fullPath":"Workspace.Scenery.Brickman 44ft Gondola (6.4 Untouched)","rootClass":"Model","center":[-2138.716,-21.317,109.94],"pivot":[-2138.717,-21.317,109.94],"orientedSize":[11.1,14.8,61.431],"worldMin":[-2169.43,-26.87,102.54],"worldMax":[-2108,-15.77,117.34],"sameNameSiblingsIncludingSelf":5,"nextSameNameCenterStuds":61.98,"descendants":73,"classes":{"Part":21,"UnionOperation":28},"counts":{"visible":34,"markings":10,"collidable":31,"castsShadow":49,"csg":28,"attachments":4,"joints":4,"parts":49},"uniqueMeshAssets":0},
+    {"i":31,"id":"brickman-2","mode":"buried","category":"gondola","view":"UndergroundWest","fullPath":"Workspace.Scenery.Brickman 44ft Gondola (6.4 Untouched)","rootClass":"Model","center":[-2076.716,-21.317,109.939],"pivot":[-2076.717,-21.317,109.939],"orientedSize":[11.1,14.8,61.431],"worldMin":[-2107.43,-26.87,102.54],"worldMax":[-2046,-15.77,117.34],"sameNameSiblingsIncludingSelf":5,"nextSameNameCenterStuds":61.98,"descendants":73,"classes":{"Part":21,"UnionOperation":28},"counts":{"visible":34,"joints":4,"collidable":31,"castsShadow":49,"markings":10,"attachments":4,"csg":28,"parts":49},"uniqueMeshAssets":0},
+    {"i":32,"id":"brickman-3","mode":"buried","category":"gondola","view":"UndergroundWest","fullPath":"Workspace.Scenery.Brickman 44ft Gondola (6.4 Untouched)","rootClass":"Model","center":[-2014.716,-21.317,109.939],"pivot":[-2014.717,-21.317,109.939],"orientedSize":[11.1,14.8,61.431],"worldMin":[-2045.43,-26.87,102.54],"worldMax":[-1984,-15.77,117.34],"sameNameSiblingsIncludingSelf":5,"nextSameNameCenterStuds":61.98,"descendants":73,"classes":{"Part":21,"UnionOperation":28},"counts":{"visible":34,"joints":4,"collidable":31,"castsShadow":49,"markings":10,"csg":28,"attachments":4,"parts":49},"uniqueMeshAssets":0},
+    {"i":33,"id":"brickman-4","mode":"buried","category":"gondola","view":"UndergroundWest","fullPath":"Workspace.Scenery.Brickman 44ft Gondola (6.4 Untouched)","rootClass":"Model","center":[-1952.716,-21.317,109.938],"pivot":[-1952.717,-21.317,109.938],"orientedSize":[11.1,14.8,61.431],"worldMin":[-1983.43,-26.87,102.54],"worldMax":[-1922,-15.77,117.34],"sameNameSiblingsIncludingSelf":5,"nextSameNameCenterStuds":61.98,"descendants":73,"classes":{"Part":21,"UnionOperation":28},"counts":{"visible":34,"markings":10,"collidable":31,"castsShadow":49,"csg":28,"attachments":4,"joints":4,"parts":49},"uniqueMeshAssets":0},
+    {"i":34,"id":"brickman-5","mode":"buried","category":"gondola","view":"UndergroundWest","fullPath":"Workspace.Scenery.Brickman 44ft Gondola (6.4 Untouched)","rootClass":"Model","center":[-1890.716,-21.317,109.937],"pivot":[-1890.717,-21.317,109.937],"orientedSize":[11.1,14.8,61.431],"worldMin":[-1921.43,-26.87,102.54],"worldMax":[-1860,-15.77,117.34],"sameNameSiblingsIncludingSelf":5,"nextSameNameCenterStuds":62.02,"descendants":73,"classes":{"Part":21,"UnionOperation":28},"counts":{"visible":34,"joints":4,"collidable":31,"castsShadow":49,"markings":10,"csg":28,"attachments":4,"parts":49},"uniqueMeshAssets":0},
+    {"i":35,"id":"caboose-01","mode":"display","category":"caboose","view":"CaboosesSouth","fullPath":"Workspace.Scenery.PRR N5B (Needs Logos)","rootClass":"Model","center":[-3972.781,37.11,241.644],"pivot":[-3972.781,37.11,241.644],"orientedSize":[12.002,17.871,41.9],"worldMin":[-3978.78,28.17,220.69],"worldMax":[-3966.78,46.05,262.59],"sameNameSiblingsIncludingSelf":3,"nextSameNameCenterStuds":41.09,"descendants":16,"classes":{"UnionOperation":16},"counts":{"visible":16,"collidable":8,"castsShadow":16,"csg":16,"parts":16},"uniqueMeshAssets":0},
+    {"i":36,"id":"caboose-02","mode":"display","category":"caboose","view":"CaboosesSouth","fullPath":"Workspace.Scenery.UP N5B","rootClass":"Model","center":[-4139.948,37.151,282.11],"pivot":[-4139.948,37.151,282.11],"orientedSize":[12.002,17.871,41.9],"worldMin":[-4145.95,28.21,261.16],"worldMax":[-4133.95,46.09,303.06],"sameNameSiblingsIncludingSelf":5,"nextSameNameCenterStuds":262.13,"descendants":16,"classes":{"UnionOperation":16},"counts":{"visible":16,"collidable":8,"castsShadow":16,"csg":16,"parts":16},"uniqueMeshAssets":0},
+    {"i":37,"id":"caboose-03","mode":"display","category":"caboose","view":"CaboosesSouth","fullPath":"Workspace.Scenery.PRR N5B (Needs Logos)","rootClass":"Model","center":[-3972.786,37.11,282.694],"pivot":[-3972.786,37.11,282.694],"orientedSize":[12.002,17.871,41.9],"worldMin":[-3978.79,28.17,261.74],"worldMax":[-3966.78,46.05,303.64],"sameNameSiblingsIncludingSelf":3,"nextSameNameCenterStuds":41.06,"descendants":16,"classes":{"UnionOperation":16},"counts":{"visible":16,"collidable":8,"castsShadow":16,"csg":16,"parts":16},"uniqueMeshAssets":0},
+    {"i":38,"id":"caboose-04","mode":"display","category":"caboose","view":"CaboosesSouth","fullPath":"Workspace.Scenery.DRGW N5B (Done)","rootClass":"Model","center":[-3972.784,37.11,323.794],"pivot":[-3972.784,37.11,323.794],"orientedSize":[12.002,17.871,41.9],"worldMin":[-3978.79,28.17,302.84],"worldMax":[-3966.78,46.05,344.74],"sameNameSiblingsIncludingSelf":1,"descendants":26,"classes":{"Part":4,"UnionOperation":21},"counts":{"visible":25,"collidable":6,"castsShadow":25,"csg":21,"parts":25},"uniqueMeshAssets":0},
+    {"i":39,"id":"caboose-05","mode":"display","category":"caboose","view":"CaboosesSouth","fullPath":"Workspace.Scenery.Santa Fe N5B","rootClass":"Model","center":[-4064.628,37.11,331.938],"pivot":[-4064.628,37.11,331.938],"orientedSize":[12.002,17.871,41.9],"worldMin":[-4070.63,28.17,310.99],"worldMax":[-4058.63,46.05,352.89],"sameNameSiblingsIncludingSelf":2,"nextSameNameCenterStuds":97.59,"descendants":16,"classes":{"UnionOperation":16},"counts":{"visible":16,"collidable":8,"castsShadow":16,"csg":16,"parts":16},"uniqueMeshAssets":0},
+    {"i":40,"id":"caboose-06","mode":"display","category":"caboose","view":"CaboosesSouth","fullPath":"Workspace.Scenery.Santa Fe N5B","rootClass":"Model","center":[-3972.78,37.11,364.944],"pivot":[-3972.78,37.11,364.944],"orientedSize":[12.002,17.871,41.9],"worldMin":[-3978.78,28.17,343.99],"worldMax":[-3966.78,46.05,385.89],"sameNameSiblingsIncludingSelf":2,"nextSameNameCenterStuds":97.56,"descendants":16,"classes":{"UnionOperation":16},"counts":{"visible":16,"collidable":8,"castsShadow":16,"csg":16,"parts":16},"uniqueMeshAssets":0},
+    {"i":41,"id":"caboose-07","mode":"display","category":"caboose","view":"CaboosesSouth","fullPath":"Workspace.Scenery.PRR N5B (Needs Logos)","rootClass":"Model","center":[-3972.79,37.11,406.144],"pivot":[-3972.79,37.11,406.144],"orientedSize":[12.002,17.871,41.9],"worldMin":[-3978.79,28.17,385.19],"worldMax":[-3966.79,46.05,427.09],"sameNameSiblingsIncludingSelf":3,"nextSameNameCenterStuds":123.41,"descendants":16,"classes":{"UnionOperation":16},"counts":{"visible":16,"collidable":8,"castsShadow":16,"csg":16,"parts":16},"uniqueMeshAssets":0},
+    {"i":42,"id":"caboose-08","mode":"display","category":"caboose","view":"Cabooses","fullPath":"Workspace.Scenery.Southern N5B","rootClass":"Model","center":[-3972.785,37.11,447.293],"pivot":[-3972.785,37.11,447.293],"orientedSize":[12.002,17.871,41.9],"worldMin":[-3978.79,28.17,426.34],"worldMax":[-3966.78,46.05,468.24],"sameNameSiblingsIncludingSelf":4,"nextSameNameCenterStuds":82.99,"descendants":16,"classes":{"UnionOperation":16},"counts":{"visible":16,"collidable":8,"castsShadow":16,"csg":16,"parts":16},"uniqueMeshAssets":0},
+    {"i":43,"id":"caboose-09","mode":"display","category":"caboose","view":"Cabooses","fullPath":"Workspace.Scenery.Model","rootClass":"Model","center":[-4064.645,37.64,486.615],"pivot":[-4064.645,37.64,486.615],"orientedSize":[52.686,20.272,12.064],"worldMin":[-4070.68,27.5,460.28],"worldMax":[-4058.61,47.78,512.95],"sameNameSiblingsIncludingSelf":1230,"nextSameNameCenterStuds":55.85,"descendants":221,"classes":{"Part":100,"UnionOperation":90},"counts":{"visible":158,"enabledScripts":2,"collidable":46,"csg":90,"markings":20,"joints":3,"effects":2,"parts":190},"uniqueMeshAssets":0,"controls":{"Script Script":2}},
+    {"i":44,"id":"caboose-10","mode":"display","category":"caboose","view":"Cabooses","fullPath":"Workspace.Scenery.NP N5B (Needs Logos)","rootClass":"Model","center":[-3972.788,37.01,488.443],"pivot":[-3972.788,37.01,488.443],"orientedSize":[12.002,17.871,41.9],"worldMin":[-3978.79,28.07,467.49],"worldMax":[-3966.79,45.95,509.39],"sameNameSiblingsIncludingSelf":1,"descendants":18,"classes":{"UnionOperation":18},"counts":{"visible":18,"collidable":10,"castsShadow":18,"csg":18,"parts":18},"uniqueMeshAssets":0},
+    {"i":45,"id":"caboose-11","mode":"display","category":"caboose","view":"Cabooses","fullPath":"Workspace.Scenery.Model","rootClass":"Model","center":[-4120.39,37.11,489.213],"pivot":[-4120.39,37.11,489.213],"orientedSize":[12.002,17.871,41.9],"worldMin":[-4126.39,28.17,468.26],"worldMax":[-4114.39,46.05,510.16],"sameNameSiblingsIncludingSelf":1230,"nextSameNameCenterStuds":46.85,"descendants":26,"classes":{"Part":4,"UnionOperation":21},"counts":{"visible":25,"csg":21,"collidable":6,"parts":25},"uniqueMeshAssets":0},
+    {"i":46,"id":"caboose-12","mode":"display","category":"caboose","view":"Cabooses","fullPath":"Workspace.Scenery.Southern N5B","rootClass":"Model","center":[-3972.79,37.01,530.294],"pivot":[-3972.79,37.01,530.294],"orientedSize":[12.002,17.871,41.9],"worldMin":[-3978.79,28.07,509.34],"worldMax":[-3966.79,45.95,551.24],"sameNameSiblingsIncludingSelf":4,"nextSameNameCenterStuds":83.01,"descendants":16,"classes":{"UnionOperation":16},"counts":{"visible":16,"collidable":8,"castsShadow":16,"csg":16,"parts":16},"uniqueMeshAssets":0},
+    {"i":47,"id":"caboose-13","mode":"display","category":"caboose","view":"Cabooses","fullPath":"Workspace.Scenery.UP N5B","rootClass":"Model","center":[-4064.742,37.2,533.22],"pivot":[-4064.742,37.2,533.22],"orientedSize":[12.002,17.871,41.9],"worldMin":[-4070.74,28.26,512.27],"worldMax":[-4058.74,46.14,554.17],"sameNameSiblingsIncludingSelf":5,"nextSameNameCenterStuds":189.69,"descendants":16,"classes":{"UnionOperation":16},"counts":{"visible":16,"csg":16,"collidable":8,"parts":16},"uniqueMeshAssets":0},
+    {"i":48,"id":"caboose-14","mode":"display","category":"caboose","view":"Cabooses","fullPath":"Workspace.Scenery.Model","rootClass":"Model","center":[-4120.244,37.64,536.043],"pivot":[-4120.244,37.64,536.043],"orientedSize":[52.687,20.272,12.064],"worldMin":[-4126.28,27.5,509.71],"worldMax":[-4114.21,47.78,562.38],"sameNameSiblingsIncludingSelf":1230,"nextSameNameCenterStuds":46.64,"descendants":243,"classes":{"Part":110,"WedgePart":2,"UnionOperation":90},"counts":{"visible":160,"legacyMesh":8,"effects":2,"enabledScripts":2,"collidable":48,"csg":90,"attachments":2,"markings":20,"joints":1,"parts":202},"uniqueMeshAssets":0,"controls":{"Script Script":2}},
+    {"i":49,"id":"caboose-15","mode":"display","category":"caboose","view":"Cabooses","fullPath":"Workspace.Scenery.Alaska N5B","rootClass":"Model","center":[-3972.791,37.01,572.394],"pivot":[-3972.791,37.01,572.394],"orientedSize":[12.002,17.871,41.9],"worldMin":[-3978.79,28.07,551.44],"worldMax":[-3966.79,45.95,593.34],"sameNameSiblingsIncludingSelf":1,"descendants":15,"classes":{"UnionOperation":15},"counts":{"visible":15,"collidable":8,"castsShadow":15,"csg":15,"parts":15},"uniqueMeshAssets":0},
+    {"i":50,"id":"caboose-16","mode":"display","category":"caboose","view":"Cabooses","fullPath":"Workspace.Scenery.Bay Window Caboose","rootClass":"Model","center":[-4064.395,32.795,580.74],"pivot":[-4064.396,32.794,580.74],"orientedSize":[15.209,23.081,54.47],"worldMin":[-4072,21.25,553.52],"worldMax":[-4056.79,44.34,607.97],"sameNameSiblingsIncludingSelf":1,"descendants":157,"classes":{"Part":66,"WedgePart":4,"UnionOperation":33},"counts":{"visible":81,"enabledScripts":4,"collidable":72,"csg":33,"attachments":4,"joints":29,"parts":103},"uniqueMeshAssets":0,"controls":{"Script Script":2,"LocalScript LocalScript":2}},
+    {"i":51,"id":"caboose-17","mode":"display","category":"caboose","view":"Cabooses","fullPath":"Workspace.Scenery.Model","rootClass":"Model","center":[-4120.288,37.145,582.642],"pivot":[-4120.288,37.145,582.642],"orientedSize":[12.002,17.871,41.9],"worldMin":[-4126.29,28.21,561.69],"worldMax":[-4114.29,46.08,603.59],"sameNameSiblingsIncludingSelf":1230,"nextSameNameCenterStuds":41.74,"descendants":117,"classes":{"Part":61,"MeshPart":1,"Seat":7,"UnionOperation":31},"counts":{"visible":93,"legacyMesh":9,"visibleMesh":1,"effects":1,"interactions":1,"collidable":71,"csg":31,"markings":4,"parts":100},"uniqueMeshAssets":1,"controls":{"ClickDetector on Flush":1,"Seat Seat":7},"note":"Furnished interior with seats, sink and clickable toilet. Preserve interaction targets and collision."},
+    {"i":52,"id":"caboose-18","mode":"display","category":"caboose","view":"Cabooses","fullPath":"Workspace.Scenery.Southern N5B","rootClass":"Model","center":[-3972.795,37.01,615.394],"pivot":[-3972.795,37.01,615.394],"orientedSize":[12.002,17.871,41.9],"worldMin":[-3978.8,28.07,594.44],"worldMax":[-3966.79,45.95,636.34],"sameNameSiblingsIncludingSelf":4,"nextSameNameCenterStuds":41.99,"descendants":16,"classes":{"UnionOperation":16},"counts":{"visible":16,"collidable":8,"castsShadow":16,"csg":16,"parts":16},"uniqueMeshAssets":0},
+    {"i":53,"id":"caboose-19","mode":"display","category":"caboose","view":"Cabooses","fullPath":"Workspace.Scenery.Model","rootClass":"Model","center":[-4120.299,37.045,624.343],"pivot":[-4120.299,37.045,624.343],"orientedSize":[12.002,17.871,41.9],"worldMin":[-4126.3,28.11,603.39],"worldMax":[-4114.3,45.98,645.29],"sameNameSiblingsIncludingSelf":1230,"nextSameNameCenterStuds":41.66,"descendants":16,"classes":{"UnionOperation":16},"counts":{"visible":16,"csg":16,"collidable":8,"parts":16},"uniqueMeshAssets":0},
+    {"i":54,"id":"caboose-20","mode":"display","category":"caboose","view":"CaboosesNorth","fullPath":"Workspace.Scenery.Southern N5B","rootClass":"Model","center":[-3972.798,37.01,657.394],"pivot":[-3972.798,37.01,657.394],"orientedSize":[12.002,17.871,41.9],"worldMin":[-3978.8,28.07,636.44],"worldMax":[-3966.8,45.95,678.34],"sameNameSiblingsIncludingSelf":4,"nextSameNameCenterStuds":42.01,"descendants":16,"classes":{"UnionOperation":16},"counts":{"visible":16,"collidable":8,"castsShadow":16,"csg":16,"parts":16},"uniqueMeshAssets":0},
+    {"i":55,"id":"caboose-21","mode":"display","category":"caboose","view":"CaboosesNorth","fullPath":"Workspace.Scenery.Model","rootClass":"Model","center":[-4120.202,37.145,666.342],"pivot":[-4120.202,37.145,666.342],"orientedSize":[12.002,17.871,41.9],"worldMin":[-4126.2,28.21,645.39],"worldMax":[-4114.2,46.08,687.29],"sameNameSiblingsIncludingSelf":1230,"nextSameNameCenterStuds":41.96,"descendants":16,"classes":{"UnionOperation":16},"counts":{"visible":16,"csg":16,"collidable":8,"parts":16},"uniqueMeshAssets":0},
+    {"i":56,"id":"caboose-22","mode":"display","category":"caboose","view":"CaboosesNorth","fullPath":"Workspace.Scenery.UP N5B","rootClass":"Model","center":[-3972.8,37.01,699.144],"pivot":[-3972.8,37.01,699.144],"orientedSize":[12.002,17.871,41.9],"worldMin":[-3978.8,28.07,678.19],"worldMax":[-3966.8,45.95,720.09],"sameNameSiblingsIncludingSelf":5,"nextSameNameCenterStuds":138.28,"descendants":13,"classes":{"UnionOperation":13},"counts":{"visible":13,"collidable":6,"castsShadow":13,"csg":13,"parts":13},"uniqueMeshAssets":0},
+    {"i":57,"id":"caboose-23","mode":"display","category":"caboose","view":"CaboosesNorth","fullPath":"Workspace.Scenery.Model","rootClass":"Model","center":[-4120.244,37.54,713.343],"pivot":[-4120.244,37.54,713.343],"orientedSize":[52.687,20.272,12.064],"worldMin":[-4126.28,27.4,687.01],"worldMax":[-4114.21,47.68,739.68],"sameNameSiblingsIncludingSelf":1230,"nextSameNameCenterStuds":46.96,"descendants":221,"classes":{"Part":100,"UnionOperation":90},"counts":{"visible":158,"enabledScripts":2,"collidable":46,"csg":90,"effects":2,"markings":20,"joints":3,"parts":190},"uniqueMeshAssets":0,"controls":{"Script Script":2}},
+    {"i":58,"id":"caboose-24","mode":"display","category":"caboose","view":"CaboosesNorth","fullPath":"Workspace.Scenery.Model","rootClass":"Model","center":[-4120.05,32.878,766.894],"pivot":[-4120.05,32.878,766.894],"orientedSize":[15.209,23.081,54.47],"worldMin":[-4127.65,21.34,739.67],"worldMax":[-4112.45,44.42,794.12],"sameNameSiblingsIncludingSelf":1230,"nextSameNameCenterStuds":53.76,"descendants":145,"classes":{"WedgePart":4,"Part":64,"UnionOperation":33},"counts":{"visible":81,"enabledScripts":4,"collidable":72,"csg":33,"attachments":4,"joints":19,"parts":101},"uniqueMeshAssets":0,"controls":{"Script Script":2,"LocalScript LocalScript":2}},
+    {"i":59,"id":"caboose-25","mode":"display","category":"caboose","view":"CaboosesNorth","fullPath":"Workspace.Scenery.UP N5B","rootClass":"Model","center":[-4078.531,37.025,830.852],"pivot":[-4078.531,37.025,830.852],"orientedSize":[12.002,17.871,41.9],"worldMin":[-4099.48,28.09,824.85],"worldMax":[-4057.58,45.96,836.85],"sameNameSiblingsIncludingSelf":5,"nextSameNameCenterStuds":63.97,"descendants":16,"classes":{"UnionOperation":16},"counts":{"visible":16,"collidable":8,"castsShadow":16,"csg":16,"parts":16},"uniqueMeshAssets":0},
+    {"i":60,"id":"caboose-26","mode":"display","category":"caboose","view":"CaboosesNorth","fullPath":"Workspace.Scenery.UP N5B","rootClass":"Model","center":[-4014.532,37.105,830.937],"pivot":[-4014.532,37.105,830.937],"orientedSize":[12.002,17.871,41.9],"worldMin":[-4035.48,28.17,824.93],"worldMax":[-3993.58,46.04,836.94],"sameNameSiblingsIncludingSelf":5,"nextSameNameCenterStuds":64.03,"descendants":16,"classes":{"UnionOperation":16},"counts":{"visible":16,"collidable":8,"castsShadow":16,"csg":16,"parts":16},"uniqueMeshAssets":0},
+    {"i":61,"id":"scrap-truck-1","mode":"display","category":"bogie","view":"TruckPair","fullPath":"Workspace.Scenery.Model","rootClass":"Model","center":[-1177.839,8.448,-166.248],"pivot":[-1184.637,4.387,-166.102],"orientedSize":[16.96,13.301,16.125],"worldMin":[-1186.02,-0.09,-173.18],"worldMax":[-1169.4,17.02,-159.41],"sameNameSiblingsIncludingSelf":1230,"nextSameNameCenterStuds":16.5,"descendants":23,"classes":{"Part":11,"UnionOperation":6},"counts":{"visible":12,"collidable":5,"castsShadow":17,"legacyMesh":6,"csg":6,"parts":17},"uniqueMeshAssets":0},
+    {"i":62,"id":"scrap-truck-2","mode":"display","category":"bogie","view":"TruckPair","fullPath":"Workspace.Scenery.Model","rootClass":"Model","center":[-1162.263,2.863,-166.664],"pivot":[-1162.187,3.039,-166.901],"orientedSize":[8.882,4.423,11.778],"worldMin":[-1168.31,0.41,-171.34],"worldMax":[-1156.22,5.31,-161.98],"sameNameSiblingsIncludingSelf":1230,"nextSameNameCenterStuds":16.51,"descendants":19,"classes":{"Part":10,"UnionOperation":3},"counts":{"visible":9,"collidable":4,"castsShadow":13,"legacyMesh":6,"csg":3,"parts":13},"uniqueMeshAssets":0},
+    {"i":63,"id":"motel-commuter-east","mode":"meshed","category":"coach","view":"Motel","fullPath":"Workspace.Red Caboose Motel.CB&SRR Commuter - East","rootClass":"Model","center":[-3974.161,38.285,156.542],"pivot":[-3974.166,38.285,156.542],"orientedSize":[89.1,13.392,12.721],"worldMin":[-3980.52,31.59,111.99],"worldMax":[-3967.8,44.98,201.09],"sameNameSiblingsIncludingSelf":1,"descendants":10,"classes":{"Part":1,"MeshPart":8,"UnionOperation":1},"counts":{"visible":10,"collidable":3,"castsShadow":10,"csg":1,"visibleMesh":8,"parts":10},"uniqueMeshAssets":8,"attributes":{"Section":"137"},"note":"Embedded car only, excludes the building and sign."},
+    {"i":64,"id":"motel-commuter-west","mode":"meshed","category":"coach","view":"Motel","fullPath":"Workspace.Red Caboose Motel.CB&SRR Commuter - West","rootClass":"Model","center":[-4080.317,37.606,155.692],"pivot":[-4080.31,37.606,155.692],"orientedSize":[89.1,13.392,12.716],"worldMin":[-4086.68,30.91,111.14],"worldMax":[-4073.96,44.3,200.24],"sameNameSiblingsIncludingSelf":1,"descendants":24,"classes":{"Part":4,"MeshPart":10,"UnionOperation":9},"counts":{"visible":10,"collidable":14,"csg":9,"castsShadow":10,"visibleMesh":10,"parts":23},"uniqueMeshAssets":10,"attributes":{"Section":"177"},"note":"Includes dedicated car collision folder, excludes the building and sign."},
+    {"i":65,"id":"motel-boxcar","mode":"meshed","category":"boxcar","view":"Motel","fullPath":"Workspace.Red Caboose Motel.Motel.Boxcar","rootClass":"MeshPart","center":[-4027.294,36.912,126.964],"pivot":[-4027.294,36.912,126.964],"orientedSize":[10.424,13.716,47.073],"worldMin":[-4032.51,30.05,103.43],"worldMax":[-4022.08,43.77,150.5],"sameNameSiblingsIncludingSelf":1,"descendants":0,"classes":{"MeshPart":1},"counts":{"visible":1,"collidable":1,"castsShadow":1,"visibleMesh":1,"parts":1},"uniqueMeshAssets":1},
+    {"i":66,"id":"museum-srr-89","mode":"stored","category":"steam","view":"MuseumNorth","fullPath":"ServerStorage.Museum Interior.SRR #89","rootClass":"Model","center":[196.699,8.745,-584.13],"pivot":[196.703,8.787,-584.131],"orientedSize":[11.41,16.028,60.613],"worldMin":[166.99,0.73,-595.41],"worldMax":[226.39,16.76,-571.3],"sameNameSiblingsIncludingSelf":1,"descendants":511,"classes":{"Part":192,"MeshPart":11,"WedgePart":14,"UnionOperation":91},"counts":{"visible":239,"interactions":2,"castsShadow":308,"legacyMesh":18,"markings":8,"visibleMesh":11,"joints":85,"modules":2,"enabledScripts":3,"collidable":82,"csg":91,"disabledScripts":1,"effects":8,"attachments":23,"parts":308},"uniqueMeshAssets":3,"controls":{"ClickDetector on Coupler":2,"Script Sounds":1,"ModuleScript GetSolver":2,"Script Coupler Script":2,"disabled Script 5Ì¿•21974生凉赫特":1}},
+    {"i":67,"id":"museum-srr-31","mode":"stored","category":"steam","view":"MuseumNorth","fullPath":"ServerStorage.Museum Interior.SRR #31","rootClass":"Model","center":[260.468,8.198,-567.576],"pivot":[260.456,8.184,-567.579],"orientedSize":[10.864,15.408,50.246],"worldMin":[235.99,0.46,-579.02],"worldMax":[284.9,15.9,-556.26],"sameNameSiblingsIncludingSelf":1,"descendants":364,"classes":{"Part":140,"MeshPart":7,"WedgePart":14,"UnionOperation":71},"counts":{"visible":175,"castsShadow":232,"legacyMesh":8,"visibleMesh":6,"joints":58,"interactions":2,"enabledScripts":6,"collidable":55,"csg":71,"effects":5,"markings":7,"attachments":15,"parts":232},"uniqueMeshAssets":2,"controls":{"Script Script":5,"Script Sounds":1,"ClickDetector on Connect":2}},
+    {"i":68,"id":"museum-prr-car-1","mode":"stored","category":"freight","view":"MuseumNorth","fullPath":"ServerStorage.Museum Interior.Model","rootClass":"Model","center":[363.197,8.296,-563.061],"pivot":[363.198,8.296,-563.062],"orientedSize":[68.52,14.411,10.206],"worldMin":[330.39,1.09,-579.62],"worldMax":[396.13,15.5,-546.57],"sameNameSiblingsIncludingSelf":14,"nextSameNameCenterStuds":44.14,"descendants":181,"classes":{"Part":32,"MeshPart":21,"WedgePart":4,"UnionOperation":13},"counts":{"visible":40,"castsShadow":70,"legacyMesh":20,"markings":2,"visibleMesh":21,"attachments":6,"modules":2,"enabledScripts":2,"collidable":11,"csg":13,"interactions":2,"effects":4,"joints":59,"parts":70},"uniqueMeshAssets":2,"controls":{"ClickDetector on Coupler":2,"Script Coupler Script":2,"ModuleScript GetSolver":2},"note":"Pennsylvania-lettered car. Exact subtype unverified."},
+    {"i":69,"id":"museum-steam-1","mode":"stored","category":"steam","view":"MuseumNorth","fullPath":"ServerStorage.Museum Interior.Model","rootClass":"Model","center":[322.22,9.876,-546.779],"pivot":[322.188,9.876,-546.79],"orientedSize":[11.704,18.828,62.505],"worldMin":[292.56,0.46,-562.09],"worldMax":[351.8,19.29,-531.7],"sameNameSiblingsIncludingSelf":14,"nextSameNameCenterStuds":44.13,"descendants":757,"classes":{"Part":274,"MeshPart":34,"WedgePart":16,"UnionOperation":115},"counts":{"visible":340,"castsShadow":439,"legacyMesh":32,"markings":52,"visibleMesh":34,"joints":98,"modules":1,"enabledScripts":4,"collidable":118,"csg":115,"interactions":2,"effects":8,"attachments":53,"parts":439},"uniqueMeshAssets":5,"controls":{"ClickDetector on Coupler":2,"Script Coupler Script":2,"Script Sounds":2,"ModuleScript GetSolver":1}},
+    {"i":70,"id":"museum-steam-2","mode":"stored","category":"steam","view":"MuseumNorth","fullPath":"ServerStorage.Museum Interior.Model","rootClass":"Model","center":[396.216,8.744,-515.838],"pivot":[396.207,8.745,-515.85],"orientedSize":[11.426,16.327,62.673],"worldMin":[366.75,0.47,-532.34],"worldMax":[425.04,17.01,-498.63],"sameNameSiblingsIncludingSelf":14,"nextSameNameCenterStuds":36.17,"descendants":792,"classes":{"Part":286,"MeshPart":17,"WedgePart":11,"UnionOperation":109},"counts":{"visible":306,"castsShadow":423,"legacyMesh":40,"interactions":2,"visibleMesh":17,"joints":134,"modules":1,"enabledScripts":3,"collidable":138,"csg":109,"effects":11,"markings":54,"attachments":54,"parts":423},"uniqueMeshAssets":5,"controls":{"ClickDetector on Coupler":2,"Script Coupler Script":2,"Script Sounds":1,"ModuleScript GetSolver":1}},
+    {"i":71,"id":"museum-prr-car-2","mode":"stored","category":"freight","view":"MuseumNorth","fullPath":"ServerStorage.Museum Interior.Model","rootClass":"Model","center":[425.821,7.785,-536.546],"pivot":[425.822,7.785,-536.547],"orientedSize":[68.519,14.411,10.206],"worldMin":[393.65,0.58,-554.87],"worldMax":[458.12,14.99,-518.28],"sameNameSiblingsIncludingSelf":14,"nextSameNameCenterStuds":36.1,"descendants":181,"classes":{"Part":32,"MeshPart":21,"WedgePart":4,"UnionOperation":13},"counts":{"visible":40,"castsShadow":70,"legacyMesh":20,"markings":2,"visibleMesh":21,"attachments":6,"modules":2,"enabledScripts":2,"collidable":11,"csg":13,"interactions":2,"effects":4,"joints":59,"parts":70},"uniqueMeshAssets":2,"controls":{"ClickDetector on Coupler":2,"Script Coupler Script":2,"ModuleScript GetSolver":2},"note":"Pennsylvania-lettered car. Exact subtype unverified."},
+    {"i":72,"id":"museum-prr-7002","mode":"stored","category":"steam","view":"MuseumNorth","fullPath":"ServerStorage.Museum Interior.PRR #7002","rootClass":"Model","center":[484.203,8.417,-507.846],"pivot":[484.238,8.576,-507.913],"orientedSize":[11.557,15.863,62.641],"worldMin":[455.91,0.47,-525.96],"worldMax":[512.83,16.36,-489.36],"sameNameSiblingsIncludingSelf":1,"descendants":658,"classes":{"Part":226,"MeshPart":14,"WedgePart":7,"UnionOperation":99},"counts":{"visible":222,"castsShadow":346,"legacyMesh":40,"interactions":2,"visibleMesh":14,"joints":111,"modules":1,"enabledScripts":3,"collidable":120,"csg":99,"effects":11,"attachments":22,"markings":65,"parts":346},"uniqueMeshAssets":5,"controls":{"ClickDetector on Coupler":2,"Script Coupler Script":2,"Script Sounds":1,"ModuleScript GetSolver":1}},
+    {"i":73,"id":"museum-prr-1223","mode":"stored","category":"steam","view":"MuseumSouth","fullPath":"ServerStorage.Museum Interior.PRR 1223","rootClass":"Model","center":[535.792,9.534,-477.039],"pivot":[535.787,9.534,-477.042],"orientedSize":[11.402,17.887,58.696],"worldMin":[509.74,0.59,-495.97],"worldMax":[561.51,18.48,-458.51],"sameNameSiblingsIncludingSelf":1,"descendants":582,"classes":{"Part":174,"MeshPart":31,"WedgePart":1,"UnionOperation":107},"counts":{"visible":210,"castsShadow":313,"legacyMesh":39,"markings":51,"visibleMesh":31,"attachments":23,"modules":1,"enabledScripts":3,"collidable":115,"csg":107,"interactions":2,"effects":7,"joints":86,"parts":313},"uniqueMeshAssets":5,"controls":{"ClickDetector on Coupler":2,"Script Coupler Script":2,"Script Sounds":1,"ModuleScript GetSolver":1}},
+    {"i":74,"id":"museum-strasburg-20","mode":"stored","category":"coach","view":"MuseumSouth","fullPath":"ServerStorage.Museum Interior.Strasburg Coach #20","rootClass":"Model","center":[371.7,8.382,-471.475],"pivot":[371.703,8.382,-471.474],"orientedSize":[67.641,15.637,11.51],"worldMin":[338.94,0.56,-488.93],"worldMax":[404.82,16.2,-454.16],"sameNameSiblingsIncludingSelf":1,"descendants":154,"classes":{"Part":53,"UnionOperation":23},"counts":{"visible":42,"castsShadow":76,"legacyMesh":4,"effects":2,"modules":2,"enabledScripts":4,"collidable":36,"csg":23,"markings":18,"joints":18,"interactions":2,"parts":76},"uniqueMeshAssets":0,"controls":{"Script Advanced Weld":2,"Script Coupler Script":2,"ClickDetector on Coupler":2,"ModuleScript GetSolver":2}},
+    {"i":75,"id":"museum-strasburg-62","mode":"stored","category":"coach","view":"MuseumSouth","fullPath":"ServerStorage.Museum Interior.Strasburg Coach #62","rootClass":"Model","center":[432.025,8.28,-444.189],"pivot":[432.024,8.28,-444.19],"orientedSize":[67.551,15.636,11.509],"worldMin":[399.7,0.46,-463.66],"worldMax":[464.01,16.1,-424.48],"sameNameSiblingsIncludingSelf":1,"descendants":152,"classes":{"Part":53,"UnionOperation":23},"counts":{"visible":42,"castsShadow":76,"legacyMesh":4,"effects":2,"modules":2,"enabledScripts":4,"collidable":36,"csg":23,"markings":16,"joints":18,"interactions":2,"parts":76},"uniqueMeshAssets":0,"controls":{"Script Advanced Weld":2,"Script Coupler Script":2,"ClickDetector on Coupler":2,"ModuleScript GetSolver":2}},
+    {"i":76,"id":"museum-los-10","mode":"stored","category":"selfPropelled","view":"MuseumSouth","fullPath":"ServerStorage.Museum Interior.LO&S #10 Self - Propelled Car","rootClass":"Model","center":[504.023,8.718,-405.409],"pivot":[504.021,8.718,-405.41],"orientedSize":[10.151,16.313,65.16],"worldMin":[473.56,0.56,-426.36],"worldMax":[534.46,16.87,-384.41],"sameNameSiblingsIncludingSelf":1,"descendants":232,"classes":{"Part":37,"MeshPart":7,"Seat":23,"UnionOperation":53},"counts":{"visible":87,"castsShadow":120,"legacyMesh":2,"visibleMesh":7,"joints":10,"collidable":12,"csg":53,"effects":1,"markings":86,"attachments":6,"parts":120},"uniqueMeshAssets":3,"controls":{"Seat Seat":23}},
+    {"i":77,"id":"museum-adler","mode":"stored","category":"steam","view":"MuseumSouth","fullPath":"ServerStorage.Museum Interior.Adler","rootClass":"Model","center":[481.323,10.857,-363.51],"pivot":[474.467,4.054,-366.839],"orientedSize":[15.15,20.968,35.537],"worldMin":[463.35,0.37,-375.59],"worldMax":[498.61,21.34,-351.7],"sameNameSiblingsIncludingSelf":1,"descendants":329,"classes":{"Part":84,"UnionOperation":84},"counts":{"visible":142,"joints":122,"collidable":54,"castsShadow":168,"legacyMesh":1,"attachments":38,"csg":84,"parts":168},"uniqueMeshAssets":0},
+    {"i":78,"id":"museum-speeders","mode":"stored","category":"speeders","view":"MuseumSouth","fullPath":"ServerStorage.Museum Interior.Model","rootClass":"Model","center":[399.027,5.981,-402.38],"pivot":[399.144,5.981,-402.642],"orientedSize":[49.22,10.383,10.488],"worldMin":[375.25,0.79,-415.81],"worldMax":[422.81,11.17,-389.05],"sameNameSiblingsIncludingSelf":14,"nextSameNameCenterStuds":31.97,"descendants":338,"classes":{"Part":61,"MeshPart":13,"Seat":9,"UnionOperation":44},"counts":{"visible":82,"castsShadow":127,"legacyMesh":1,"visibleMesh":13,"attachments":54,"enabledScripts":6,"collidable":93,"csg":44,"effects":1,"joints":132,"parts":127},"uniqueMeshAssets":2,"controls":{"Script Script":6,"Seat Seat":9},"note":"Four speeders. Twelve short MeshRail pieces form two cargo layers on one speeder. Preserve the cargo and seat scripts."},
+    {"i":79,"id":"museum-src-33","mode":"stored","category":"diesel","view":"MuseumSouth","fullPath":"ServerStorage.Museum Interior.Model","rootClass":"Model","center":[345.221,7.37,-422.572],"pivot":[345.221,7.37,-422.572],"orientedSize":[11.141,13.582,40.369],"worldMin":[325.76,0.58,-433.57],"worldMax":[364.62,14.16,-411.56],"sameNameSiblingsIncludingSelf":14,"nextSameNameCenterStuds":35.55,"descendants":271,"classes":{"Part":117,"MeshPart":4,"WedgePart":11,"UnionOperation":26},"counts":{"visible":143,"castsShadow":158,"legacyMesh":7,"visibleMesh":4,"effects":5,"modules":2,"enabledScripts":3,"collidable":26,"csg":26,"markings":20,"joints":42,"interactions":1,"parts":158},"uniqueMeshAssets":1,"controls":{"ClickDetector on Coupler":1,"Script Coupler Script":2,"Script Script":1,"ModuleScript GetSolver":2}},
+    {"i":80,"id":"museum-porta","mode":"functional","category":"speeder","view":"MuseumSouth","fullPath":"ServerStorage.Museum Interior.Model","rootClass":"Model","center":[428.381,6.716,-389.806],"pivot":[422.998,6.716,-392.262],"orientedSize":[10.95,11.732,9.802],"worldMin":[421.42,0.78,-396.05],"worldMax":[435.11,12.67,-383.14],"sameNameSiblingsIncludingSelf":14,"nextSameNameCenterStuds":31.96,"descendants":76,"classes":{"Part":12,"MeshPart":2,"UnionOperation":7},"counts":{"visible":12,"castsShadow":21,"visibleMesh":2,"attachments":31,"unanchored":21,"collidable":13,"csg":7,"joints":22,"parts":21},"uniqueMeshAssets":2,"note":"All 21 parts are unanchored. Keep the wheel assemblies and constraint rig."},
+    {"i":81,"id":"museum-coach","mode":"stored","category":"coach","view":"MuseumSouth","fullPath":"ServerStorage.Museum Interior.Model","rootClass":"Model","center":[294.332,9.308,-438.28],"pivot":[294.332,9.308,-438.28],"orientedSize":[67.82,17.738,14.038],"worldMin":[261.5,0.44,-453.85],"worldMax":[327.16,18.18,-422.71],"sameNameSiblingsIncludingSelf":14,"nextSameNameCenterStuds":28.84,"descendants":362,"classes":{"WedgePart":12,"Part":217,"UnionOperation":26},"counts":{"visible":222,"castsShadow":255,"legacyMesh":50,"joints":21,"interactions":2,"collidable":61,"csg":26,"markings":2,"effects":2,"parts":255},"uniqueMeshAssets":0,"controls":{"ClickDetector on Coupler":2}},
+    {"i":82,"id":"museum-srr-90","mode":"stored","category":"steam","view":"MuseumNorth","fullPath":"ServerStorage.Museum Interior.SRR #90","rootClass":"Model","center":[241.781,7.59,-514.391],"pivot":[241.893,7.472,-514.977],"orientedSize":[13.609,19.541,75.918],"worldMin":[204.91,-2.18,-528.29],"worldMax":[278.76,17.36,-500.11],"sameNameSiblingsIncludingSelf":1,"descendants":1306,"classes":{"Part":281,"MeshPart":29,"WedgePart":16,"UnionOperation":128},"counts":{"visible":372,"castsShadow":454,"legacyMesh":29,"effects":7,"visibleMesh":29,"joints":644,"interactions":2,"enabledScripts":2,"collidable":108,"csg":128,"disabledScripts":1,"markings":41,"attachments":65,"parts":454},"uniqueMeshAssets":5,"controls":{"ClickDetector on Coupler":2,"Script Sounds":1,"disabled Script 5赫特15713Ì¿Ì¿赫特":1,"Script AntiCheat":1}},
+    {"i":83,"id":"museum-parlor-88","mode":"stored","category":"coach","view":"MuseumSouth","fullPath":"ServerStorage.Museum Interior.Strasburg Parlor #88","rootClass":"Model","center":[309.779,8.542,-494.641],"pivot":[309.779,8.542,-494.641],"orientedSize":[67.551,15.807,11.516],"worldMin":[276.43,0.64,-510.07],"worldMax":[343.36,16.45,-479.16],"sameNameSiblingsIncludingSelf":1,"descendants":165,"classes":{"Part":51,"UnionOperation":32},"counts":{"visible":54,"castsShadow":83,"legacyMesh":4,"joints":18,"modules":2,"enabledScripts":4,"collidable":30,"csg":32,"markings":22,"interactions":2,"effects":2,"parts":83},"uniqueMeshAssets":0,"controls":{"Script Advanced Weld":2,"Script Coupler Script":2,"ClickDetector on Coupler":2,"ModuleScript GetSolver":2}},
+    {"i":84,"id":"museum-luxury-of-paradise","mode":"stored","category":"coach","view":"MuseumSouth","fullPath":"ServerStorage.Museum Interior.Model","rootClass":"Model","center":[229.235,8.802,-454.423],"pivot":[229.235,8.727,-454.423],"orientedSize":[67.826,16.773,14.061],"worldMin":[195.93,0.41,-467.99],"worldMax":[262.62,17.19,-440.85],"sameNameSiblingsIncludingSelf":14,"nextSameNameCenterStuds":67.1,"descendants":673,"classes":{"Part":252,"WedgePart":20,"Seat":17,"UnionOperation":56},"counts":{"visible":283,"castsShadow":345,"legacyMesh":42,"joints":179,"modules":2,"enabledScripts":3,"collidable":81,"csg":56,"markings":21,"interactions":3,"effects":2,"parts":345},"uniqueMeshAssets":0,"controls":{"ClickDetector on Coupler":2,"Seat Seat":17,"ModuleScript GetSolver":2,"Script Script":1,"Script Coupler Script":2,"ClickDetector on Part":1}},
+    {"i":85,"id":"template-3","mode":"functional","category":"steam","view":"Template","fullPath":"ServerStorage.Model","rootClass":"Model","center":[-17.311,-11.516,-89.599],"pivot":[-17.311,-11.516,-89.599],"orientedSize":[22.847,10.669,5.032],"worldMin":[-28.73,-16.85,-92.11],"worldMax":[-5.89,-6.18,-87.08],"sameNameSiblingsIncludingSelf":2,"nextSameNameCenterStuds":9915.64,"descendants":633,"classes":{"UnionOperation":93,"WedgePart":6,"MeshPart":4,"VehicleSeat":1,"Part":149},"counts":{"visible":197,"castsShadow":253,"legacyMesh":26,"enabledScripts":4,"visibleMesh":4,"joints":272,"interactions":3,"unanchored":253,"collidable":70,"csg":93,"effects":3,"markings":15,"attachments":31,"parts":253},"uniqueMeshAssets":1,"controls":{"ClickDetector on Chain Hook":2,"ClickDetector on Part":1,"LocalScript LocalScript":1,"Script Script":1,"LocalScript ParentManaging":1,"Script Train":1,"VehicleSeat MainSeat":1},"note":"All 253 parts unanchored. Train, whistle and driver UI scripts."},
+    {"i":86,"id":"template-aem7","mode":"stored","category":"electric","view":"Amtrak","fullPath":"ServerStorage.AEM-7","rootClass":"Model","center":[632.646,10.029,-317.198],"pivot":[632.643,9.723,-317.195],"orientedSize":[67.352,20.086,28.896],"worldMin":[602.42,-0.01,-341.15],"worldMax":[662.95,19.46,-293.16],"sameNameSiblingsIncludingSelf":1,"descendants":429,"classes":{"Part":13,"MeshPart":16,"UnionOperation":148},"counts":{"visible":174,"castsShadow":177,"legacyMesh":2,"visibleMesh":16,"joints":6,"collidable":42,"csg":148,"markings":242,"parts":177},"uniqueMeshAssets":8},
+    {"i":87,"id":"template-amtrak","mode":"stored","category":"electric","view":"Amtrak","fullPath":"ServerStorage.Amtrak Engine","rootClass":"Model","center":[635.395,13.011,-408.542],"pivot":[635.395,13.011,-408.542],"orientedSize":[38.681,36.559,88.199],"worldMin":[594.15,-5.28,-444.18],"worldMax":[676.64,31.3,-372.59],"sameNameSiblingsIncludingSelf":1,"descendants":172,"classes":{"Part":27,"MeshPart":6,"WedgePart":4,"UnionOperation":132},"counts":{"visible":163,"collidable":6,"castsShadow":169,"csg":132,"visibleMesh":6,"parts":169},"uniqueMeshAssets":4},
+    {"i":88,"id":"original-commuter-east","mode":"original","category":"coach","view":"Motel","fullPath":"ServerStorage.Red Caboose Motel [Original].CB&SRR Commuter","rootClass":"Model","center":[-3974.166,38.285,156.542],"pivot":[-3974.166,38.285,156.542],"orientedSize":[89.1,13.392,12.702],"worldMin":[-3980.52,31.59,111.99],"worldMax":[-3967.81,44.98,201.09],"sameNameSiblingsIncludingSelf":2,"nextSameNameCenterStuds":106.12,"descendants":39,"classes":{"Part":13,"UnionOperation":26},"counts":{"visible":39,"collidable":20,"castsShadow":39,"csg":26,"parts":39},"uniqueMeshAssets":0},
+    {"i":89,"id":"original-commuter-west","mode":"original","category":"coach","view":"Motel","fullPath":"ServerStorage.Red Caboose Motel [Original].CB&SRR Commuter","rootClass":"Model","center":[-4080.31,37.606,155.692],"pivot":[-4080.31,37.606,155.692],"orientedSize":[89.1,13.392,12.702],"worldMin":[-4086.66,30.91,111.14],"worldMax":[-4073.96,44.3,200.24],"sameNameSiblingsIncludingSelf":2,"nextSameNameCenterStuds":106.14,"descendants":40,"classes":{"Part":13,"UnionOperation":27},"counts":{"visible":40,"collidable":20,"castsShadow":40,"csg":27,"parts":40},"uniqueMeshAssets":0},
+    {"i":90,"id":"original-boxcar","mode":"original","category":"boxcar","view":"Motel","fullPath":"ServerStorage.Red Caboose Motel [Original].Model.Boxcar","rootClass":"Model","center":[-4027.294,36.912,126.964],"pivot":[-4027.294,36.912,125.936],"orientedSize":[10.424,13.716,47.073],"worldMin":[-4032.51,30.05,103.43],"worldMax":[-4022.08,43.77,150.5],"sameNameSiblingsIncludingSelf":1,"descendants":1,"classes":{"MeshPart":1},"counts":{"visible":1,"collidable":1,"castsShadow":1,"visibleMesh":1,"parts":1},"uniqueMeshAssets":1},
+    {"i":91,"id":"detached-cab","mode":"buried","category":"steamCab","view":"DetachedCab","fullPath":"Workspace.Man Made Objects.Model","rootClass":"Model","center":[-653.477,-4.472,-102.386],"pivot":[-659.177,-4.234,-99.579],"orientedSize":[13.356,13.224,12.612],"worldMin":[-659.78,-11.08,-109.06],"worldMax":[-647.17,2.14,-95.71],"sameNameSiblingsIncludingSelf":451,"nextSameNameCenterStuds":55.51,"descendants":43,"classes":{"Part":22,"UnionOperation":18},"counts":{"visible":38,"collidable":38,"castsShadow":40,"csg":18,"markings":3,"parts":40},"uniqueMeshAssets":0,"note":"Detached cab at ground level, mostly below terrain. Two enginespec decals and one dark_green decal match the yard locomotive. 23 of 40 parts also match its class, color and rounded local dimensions."}
+  ]
+}

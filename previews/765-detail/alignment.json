@@ -1,0 +1,788 @@
+{
+  "hero": {
+    "anchors": 210,
+    "aligned": 205,
+    "nearby": 208,
+    "mode": "0,0",
+    "delta": 6.13
+  },
+  "frontleft": {
+    "anchors": 150,
+    "aligned": 138,
+    "nearby": 146,
+    "mode": "0,0",
+    "delta": 5.67
+  },
+  "sleeper": {
+    "anchors": 257,
+    "aligned": 251,
+    "nearby": 256,
+    "mode": "0,0",
+    "delta": 4.51
+  },
+  "threeql": {
+    "anchors": 207,
+    "aligned": 201,
+    "nearby": 206,
+    "mode": "0,0",
+    "delta": 5.85
+  },
+  "profile": {
+    "anchors": 208,
+    "aligned": 205,
+    "nearby": 208,
+    "mode": "0,0",
+    "delta": 4.11
+  },
+  "fireman": {
+    "anchors": 199,
+    "aligned": 197,
+    "nearby": 199,
+    "mode": "0,0",
+    "delta": 4.43
+  },
+  "engine": {
+    "anchors": 248,
+    "aligned": 244,
+    "nearby": 248,
+    "mode": "0,0",
+    "delta": 4.55
+  },
+  "horizon": {
+    "anchors": 174,
+    "aligned": 170,
+    "nearby": 172,
+    "mode": "0,0",
+    "delta": 4.54
+  },
+  "jacket": {
+    "anchors": 285,
+    "aligned": 280,
+    "nearby": 284,
+    "mode": "0,0",
+    "delta": 6.57
+  },
+  "whistle": {
+    "anchors": 93,
+    "aligned": 89,
+    "nearby": 92,
+    "mode": "0,0",
+    "delta": 11.96
+  },
+  "cabroof": {
+    "anchors": 169,
+    "aligned": 166,
+    "nearby": 169,
+    "mode": "0,0",
+    "delta": 3.88
+  },
+  "smokedoor": {
+    "anchors": 133,
+    "aligned": 126,
+    "nearby": 130,
+    "mode": "0,0",
+    "delta": 9.9
+  },
+  "barrel": {
+    "anchors": 172,
+    "aligned": 162,
+    "nearby": 172,
+    "mode": "0,0",
+    "delta": 11.42
+  },
+  "barrell": {
+    "anchors": 193,
+    "aligned": 185,
+    "nearby": 192,
+    "mode": "0,0",
+    "delta": 11.58
+  },
+  "box": {
+    "anchors": 129,
+    "aligned": 127,
+    "nearby": 128,
+    "mode": "0,0",
+    "delta": 10.35
+  },
+  "scoop": {
+    "anchors": 214,
+    "aligned": 212,
+    "nearby": 214,
+    "mode": "0,0",
+    "delta": 8.18
+  },
+  "top": {
+    "anchors": 143,
+    "aligned": 139,
+    "nearby": 141,
+    "mode": "0,0",
+    "delta": 5.9
+  },
+  "stack": {
+    "anchors": 139,
+    "aligned": 138,
+    "nearby": 139,
+    "mode": "0,0",
+    "delta": 5.98
+  },
+  "head": {
+    "anchors": 130,
+    "aligned": 121,
+    "nearby": 126,
+    "mode": "0,0",
+    "delta": 11.96
+  },
+  "lamps": {
+    "anchors": 123,
+    "aligned": 113,
+    "nearby": 118,
+    "mode": "0,0",
+    "delta": 15.49
+  },
+  "litfront": {
+    "anchors": 134,
+    "aligned": 127,
+    "nearby": 132,
+    "mode": "0,0",
+    "delta": 9.02
+  },
+  "litangle": {
+    "anchors": 75,
+    "aligned": 68,
+    "nearby": 73,
+    "mode": "0,0",
+    "delta": 14.42
+  },
+  "leads": {
+    "anchors": 129,
+    "aligned": 122,
+    "nearby": 128,
+    "mode": "0,0",
+    "delta": 8.5
+  },
+  "flag": {
+    "anchors": 117,
+    "aligned": 111,
+    "nearby": 116,
+    "mode": "0,0",
+    "delta": 24.14
+  },
+  "flagl": {
+    "anchors": 92,
+    "aligned": 86,
+    "nearby": 92,
+    "mode": "0,0",
+    "delta": 22.93
+  },
+  "lash": {
+    "anchors": 45,
+    "aligned": 41,
+    "nearby": 45,
+    "mode": "0,0",
+    "delta": 15.5
+  },
+  "lashl": {
+    "anchors": 49,
+    "aligned": 45,
+    "nearby": 49,
+    "mode": "0,0",
+    "delta": 14.28
+  },
+  "bell": {
+    "anchors": 130,
+    "aligned": 121,
+    "nearby": 128,
+    "mode": "0,0",
+    "delta": 12.69
+  },
+  "pilot": {
+    "anchors": 156,
+    "aligned": 138,
+    "nearby": 147,
+    "mode": "0,0",
+    "delta": 7.28
+  },
+  "pump": {
+    "anchors": 159,
+    "aligned": 154,
+    "nearby": 159,
+    "mode": "0,0",
+    "delta": 8.48
+  },
+  "hand": {
+    "anchors": 108,
+    "aligned": 107,
+    "nearby": 108,
+    "mode": "0,0",
+    "delta": 8.63
+  },
+  "diag": {
+    "anchors": 78,
+    "aligned": 72,
+    "nearby": 76,
+    "mode": "0,0",
+    "delta": 8.48
+  },
+  "bracepair": {
+    "anchors": 64,
+    "aligned": 57,
+    "nearby": 63,
+    "mode": "0,0",
+    "delta": 15.01
+  },
+  "pilotreach": {
+    "anchors": 149,
+    "aligned": 143,
+    "nearby": 144,
+    "mode": "0,0",
+    "delta": 7.43
+  },
+  "ladder": {
+    "anchors": 131,
+    "aligned": 128,
+    "nearby": 130,
+    "mode": "0,0",
+    "delta": 6.92
+  },
+  "ladderl": {
+    "anchors": 179,
+    "aligned": 176,
+    "nearby": 177,
+    "mode": "0,0",
+    "delta": 5.65
+  },
+  "ladderside": {
+    "anchors": 197,
+    "aligned": 189,
+    "nearby": 194,
+    "mode": "0,0",
+    "delta": 4.36
+  },
+  "spacer": {
+    "anchors": 127,
+    "aligned": 123,
+    "nearby": 127,
+    "mode": "0,0",
+    "delta": 4.83
+  },
+  "spacerl": {
+    "anchors": 123,
+    "aligned": 120,
+    "nearby": 123,
+    "mode": "0,0",
+    "delta": 4.18
+  },
+  "grate": {
+    "anchors": 125,
+    "aligned": 105,
+    "nearby": 115,
+    "mode": "0,0",
+    "delta": 10.07
+  },
+  "shoe": {
+    "anchors": 156,
+    "aligned": 146,
+    "nearby": 156,
+    "mode": "0,0",
+    "delta": 8.51
+  },
+  "shoel": {
+    "anchors": 110,
+    "aligned": 99,
+    "nearby": 104,
+    "mode": "0,0",
+    "delta": 10.33
+  },
+  "pilotside": {
+    "anchors": 183,
+    "aligned": 170,
+    "nearby": 181,
+    "mode": "0,0",
+    "delta": 6.92
+  },
+  "rod": {
+    "anchors": 252,
+    "aligned": 226,
+    "nearby": 250,
+    "mode": "0,0",
+    "delta": 7.73
+  },
+  "motion": {
+    "anchors": 239,
+    "aligned": 222,
+    "nearby": 235,
+    "mode": "0,0",
+    "delta": 7.78
+  },
+  "skirt": {
+    "anchors": 292,
+    "aligned": 275,
+    "nearby": 288,
+    "mode": "0,0",
+    "delta": 8.32
+  },
+  "skirtl": {
+    "anchors": 302,
+    "aligned": 289,
+    "nearby": 300,
+    "mode": "0,0",
+    "delta": 8.61
+  },
+  "reartruck": {
+    "anchors": 254,
+    "aligned": 247,
+    "nearby": 253,
+    "mode": "0,0",
+    "delta": 11.45
+  },
+  "pan": {
+    "anchors": 242,
+    "aligned": 235,
+    "nearby": 241,
+    "mode": "0,0",
+    "delta": 9.14
+  },
+  "panl": {
+    "anchors": 252,
+    "aligned": 247,
+    "nearby": 251,
+    "mode": "0,0",
+    "delta": 8.99
+  },
+  "brick": {
+    "anchors": 67,
+    "aligned": 60,
+    "nearby": 65,
+    "mode": "0,0",
+    "delta": 9.92
+  },
+  "brickl": {
+    "anchors": 82,
+    "aligned": 70,
+    "nearby": 81,
+    "mode": "0,0",
+    "delta": 9.34
+  },
+  "cabunder": {
+    "anchors": 171,
+    "aligned": 163,
+    "nearby": 169,
+    "mode": "0,0",
+    "delta": 7.41
+  },
+  "cabunderl": {
+    "anchors": 187,
+    "aligned": 179,
+    "nearby": 186,
+    "mode": "0,0",
+    "delta": 6.61
+  },
+  "enginecab": {
+    "anchors": 178,
+    "aligned": 159,
+    "nearby": 172,
+    "mode": "0,0",
+    "delta": 6.64
+  },
+  "firecab": {
+    "anchors": 191,
+    "aligned": 175,
+    "nearby": 184,
+    "mode": "0,0",
+    "delta": 7.1
+  },
+  "sheetwork": {
+    "anchors": 57,
+    "aligned": 52,
+    "nearby": 53,
+    "mode": "0,0",
+    "delta": 11.52
+  },
+  "sheetworkl": {
+    "anchors": 75,
+    "aligned": 68,
+    "nearby": 73,
+    "mode": "0,0",
+    "delta": 10.05
+  },
+  "sideglass": {
+    "anchors": 135,
+    "aligned": 132,
+    "nearby": 133,
+    "mode": "0,0",
+    "delta": 10.08
+  },
+  "sideglassl": {
+    "anchors": 165,
+    "aligned": 160,
+    "nearby": 165,
+    "mode": "0,0",
+    "delta": 9.15
+  },
+  "firewall": {
+    "anchors": 24,
+    "aligned": 21,
+    "nearby": 23,
+    "mode": "0,0",
+    "delta": 10.74
+  },
+  "firewalll": {
+    "anchors": 24,
+    "aligned": 20,
+    "nearby": 24,
+    "mode": "0,0",
+    "delta": 10.53
+  },
+  "boxside": {
+    "anchors": 105,
+    "aligned": 101,
+    "nearby": 105,
+    "mode": "0,0",
+    "delta": 6.12
+  },
+  "boxsidel": {
+    "anchors": 91,
+    "aligned": 90,
+    "nearby": 91,
+    "mode": "0,0",
+    "delta": 5.59
+  },
+  "passage": {
+    "anchors": 24,
+    "aligned": 19,
+    "nearby": 20,
+    "mode": "0,0",
+    "delta": 23.38
+  },
+  "fireplace": {
+    "anchors": 4,
+    "aligned": 1,
+    "nearby": 1,
+    "mode": "0,0",
+    "delta": 35.6
+  },
+  "firingview": {
+    "anchors": 0,
+    "aligned": 0,
+    "nearby": 0,
+    "mode": "none",
+    "moving": {
+      "shiftStuds": 2.695,
+      "expected": 9,
+      "hits": 8,
+      "contrast": [
+        [
+          44,
+          57
+        ],
+        [
+          23,
+          26
+        ],
+        [
+          20,
+          22
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          30,
+          -28
+        ],
+        [
+          27,
+          26
+        ],
+        [
+          21,
+          23
+        ],
+        [
+          14,
+          19
+        ],
+        [
+          25,
+          31
+        ]
+      ]
+    },
+    "delta": 35.63
+  },
+  "firingpan": {
+    "anchors": 0,
+    "aligned": 0,
+    "nearby": 0,
+    "mode": "none",
+    "moving": {
+      "shiftStuds": 2.695,
+      "expected": 9,
+      "hits": 9,
+      "contrast": [
+        [
+          59,
+          64
+        ],
+        [
+          28,
+          25
+        ],
+        [
+          24,
+          23
+        ],
+        [
+          15,
+          24
+        ],
+        [
+          26,
+          29
+        ],
+        [
+          28,
+          28
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          23,
+          28
+        ]
+      ]
+    },
+    "delta": 28.59
+  },
+  "crew": {
+    "anchors": 24,
+    "aligned": 17,
+    "nearby": 20,
+    "mode": "0,0",
+    "delta": 45.6
+  },
+  "crewl": {
+    "anchors": 20,
+    "aligned": 10,
+    "nearby": 12,
+    "mode": "0,0",
+    "delta": 38.51
+  },
+  "seatlight": {
+    "anchors": 17,
+    "aligned": 14,
+    "nearby": 17,
+    "mode": "0,0",
+    "delta": 37.6
+  },
+  "paired": {
+    "anchors": 38,
+    "aligned": 37,
+    "nearby": 38,
+    "mode": "0,0",
+    "delta": 49.12
+  },
+  "pairedl": {
+    "anchors": 39,
+    "aligned": 35,
+    "nearby": 36,
+    "mode": "0,0",
+    "delta": 45.17
+  },
+  "mock": {
+    "anchors": 27,
+    "aligned": 26,
+    "nearby": 26,
+    "mode": "0,0",
+    "delta": 37.36
+  },
+  "windows": {
+    "anchors": 31,
+    "aligned": 25,
+    "nearby": 31,
+    "mode": "0,0",
+    "delta": 32.16
+  },
+  "windowsl": {
+    "anchors": 37,
+    "aligned": 29,
+    "nearby": 35,
+    "mode": "0,0",
+    "delta": 28.39
+  },
+  "platform": {
+    "anchors": 21,
+    "aligned": 13,
+    "nearby": 18,
+    "mode": "0,0",
+    "delta": 22.53
+  },
+  "gaugepair": {
+    "anchors": 19,
+    "aligned": 16,
+    "nearby": 19,
+    "mode": "0,0",
+    "delta": 24.84
+  },
+  "foot": {
+    "anchors": 19,
+    "aligned": 15,
+    "nearby": 18,
+    "mode": "0,0",
+    "delta": 20.9
+  },
+  "desk": {
+    "anchors": 24,
+    "aligned": 17,
+    "nearby": 19,
+    "mode": "0,0",
+    "delta": 31.74
+  },
+  "arms": {
+    "anchors": 146,
+    "aligned": 145,
+    "nearby": 146,
+    "mode": "0,0",
+    "delta": 29.66
+  },
+  "boardsl": {
+    "anchors": 1,
+    "aligned": 1,
+    "nearby": 1,
+    "mode": "0,0",
+    "delta": 24.34
+  },
+  "slip": {
+    "anchors": 5,
+    "aligned": 2,
+    "nearby": 4,
+    "mode": "0,0",
+    "delta": 25.99
+  },
+  "rearq": {
+    "anchors": 187,
+    "aligned": 181,
+    "nearby": 187,
+    "mode": "0,0",
+    "delta": 3.17
+  },
+  "tenderq": {
+    "anchors": 179,
+    "aligned": 178,
+    "nearby": 179,
+    "mode": "0,0",
+    "delta": 2.82
+  },
+  "tenderlamp": {
+    "anchors": 165,
+    "aligned": 160,
+    "nearby": 165,
+    "mode": "0,0",
+    "delta": 2.77
+  },
+  "apron": {
+    "anchors": 74,
+    "aligned": 61,
+    "nearby": 68,
+    "mode": "0,0",
+    "delta": 7.38
+  },
+  "coupling": {
+    "anchors": 72,
+    "aligned": 71,
+    "nearby": 71,
+    "mode": "0,0",
+    "delta": 9.34
+  },
+  "turnl": {
+    "anchors": 137,
+    "aligned": 126,
+    "nearby": 130,
+    "mode": "0,0",
+    "delta": 6.47
+  },
+  "lashup": {
+    "anchors": 14,
+    "aligned": 13,
+    "nearby": 13,
+    "mode": "0,0",
+    "delta": 15.77
+  },
+  "panel": {
+    "anchors": 81,
+    "aligned": 77,
+    "nearby": 79,
+    "mode": "0,0",
+    "delta": 5.58
+  },
+  "panell": {
+    "anchors": 129,
+    "aligned": 110,
+    "nearby": 110,
+    "mode": "0,0",
+    "delta": 3.07
+  },
+  "decktender": {
+    "anchors": 292,
+    "aligned": 282,
+    "nearby": 291,
+    "mode": "0,0",
+    "delta": 4.09
+  },
+  "bunker": {
+    "anchors": 106,
+    "aligned": 103,
+    "nearby": 105,
+    "mode": "0,0",
+    "delta": 4.84
+  },
+  "heap": {
+    "anchors": 19,
+    "aligned": 13,
+    "nearby": 15,
+    "mode": "0,0",
+    "delta": 10.28
+  },
+  "hatches": {
+    "anchors": 77,
+    "aligned": 74,
+    "nearby": 77,
+    "mode": "0,0",
+    "delta": 5.43
+  },
+  "single": {
+    "anchors": 88,
+    "aligned": 86,
+    "nearby": 87,
+    "mode": "0,0",
+    "delta": 4.88
+  },
+  "deckopen": {
+    "anchors": 51,
+    "aligned": 51,
+    "nearby": 51,
+    "mode": "0,0",
+    "delta": 8.43
+  },
+  "reservoir": {
+    "anchors": 19,
+    "aligned": 18,
+    "nearby": 19,
+    "mode": "0,0",
+    "delta": 23.59
+  },
+  "half": {
+    "anchors": 38,
+    "aligned": 37,
+    "nearby": 38,
+    "mode": "0,0",
+    "delta": 9.79
+  }
+}

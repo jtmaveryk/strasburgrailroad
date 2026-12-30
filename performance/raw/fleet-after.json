@@ -1,0 +1,1381 @@
+{
+  "phase": "Optimized",
+  "place": 5690559708,
+  "samples": {
+    "0": {
+      "created": [],
+      "client": [
+        {
+          "view": "engines",
+          "tri": 1157325,
+          "instances": 103385,
+          "draw": 1251,
+          "mem": 7629.35546875,
+          "frames": 212,
+          "fps": 60.30069387192544,
+          "moving": 28,
+          "peak": 23.93300086259842,
+          "p95": 17.539100721478462,
+          "rx": 14.07758903503418,
+          "median": 16.621999442577362,
+          "gpu": 1.8645760137587786,
+          "cpu": 10.942799970507622,
+          "world": 24552
+        },
+        {
+          "view": "yard",
+          "tri": 4797498,
+          "instances": 103385,
+          "draw": 2040,
+          "mem": 7621.26953125,
+          "frames": 211,
+          "fps": 60.007906774495495,
+          "moving": 28,
+          "peak": 17.818300053477287,
+          "p95": 17.33260042965412,
+          "rx": 0.5377130508422852,
+          "median": 16.645699739456177,
+          "gpu": 1.6232639318332076,
+          "cpu": 11.859800666570663,
+          "world": 24552
+        }
+      ],
+      "server": {
+        "moving95": 28,
+        "mem": 7622.69140625,
+        "movingPeak": 28,
+        "step": 16.95297844707966,
+        "heartbeatPeak": 1.7925670836120844,
+        "heartbeat95": 1.7319617327302694,
+        "contactsPeak": 187,
+        "physicsPeak": 0.7174257771112025,
+        "tx95": 0.4778714179992676,
+        "world": 56161,
+        "physics95": 0.6601996719837189,
+        "stock": [],
+        "physics": 0.5414298502728343,
+        "txPeak": 0.4843546748161316,
+        "moving": 28,
+        "contacts95": 187,
+        "contacts": 187,
+        "stepPeak": 18.06751824915409,
+        "step95": 17.691155895590782,
+        "heartbeat": 1.6025644727051258,
+        "instances": 313799,
+        "tx": 0.4143306016921997
+      }
+    },
+    "1": {
+      "created": [
+        {
+          "over32": 7,
+          "create": 1156.6562000007252,
+          "name": "N&W Class J #611",
+          "worst": 122.79802560806274
+        }
+      ],
+      "client": [
+        {
+          "view": "engines",
+          "tri": 1879303,
+          "instances": 117065,
+          "draw": 1628,
+          "mem": 7686.56640625,
+          "frames": 211,
+          "fps": 59.990581094665465,
+          "moving": 22,
+          "peak": 21.80049940943718,
+          "p95": 17.35120080411434,
+          "rx": 0.49462467432022095,
+          "median": 16.63229987025261,
+          "gpu": 2.5840960443019867,
+          "cpu": 11.986499652266502,
+          "world": 38208
+        },
+        {
+          "view": "yard",
+          "tri": 5479626,
+          "instances": 117065,
+          "draw": 2467,
+          "mem": 7691.44140625,
+          "frames": 211,
+          "fps": 60.00998394468926,
+          "moving": 22,
+          "peak": 18.413100391626358,
+          "p95": 17.56110042333603,
+          "rx": 0.5419220328330994,
+          "median": 16.60819910466671,
+          "gpu": 3.4472958650439978,
+          "cpu": 12.822399847209454,
+          "world": 38208
+        }
+      ],
+      "server": {
+        "moving95": 28,
+        "mem": 7694.3046875,
+        "movingPeak": 28,
+        "step": 16.94517582654953,
+        "heartbeatPeak": 1.629488542675972,
+        "heartbeat95": 1.5890559880062938,
+        "contactsPeak": 561,
+        "physicsPeak": 1.0027645621448755,
+        "tx95": 0.7899155020713806,
+        "world": 69829,
+        "physics95": 0.9324891143478453,
+        "stock": [
+          {
+            "total": 13668,
+            "anchored": 3,
+            "hinges": 43,
+            "welds": 5616,
+            "collidable": 72,
+            "scripts": 16,
+            "position": "-649.1717529296875, 5.222342014312744, -48.38844299316406",
+            "name": "N&W Class J #611",
+            "parts": 5649
+          }
+        ],
+        "physics": 0.7412973791360855,
+        "txPeak": 0.8877375721931458,
+        "moving": 25,
+        "contacts95": 561,
+        "contacts": 561,
+        "stepPeak": 18.889470025897026,
+        "step95": 18.00093613564968,
+        "heartbeat": 1.4952832134440541,
+        "instances": 327491,
+        "tx": 0.46935024857521057
+      }
+    },
+    "5": {
+      "created": [
+        {
+          "over32": 2,
+          "create": 536.9042000020272,
+          "name": "SRC 90 Present Day",
+          "worst": 46.08169570565224
+        },
+        {
+          "over32": 7,
+          "create": 958.2609999997658,
+          "name": "Hourly Coaches",
+          "worst": 63.760317862033844
+        },
+        {
+          "over32": 2,
+          "create": 601.9890999996278,
+          "name": "Half Hourly Coaches",
+          "worst": 61.71402707695961
+        },
+        {
+          "over32": 2,
+          "create": 570.2429999982996,
+          "name": "Santa Fe Coaches",
+          "worst": 41.10720381140709
+        }
+      ],
+      "client": [
+        {
+          "view": "engines",
+          "tri": 2188799,
+          "instances": 135629,
+          "draw": 1854,
+          "mem": 7772.46875,
+          "frames": 200,
+          "fps": 56.927438696573375,
+          "moving": 1902,
+          "peak": 19.394200295209885,
+          "p95": 18.584199249744415,
+          "rx": 0.5286287069320679,
+          "median": 17.558300867676735,
+          "gpu": 4.4383998028934,
+          "cpu": 14.926999807357788,
+          "world": 56730
+        },
+        {
+          "view": "yard",
+          "tri": 6768589,
+          "instances": 135629,
+          "draw": 4919,
+          "mem": 7755.63671875,
+          "frames": 168,
+          "fps": 47.75782414998944,
+          "moving": 1902,
+          "peak": 24.68010038137436,
+          "p95": 23.57259951531887,
+          "rx": 0.47290265560150146,
+          "median": 20.67659981548786,
+          "gpu": 6.935679819434881,
+          "cpu": 18.011100590229034,
+          "world": 56730
+        }
+      ],
+      "server": {
+        "moving95": 28,
+        "mem": 7752.82421875,
+        "movingPeak": 28,
+        "step": 16.992587596178055,
+        "heartbeatPeak": 1.8689193530008197,
+        "heartbeat95": 1.8317631911486387,
+        "contactsPeak": 2928,
+        "physicsPeak": 0.860914820805192,
+        "tx95": 0.549397885799408,
+        "world": 88345,
+        "physics95": 0.8178690331988037,
+        "stock": [
+          {
+            "total": 13668,
+            "anchored": 3,
+            "hinges": 43,
+            "welds": 5616,
+            "collidable": 72,
+            "scripts": 16,
+            "position": "-649.1717529296875, 5.222342014312744, -48.38844299316406",
+            "name": "N&W Class J #611",
+            "parts": 5649
+          },
+          {
+            "total": 4387,
+            "anchored": 0,
+            "hinges": 32,
+            "welds": 1916,
+            "collidable": 424,
+            "scripts": 2,
+            "position": "-683.4179077148438, 11.2611083984375, -23.25151824951172",
+            "name": "SRC 90 Present Day",
+            "parts": 1880
+          },
+          {
+            "total": 6037,
+            "anchored": 0,
+            "hinges": 65,
+            "welds": 1973,
+            "collidable": 447,
+            "scripts": 8,
+            "position": "156.25100708007812, 10.28499984741211, -19.650999069213867",
+            "name": "Hourly Coaches",
+            "parts": 2038
+          },
+          {
+            "total": 4379,
+            "anchored": 0,
+            "hinges": 50,
+            "welds": 1429,
+            "collidable": 332,
+            "scripts": 5,
+            "position": "293.91900634765625, 10.396000862121582, 18.988000869750977",
+            "name": "Half Hourly Coaches",
+            "parts": 1480
+          },
+          {
+            "total": 3713,
+            "anchored": 0,
+            "hinges": 41,
+            "welds": 1449,
+            "collidable": 854,
+            "scripts": 4,
+            "position": "248.5148468017578, 10.125665664672852, 36.795379638671875",
+            "name": "Santa Fe Coaches",
+            "parts": 1478
+          }
+        ],
+        "physics": 0.7148424629122019,
+        "txPeak": 0.5898615121841431,
+        "moving": 22,
+        "contacts95": 2912,
+        "contacts": 2911,
+        "stepPeak": 21.976284682750702,
+        "step95": 18.07268336415291,
+        "heartbeat": 1.6641713446006179,
+        "instances": 346052,
+        "tx": 0.4402761459350586
+      }
+    },
+    "10": {
+      "created": [
+        {
+          "over32": 0,
+          "create": 33.96309999880032,
+          "name": "BoxCar Freight Set",
+          "worst": 26.113983243703842
+        },
+        {
+          "over32": 0,
+          "create": 487.89380000016536,
+          "name": "Mixed Freight Set",
+          "worst": 28.100211173295975
+        },
+        {
+          "over32": 0,
+          "create": 42.150900000706315,
+          "name": "Empty FlatCar Freight Set Paradise",
+          "worst": 28.959544375538826
+        },
+        {
+          "over32": 0,
+          "create": 434.68920000304934,
+          "name": "Mixed Freight Set Paradise",
+          "worst": 26.95995941758156
+        },
+        {
+          "over32": 0,
+          "create": 32.38459999920451,
+          "name": "FlatCar Freight Set Paradise",
+          "worst": 22.01220951974392
+        }
+      ],
+      "client": [
+        {
+          "view": "engines",
+          "tri": 2448959,
+          "instances": 138646,
+          "draw": 2184,
+          "mem": 7758.46875,
+          "frames": 192,
+          "fps": 54.71564675687414,
+          "moving": 1899,
+          "peak": 22.325899451971054,
+          "p95": 19.45500075817108,
+          "rx": 0.420465350151062,
+          "median": 18.185600638389587,
+          "gpu": 4.869183991104364,
+          "cpu": 15.799598768353462,
+          "world": 59745
+        },
+        {
+          "view": "yard",
+          "tri": 6768120,
+          "instances": 138640,
+          "draw": 4918,
+          "mem": 7762.84375,
+          "frames": 169,
+          "fps": 48.24747343063118,
+          "moving": 1902,
+          "peak": 27.01679989695549,
+          "p95": 22.180700674653053,
+          "rx": 0.46984055638313293,
+          "median": 20.541200414299965,
+          "gpu": 6.913024000823498,
+          "cpu": 18.043100833892822,
+          "world": 59739
+        }
+      ],
+      "server": {
+        "moving95": 28,
+        "mem": 7757.9140625,
+        "movingPeak": 28,
+        "step": 16.996633261442184,
+        "heartbeatPeak": 1.801482867449522,
+        "heartbeat95": 1.7336072633042932,
+        "contactsPeak": 4181,
+        "physicsPeak": 0.8776305476203561,
+        "tx95": 0.6506562829017639,
+        "world": 94666,
+        "physics95": 0.8382176165468991,
+        "stock": [
+          {
+            "total": 13668,
+            "anchored": 3,
+            "hinges": 43,
+            "welds": 5616,
+            "collidable": 72,
+            "scripts": 16,
+            "position": "-649.1717529296875, 5.222342014312744, -48.38844299316406",
+            "name": "N&W Class J #611",
+            "parts": 5649
+          },
+          {
+            "total": 4387,
+            "anchored": 0,
+            "hinges": 32,
+            "welds": 1916,
+            "collidable": 424,
+            "scripts": 2,
+            "position": "-683.4179077148438, 11.2611083984375, -23.25151824951172",
+            "name": "SRC 90 Present Day",
+            "parts": 1880
+          },
+          {
+            "total": 6037,
+            "anchored": 0,
+            "hinges": 65,
+            "welds": 1973,
+            "collidable": 447,
+            "scripts": 8,
+            "position": "156.25100708007812, 10.28499984741211, -19.650999069213867",
+            "name": "Hourly Coaches",
+            "parts": 2038
+          },
+          {
+            "total": 4379,
+            "anchored": 0,
+            "hinges": 50,
+            "welds": 1429,
+            "collidable": 332,
+            "scripts": 5,
+            "position": "293.91900634765625, 10.396000862121582, 18.988000869750977",
+            "name": "Half Hourly Coaches",
+            "parts": 1480
+          },
+          {
+            "total": 3713,
+            "anchored": 0,
+            "hinges": 41,
+            "welds": 1449,
+            "collidable": 854,
+            "scripts": 4,
+            "position": "248.5148468017578, 10.125665664672852, 36.795379638671875",
+            "name": "Santa Fe Coaches",
+            "parts": 1478
+          },
+          {
+            "total": 480,
+            "anchored": 0,
+            "hinges": 0,
+            "welds": 164,
+            "collidable": 38,
+            "scripts": 0,
+            "position": "-1036.1317138671875, 10.809083938598633, 42.022518157958984",
+            "name": "BoxCar Freight Set",
+            "parts": 168
+          },
+          {
+            "total": 2468,
+            "anchored": 0,
+            "hinges": 0,
+            "welds": 919,
+            "collidable": 732,
+            "scripts": 2,
+            "position": "-1095.2529296875, 12.717529296875, 92.06570434570312",
+            "name": "Mixed Freight Set",
+            "parts": 947
+          },
+          {
+            "total": 392,
+            "anchored": 0,
+            "hinges": 6,
+            "welds": 102,
+            "collidable": 54,
+            "scripts": 0,
+            "position": "-16650.064453125, 18.85282325744629, 8972.078125",
+            "name": "Empty FlatCar Freight Set Paradise",
+            "parts": 111
+          },
+          {
+            "total": 2332,
+            "anchored": 0,
+            "hinges": 0,
+            "welds": 662,
+            "collidable": 435,
+            "scripts": 3,
+            "position": "-17115.982421875, 18.509361267089844, 9213.9091796875",
+            "name": "Mixed Freight Set Paradise",
+            "parts": 697
+          },
+          {
+            "total": 649,
+            "anchored": 0,
+            "hinges": 8,
+            "welds": 159,
+            "collidable": 86,
+            "scripts": 0,
+            "position": "-17137.474609375, 13.200769424438477, 9333.15625",
+            "name": "FlatCar Freight Set Paradise",
+            "parts": 171
+          }
+        ],
+        "physics": 0.738220289349556,
+        "txPeak": 0.774012565612793,
+        "moving": 25,
+        "contacts95": 4181,
+        "contacts": 4173,
+        "stepPeak": 21.98490872979164,
+        "step95": 19.039595499634743,
+        "heartbeat": 1.5611338894814253,
+        "instances": 352378,
+        "tx": 0.45992740988731384
+      }
+    },
+    "setup": [
+      22311,
+      64,
+      7600.18359375,
+      101134,
+      true,
+      "1296, 764",
+      "Enum.QualityLevel.Level21"
+    ]
+  },
+  "steady": {
+    "client": [
+      {
+        "view": "engines",
+        "tri": 2452912,
+        "instances": 138640,
+        "draw": 2185,
+        "mem": 7786.80078125,
+        "frames": 187,
+        "fps": 53.39690244986946,
+        "moving": 1899,
+        "peak": 20.6425990909338,
+        "p95": 19.85190063714981,
+        "rx": 0.539620578289032,
+        "median": 18.64200085401535,
+        "gpu": 5.242816172540188,
+        "cpu": 16.155701130628586,
+        "world": 59739
+      },
+      {
+        "view": "yard",
+        "tri": 6768910,
+        "instances": 138646,
+        "draw": 4915,
+        "mem": 7789.68359375,
+        "frames": 162,
+        "fps": 46.111821251481494,
+        "moving": 1899,
+        "peak": 27.464399114251137,
+        "p95": 23.803500458598137,
+        "rx": 0.48424676060676575,
+        "median": 21.511800587177277,
+        "gpu": 7.375840097665787,
+        "cpu": 18.78190040588379,
+        "world": 59745
+      }
+    ],
+    "server": {
+      "moving95": 28,
+      "mem": 7789.91796875,
+      "movingPeak": 28,
+      "step": 17.93777383863926,
+      "heartbeatPeak": 1.9149102736264467,
+      "heartbeat95": 1.8535492708906531,
+      "contactsPeak": 4174,
+      "physicsPeak": 0.9596588206477463,
+      "tx95": 0.9425667524337769,
+      "world": 94666,
+      "physics95": 0.9211626602336764,
+      "stock": [
+        {
+          "total": 13668,
+          "anchored": 3,
+          "hinges": 43,
+          "welds": 5616,
+          "collidable": 72,
+          "scripts": 16,
+          "position": "-649.1717529296875, 5.222342014312744, -48.38844299316406",
+          "name": "N&W Class J #611",
+          "parts": 5649
+        },
+        {
+          "total": 4387,
+          "anchored": 0,
+          "hinges": 32,
+          "welds": 1916,
+          "collidable": 424,
+          "scripts": 2,
+          "position": "-683.4179077148438, 11.2611083984375, -23.25151824951172",
+          "name": "SRC 90 Present Day",
+          "parts": 1880
+        },
+        {
+          "total": 6037,
+          "anchored": 0,
+          "hinges": 65,
+          "welds": 1973,
+          "collidable": 447,
+          "scripts": 8,
+          "position": "156.25100708007812, 10.28499984741211, -19.650999069213867",
+          "name": "Hourly Coaches",
+          "parts": 2038
+        },
+        {
+          "total": 4379,
+          "anchored": 0,
+          "hinges": 50,
+          "welds": 1429,
+          "collidable": 332,
+          "scripts": 5,
+          "position": "293.91900634765625, 10.396000862121582, 18.988000869750977",
+          "name": "Half Hourly Coaches",
+          "parts": 1480
+        },
+        {
+          "total": 3713,
+          "anchored": 0,
+          "hinges": 41,
+          "welds": 1449,
+          "collidable": 854,
+          "scripts": 4,
+          "position": "248.5148468017578, 10.125665664672852, 36.795379638671875",
+          "name": "Santa Fe Coaches",
+          "parts": 1478
+        },
+        {
+          "total": 480,
+          "anchored": 0,
+          "hinges": 0,
+          "welds": 164,
+          "collidable": 38,
+          "scripts": 0,
+          "position": "-1036.1317138671875, 10.809083938598633, 42.022518157958984",
+          "name": "BoxCar Freight Set",
+          "parts": 168
+        },
+        {
+          "total": 2468,
+          "anchored": 0,
+          "hinges": 0,
+          "welds": 919,
+          "collidable": 732,
+          "scripts": 2,
+          "position": "-1095.2529296875, 12.717529296875, 92.06570434570312",
+          "name": "Mixed Freight Set",
+          "parts": 947
+        },
+        {
+          "total": 392,
+          "anchored": 0,
+          "hinges": 6,
+          "welds": 102,
+          "collidable": 54,
+          "scripts": 0,
+          "position": "-16650.064453125, 18.85282325744629, 8972.078125",
+          "name": "Empty FlatCar Freight Set Paradise",
+          "parts": 111
+        },
+        {
+          "total": 2332,
+          "anchored": 0,
+          "hinges": 0,
+          "welds": 662,
+          "collidable": 435,
+          "scripts": 3,
+          "position": "-17115.982421875, 18.509361267089844, 9213.9091796875",
+          "name": "Mixed Freight Set Paradise",
+          "parts": 697
+        },
+        {
+          "total": 649,
+          "anchored": 0,
+          "hinges": 8,
+          "welds": 159,
+          "collidable": 86,
+          "scripts": 0,
+          "position": "-17137.474609375, 13.200769424438477, 9333.15625",
+          "name": "FlatCar Freight Set Paradise",
+          "parts": 171
+        }
+      ],
+      "physics": 0.8059883257374167,
+      "txPeak": 1.0781569480895996,
+      "moving": 22,
+      "contacts95": 4174,
+      "contacts": 4165,
+      "stepPeak": 21.084796637296677,
+      "step95": 19.265133887529373,
+      "heartbeat": 1.715902122668922,
+      "instances": 352378,
+      "tx": 0.5065927505493164
+    }
+  },
+  "integrity": {
+    "SRC 90 Present Day": {
+      "wheels": 3,
+      "anchored": 0,
+      "hinges": 32,
+      "motors": 5,
+      "mass": 1295545.3119344115,
+      "max": 692897.8125,
+      "driver": [
+        [
+          "Drive",
+          18,
+          255000000,
+          "Part",
+          11.682610511779785
+        ],
+        [
+          "GOING",
+          0,
+          255000000,
+          "Part",
+          7.42674446105957
+        ]
+      ],
+      "height": [
+        0.5184552669525146,
+        0.6894924640655518
+      ],
+      "roots": 38,
+      "loose": 0,
+      "parts": 1880
+    },
+    "Half Hourly Coaches": {
+      "wheels": 90,
+      "anchored": 0,
+      "hinges": 50,
+      "motors": 0,
+      "mass": 805834.9596862793,
+      "max": 49062.2109375,
+      "driver": [],
+      "height": [
+        0.2768986225128174,
+        3.3331525325775146
+      ],
+      "roots": 51,
+      "loose": 0,
+      "parts": 1480
+    },
+    "Hourly Coaches": {
+      "wheels": 111,
+      "anchored": 0,
+      "hinges": 65,
+      "motors": 0,
+      "mass": 1030456.8139953613,
+      "max": 70497.5390625,
+      "driver": [],
+      "height": [
+        0.39203834533691406,
+        3.3075644969940186
+      ],
+      "roots": 65,
+      "loose": 0,
+      "parts": 2038
+    },
+    "FlatCar Freight Set Paradise": {
+      "wheels": 16,
+      "anchored": 0,
+      "hinges": 8,
+      "motors": 0,
+      "mass": 1005413.78125,
+      "max": 272552.78125,
+      "driver": [],
+      "height": [
+        5.424088478088379,
+        6.184184551239014
+      ],
+      "roots": 12,
+      "loose": 0,
+      "parts": 171
+    },
+    "Mixed Freight Set Paradise": {
+      "wheels": 20,
+      "anchored": 0,
+      "hinges": 0,
+      "motors": 0,
+      "mass": 82646.12677001953,
+      "max": 15563.734375,
+      "driver": [],
+      "height": [
+        6.473233222961426,
+        6.501243591308594
+      ],
+      "roots": 35,
+      "loose": 0,
+      "parts": 697
+    },
+    "Santa Fe Coaches": {
+      "wheels": 53,
+      "anchored": 0,
+      "hinges": 41,
+      "motors": 0,
+      "mass": 354564.38122558594,
+      "max": 30712.693359375,
+      "driver": [],
+      "height": [
+        0.5808501243591309,
+        3.3845484256744385
+      ],
+      "roots": 32,
+      "loose": 0,
+      "parts": 1478
+    },
+    "Mixed Freight Set": {
+      "wheels": 16,
+      "anchored": 0,
+      "hinges": 0,
+      "motors": 0,
+      "mass": 62214.259033203125,
+      "max": 15563.734375,
+      "driver": [],
+      "height": [
+        0.7191702127456665,
+        0.7236783504486084
+      ],
+      "roots": 28,
+      "loose": 0,
+      "parts": 947
+    },
+    "BoxCar Freight Set": {
+      "wheels": 6,
+      "anchored": 0,
+      "hinges": 0,
+      "motors": 0,
+      "mass": 231588.38403320312,
+      "max": 76032.109375,
+      "driver": [],
+      "height": [
+        0.7767000198364258,
+        0.7788043022155762
+      ],
+      "roots": 4,
+      "loose": 0,
+      "parts": 168
+    },
+    "N&W Class J #611": {
+      "wheels": 16,
+      "anchored": 3,
+      "hinges": 43,
+      "motors": 4,
+      "mass": 586386.404440511,
+      "max": 368083.1875,
+      "driver": [
+        [
+          "Drive",
+          9,
+          5000000000,
+          "Drive",
+          12.91797924041748
+        ],
+        [
+          "GOING",
+          0,
+          5000000000,
+          "Drive",
+          6.5515289306640625
+        ]
+      ],
+      "height": [
+        0.8051734566688538,
+        0.9373390674591064
+      ],
+      "roots": 35,
+      "loose": 0,
+      "parts": 5649
+    },
+    "Empty FlatCar Freight Set Paradise": {
+      "wheels": 12,
+      "anchored": 0,
+      "hinges": 6,
+      "motors": 0,
+      "mass": 385442.40234375,
+      "max": 74444.859375,
+      "driver": [],
+      "height": [
+        10.311656951904297,
+        11.507976531982422
+      ],
+      "roots": 9,
+      "loose": 0,
+      "parts": 111
+    }
+  },
+  "drive": [
+    [
+      1,
+      5,
+      17.5201416015625,
+      7.423769950866699,
+      15.984230041503906,
+      -5,
+      -5,
+      -5,
+      -5,
+      -5
+    ],
+    [
+      0,
+      0,
+      19.7333984375,
+      7.425107955932617,
+      0.010759447701275349,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      -1,
+      5,
+      1.9165995121002197,
+      7.420773506164551,
+      15.972312927246094,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    [
+      0,
+      0,
+      0.32531479001045227,
+      7.421957015991211,
+      0.008025258779525757,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "mechanisms": {
+    "SRC 90 Present Day": {
+      "missing": 6,
+      "motion": 0,
+      "couplings": 0,
+      "high": "",
+      "ang": 0,
+      "hingeR": 0,
+      "vel": 0,
+      "drivers": [
+        [
+          "Locomotive",
+          "GOING",
+          "GOING",
+          "true"
+        ]
+      ]
+    },
+    "Half Hourly Coaches": {
+      "missing": 17,
+      "motion": 0,
+      "couplings": 0,
+      "high": "Meshes/Second lamp",
+      "ang": 0.02281135693192482,
+      "hingeR": 0,
+      "vel": 0.2659248113632202,
+      "drivers": [
+        [
+          "Model",
+          "nil",
+          "nil",
+          "true"
+        ],
+        [
+          "Model",
+          "nil",
+          "nil",
+          "true"
+        ],
+        [
+          "Model",
+          "nil",
+          "nil",
+          "true"
+        ],
+        [
+          "Model",
+          "nil",
+          "nil",
+          "true"
+        ],
+        [
+          "Truck",
+          "nil",
+          "nil",
+          "true"
+        ],
+        [
+          "Truck",
+          "nil",
+          "nil",
+          "true"
+        ],
+        [
+          "Truck",
+          "nil",
+          "nil",
+          "true"
+        ],
+        [
+          "Truck",
+          "nil",
+          "nil",
+          "true"
+        ],
+        [
+          "Truck",
+          "nil",
+          "nil",
+          "true"
+        ],
+        [
+          "Truck",
+          "nil",
+          "nil",
+          "true"
+        ],
+        [
+          "Truck",
+          "nil",
+          "nil",
+          "true"
+        ],
+        [
+          "Truck",
+          "nil",
+          "nil",
+          "true"
+        ],
+        [
+          "Truck",
+          "nil",
+          "nil",
+          "true"
+        ],
+        [
+          "Truck",
+          "nil",
+          "nil",
+          "true"
+        ]
+      ]
+    },
+    "Hourly Coaches": {
+      "missing": 20,
+      "motion": 0,
+      "couplings": 0,
+      "high": "",
+      "ang": 0,
+      "hingeR": 0,
+      "vel": 0,
+      "drivers": [
+        [
+          "Truck",
+          "nil",
+          "nil",
+          "true"
+        ],
+        [
+          "Truck",
+          "nil",
+          "nil",
+          "true"
+        ],
+        [
+          "Model",
+          "nil",
+          "nil",
+          "true"
+        ],
+        [
+          "Model",
+          "nil",
+          "nil",
+          "true"
+        ],
+        [
+          "Truck",
+          "nil",
+          "nil",
+          "true"
+        ],
+        [
+          "Truck",
+          "nil",
+          "nil",
+          "true"
+        ],
+        [
+          "Truck",
+          "nil",
+          "nil",
+          "true"
+        ],
+        [
+          "Truck",
+          "nil",
+          "nil",
+          "true"
+        ],
+        [
+          "Truck",
+          "nil",
+          "nil",
+          "true"
+        ],
+        [
+          "Truck",
+          "nil",
+          "nil",
+          "true"
+        ],
+        [
+          "Truck",
+          "nil",
+          "nil",
+          "true"
+        ],
+        [
+          "Truck",
+          "nil",
+          "nil",
+          "true"
+        ],
+        [
+          "Truck",
+          "nil",
+          "nil",
+          "true"
+        ],
+        [
+          "Truck",
+          "nil",
+          "nil",
+          "true"
+        ],
+        [
+          "Truck",
+          "nil",
+          "nil",
+          "true"
+        ],
+        [
+          "Truck",
+          "nil",
+          "nil",
+          "true"
+        ],
+        [
+          "Truck",
+          "nil",
+          "nil",
+          "true"
+        ],
+        [
+          "Truck",
+          "nil",
+          "nil",
+          "true"
+        ]
+      ]
+    },
+    "FlatCar Freight Set Paradise": {
+      "missing": 8,
+      "motion": 0,
+      "couplings": 0,
+      "high": "",
+      "ang": 0,
+      "hingeR": 48,
+      "vel": 0,
+      "drivers": []
+    },
+    "Mixed Freight Set Paradise": {
+      "missing": 10,
+      "motion": 0,
+      "couplings": 0,
+      "high": "",
+      "ang": 0,
+      "hingeR": 70,
+      "vel": 0,
+      "drivers": []
+    },
+    "Santa Fe Coaches": {
+      "missing": 16,
+      "motion": 0,
+      "couplings": 0,
+      "high": "",
+      "ang": 0,
+      "hingeR": 16,
+      "vel": 0,
+      "drivers": []
+    },
+    "Mixed Freight Set": {
+      "missing": 8,
+      "motion": 0,
+      "couplings": 0,
+      "high": "",
+      "ang": 0,
+      "hingeR": 56,
+      "vel": 0,
+      "drivers": []
+    },
+    "BoxCar Freight Set": {
+      "missing": 2,
+      "motion": 0,
+      "couplings": 0,
+      "high": "",
+      "ang": 0,
+      "hingeR": 0,
+      "vel": 0,
+      "drivers": []
+    },
+    "N&W Class J #611": {
+      "missing": 2,
+      "motion": 0,
+      "couplings": 0,
+      "high": "",
+      "ang": 0,
+      "hingeR": 0,
+      "vel": 0,
+      "drivers": [
+        [
+          "Engine",
+          "GOING",
+          "GOING",
+          "true"
+        ]
+      ]
+    },
+    "Empty FlatCar Freight Set Paradise": {
+      "missing": 6,
+      "motion": 0,
+      "couplings": 0,
+      "high": "",
+      "ang": 0,
+      "hingeR": 36,
+      "vel": 0,
+      "drivers": []
+    }
+  },
+  "details": [
+    {
+      "view": "shed",
+      "tri": 1932075,
+      "instances": 138646,
+      "draw": 1887,
+      "mem": 7765.515625,
+      "frames": 188,
+      "fps": 53.44807012263963,
+      "moving": 1902,
+      "peak": 21.500399336218834,
+      "p95": 20.44920064508915,
+      "rx": 0.4513501226902008,
+      "median": 18.588000908493996,
+      "gpu": 5.154944024980068,
+      "cpu": 16.05299860239029,
+      "world": 59745
+    },
+    {
+      "view": "platform",
+      "tri": 2726736,
+      "instances": 138646,
+      "draw": 3648,
+      "mem": 7775.8203125,
+      "frames": 211,
+      "fps": 60.004266748785675,
+      "moving": 1899,
+      "peak": 23.854000493884087,
+      "p95": 18.346000462770462,
+      "rx": 0.44378823041915894,
+      "median": 16.747400164604187,
+      "gpu": 1.5760640380904078,
+      "cpu": 13.129500672221184,
+      "world": 59745
+    },
+    {
+      "view": "yard",
+      "tri": 6751436,
+      "instances": 138640,
+      "draw": 4896,
+      "mem": 7782.10546875,
+      "frames": 165,
+      "fps": 46.95404562429216,
+      "moving": 1899,
+      "peak": 25.19500069320202,
+      "p95": 22.85899966955185,
+      "rx": 0.44191911816596985,
+      "median": 21.22809924185276,
+      "gpu": 7.297824136912823,
+      "cpu": 18.648898229002953,
+      "world": 59739
+    }
+  ],
+  "detailNote": "Ten updated models on the latest scenery after the Station 2 wheel alignment, with automatic truck parking enabled. Shadow and streaming state can vary.",
+  "catalogNote": "The full 101-model library in ServerStorage includes 18 unlisted templates without Track values. 83 rebuilt templates back all 86 connected choices.",
+  "version": 6085,
+  "catalog": {
+    "unaddressed": [
+      "Cagney #3",
+      "Coach No.59 \"Grasshopper Level\"",
+      "Coach No.62 \"Gobblers Knob\"",
+      "Coach No.65 \"Walnut Hollow\"",
+      "Coach No.70 \"Cherry Crest\"",
+      "Coach No.72 \"Mill Creek\"",
+      "Coach No.72 \"Mill Creek\"",
+      "Coach No.96 \"William McFarlan\"",
+      "Coach No.96 \"William McFarlan\"",
+      "Coaches",
+      "Combine No.60 \"Donald E.L. Hallock\"",
+      "Combine No.60 \"Donald E.L. Hallock\"",
+      "Open Car  #73 \"Pleasant  View\"",
+      "Open Car #99 \"Valley View\"",
+      "Open Car #99 \"Valley View\"",
+      "PRR Business Coach",
+      "SRC Vintage Set \"Rutland 9194\" Boxcar",
+      "Strasburg Thomas"
+    ],
+    "ids": 83,
+    "missing": [],
+    "unavailable": 1,
+    "refs": 86,
+    "models": 101,
+    "duplicate": [],
+    "clientCatalog": 63,
+    "counts": {
+      "shadow": 48094,
+      "Precise": 3814,
+      "ModuleScript": 12,
+      "Automatic": 34212,
+      "welds": 953,
+      "sources": 901,
+      "colPreciseConvexDecomposition": 1,
+      "query": 76051,
+      "noCollision": 24,
+      "shadowLight": 140,
+      "collision": 19966,
+      "parts": 113403,
+      "lights": 749,
+      "touch": 51664,
+      "Script": 509,
+      "incompleteWeld": 17,
+      "seat": 984,
+      "LocalScript": 119,
+      "hinges": 2626,
+      "emitters": 1198,
+      "axles": 839,
+      "colBox": 1431,
+      "muted": 205,
+      "colHull": 1669,
+      "instances": 164514,
+      "colDefault": 34925,
+      "sound": 1152,
+      "motors": 234
+    },
+    "unlistedIds": [
+      "stock-005",
+      "stock-006",
+      "stock-007",
+      "stock-008",
+      "stock-009",
+      "stock-010",
+      "stock-011",
+      "stock-012",
+      "stock-013",
+      "stock-014",
+      "stock-015",
+      "stock-016",
+      "stock-044",
+      "stock-045",
+      "stock-046",
+      "stock-055",
+      "stock-089",
+      "stock-095"
+    ],
+    "tags": {
+      "RouteFlag": 2,
+      "RailFineDetail": 47515,
+      "RailRolling": 164,
+      "RailFestoon": 741,
+      "InitialMaterial_Enum.Material.Metal": 2,
+      "RailTicketDoor": 3,
+      "RailSteam": 1166,
+      "ThreeDTextObjectBoundingBox": 2,
+      "RailPennant": 68,
+      "RailDownlight": 609
+    }
+  }
+}

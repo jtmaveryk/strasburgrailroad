@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Visual comparison · Strasburg Rail Road</title>
+<style>
+:root {
+  --pine:#113f37; --paper:#f6f4ec; --ink:#18342f; --muted:#52615c;
+  --rule:#cfd5ca; --brass:#ebc985; --focus:#aa4d0d; --ratio:1.696335;
+  color:var(--ink); background:var(--paper);
+  font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-variant-numeric:tabular-nums;
+}
+* { box-sizing:border-box }
+body,h1,p,figure { margin:0 }
+button,select,input { font:inherit; color:inherit; cursor:pointer }
+button,select { border:0; background:transparent }
+button { min-height:44px; font-weight:600 }
+button:disabled,input:disabled { cursor:default }
+button:disabled { opacity:.55 }
+:focus-visible { outline:3px solid var(--focus); outline-offset:3px }
+[hidden] { display:none!important }
+.sr {
+  position:absolute; width:1px; height:1px; padding:0; margin:-1px;
+  overflow:hidden; clip-path:inset(50%); white-space:nowrap; border:0;
+}
+header { background:var(--pine); color:white; border-top:3px solid var(--brass) }
+.mast,.tools,.legend,.choose,.modes,.brand,.step,.grip {
+  display:flex; align-items:center;
+}
+.mast,.tools,.legend { justify-content:space-between }
+.mast { max-width:1352px; padding:12px 28px; margin:auto; gap:14px }
+.brand { gap:12px }
+.brand svg { color:var(--brass); flex:none }
+.rail { font-size:.7rem; font-weight:700; text-transform:uppercase; letter-spacing:.17em; color:#f1d79e }
+h1 { font:400 1.43rem/1.2 Georgia,serif }
+.mast a { color:white; font-size:.9rem; text-decoration:underline; text-underline-offset:4px }
+.mast a:focus-visible { outline-color:var(--brass) }
+main {
+  width:min(1296px,calc(100% - 48px)); margin-inline:auto;
+  max-width:max(740px,calc((100vh - 225px) * var(--ratio)));
+  max-width:max(740px,calc((100svh - 225px) * var(--ratio)));
+}
+.tools { gap:16px; padding:16px 0 }
+.choose { gap:4px; min-width:0 }
+.step {
+  justify-content:center; width:44px; padding:0; flex:none;
+  background:#fffefa; border:1px solid var(--rule); border-radius:7px;
+}
+.step:enabled:hover,.modes button[aria-pressed="false"]:enabled:hover { background:#e8ede7 }
+.counter { font-size:.8rem; color:var(--muted); margin-inline:8px; white-space:nowrap }
+.picker { position:relative; min-width:0 }
+.picker select {
+  display:block; appearance:none; -webkit-appearance:none; padding:6px 27px 6px 3px;
+  min-height:44px; max-width:100%; font:400 clamp(1.3rem,2vw,1.75rem)/1.2 Georgia,serif;
+  text-overflow:ellipsis; border-radius:4px;
+}
+.picker select:hover { text-decoration:underline; text-underline-offset:5px }
+.picker svg { position:absolute; right:4px; top:50%; transform:translateY(-50%); pointer-events:none }
+option { font:1rem system-ui,sans-serif; background:white; color:var(--ink) }
+.modes {
+  flex:none; gap:2px; padding:3px; background:#fffefa;
+  border:1px solid var(--rule); border-radius:9px;
+}
+.modes button { min-height:40px; padding:0 15px; font-size:.89rem; border-radius:6px }
+.modes button[aria-pressed="true"] { background:var(--pine); color:white }
+figure { --share:50%; overflow:hidden; border-radius:9px; box-shadow:0 2px 8px #14362a17 }
+.stage {
+  position:relative; isolation:isolate; aspect-ratio:1296 / 764;
+  background:#111e1d; color:white; overflow:hidden; user-select:none;
+}
+.layers,.layers img,.drag,.handle,.pending { position:absolute; inset:0; width:100%; height:100% }
+.layers img { display:block; object-fit:contain; background:#111e1d; pointer-events:none }
+.layers .converted {
+  -webkit-clip-path:inset(0 0 0 var(--share));
+  clip-path:inset(0 0 0 var(--share));
+}
+.drag {
+  display:block; -webkit-appearance:none; appearance:none; margin:0; padding:0; border:0;
+  opacity:0; cursor:ew-resize; touch-action:pan-y; direction:ltr; writing-mode:horizontal-tb; z-index:2;
+}
+.drag::-webkit-slider-runnable-track { width:100%; height:100% }
+.drag::-webkit-slider-thumb { -webkit-appearance:none; appearance:none; height:100%; width:1px }
+.drag::-moz-range-track { width:100%; height:100% }
+.drag::-moz-range-thumb { width:1px; height:100%; border:0 }
+.handle { pointer-events:none; z-index:1 }
+.handle::before {
+  content:""; position:absolute; top:0; bottom:0; width:2px; left:var(--share);
+  transform:translateX(-50%); background:white; box-shadow:0 0 0 1px #091c1766;
+}
+.grip {
+  position:absolute; left:var(--share); top:50%; transform:translate(-50%,-50%);
+  width:42px; height:42px; color:white; background:var(--pine); border:2px solid white;
+  border-radius:50%; justify-content:center; box-shadow:0 2px 8px #0005;
+}
+.drag:hover + .handle .grip,.drag:active + .handle .grip { background:#206c5b }
+.drag:focus-visible ~ .ring {
+  position:absolute; inset:3px; border:3px solid #ffdd85; outline:2px solid #182525;
+  pointer-events:none; z-index:3; border-radius:6px;
+}
+.pending {
+  display:grid; place-items:center; padding:20px; text-align:center;
+  background:#111e1d; color:#f7f6f0;
+}
+.legend {
+  gap:6px; padding:10px 16px; background:#142f2b; color:#dce9e4; font-size:.82rem;
+}
+.legend strong { color:white; font-weight:600 }
+.legend span { min-width:9em }
+.legend span:last-child { text-align:right }
+.legend b { color:var(--brass); font-weight:600; padding-inline-start:4px }
+.note { font-size:.88rem; color:var(--muted); text-align:center; padding:12px 0 16px }
+#warning { margin:10px 0 0; color:#842e17; font-weight:500; font-size:.9rem }
+@media(max-width:800px) {
+  main { width:calc(100% - 24px) }
+  .mast { padding:11px 14px }
+  .tools { gap:10px; flex-wrap:wrap; padding:12px 0 }
+  .choose { flex:1 1 330px }
+  .picker { flex:1 }
+  .picker select { width:100% }
+  .modes { flex:1 1 288px }
+  .modes button { flex:auto }
+  .legend { padding:10px 12px }
+}
+@media(max-width:600px) {
+  .brand { gap:8px }
+  .brand svg { display:none }
+  .rail { font-size:.62rem; letter-spacing:.11em }
+  h1 { font-size:1.26rem }
+  .mast a { font-size:.82rem }
+  .step { width:40px }
+  .counter { margin-inline:4px }
+  .legend { font-size:.77rem; flex-wrap:wrap }
+  .legend span { min-width:0 }
+  .legend .hint { order:1; width:100%; text-align:center; font-size:.75rem }
+  .note { font-size:.82rem }
+  .grip { width:36px; height:36px }
+}
+@media(max-width:385px) {
+  .counter { display:none }
+  .picker select { font-size:1.15rem }
+  .modes button { padding:0 9px }
+}
+@media(forced-colors:active) {
+  button { border:1px solid ButtonText }
+  .modes button[aria-pressed="true"] { outline:2px solid Highlight }
+  .handle::before { background:Highlight }
+  .drag:focus-visible ~ .ring { border-color:Highlight }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="mast">
+    <div class="brand">
+      <svg aria-hidden="true" width="42" height="42" viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="2.4">
+        <circle cx="30" cy="30" r="25"/><circle cx="30" cy="30" r="21"/>
+        <path d="M30 9v42M9 30h42M15 15l30 30M15 45l30-30M4 55h52"/>
+        <circle cx="30" cy="30" r="6" fill="#113f37"/><path d="M30 30h27" stroke-width="4"/>
+      </svg>
+      <div><div class="rail">Strasburg Rail Road</div><h1>Visual comparison</h1></div>
+    </div>
+    <a href="../REPORT.md">Performance report</a>
+  </div>
+</header>
+<main>
+  <div class="tools">
+    <div class="choose">
+      <button class="step" id="prev" type="button" aria-label="Previous view" title="Previous view">
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="m13 4-6 6 6 6"/></svg>
+      </button>
+      <button class="step" id="next" type="button" aria-label="Next view" title="Next view">
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="m7 4 6 6-6 6"/></svg>
+      </button>
+      <span class="counter" id="counter" aria-hidden="true"></span>
+      <div class="picker">
+        <label class="sr" for="view">Camera view</label>
+        <select id="view">
+          <option value="number90">SRC No. 90</option>
+          <option value="sand90">No. 90 sand dome</option>
+          <option value="number475">N&amp;W No. 475</option>
+          <option value="class611">N&amp;W Class J No. 611</option>
+          <option value="cagney">Cagney No. 3</option>
+          <option value="coach59">Coach No. 59 armrests</option>
+          <option value="coach65">Coach No. 65</option>
+          <option value="hopperlit">N&amp;W coal hopper</option>
+          <option value="hopper">Hopper side detail</option>
+          <option value="museum90">Museum No. 90</option>
+          <option value="prrk4">PRR 3730 K4</option>
+          <option value="prr9331">PRR 9331</option>
+          <option value="flat">Flatcar detail</option>
+          <option value="santa-fe">Santa Fe coach detail</option>
+        </select>
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 7 6 6 6-6"/></svg>
+      </div>
+    </div>
+    <div class="modes" role="group" aria-label="Comparison mode">
+      <button type="button" id="original" aria-pressed="false" disabled>Original</button>
+      <button type="button" id="split" aria-pressed="true" disabled>Split</button>
+      <button type="button" id="converted" aria-pressed="false" disabled>Converted</button>
+    </div>
+  </div>
+  <figure id="comparison" aria-labelledby="subject">
+    <figcaption class="sr" id="subject"></figcaption>
+    <div class="stage" id="stage" aria-busy="true">
+      <div class="layers" id="layers"></div>
+      <input type="range" class="drag" id="divider" min="0" max="100" step="1" value="50"
+        aria-label="Original image share" aria-describedby="instructions" disabled>
+      <div class="handle" id="handle" aria-hidden="true" hidden>
+        <span class="grip">
+          <svg width="26" height="20" viewBox="0 0 26 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="m8 5-5 5 5 5m10-10 5 5-5 5"/>
+          </svg>
+        </span>
+      </div>
+      <div class="ring" aria-hidden="true"></div>
+      <p class="pending" id="pending">Loading images…</p>
+    </div>
+    <div class="legend" aria-hidden="true">
+      <span><strong>Original</strong> <b id="left"></b></span>
+      <span class="hint" id="hint">Drag the divider or use ← →</span>
+      <span><strong>Converted</strong> <b id="right"></b></span>
+    </div>
+  </figure>
+  <p id="instructions" class="sr">Original is on the left and converted is on the right. Use the left and right arrows to move the divider. Home shows only the converted image. End shows only the original.</p>
+  <p id="status" class="sr" role="status" aria-atomic="true"></p>
+  <p id="warning" hidden></p>
+  <noscript><p>Enable JavaScript to compare the local images.</p></noscript>
+  <p class="note">Steam, grass and light can vary between captures.</p>
+</main>
+<script>
+"use strict";
+const byId = id => document.getElementById(id);
+const view = byId("view"), slider = byId("divider"), stage = byId("stage");
+const layers = byId("layers"), pending = byId("pending"), warning = byId("warning");
+const original = byId("original"), converted = byId("converted"), split = byId("split");
+let generation = 0, preferred = 50, lastSplit = 50;
+
+function show(share, remember = true) {
+  if (remember) preferred = share;
+  if (share > 0 && share < 100) lastSplit = share;
+  slider.value = share;
+  slider.setAttribute("aria-valuetext", share + "% original, " + (100 - share) + "% converted");
+  byId("comparison").style.setProperty("--share", share + "%");
+  byId("left").textContent = share + "%";
+  byId("right").textContent = (100 - share) + "%";
+  byId("handle").hidden = share === 0 || share === 100;
+  original.setAttribute("aria-pressed", share === 100);
+  converted.setAttribute("aria-pressed", share === 0);
+  split.setAttribute("aria-pressed", share > 0 && share < 100);
+  for (const image of layers.children) {
+    image.setAttribute("aria-hidden", image.className === "converted" ? share === 100 : share === 0);
+  }
+}
+
+function load(file, label, kind) {
+  return new Promise(resolve => {
+    const image = new Image();
+    image.className = kind;
+    image.alt = label + ", " + kind;
+    image.draggable = false;
+    image.onload = () => resolve(image);
+    image.onerror = () => resolve(null);
+    image.src = file;
+  });
+}
+
+async function selectView(index) {
+  const ticket = ++generation;
+  const count = view.options.length;
+  view.selectedIndex = (index + count) % count;
+  const option = view.options[view.selectedIndex];
+  const label = option.textContent, name = option.value;
+  const position = view.selectedIndex + 1;
+  const files = [name + "-before.jpg", name + "-after.jpg"];
+  byId("counter").textContent = String(position).padStart(2, "0") + " / " + String(count).padStart(2, "0");
+  byId("subject").textContent = label;
+  stage.setAttribute("aria-busy", "true");
+  layers.replaceChildren();
+  original.disabled = converted.disabled = split.disabled = slider.disabled = true;
+  byId("handle").hidden = true;
+  byId("left").textContent = byId("right").textContent = byId("hint").textContent = "";
+  warning.hidden = true;
+  pending.hidden = false;
+  pending.textContent = "Loading " + label + "…";
+
+  const images = await Promise.all([load(files[0], label, "original"), load(files[1], label, "converted")]);
+  // A newer selection may finish before an earlier pair.
+  if (ticket !== generation) return;
+  const [before, after] = images;
+  const reference = before || after;
+  const missing = files.filter((file, i) => !images[i]);
+  let message = missing.length ? "Could not load " + missing.join(" and ") + "." : "";
+  if (reference) {
+    const w = reference.naturalWidth, h = reference.naturalHeight;
+    stage.style.aspectRatio = w + " / " + h;
+    document.documentElement.style.setProperty("--ratio", String(w / h));
+    if (before && after && w * after.naturalHeight !== h * after.naturalWidth) {
+      message = "The image proportions differ. Both images are centered without cropping.";
+    }
+    layers.replaceChildren(...images.filter(Boolean));
+    pending.hidden = true;
+    original.disabled = !before;
+    converted.disabled = !after;
+    split.disabled = slider.disabled = !before || !after;
+    byId("hint").textContent = slider.disabled ? "One image available" : "Drag the divider or use ← →";
+    show(!before ? 0 : !after ? 100 : preferred, false);
+  } else {
+    pending.textContent = label + " is unavailable.";
+  }
+  warning.textContent = message;
+  warning.hidden = !message;
+  stage.setAttribute("aria-busy", "false");
+  byId("status").textContent = label + ", view " + position + " of " + count + ". " + message;
+}
+
+slider.addEventListener("input", () => show(slider.valueAsNumber));
+original.addEventListener("click", () => show(100));
+converted.addEventListener("click", () => show(0));
+split.addEventListener("click", () => show(preferred === lastSplit ? 50 : lastSplit));
+view.addEventListener("change", () => selectView(view.selectedIndex));
+byId("prev").addEventListener("click", () => selectView(view.selectedIndex - 1));
+byId("next").addEventListener("click", () => selectView(view.selectedIndex + 1));
+selectView(0);
+</script>
+</body>
+</html>

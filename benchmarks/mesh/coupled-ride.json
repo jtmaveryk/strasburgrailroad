@@ -1,0 +1,2589 @@
+{
+  "placeId": 5690559708,
+  "date": "2026-12-19",
+  "source": "CoupledRide.luau",
+  "candidate": "RideBalance.luau",
+  "environment": "Studio Play Server. One player outside the test lane. Original active templates in ServerStorage. Disposable copies only.",
+  "engine": "SRC 90 Present Day, stock-083",
+  "cars": {
+    "stock-026": "Half Hourly Coaches, Cherry Crest",
+    "stock-029": "Hourly Coaches, Walnut Hollow",
+    "stock-056": "Pennsylvania Coach Set, PRR Passenger Coach 3701",
+    "stock-028": "Hopper Freight, CEFX 3 bay round hatch"
+  },
+  "variants": {
+    "control": "Original physical properties",
+    "balanced": "Passenger cars shift up to 3% of each ballast into the same truck’s wheels and suppress wheel rebound. Hopper shifts 35% of one elevated, hidden collider mass to two truck holders.",
+    "rebound": "Suppress passenger wheel rebound only",
+    "light": "1% shift and passenger wheel rebound suppression"
+  },
+  "method": [
+    "One original car per trial on the clear Station 2 straight. No. 90 backed up under motor power, the normal touch handlers closed its tender rope, and the engine accelerated through notches 1, 2 and 3. No forced rail alignment or velocity injection after spawning.",
+    "Server calls delivered the same values as the cab to GOING and Locotrol with no driver or UI interaction. Zero requested speed with torque produced the stop. No. 90 has no independent Br consumer in the tested stock.",
+    "Cruise lasted 2.5 simulated seconds. Slow frames count simulation intervals above 33.33 ms across the full run. A passing run continued to hold the coupled rope after both vehicles were quiet.",
+    "Measurements are short and depend on this track, engine, car, speed and server ownership. Full consists, curved switches, other speeds, mobile clients and live server latency were not tested here."
+  ],
+  "metrics": {
+    "rider": "Cruise RMS transverse and vertical speed in studs/s, measured 2.2 studs above two separated seats or above a heavy body part when seats are absent.",
+    "p95": "95th percentile reference speed across sampled points in each cruise",
+    "roll": "RMS body roll rate in degrees/s during cruise",
+    "notch1": "RMS reference speed in the first second of forward acceleration",
+    "carSpeed": "Car longitudinal velocity averaged over cruise in studs/s",
+    "approachSpeed": "Engine longitudinal speed when zero speed was requested in studs/s",
+    "engineStop": "Peak engine forward displacement after zero-speed command in studs",
+    "carStop": "Peak car forward displacement after zero-speed command in studs",
+    "seconds": "Time until both engine and car were below 0.4 stud/s longitudinally for 0.4 s, excluding that confirmation interval.",
+    "gap": "Largest distance in studs between coupler attachments while coupled",
+    "drift": "Peak lateral offset of the engine proxy or coupling center in studs",
+    "after": "Reference RMS speed during the final 0.65 s hold in studs/s",
+    "drop": "Maximum absolute wheel height change from settled height in studs",
+    "summary": "Each array contains the mean of the run-level metric, its signed difference from the mean control, and its signed percent change from control. n is the number of paired-set runs per variant."
+  },
+  "summary": {
+    "stock-026": {
+      "control": {
+        "n": 2,
+        "longFrames": 1,
+        "rider": [
+          0.32173,
+          0,
+          0
+        ],
+        "p95": [
+          0.67575,
+          0,
+          0
+        ],
+        "roll": [
+          1.24073,
+          0,
+          0
+        ],
+        "notch1": [
+          0.91818,
+          0,
+          0
+        ],
+        "carSpeed": [
+          21.50017,
+          0,
+          0
+        ],
+        "approachSpeed": [
+          21.57531,
+          0,
+          0
+        ],
+        "engineStop": [
+          4.23582,
+          0,
+          0
+        ],
+        "carStop": [
+          6.24469,
+          0,
+          0
+        ],
+        "seconds": [
+          0.7,
+          0,
+          0
+        ],
+        "gap": [
+          1.03143,
+          0,
+          0
+        ],
+        "drift": [
+          0.32313,
+          0,
+          0
+        ],
+        "after": [
+          0.10585,
+          0,
+          0
+        ],
+        "drop": [
+          0.15283,
+          0,
+          0
+        ]
+      },
+      "balanced": {
+        "n": 2,
+        "longFrames": 0,
+        "rider": [
+          0.14556,
+          -0.17616,
+          -55
+        ],
+        "p95": [
+          0.17074,
+          -0.50502,
+          -75
+        ],
+        "roll": [
+          0.61633,
+          -0.6244,
+          -50
+        ],
+        "notch1": [
+          0.17966,
+          -0.73852,
+          -80
+        ],
+        "carSpeed": [
+          21.50077,
+          0.0006,
+          0
+        ],
+        "approachSpeed": [
+          21.50956,
+          -0.06575,
+          0
+        ],
+        "engineStop": [
+          4.20164,
+          -0.03418,
+          -1
+        ],
+        "carStop": [
+          6.12248,
+          -0.12221,
+          -2
+        ],
+        "seconds": [
+          0.41667,
+          -0.28333,
+          -40
+        ],
+        "gap": [
+          1.04459,
+          0.01316,
+          1
+        ],
+        "drift": [
+          0.33445,
+          0.01132,
+          4
+        ],
+        "after": [
+          0.02524,
+          -0.08061,
+          -76
+        ],
+        "drop": [
+          0.03816,
+          -0.11466,
+          -75
+        ]
+      },
+      "rebound": {
+        "n": 2,
+        "longFrames": 0,
+        "rider": [
+          0.25289,
+          -0.06884,
+          -21
+        ],
+        "p95": [
+          0.54568,
+          -0.13008,
+          -19
+        ],
+        "roll": [
+          1.04143,
+          -0.1993,
+          -16
+        ],
+        "notch1": [
+          0.56651,
+          -0.35167,
+          -38
+        ],
+        "carSpeed": [
+          21.50031,
+          0.00014,
+          0
+        ],
+        "approachSpeed": [
+          21.51975,
+          -0.05556,
+          0
+        ],
+        "engineStop": [
+          4.20702,
+          -0.02881,
+          -1
+        ],
+        "carStop": [
+          6.15387,
+          -0.09082,
+          -1
+        ],
+        "seconds": [
+          2.325,
+          1.625,
+          232
+        ],
+        "gap": [
+          1.04617,
+          0.01474,
+          1
+        ],
+        "drift": [
+          0.32318,
+          0.00005,
+          0
+        ],
+        "after": [
+          0.11175,
+          0.0059,
+          6
+        ],
+        "drop": [
+          0.131,
+          -0.02183,
+          -14
+        ]
+      },
+      "light": {
+        "n": 2,
+        "longFrames": 0,
+        "rider": [
+          0.25527,
+          -0.06645,
+          -21
+        ],
+        "p95": [
+          0.59897,
+          -0.07678,
+          -11
+        ],
+        "roll": [
+          1.05584,
+          -0.18489,
+          -15
+        ],
+        "notch1": [
+          0.28321,
+          -0.63497,
+          -69
+        ],
+        "carSpeed": [
+          21.50548,
+          0.00531,
+          0
+        ],
+        "approachSpeed": [
+          21.59194,
+          0.01663,
+          0
+        ],
+        "engineStop": [
+          4.20679,
+          -0.02904,
+          -1
+        ],
+        "carStop": [
+          6.18015,
+          -0.06454,
+          -1
+        ],
+        "seconds": [
+          0.4,
+          -0.3,
+          -43
+        ],
+        "gap": [
+          1.04317,
+          0.01174,
+          1
+        ],
+        "drift": [
+          0.3186,
+          -0.00453,
+          -1
+        ],
+        "after": [
+          0.05086,
+          -0.05499,
+          -52
+        ],
+        "drop": [
+          0.04431,
+          -0.10851,
+          -71
+        ]
+      }
+    },
+    "stock-029": {
+      "control": {
+        "n": 1,
+        "longFrames": 1,
+        "rider": [
+          0.2949,
+          0,
+          0
+        ],
+        "p95": [
+          0.66946,
+          0,
+          0
+        ],
+        "roll": [
+          1.16348,
+          0,
+          0
+        ],
+        "notch1": [
+          0.5869,
+          0,
+          0
+        ],
+        "carSpeed": [
+          21.50507,
+          0,
+          0
+        ],
+        "approachSpeed": [
+          21.59649,
+          0,
+          0
+        ],
+        "engineStop": [
+          4.18927,
+          0,
+          0
+        ],
+        "carStop": [
+          6.19142,
+          0,
+          0
+        ],
+        "seconds": [
+          0.68333,
+          0,
+          0
+        ],
+        "gap": [
+          1.0461,
+          0,
+          0
+        ],
+        "drift": [
+          0.32115,
+          0,
+          0
+        ],
+        "after": [
+          0.10252,
+          0,
+          0
+        ],
+        "drop": [
+          0.12728,
+          0,
+          0
+        ]
+      },
+      "balanced": {
+        "n": 1,
+        "longFrames": 0,
+        "rider": [
+          0.1637,
+          -0.1312,
+          -44
+        ],
+        "p95": [
+          0.28247,
+          -0.38698,
+          -58
+        ],
+        "roll": [
+          0.63338,
+          -0.5301,
+          -46
+        ],
+        "notch1": [
+          0.16578,
+          -0.42112,
+          -72
+        ],
+        "carSpeed": [
+          21.51011,
+          0.00505,
+          0
+        ],
+        "approachSpeed": [
+          21.59694,
+          0.00046,
+          0
+        ],
+        "engineStop": [
+          4.22961,
+          0.04034,
+          1
+        ],
+        "carStop": [
+          6.1893,
+          -0.00212,
+          0
+        ],
+        "seconds": [
+          0.3875,
+          -0.29583,
+          -43
+        ],
+        "gap": [
+          1.02457,
+          -0.02154,
+          -2
+        ],
+        "drift": [
+          0.32052,
+          -0.00063,
+          0
+        ],
+        "after": [
+          0.02636,
+          -0.07616,
+          -74
+        ],
+        "drop": [
+          0.03071,
+          -0.09657,
+          -76
+        ]
+      }
+    },
+    "stock-056": {
+      "control": {
+        "n": 1,
+        "longFrames": 0,
+        "rider": [
+          0.25276,
+          0,
+          0
+        ],
+        "p95": [
+          0.53896,
+          0,
+          0
+        ],
+        "roll": [
+          1.30862,
+          0,
+          0
+        ],
+        "notch1": [
+          0.38008,
+          0,
+          0
+        ],
+        "carSpeed": [
+          21.50239,
+          0,
+          0
+        ],
+        "approachSpeed": [
+          21.56322,
+          0,
+          0
+        ],
+        "engineStop": [
+          4.31625,
+          0,
+          0
+        ],
+        "carStop": [
+          6.30199,
+          0,
+          0
+        ],
+        "seconds": [
+          0.6,
+          0,
+          0
+        ],
+        "gap": [
+          1.03884,
+          0,
+          0
+        ],
+        "drift": [
+          0.32405,
+          0,
+          0
+        ],
+        "after": [
+          0.22367,
+          0,
+          0
+        ],
+        "drop": [
+          0.15164,
+          0,
+          0
+        ]
+      },
+      "balanced": {
+        "n": 1,
+        "longFrames": 0,
+        "rider": [
+          0.09608,
+          -0.15668,
+          -62
+        ],
+        "p95": [
+          0.16302,
+          -0.37594,
+          -70
+        ],
+        "roll": [
+          0.62532,
+          -0.68329,
+          -52
+        ],
+        "notch1": [
+          0.12804,
+          -0.25204,
+          -66
+        ],
+        "carSpeed": [
+          21.50345,
+          0.00106,
+          0
+        ],
+        "approachSpeed": [
+          21.50539,
+          -0.05783,
+          0
+        ],
+        "engineStop": [
+          4.17105,
+          -0.1452,
+          -3
+        ],
+        "carStop": [
+          6.13776,
+          -0.16423,
+          -3
+        ],
+        "seconds": [
+          0.4,
+          -0.2,
+          -33
+        ],
+        "gap": [
+          1.00907,
+          -0.02977,
+          -3
+        ],
+        "drift": [
+          0.31936,
+          -0.00469,
+          -1
+        ],
+        "after": [
+          0.0266,
+          -0.19706,
+          -88
+        ],
+        "drop": [
+          0.033,
+          -0.11864,
+          -78
+        ]
+      }
+    },
+    "stock-028": {
+      "control": {
+        "n": 2,
+        "longFrames": 2,
+        "rider": [
+          0.69161,
+          0,
+          0
+        ],
+        "p95": [
+          1.05668,
+          0,
+          0
+        ],
+        "roll": [
+          2.85644,
+          0,
+          0
+        ],
+        "notch1": [
+          0.21598,
+          0,
+          0
+        ],
+        "carSpeed": [
+          21.50964,
+          0,
+          0
+        ],
+        "approachSpeed": [
+          21.44215,
+          0,
+          0
+        ],
+        "engineStop": [
+          3.99818,
+          0,
+          0
+        ],
+        "carStop": [
+          5.77032,
+          0,
+          0
+        ],
+        "seconds": [
+          0.5,
+          0,
+          0
+        ],
+        "gap": [
+          1.03216,
+          0,
+          0
+        ],
+        "drift": [
+          0.32093,
+          0,
+          0
+        ],
+        "after": [
+          0.00441,
+          0,
+          0
+        ],
+        "drop": [
+          0.04759,
+          0,
+          0
+        ]
+      },
+      "balanced": {
+        "n": 2,
+        "longFrames": 0,
+        "rider": [
+          0.62009,
+          -0.07153,
+          -10
+        ],
+        "p95": [
+          0.97347,
+          -0.0832,
+          -8
+        ],
+        "roll": [
+          0.37148,
+          -2.48496,
+          -87
+        ],
+        "notch1": [
+          0.24735,
+          0.03136,
+          15
+        ],
+        "carSpeed": [
+          21.48553,
+          -0.02412,
+          0
+        ],
+        "approachSpeed": [
+          21.49285,
+          0.05069,
+          0
+        ],
+        "engineStop": [
+          4.11151,
+          0.11333,
+          3
+        ],
+        "carStop": [
+          5.73003,
+          -0.04029,
+          -1
+        ],
+        "seconds": [
+          0.51667,
+          0.01667,
+          3
+        ],
+        "gap": [
+          1.0247,
+          -0.00746,
+          -1
+        ],
+        "drift": [
+          0.32116,
+          0.00023,
+          0
+        ],
+        "after": [
+          0.00027,
+          -0.00415,
+          -94
+        ],
+        "drop": [
+          0.02545,
+          -0.02214,
+          -47
+        ]
+      }
+    }
+  },
+  "runs": [
+    {
+      "maxWheelDeltaY": 0.15161395072937012,
+      "coupleStartGap": 2.4926931858062744,
+      "tuning": {
+        "shift": 0,
+        "massError": 0
+      },
+      "elapsed": 10.13333386182785,
+      "phases": {
+        "engaged": {
+          "seconds": 0.7000000365078449,
+          "engineSpeed": -0.5718476660497843,
+          "studs": -0.4456787109375,
+          "frames": 42,
+          "rider": 0.1071745626513068,
+          "vertical": 0.08927616619103605,
+          "roll": 0.11667901059639885,
+          "p95": 0.20040362444030138,
+          "lateral": 0.05929715869862062,
+          "carSpeed": 0.0002477657197684824
+        },
+        "notch1": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 6.55980781118075,
+          "studs": 6.514068603515625,
+          "frames": 60,
+          "rider": 0.9324503338365108,
+          "vertical": 0.6198318342483331,
+          "roll": 3.911595956620626,
+          "p95": 2.341537569363598,
+          "lateral": 0.6966147589049253,
+          "carSpeed": 4.925186305479534
+        },
+        "idle": {
+          "seconds": 1.8000000938773155,
+          "engineSpeed": -0.014204208910134847,
+          "studs": 0.0924835205078125,
+          "frames": 108,
+          "rider": 0.054698685109407466,
+          "vertical": 0.05461747779388789,
+          "roll": 0.013938016258935,
+          "p95": 0.11697751115648701,
+          "lateral": 0.0029794751437590378,
+          "carSpeed": -0.0005973528669411664
+        },
+        "stopped": {
+          "seconds": 0.6500000339001417,
+          "engineSpeed": 0.000989469439865878,
+          "studs": 0,
+          "frames": 39,
+          "rider": 0.10257716726458103,
+          "vertical": 0.10057885345162759,
+          "roll": 0.11795351396366041,
+          "p95": 0.12156356227144757,
+          "lateral": 0.02014868438339974,
+          "carSpeed": 0.0006827015966290417
+        },
+        "notch2": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 13.641511090596516,
+          "studs": 13.595901489257812,
+          "frames": 60,
+          "rider": 0.1480601870098634,
+          "vertical": 0.10852060325610498,
+          "roll": 0.4103590483519121,
+          "p95": 0.26897170404214643,
+          "lateral": 0.10072287548678692,
+          "carSpeed": 13.613714130719504
+        },
+        "cruise": {
+          "seconds": 2.5000001303851604,
+          "engineSpeed": 21.515783313076675,
+          "studs": 53.74372863769531,
+          "frames": 150,
+          "rider": 0.3230444477524904,
+          "vertical": 0.21884830032203914,
+          "roll": 1.239402787394541,
+          "p95": 0.6715517327405136,
+          "lateral": 0.23761973123010235,
+          "carSpeed": 21.501896413147083
+        },
+        "notch3": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 20.79215817451477,
+          "studs": 20.735061645507812,
+          "frames": 60,
+          "rider": 0.22092404654363976,
+          "vertical": 0.15987565137145276,
+          "roll": 0.7322236537079677,
+          "p95": 0.25959048613701513,
+          "lateral": 0.15247035921702948,
+          "carSpeed": 20.794555791219075
+        }
+      },
+      "passed": true,
+      "reverseStuds": 1.9997711181640625,
+      "pulledStuds": 92.97904205322266,
+      "longFrames": 0,
+      "maxDrift": 0.3225426055908187,
+      "linkedAtStop": true,
+      "stopStartSpeed": 21.552154541015625,
+      "coupled": true,
+      "cleaned": true,
+      "test": {
+        "id": "stock-026",
+        "variant": "control"
+      },
+      "brake": {
+        "carStuds": 6.19818115234375,
+        "seconds": 0.7000000365078449,
+        "engineStuds": 4.207183837890625
+      },
+      "stage": "complete",
+      "maxGap": 1.0157841444015503
+    },
+    {
+      "maxWheelDeltaY": 0.02584362030029297,
+      "coupleStartGap": 2.5000784397125244,
+      "tuning": {
+        "shift": 2669.1170043945312,
+        "massError": 0.00018310546875
+      },
+      "elapsed": 9.862500510178506,
+      "phases": {
+        "engaged": {
+          "seconds": 0.7000000365078449,
+          "engineSpeed": -0.5732889031177129,
+          "studs": -0.4456634521484375,
+          "frames": 42,
+          "rider": 0.022684123308533102,
+          "vertical": 0.022359197052337527,
+          "roll": 0.016188776382449793,
+          "p95": 0.027672874635180252,
+          "lateral": 0.0038256708498609314,
+          "carSpeed": -0.00002051447650591687
+        },
+        "notch1": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 6.562899021783133,
+          "studs": 6.5130615234375,
+          "frames": 60,
+          "rider": 0.1811864410790437,
+          "vertical": 0.1329017934324881,
+          "roll": 0.6057572604194053,
+          "p95": 0.28238130575981507,
+          "lateral": 0.12314885193666257,
+          "carSpeed": 4.912910403824923
+        },
+        "idle": {
+          "seconds": 1.81250009406358,
+          "engineSpeed": -0.011902763239396316,
+          "studs": 0.0924835205078125,
+          "frames": 109,
+          "rider": 0,
+          "vertical": 0,
+          "roll": 0,
+          "p95": 0,
+          "lateral": 0,
+          "carSpeed": 0
+        },
+        "stopped": {
+          "seconds": 0.6500000339001417,
+          "engineSpeed": 0.0010812558265043124,
+          "studs": 0,
+          "frames": 39,
+          "rider": 0.025841120662350222,
+          "vertical": 0.02581783511939629,
+          "roll": 0.008081666255438871,
+          "p95": 0.02619341386537858,
+          "lateral": 0.0010967710945366622,
+          "carSpeed": -0.00034554177545942366
+        },
+        "notch2": {
+          "seconds": 1.0125000476837158,
+          "engineSpeed": 13.659615900395046,
+          "studs": 13.783721923828125,
+          "frames": 58,
+          "rider": 0.06439874574022729,
+          "vertical": 0.02614066001388324,
+          "roll": 0.05624841096649025,
+          "p95": 0.09516880237583543,
+          "lateral": 0.05885460344741953,
+          "carSpeed": 13.653693838008728
+        },
+        "cruise": {
+          "seconds": 2.5000001303851604,
+          "engineSpeed": 21.51209080066646,
+          "studs": 53.7435302734375,
+          "frames": 150,
+          "rider": 0.1454832389807868,
+          "vertical": 0.08313338772392331,
+          "roll": 0.6138852581641112,
+          "p95": 0.18631955215802665,
+          "lateral": 0.11939100749170585,
+          "carSpeed": 21.502868668236765
+        },
+        "notch3": {
+          "seconds": 1.0041667204350233,
+          "engineSpeed": 20.800871226335822,
+          "studs": 20.830429077148438,
+          "frames": 61,
+          "rider": 0.2111556479205828,
+          "vertical": 0.14414370421605438,
+          "roll": 0.7337266585500378,
+          "p95": 0.18279055029235527,
+          "lateral": 0.15430262532969344,
+          "carSpeed": 20.79778763313192
+        }
+      },
+      "passed": true,
+      "reverseStuds": 1.999786376953125,
+      "pulledStuds": 93.28114318847656,
+      "longFrames": 0,
+      "maxDrift": 0.32314342041015465,
+      "linkedAtStop": true,
+      "stopStartSpeed": 21.492475509643555,
+      "coupled": true,
+      "cleaned": true,
+      "test": {
+        "id": "stock-026",
+        "variant": "balanced"
+      },
+      "brake": {
+        "carStuds": 6.1859893798828125,
+        "seconds": 0.40000002086162567,
+        "engineStuds": 4.185638427734375
+      },
+      "stage": "complete",
+      "maxGap": 1.0346895456314087
+    },
+    {
+      "maxWheelDeltaY": 0.07914614677429199,
+      "coupleStartGap": 2.4592113494873047,
+      "tuning": {
+        "shift": 0,
+        "massError": 0
+      },
+      "elapsed": 9.962500520050526,
+      "phases": {
+        "engaged": {
+          "seconds": 0.7000000365078449,
+          "engineSpeed": -0.5744995214991117,
+          "studs": -0.4456634521484375,
+          "frames": 42,
+          "rider": 0.11277765057846732,
+          "vertical": 0.09153350340074026,
+          "roll": 0.1150631798213896,
+          "p95": 0.21207237542445892,
+          "lateral": 0.06588183532040937,
+          "carSpeed": 0.00015928655172041132
+        },
+        "notch1": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 6.556685308122314,
+          "studs": 6.5138397216796875,
+          "frames": 60,
+          "rider": 0.5677215660101519,
+          "vertical": 0.35904648099769015,
+          "roll": 1.9854967124798415,
+          "p95": 1.1745535558357332,
+          "lateral": 0.43976516573757246,
+          "carSpeed": 5.0535132516736
+        },
+        "idle": {
+          "seconds": 1.8125000949949026,
+          "engineSpeed": -0.015023858600674305,
+          "studs": 0.0924835205078125,
+          "frames": 109,
+          "rider": 0.6846794555166474,
+          "vertical": 0.6580324106752402,
+          "roll": 1.3729418928838213,
+          "p95": 1.6137500434705663,
+          "lateral": 0.18915417866783932,
+          "carSpeed": 0.003044629027354479
+        },
+        "stopped": {
+          "seconds": 0.6500000339001417,
+          "engineSpeed": 0.001012068543755245,
+          "studs": 0,
+          "frames": 39,
+          "rider": 0.10432253308888072,
+          "vertical": 0.10189952650606947,
+          "roll": 0.10385013508898563,
+          "p95": 0.1267652531759182,
+          "lateral": 0.022353465232922132,
+          "carSpeed": -0.00008754811577856417
+        },
+        "notch2": {
+          "seconds": 1.0166667196899652,
+          "engineSpeed": 13.65749123967936,
+          "studs": 13.838134765625,
+          "frames": 61,
+          "rider": 0.13631750196106598,
+          "vertical": 0.10394501108735753,
+          "roll": 0.32154189664726635,
+          "p95": 0.2270678024598065,
+          "lateral": 0.08819238068537638,
+          "carSpeed": 13.624610163385771
+        },
+        "cruise": {
+          "seconds": 2.5000001303851604,
+          "engineSpeed": 21.512837645253637,
+          "studs": 53.7437744140625,
+          "frames": 150,
+          "rider": 0.25109987909611314,
+          "vertical": 0.1540903412103729,
+          "roll": 1.0284992072239518,
+          "p95": 0.5458966995514458,
+          "lateral": 0.19826072739640974,
+          "carSpeed": 21.503631130638787
+        },
+        "notch3": {
+          "seconds": 1.0166667196899652,
+          "engineSpeed": 20.80067517222055,
+          "studs": 21.092819213867188,
+          "frames": 61,
+          "rider": 0.1681292209771079,
+          "vertical": 0.12607022166870002,
+          "roll": 0.4579285681966667,
+          "p95": 0.2567010959888407,
+          "lateral": 0.11123728760974898,
+          "carSpeed": 20.82001053999471
+        }
+      },
+      "passed": true,
+      "reverseStuds": 1.8799591064453125,
+      "pulledStuds": 93.68562316894531,
+      "longFrames": 0,
+      "maxDrift": 0.32348102111816246,
+      "linkedAtStop": true,
+      "stopStartSpeed": 21.459867477416992,
+      "coupled": true,
+      "cleaned": true,
+      "test": {
+        "id": "stock-026",
+        "variant": "rebound"
+      },
+      "brake": {
+        "carStuds": 6.078704833984375,
+        "seconds": 0.5000000260770321,
+        "engineStuds": 4.18109130859375
+      },
+      "stage": "complete",
+      "maxGap": 1.04610276222229
+    },
+    {
+      "maxWheelDeltaY": 0.041738033294677734,
+      "coupleStartGap": 2.4994852542877197,
+      "tuning": {
+        "shift": 889.7056274414062,
+        "massError": 0.00531005859375
+      },
+      "elapsed": 9.833333846181631,
+      "phases": {
+        "engaged": {
+          "seconds": 0.7000000365078449,
+          "engineSpeed": -0.5729170495194226,
+          "studs": -0.4456939697265625,
+          "frames": 42,
+          "rider": 0.051953877042266526,
+          "vertical": 0.044329988846321694,
+          "roll": 0.039996359950482424,
+          "p95": 0.09847365193807353,
+          "lateral": 0.027093494211857264,
+          "carSpeed": -0.000011041105466137808
+        },
+        "notch1": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 6.5603811743138385,
+          "studs": 6.5133056640625,
+          "frames": 60,
+          "rider": 0.2818881808442881,
+          "vertical": 0.17590907753033666,
+          "roll": 1.126684907912542,
+          "p95": 0.6322108540555241,
+          "lateral": 0.22026561906509168,
+          "carSpeed": 4.913310117198314
+        },
+        "idle": {
+          "seconds": 1.8000000938773155,
+          "engineSpeed": -0.014928983158925511,
+          "studs": 0.0924835205078125,
+          "frames": 108,
+          "rider": 0,
+          "vertical": 0,
+          "roll": 0,
+          "p95": 0,
+          "lateral": 0,
+          "carSpeed": 0
+        },
+        "stopped": {
+          "seconds": 0.6500000339001417,
+          "engineSpeed": 0.001156766237380651,
+          "studs": 0.000091552734375,
+          "frames": 39,
+          "rider": 0.05102626040905537,
+          "vertical": 0.05094378620502134,
+          "roll": 0.020752518635332347,
+          "p95": 0.05241155711734692,
+          "lateral": 0.0028999824878453515,
+          "carSpeed": -0.00014058183731198039
+        },
+        "notch2": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 13.65058083535854,
+          "studs": 13.60479736328125,
+          "frames": 60,
+          "rider": 0.10167862814191178,
+          "vertical": 0.053369672095520564,
+          "roll": 0.15319356919658425,
+          "p95": 0.16341559635882116,
+          "lateral": 0.08654606589116451,
+          "carSpeed": 13.638756597067397
+        },
+        "cruise": {
+          "seconds": 2.5000001303851604,
+          "engineSpeed": 21.507977266308373,
+          "studs": 53.741943359375,
+          "frames": 150,
+          "rider": 0.254642358260207,
+          "vertical": 0.16694587126417498,
+          "roll": 1.0802220160015328,
+          "p95": 0.5989094646166546,
+          "lateral": 0.1922805416264608,
+          "carSpeed": 21.50458605773305
+        },
+        "notch3": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 20.781040279076027,
+          "studs": 20.735244750976562,
+          "frames": 60,
+          "rider": 0.17275267544531087,
+          "vertical": 0.12514908725018853,
+          "roll": 0.5849079189897175,
+          "p95": 0.18384364447148305,
+          "lateral": 0.11908481361600065,
+          "carSpeed": 20.79834356302273
+        }
+      },
+      "passed": true,
+      "reverseStuds": 1.999755859375,
+      "pulledStuds": 93.004638671875,
+      "longFrames": 0,
+      "maxDrift": 0.31957286376952965,
+      "linkedAtStop": true,
+      "stopStartSpeed": 21.621414184570312,
+      "coupled": true,
+      "cleaned": true,
+      "test": {
+        "id": "stock-026",
+        "variant": "light"
+      },
+      "brake": {
+        "carStuds": 6.2306365966796875,
+        "seconds": 0.40000002086162567,
+        "engineStuds": 4.236358642578125
+      },
+      "stage": "complete",
+      "maxGap": 1.0378234386444092
+    },
+    {
+      "maxWheelDeltaY": 0.12728071212768555,
+      "coupleStartGap": 2.5020031929016113,
+      "tuning": {
+        "shift": 0,
+        "massError": 0
+      },
+      "elapsed": 10.116667193360627,
+      "phases": {
+        "engaged": {
+          "seconds": 0.7000000365078449,
+          "engineSpeed": -0.574229430465471,
+          "studs": -0.4456939697265625,
+          "frames": 42,
+          "rider": 0.10998683710261484,
+          "vertical": 0.08972799830419317,
+          "roll": 0.10088774062499432,
+          "p95": 0.19158139926585663,
+          "lateral": 0.06360810212669325,
+          "carSpeed": -0.00006084295599964721
+        },
+        "notch1": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 6.559850981831551,
+          "studs": 6.51336669921875,
+          "frames": 60,
+          "rider": 0.5869000558521851,
+          "vertical": 0.3825172840038619,
+          "roll": 2.475759688551438,
+          "p95": 1.4957688919463354,
+          "lateral": 0.44512043650860017,
+          "carSpeed": 4.922279066070041
+        },
+        "idle": {
+          "seconds": 1.8000000938773155,
+          "engineSpeed": -0.014338324588502135,
+          "studs": 0.0924835205078125,
+          "frames": 108,
+          "rider": 0.05619171650990986,
+          "vertical": 0.056104193884100956,
+          "roll": 0.025071961919043928,
+          "p95": 0.11445395280104198,
+          "lateral": 0.003135033164941733,
+          "carSpeed": 0.00047757974243722856
+        },
+        "stopped": {
+          "seconds": 0.6500000339001417,
+          "engineSpeed": 0.000875061058489459,
+          "studs": 0,
+          "frames": 39,
+          "rider": 0.1025173659022545,
+          "vertical": 0.09851148174934538,
+          "roll": 0.15364876926956755,
+          "p95": 0.1265511988902616,
+          "lateral": 0.028377777839096667,
+          "carSpeed": 0.0010524050999255513
+        },
+        "notch2": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 13.65018903811774,
+          "studs": 13.604629516601562,
+          "frames": 60,
+          "rider": 0.14564989075972937,
+          "vertical": 0.10321884558553272,
+          "roll": 0.19809727582113923,
+          "p95": 0.2531570898820784,
+          "lateral": 0.10276069576599338,
+          "carSpeed": 13.631144841512622
+        },
+        "cruise": {
+          "seconds": 2.500000129453838,
+          "engineSpeed": 21.516437180849785,
+          "studs": 53.746124267578125,
+          "frames": 149,
+          "rider": 0.2948953089108333,
+          "vertical": 0.19176770478789082,
+          "roll": 1.1634757174943033,
+          "p95": 0.6694558779466833,
+          "lateral": 0.22402765592221008,
+          "carSpeed": 21.505066248676933
+        },
+        "notch3": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 20.785343170166016,
+          "studs": 20.734649658203125,
+          "frames": 60,
+          "rider": 0.21628631529355255,
+          "vertical": 0.16120720769931804,
+          "roll": 0.762170282430434,
+          "p95": 0.25721277752448973,
+          "lateral": 0.14419433542636467,
+          "carSpeed": 20.80134917894999
+        }
+      },
+      "passed": true,
+      "reverseStuds": 1.999755859375,
+      "pulledStuds": 93.01878356933594,
+      "longFrames": 1,
+      "maxDrift": 0.32114642639159996,
+      "linkedAtStop": true,
+      "stopStartSpeed": 21.59648895263672,
+      "coupled": true,
+      "cleaned": true,
+      "test": {
+        "id": "stock-029",
+        "variant": "control"
+      },
+      "brake": {
+        "carStuds": 6.1914215087890625,
+        "seconds": 0.6833333689719439,
+        "engineStuds": 4.18927001953125
+      },
+      "stage": "complete",
+      "maxGap": 1.04610276222229
+    },
+    {
+      "maxWheelDeltaY": 0.030705928802490234,
+      "coupleStartGap": 2.5028815269470215,
+      "tuning": {
+        "shift": 2669.1170043945312,
+        "massError": 0.00018310546875
+      },
+      "elapsed": 9.866667181253433,
+      "phases": {
+        "engaged": {
+          "seconds": 0.7000000365078449,
+          "engineSpeed": -0.5718040534335745,
+          "studs": -0.4456787109375,
+          "frames": 42,
+          "rider": 0.022201096288594093,
+          "vertical": 0.02192150045827798,
+          "roll": 0.01564756598869671,
+          "p95": 0.030238253211297864,
+          "lateral": 0.0035123345616761385,
+          "carSpeed": 0.00002845702293057772
+        },
+        "notch1": {
+          "seconds": 1.0166667196899652,
+          "engineSpeed": 6.570304137530684,
+          "studs": 6.63262939453125,
+          "frames": 61,
+          "rider": 0.16577839483669482,
+          "vertical": 0.11137149674457261,
+          "roll": 0.5986716241891116,
+          "p95": 0.2930783275496947,
+          "lateral": 0.12279603376129353,
+          "carSpeed": 4.949041300866453
+        },
+        "idle": {
+          "seconds": 1.8166667614132166,
+          "engineSpeed": -0.014230714965663322,
+          "studs": 0.0924835205078125,
+          "frames": 109,
+          "rider": 0,
+          "vertical": 0,
+          "roll": 0,
+          "p95": 0,
+          "lateral": 0,
+          "carSpeed": 0
+        },
+        "stopped": {
+          "seconds": 0.6500000339001417,
+          "engineSpeed": 0.0014368142726827768,
+          "studs": -0.000030517578125,
+          "frames": 39,
+          "rider": 0.02635847601657759,
+          "vertical": 0.02633477410319317,
+          "roll": 0.007992834609352364,
+          "p95": 0.02759266757005041,
+          "lateral": 0.001117555748176526,
+          "carSpeed": -0.00045979226706549525
+        },
+        "notch2": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 13.648490420114944,
+          "studs": 13.603988647460938,
+          "frames": 60,
+          "rider": 0.04894307345371755,
+          "vertical": 0.025911754906927317,
+          "roll": 0.056678919494042315,
+          "p95": 0.07089103557536541,
+          "lateral": 0.04152114397194904,
+          "carSpeed": 13.643758395429249
+        },
+        "cruise": {
+          "seconds": 2.5125001315027475,
+          "engineSpeed": 21.518902558857953,
+          "studs": 54.028533935546875,
+          "frames": 151,
+          "rider": 0.16370004490649825,
+          "vertical": 0.10936630097181362,
+          "roll": 0.6333784273356552,
+          "p95": 0.2824747674273745,
+          "lateral": 0.121806062715007,
+          "carSpeed": 21.51011311033764
+        },
+        "notch3": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 20.79764381224022,
+          "studs": 20.739822387695312,
+          "frames": 60,
+          "rider": 0.1758684932384696,
+          "vertical": 0.10607811332008892,
+          "roll": 0.7547308360649144,
+          "p95": 0.1361654655065053,
+          "lateral": 0.14027530355846676,
+          "carSpeed": 20.793347564975043
+        }
+      },
+      "passed": true,
+      "reverseStuds": 1.999755859375,
+      "pulledStuds": 93.40685272216797,
+      "longFrames": 0,
+      "maxDrift": 0.320515093994139,
+      "linkedAtStop": true,
+      "stopStartSpeed": 21.59694480895996,
+      "coupled": true,
+      "cleaned": true,
+      "test": {
+        "id": "stock-029",
+        "variant": "balanced"
+      },
+      "brake": {
+        "carStuds": 6.189300537109375,
+        "seconds": 0.3875000197440386,
+        "engineStuds": 4.2296142578125
+      },
+      "stage": "complete",
+      "maxGap": 1.0245662927627563
+    },
+    {
+      "maxWheelDeltaY": 0.1516432762145996,
+      "coupleStartGap": 2.501675605773926,
+      "tuning": {
+        "shift": 0,
+        "massError": 0
+      },
+      "elapsed": 10.045833857730031,
+      "phases": {
+        "engaged": {
+          "seconds": 0.7000000365078449,
+          "engineSpeed": -0.570465176197032,
+          "studs": -0.4456634521484375,
+          "frames": 42,
+          "rider": 0.0913383068100434,
+          "vertical": 0.09060924920697747,
+          "roll": 0.08761273230990821,
+          "p95": 0.12129073027113006,
+          "lateral": 0.011517388986809141,
+          "carSpeed": 0.00011282776892972433
+        },
+        "notch1": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 6.559631433089574,
+          "studs": 6.512969970703125,
+          "frames": 60,
+          "rider": 0.38008362199600226,
+          "vertical": 0.18150386301200827,
+          "roll": 2.6065837409614616,
+          "p95": 0.829208579920784,
+          "lateral": 0.3339459648226313,
+          "carSpeed": 4.909998241209541
+        },
+        "idle": {
+          "seconds": 1.8125000949949026,
+          "engineSpeed": -0.011887587294557436,
+          "studs": 0.0924835205078125,
+          "frames": 109,
+          "rider": 0.056998794107387625,
+          "vertical": 0.05677388667904265,
+          "roll": 0.038857504405675626,
+          "p95": 0.11013322473209575,
+          "lateral": 0.005058489997181961,
+          "carSpeed": 0.00024288297128950652
+        },
+        "stopped": {
+          "seconds": 0.6500000339001417,
+          "engineSpeed": 0.0010333618041701042,
+          "studs": 0,
+          "frames": 39,
+          "rider": 0.22366664866642066,
+          "vertical": 0.19611953663631726,
+          "roll": 0.7499141242985636,
+          "p95": 0.5352910157258444,
+          "lateral": 0.10753556190965051,
+          "carSpeed": 0.0032454603538215636
+        },
+        "notch2": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 13.647543493906657,
+          "studs": 13.60186767578125,
+          "frames": 60,
+          "rider": 0.10909999267630674,
+          "vertical": 0.1041509616540277,
+          "roll": 0.21223379078351093,
+          "p95": 0.14636156976471276,
+          "lateral": 0.032486698639773104,
+          "carSpeed": 13.635302273432414
+        },
+        "cruise": {
+          "seconds": 2.5000001303851604,
+          "engineSpeed": 21.512052472432458,
+          "studs": 53.740997314453125,
+          "frames": 150,
+          "rider": 0.25275998049173376,
+          "vertical": 0.17253675471985533,
+          "roll": 1.3086153960725198,
+          "p95": 0.5389636482450988,
+          "lateral": 0.1847124143335312,
+          "carSpeed": 21.50238754272461
+        },
+        "notch3": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 20.793572568893435,
+          "studs": 20.738510131835938,
+          "frames": 60,
+          "rider": 0.16040676441524063,
+          "vertical": 0.12006939910388457,
+          "roll": 0.8498944932113923,
+          "p95": 0.1864293277764688,
+          "lateral": 0.10636573446838313,
+          "carSpeed": 20.797751792271935
+        }
+      },
+      "passed": true,
+      "reverseStuds": 1.999755859375,
+      "pulledStuds": 93.0074462890625,
+      "longFrames": 0,
+      "maxDrift": 0.3240532257080062,
+      "linkedAtStop": true,
+      "stopStartSpeed": 21.563220977783203,
+      "coupled": true,
+      "cleaned": true,
+      "test": {
+        "id": "stock-056",
+        "variant": "control"
+      },
+      "brake": {
+        "carStuds": 6.3019866943359375,
+        "seconds": 0.6000000312924385,
+        "engineStuds": 4.316253662109375
+      },
+      "stage": "complete",
+      "maxGap": 1.0388360023498535
+    },
+    {
+      "maxWheelDeltaY": 0.03300070762634277,
+      "coupleStartGap": 2.502162456512451,
+      "tuning": {
+        "shift": 2669.1170043945312,
+        "massError": 0.00018310546875
+      },
+      "elapsed": 9.833333846181631,
+      "phases": {
+        "engaged": {
+          "seconds": 0.7000000365078449,
+          "engineSpeed": -0.5680018449606485,
+          "studs": -0.4456634521484375,
+          "frames": 42,
+          "rider": 0.022542722567168,
+          "vertical": 0.022481101581916015,
+          "roll": 0.01363177473128666,
+          "p95": 0.02752851284081204,
+          "lateral": 0.0016656567485165506,
+          "carSpeed": 0.000043923457603333304
+        },
+        "notch1": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 6.559312852223714,
+          "studs": 6.51251220703125,
+          "frames": 60,
+          "rider": 0.12804303446588808,
+          "vertical": 0.05167922183261578,
+          "roll": 0.9057312967393066,
+          "p95": 0.22938047601714986,
+          "lateral": 0.1171506581543949,
+          "carSpeed": 4.913060755063907
+        },
+        "idle": {
+          "seconds": 1.8000000938773155,
+          "engineSpeed": -0.014377864004466261,
+          "studs": 0.0924835205078125,
+          "frames": 108,
+          "rider": 0,
+          "vertical": 0,
+          "roll": 0,
+          "p95": 0,
+          "lateral": 0,
+          "carSpeed": 0
+        },
+        "stopped": {
+          "seconds": 0.6500000339001417,
+          "engineSpeed": 0.0011756060583791577,
+          "studs": 0.000030517578125,
+          "frames": 39,
+          "rider": 0.02660370406359438,
+          "vertical": 0.026602264493703835,
+          "roll": 0.00024081867552041406,
+          "p95": 0.026603704063594386,
+          "lateral": 0.0002767556870821863,
+          "carSpeed": 0.0008594715036451817
+        },
+        "notch2": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 13.64710787932078,
+          "studs": 13.601486206054688,
+          "frames": 60,
+          "rider": 0.027632030564991982,
+          "vertical": 0.02629984569429788,
+          "roll": 0.06744978498872652,
+          "p95": 0.0319921870029611,
+          "lateral": 0.00847627451188153,
+          "carSpeed": 13.644185853004457
+        },
+        "cruise": {
+          "seconds": 2.5000001303851604,
+          "engineSpeed": 21.513445688883454,
+          "studs": 53.73890686035156,
+          "frames": 150,
+          "rider": 0.09608256117108738,
+          "vertical": 0.05241886085854887,
+          "roll": 0.6253216037061861,
+          "p95": 0.16302437252561686,
+          "lateral": 0.08052404353662229,
+          "carSpeed": 21.503451843261715
+        },
+        "notch3": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 20.793347883224488,
+          "studs": 20.738265991210938,
+          "frames": 60,
+          "rider": 0.18263195133658622,
+          "vertical": 0.1254114821669179,
+          "roll": 1.1237908442868145,
+          "p95": 0.07233524850994398,
+          "lateral": 0.1327644146211854,
+          "carSpeed": 20.78314453760783
+        }
+      },
+      "passed": true,
+      "reverseStuds": 1.999755859375,
+      "pulledStuds": 92.99372100830078,
+      "longFrames": 0,
+      "maxDrift": 0.31935924072265465,
+      "linkedAtStop": true,
+      "stopStartSpeed": 21.505390167236328,
+      "coupled": true,
+      "cleaned": true,
+      "test": {
+        "id": "stock-056",
+        "variant": "balanced"
+      },
+      "brake": {
+        "carStuds": 6.13775634765625,
+        "seconds": 0.40000002086162567,
+        "engineStuds": 4.171051025390625
+      },
+      "stage": "complete",
+      "maxGap": 1.0090690851211548
+    },
+    {
+      "maxWheelDeltaY": 0.03792452812194824,
+      "coupleStartGap": 2.518993616104126,
+      "tuning": {
+        "shift": 0,
+        "massError": 0
+      },
+      "elapsed": 9.92083385027945,
+      "phases": {
+        "engaged": {
+          "seconds": 0.7000000365078449,
+          "engineSpeed": -0.5731887807681534,
+          "studs": -0.4456634521484375,
+          "frames": 42,
+          "rider": 0.009060081333528416,
+          "vertical": 0.009060028041966867,
+          "roll": 0.00015698937901599422,
+          "p95": 0.010706817096721695,
+          "lateral": 0.00003107489218087669,
+          "carSpeed": 0.0000067734167931207815
+        },
+        "notch1": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 6.555606770515442,
+          "studs": 6.51422119140625,
+          "frames": 60,
+          "rider": 0.21832864523982304,
+          "vertical": 0.049556235225124,
+          "roll": 0.8181216784753212,
+          "p95": 0.4357282488753728,
+          "lateral": 0.21263014104912004,
+          "carSpeed": 4.991899968070455
+        },
+        "idle": {
+          "seconds": 1.8000000938773155,
+          "engineSpeed": -0.014205104979886326,
+          "studs": 0.0924835205078125,
+          "frames": 108,
+          "rider": 0,
+          "vertical": 0,
+          "roll": 0,
+          "p95": 0,
+          "lateral": 0,
+          "carSpeed": 0
+        },
+        "stopped": {
+          "seconds": 0.6500000339001417,
+          "engineSpeed": 0.0012448267751839776,
+          "studs": 0,
+          "frames": 39,
+          "rider": 0.008828729437346505,
+          "vertical": 0.008224003359370017,
+          "roll": 0.012796816074336212,
+          "p95": 0.013635659183788696,
+          "lateral": 0.0032112664515638375,
+          "carSpeed": 0.00009550134472575695
+        },
+        "notch2": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 13.6124161084493,
+          "studs": 13.5670166015625,
+          "frames": 60,
+          "rider": 0.05397939790900857,
+          "vertical": 0.01121588812682149,
+          "roll": 0.012786106866961133,
+          "p95": 0.07646313083374359,
+          "lateral": 0.05280131865915569,
+          "carSpeed": 13.609104824066161
+        },
+        "cruise": {
+          "seconds": 2.5041667968034744,
+          "engineSpeed": 21.506198200730378,
+          "studs": 53.819610595703125,
+          "frames": 147,
+          "rider": 0.6908220048832971,
+          "vertical": 0.6423493178367546,
+          "roll": 2.850472119755764,
+          "p95": 1.0484310929571887,
+          "lateral": 0.2542093552677285,
+          "carSpeed": 21.52994652242731
+        },
+        "notch3": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 20.750585889816286,
+          "studs": 20.700302124023438,
+          "frames": 60,
+          "rider": 0.6442748736010911,
+          "vertical": 0.6227591400138303,
+          "roll": 1.8123355682745765,
+          "p95": 0.9436052888612547,
+          "lateral": 0.1651095584239042,
+          "carSpeed": 20.758825143178303
+        }
+      },
+      "passed": true,
+      "reverseStuds": 1.999755859375,
+      "pulledStuds": 93.0421371459961,
+      "longFrames": 1,
+      "maxDrift": 0.3220962860107406,
+      "linkedAtStop": true,
+      "stopStartSpeed": 21.470972061157227,
+      "coupled": true,
+      "cleaned": true,
+      "test": {
+        "id": "stock-028",
+        "variant": "control"
+      },
+      "brake": {
+        "carStuds": 5.8975677490234375,
+        "seconds": 0.483333358541131,
+        "engineStuds": 4.000518798828125
+      },
+      "stage": "complete",
+      "maxGap": 1.0349196195602417
+    },
+    {
+      "maxWheelDeltaY": 0.025768041610717773,
+      "coupleStartGap": 2.5199670791625977,
+      "tuning": {
+        "shift": 19668.28515625,
+        "massError": 0
+      },
+      "elapsed": 9.950000518932939,
+      "phases": {
+        "engaged": {
+          "seconds": 0.7000000365078449,
+          "engineSpeed": -0.5731887807681534,
+          "studs": -0.4456634521484375,
+          "frames": 42,
+          "rider": 0.0028835823325358465,
+          "vertical": 0.00288355400321361,
+          "roll": 0.00005046481394919209,
+          "p95": 0.003461597066646055,
+          "lateral": 0.000012781981991719622,
+          "carSpeed": 0.000002942952597723412
+        },
+        "notch1": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 6.5551096598307295,
+          "studs": 6.5140228271484375,
+          "frames": 60,
+          "rider": 0.24883478560732628,
+          "vertical": 0.008571594995239466,
+          "roll": 0.35338035313812755,
+          "p95": 0.5570311395196536,
+          "lateral": 0.24868710921051299,
+          "carSpeed": 4.995767296179868
+        },
+        "idle": {
+          "seconds": 1.8000000938773155,
+          "engineSpeed": -0.012385156523569585,
+          "studs": 0.0924835205078125,
+          "frames": 108,
+          "rider": 0,
+          "vertical": 0,
+          "roll": 0,
+          "p95": 0,
+          "lateral": 0,
+          "carSpeed": 0
+        },
+        "stopped": {
+          "seconds": 0.6500000339001417,
+          "engineSpeed": 0.0011902685509994626,
+          "studs": -0.000030517578125,
+          "frames": 39,
+          "rider": 0.0005361841756316879,
+          "vertical": 0.0005322570245072602,
+          "roll": 0.0002587855001034786,
+          "p95": 0,
+          "lateral": 0.00006477599910854784,
+          "carSpeed": -5.557979490661708e-7
+        },
+        "notch2": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 13.612652369274903,
+          "studs": 13.56707763671875,
+          "frames": 60,
+          "rider": 0.0475194198876992,
+          "vertical": 0.0035851271180776644,
+          "roll": 0.004018072858053813,
+          "p95": 0.07457791153397833,
+          "lateral": 0.047383986008045866,
+          "carSpeed": 13.611832022605197
+        },
+        "cruise": {
+          "seconds": 2.5000001303851604,
+          "engineSpeed": 21.506820007999302,
+          "studs": 53.7227783203125,
+          "frames": 150,
+          "rider": 0.6636088088607236,
+          "vertical": 0.6542883571772962,
+          "roll": 0.36502654306527277,
+          "p95": 1.021691415265768,
+          "lateral": 0.11083048705019444,
+          "carSpeed": 21.506687691872315
+        },
+        "notch3": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 20.751781193758923,
+          "studs": 20.7001953125,
+          "frames": 60,
+          "rider": 0.3698201243490769,
+          "vertical": 0.35141946058611045,
+          "roll": 0.2064091644675316,
+          "p95": 0.8425084262412533,
+          "lateral": 0.11520107245565826,
+          "carSpeed": 20.71570291581766
+        }
+      },
+      "passed": true,
+      "reverseStuds": 1.999755859375,
+      "pulledStuds": 92.94453430175781,
+      "longFrames": 0,
+      "maxDrift": 0.3208355285644515,
+      "linkedAtStop": true,
+      "stopStartSpeed": 21.521425247192383,
+      "coupled": true,
+      "cleaned": true,
+      "test": {
+        "id": "stock-028",
+        "variant": "balanced"
+      },
+      "brake": {
+        "carStuds": 5.737152099609375,
+        "seconds": 0.5166666936129332,
+        "engineStuds": 4.144317626953125
+      },
+      "stage": "complete",
+      "maxGap": 1.024567723274231
+    },
+    {
+      "maxWheelDeltaY": 0.04688382148742676,
+      "coupleStartGap": 2.4994213581085205,
+      "tuning": {
+        "shift": 889.7056274414062,
+        "massError": 0.00531005859375
+      },
+      "elapsed": 9.833333846181631,
+      "phases": {
+        "engaged": {
+          "seconds": 0.7000000365078449,
+          "engineSpeed": -0.5731887807681534,
+          "studs": -0.4456634521484375,
+          "frames": 42,
+          "rider": 0.05196788049487407,
+          "vertical": 0.044350119917277615,
+          "roll": 0.03999115321649012,
+          "p95": 0.09847135603601244,
+          "lateral": 0.027087404202924437,
+          "carSpeed": -0.000018765992037861862
+        },
+        "notch1": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 6.559760316212972,
+          "studs": 6.513275146484375,
+          "frames": 60,
+          "rider": 0.2845346293059004,
+          "vertical": 0.17688400081775574,
+          "roll": 1.141562100594744,
+          "p95": 0.6321684002098893,
+          "lateral": 0.22287217307001408,
+          "carSpeed": 4.9130481883704
+        },
+        "idle": {
+          "seconds": 1.8000000938773155,
+          "engineSpeed": -0.01466321192610606,
+          "studs": 0.0924835205078125,
+          "frames": 108,
+          "rider": 0,
+          "vertical": 0,
+          "roll": 0,
+          "p95": 0,
+          "lateral": 0,
+          "carSpeed": 0
+        },
+        "stopped": {
+          "seconds": 0.6500000339001417,
+          "engineSpeed": 0.0010157773335194155,
+          "studs": 0.00006103515625,
+          "frames": 39,
+          "rider": 0.050686699652559924,
+          "vertical": 0.050615218136075855,
+          "roll": 0.019130149416996995,
+          "p95": 0.051810538662856044,
+          "lateral": 0.0026909505209640745,
+          "carSpeed": -0.0001847651488461475
+        },
+        "notch2": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 13.649666500074124,
+          "studs": 13.604766845703125,
+          "frames": 60,
+          "rider": 0.10108061271829166,
+          "vertical": 0.052779118337804985,
+          "roll": 0.13583408430331848,
+          "p95": 0.16246624789282,
+          "lateral": 0.08620704689866858,
+          "carSpeed": 13.638338911498327
+        },
+        "cruise": {
+          "seconds": 2.5000001303851604,
+          "engineSpeed": 21.50779773076117,
+          "studs": 53.74165344238281,
+          "frames": 150,
+          "rider": 0.25590398769217654,
+          "vertical": 0.17410283138204113,
+          "roll": 1.0314538932267583,
+          "p95": 0.5990363194476508,
+          "lateral": 0.18755014001998024,
+          "carSpeed": 21.50637121841242
+        },
+        "notch3": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 20.785007842381795,
+          "studs": 20.735382080078125,
+          "frames": 60,
+          "rider": 0.17581063128274174,
+          "vertical": 0.12630919431348164,
+          "roll": 0.6192629714706916,
+          "p95": 0.18369114429609965,
+          "lateral": 0.12229213181523699,
+          "carSpeed": 20.789758014678956
+        }
+      },
+      "passed": true,
+      "reverseStuds": 1.999755859375,
+      "pulledStuds": 93.0048828125,
+      "longFrames": 0,
+      "maxDrift": 0.31762164611816246,
+      "linkedAtStop": true,
+      "stopStartSpeed": 21.562471389770508,
+      "coupled": true,
+      "cleaned": true,
+      "test": {
+        "id": "stock-026",
+        "variant": "light"
+      },
+      "brake": {
+        "carStuds": 6.1296539306640625,
+        "seconds": 0.40000002086162567,
+        "engineStuds": 4.177215576171875
+      },
+      "stage": "complete",
+      "maxGap": 1.048507571220398
+    },
+    {
+      "maxWheelDeltaY": 0.1828465461730957,
+      "coupleStartGap": 2.4593124389648438,
+      "tuning": {
+        "shift": 0,
+        "massError": 0
+      },
+      "elapsed": 13.583334041759372,
+      "phases": {
+        "engaged": {
+          "seconds": 0.7000000365078449,
+          "engineSpeed": -0.5731583607432766,
+          "studs": -0.4456787109375,
+          "frames": 42,
+          "rider": 0.11197521321554336,
+          "vertical": 0.09088265295729739,
+          "roll": 0.0912267002870342,
+          "p95": 0.1811398956406754,
+          "lateral": 0.065412474086445,
+          "carSpeed": 0.0001906060798720302
+        },
+        "notch1": {
+          "seconds": 1.0041667185723782,
+          "engineSpeed": 6.559874145662504,
+          "studs": 6.543792724609375,
+          "frames": 60,
+          "rider": 0.5653071159815302,
+          "vertical": 0.3543820548512291,
+          "roll": 2.0347440551171525,
+          "p95": 1.3327788821819229,
+          "lateral": 0.44043784417188264,
+          "carSpeed": 5.068131175563042
+        },
+        "idle": {
+          "seconds": 1.8000000938773155,
+          "engineSpeed": -0.014172135393862344,
+          "studs": 0.0924835205078125,
+          "frames": 108,
+          "rider": 0.7326452952475323,
+          "vertical": 0.7076937014878071,
+          "roll": 1.2869549918311851,
+          "p95": 1.568271544821155,
+          "lateral": 0.18957519226636796,
+          "carSpeed": 0.005222987960650907
+        },
+        "stopped": {
+          "seconds": 0.6500000339001417,
+          "engineSpeed": 0,
+          "studs": 0,
+          "frames": 39,
+          "rider": 0.1191787175262012,
+          "vertical": 0.11659642325575673,
+          "roll": 0.09488035230328495,
+          "p95": 0.19217686941185944,
+          "lateral": 0.024674699494715045,
+          "carSpeed": 0.00162404005188877
+        },
+        "notch2": {
+          "seconds": 1.0125000532716513,
+          "engineSpeed": 13.6528701089194,
+          "studs": 13.778289794921875,
+          "frames": 61,
+          "rider": 0.13397156423154616,
+          "vertical": 0.10238618773157053,
+          "roll": 0.297916200455494,
+          "p95": 0.21738735946017795,
+          "lateral": 0.08640282741000377,
+          "carSpeed": 13.618401526659321
+        },
+        "cruise": {
+          "seconds": 2.5000001303851604,
+          "engineSpeed": 21.513565810478458,
+          "studs": 53.752471923828125,
+          "frames": 150,
+          "rider": 0.2546785159289805,
+          "vertical": 0.15341769139607978,
+          "roll": 1.0543581583738184,
+          "p95": 0.54545513380217,
+          "lateral": 0.2032834436015024,
+          "carSpeed": 21.496992149303257
+        },
+        "notch3": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 20.793484164054075,
+          "studs": 20.734466552734375,
+          "frames": 60,
+          "rider": 0.18668619269882097,
+          "vertical": 0.13830721824420045,
+          "roll": 0.5973554506657917,
+          "p95": 0.2518963021387905,
+          "lateral": 0.12539078086499195,
+          "carSpeed": 20.81511048538696
+        }
+      },
+      "passed": true,
+      "reverseStuds": 1.87994384765625,
+      "pulledStuds": 93.29020690917969,
+      "longFrames": 0,
+      "maxDrift": 0.3228744842529281,
+      "linkedAtStop": true,
+      "stopStartSpeed": 21.579627990722656,
+      "coupled": true,
+      "cleaned": true,
+      "test": {
+        "id": "stock-026",
+        "variant": "rebound"
+      },
+      "brake": {
+        "carStuds": 6.229034423828125,
+        "seconds": 4.150000216439366,
+        "engineStuds": 4.232940673828125
+      },
+      "stage": "complete",
+      "maxGap": 1.0462291240692139
+    },
+    {
+      "maxWheelDeltaY": 0.05048179626464844,
+      "coupleStartGap": 2.5000784397125244,
+      "tuning": {
+        "shift": 2669.1170043945312,
+        "massError": 0.00018310546875
+      },
+      "elapsed": 9.866667181253433,
+      "phases": {
+        "engaged": {
+          "seconds": 0.7000000365078449,
+          "engineSpeed": -0.5731873459784163,
+          "studs": -0.4456634521484375,
+          "frames": 42,
+          "rider": 0.022684515790408356,
+          "vertical": 0.02235954331401987,
+          "roll": 0.016189742421606028,
+          "p95": 0.027673014504828064,
+          "lateral": 0.0038259743116957007,
+          "carSpeed": -0.000020714406305376627
+        },
+        "notch1": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 6.559628848234813,
+          "studs": 6.5131072998046875,
+          "frames": 60,
+          "rider": 0.17813191959967037,
+          "vertical": 0.09618035532110192,
+          "roll": 0.7468542961659461,
+          "p95": 0.3307318731293215,
+          "lateral": 0.14993438575113452,
+          "carSpeed": 4.911723681637665
+        },
+        "idle": {
+          "seconds": 1.8000000938773155,
+          "engineSpeed": -0.01465493938111645,
+          "studs": 0.0924835205078125,
+          "frames": 108,
+          "rider": 0,
+          "vertical": 0,
+          "roll": 0,
+          "p95": 0,
+          "lateral": 0,
+          "carSpeed": 0
+        },
+        "stopped": {
+          "seconds": 0.6500000339001417,
+          "engineSpeed": 0.0016429332437184758,
+          "studs": 0,
+          "frames": 39,
+          "rider": 0.0246325670794345,
+          "vertical": 0.022609622583547342,
+          "roll": 0.039165322193985753,
+          "p95": 0.028456521423553337,
+          "lateral": 0.009775905459464428,
+          "carSpeed": -0.0022412319204961066
+        },
+        "notch2": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 13.649971652030944,
+          "studs": 13.604339599609375,
+          "frames": 60,
+          "rider": 0.06455004247175952,
+          "vertical": 0.02648039322785288,
+          "roll": 0.05541911918029754,
+          "p95": 0.09513307525513887,
+          "lateral": 0.058868469978454865,
+          "carSpeed": 13.64391531944275
+        },
+        "cruise": {
+          "seconds": 2.5000001303851604,
+          "engineSpeed": 21.509955342610688,
+          "studs": 53.74345397949219,
+          "frames": 150,
+          "rider": 0.14564645366200293,
+          "vertical": 0.08750546649900416,
+          "roll": 0.618766891670319,
+          "p95": 0.15515410608990657,
+          "lateral": 0.11642887441313529,
+          "carSpeed": 21.498672663370773
+        },
+        "notch3": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 20.79530084927877,
+          "studs": 20.740997314453125,
+          "frames": 60,
+          "rider": 0.238203836659955,
+          "vertical": 0.1674387968641576,
+          "roll": 0.9012800084390624,
+          "p95": 0.16314389573605784,
+          "lateral": 0.1694264356710779,
+          "carSpeed": 20.79560283025106
+        }
+      },
+      "passed": true,
+      "reverseStuds": 1.9997711181640625,
+      "pulledStuds": 93.00917053222656,
+      "longFrames": 0,
+      "maxDrift": 0.3457475326538102,
+      "linkedAtStop": true,
+      "stopStartSpeed": 21.526647567749023,
+      "coupled": true,
+      "cleaned": true,
+      "test": {
+        "id": "stock-026",
+        "variant": "balanced"
+      },
+      "brake": {
+        "carStuds": 6.0589752197265625,
+        "seconds": 0.4333333559334278,
+        "engineStuds": 4.2176513671875
+      },
+      "stage": "complete",
+      "maxGap": 1.0544824600219727
+    },
+    {
+      "maxWheelDeltaY": 0.1540372371673584,
+      "coupleStartGap": 2.4957149028778076,
+      "tuning": {
+        "shift": 0,
+        "massError": 0
+      },
+      "elapsed": 10.133333863690495,
+      "phases": {
+        "engaged": {
+          "seconds": 0.7000000365078449,
+          "engineSpeed": -0.5731892917122291,
+          "studs": -0.4457244873046875,
+          "frames": 42,
+          "rider": 0.11220803911992927,
+          "vertical": 0.09142570757414274,
+          "roll": 0.09108496163729439,
+          "p95": 0.18317631616258997,
+          "lateral": 0.06505370118376752,
+          "carSpeed": -0.00002908131691150456
+        },
+        "notch1": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 6.55978117287159,
+          "studs": 6.513916015625,
+          "frames": 60,
+          "rider": 0.9039141276418713,
+          "vertical": 0.5954366399104541,
+          "roll": 3.86431733507941,
+          "p95": 2.1837231620384174,
+          "lateral": 0.6800852578925037,
+          "carSpeed": 4.925190815956253
+        },
+        "idle": {
+          "seconds": 1.8000000938773155,
+          "engineSpeed": -0.014196832434896714,
+          "studs": 0.0924835205078125,
+          "frames": 108,
+          "rider": 0.057089637488036346,
+          "vertical": 0.05696515595230374,
+          "roll": 0.01886711398736768,
+          "p95": 0.10140750601612485,
+          "lateral": 0.0037679856482102344,
+          "carSpeed": -0.00020599443962601117
+        },
+        "stopped": {
+          "seconds": 0.6500000339001417,
+          "engineSpeed": 0.001155372171734388,
+          "studs": -0.000030517578125,
+          "frames": 39,
+          "rider": 0.10912285077828589,
+          "vertical": 0.10347963812143093,
+          "roll": 0.19708350625063753,
+          "p95": 0.15011033193419954,
+          "lateral": 0.034637567123540124,
+          "carSpeed": -0.002154263733097114
+        },
+        "notch2": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 13.642088635762532,
+          "studs": 13.596466064453125,
+          "frames": 60,
+          "rider": 0.13590592770710908,
+          "vertical": 0.10179398515665578,
+          "roll": 0.31499010226071805,
+          "p95": 0.21921283236118513,
+          "lateral": 0.09004668662342055,
+          "carSpeed": 13.61713171005249
+        },
+        "cruise": {
+          "seconds": 2.5000001303851604,
+          "engineSpeed": 21.51440365158419,
+          "studs": 53.74028015136719,
+          "frames": 150,
+          "rider": 0.3204103491798156,
+          "vertical": 0.20867886083085624,
+          "roll": 1.2420554007719973,
+          "p95": 0.6799577886175964,
+          "lateral": 0.24313766656745614,
+          "carSpeed": 21.49844995189916
+        },
+        "notch3": {
+          "seconds": 1.0000000540167093,
+          "engineSpeed": 20.81574536631277,
+          "studs": 20.734542846679688,
+          "frames": 58,
+          "rider": 0.21055301716967428,
+          "vertical": 0.1445070346426917,
+          "roll": 0.6645976797779084,
+          "p95": 0.24913704351813074,
+          "lateral": 0.15313487512003607,
+          "carSpeed": 20.83515382273736
+        }
+      },
+      "passed": true,
+      "reverseStuds": 1.9997406005859375,
+      "pulledStuds": 92.97663879394531,
+      "longFrames": 1,
+      "maxDrift": 0.3237175323486312,
+      "linkedAtStop": true,
+      "stopStartSpeed": 21.598466873168945,
+      "coupled": true,
+      "cleaned": true,
+      "test": {
+        "id": "stock-026",
+        "variant": "control"
+      },
+      "brake": {
+        "carStuds": 6.29119873046875,
+        "seconds": 0.7000000365078449,
+        "engineStuds": 4.26446533203125
+      },
+      "stage": "complete",
+      "maxGap": 1.0470713376998901
+    },
+    {
+      "maxWheelDeltaY": 0.02513289451599121,
+      "coupleStartGap": 2.5199670791625977,
+      "tuning": {
+        "shift": 19668.28515625,
+        "massError": 0
+      },
+      "elapsed": 9.979167187586427,
+      "phases": {
+        "engaged": {
+          "seconds": 0.7000000365078449,
+          "engineSpeed": -0.5749882458079214,
+          "studs": -0.4456787109375,
+          "frames": 42,
+          "rider": 0.0029187505950682424,
+          "vertical": 0.002918723271470043,
+          "roll": 0.000049423683685479626,
+          "p95": 0.003463851176674369,
+          "lateral": 0.000012629362233681087,
+          "carSpeed": 0.000003024239327866668
+        },
+        "notch1": {
+          "seconds": 1.0166667196899652,
+          "engineSpeed": 6.5700738772256955,
+          "studs": 6.6337738037109375,
+          "frames": 61,
+          "rider": 0.24585546448640136,
+          "vertical": 0.007419113093320767,
+          "roll": 0.17506378418986168,
+          "p95": 0.5593632328116432,
+          "lateral": 0.24574349671707016,
+          "carSpeed": 5.0538502339848685
+        },
+        "idle": {
+          "seconds": 1.8125000949949026,
+          "engineSpeed": -0.01187924629518265,
+          "studs": 0.0924835205078125,
+          "frames": 109,
+          "rider": 0,
+          "vertical": 0,
+          "roll": 0,
+          "p95": 0,
+          "lateral": 0,
+          "carSpeed": 0
+        },
+        "stopped": {
+          "seconds": 0.6500000339001417,
+          "engineSpeed": 0.0014186904113553853,
+          "studs": -0.000030517578125,
+          "frames": 39,
+          "rider": 0,
+          "vertical": 0,
+          "roll": 0,
+          "p95": 0,
+          "lateral": 0,
+          "carSpeed": 0
+        },
+        "notch2": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 13.614232561780732,
+          "studs": 13.567108154296875,
+          "frames": 60,
+          "rider": 0.05245806453389069,
+          "vertical": 0.003593065088600458,
+          "roll": 0.005672749992138755,
+          "p95": 0.08357491879739623,
+          "lateral": 0.05233486808917092,
+          "carSpeed": 13.613423315474476
+        },
+        "cruise": {
+          "seconds": 2.5000001303851604,
+          "engineSpeed": 21.502098490501496,
+          "studs": 53.72053527832031,
+          "frames": 150,
+          "rider": 0.5765651956330156,
+          "vertical": 0.5682793042128652,
+          "roll": 0.377927341356492,
+          "p95": 0.9252580476409625,
+          "lateral": 0.09739639222619745,
+          "carSpeed": 21.464365425174734
+        },
+        "notch3": {
+          "seconds": 1.0125000532716513,
+          "engineSpeed": 20.762054308378953,
+          "studs": 20.968658447265625,
+          "frames": 61,
+          "rider": 0.355187398027159,
+          "vertical": 0.33380972639724454,
+          "roll": 0.612252704912597,
+          "p95": 0.8603654609796941,
+          "lateral": 0.12136372720009951,
+          "carSpeed": 20.76794112369645
+        }
+      },
+      "passed": true,
+      "reverseStuds": 1.909912109375,
+      "pulledStuds": 93.42486572265625,
+      "longFrames": 0,
+      "maxDrift": 0.3214859344482406,
+      "linkedAtStop": true,
+      "stopStartSpeed": 21.464265823364258,
+      "coupled": true,
+      "cleaned": true,
+      "test": {
+        "id": "stock-028",
+        "variant": "balanced"
+      },
+      "brake": {
+        "carStuds": 5.722900390625,
+        "seconds": 0.5166666936129332,
+        "engineStuds": 4.078704833984375
+      },
+      "stage": "complete",
+      "maxGap": 1.0248329639434814
+    },
+    {
+      "maxWheelDeltaY": 0.057257652282714844,
+      "coupleStartGap": 2.51702880859375,
+      "tuning": {
+        "shift": 0,
+        "massError": 0
+      },
+      "elapsed": 9.975000521168113,
+      "phases": {
+        "engaged": {
+          "seconds": 0.7000000365078449,
+          "engineSpeed": -0.5731923096602609,
+          "studs": -0.445648193359375,
+          "frames": 42,
+          "rider": 0.00905988426572115,
+          "vertical": 0.009059831490192773,
+          "roll": 0.00016301800481100475,
+          "p95": 0.010708392633177482,
+          "lateral": 0.000030923738018956456,
+          "carSpeed": 0.0000067192636487605
+        },
+        "notch1": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 6.555569392442428,
+          "studs": 6.5142364501953125,
+          "frames": 60,
+          "rider": 0.213636402278565,
+          "vertical": 0.04932243975217998,
+          "roll": 0.9412667051831967,
+          "p95": 0.5464743211312562,
+          "lateral": 0.20786488235250666,
+          "carSpeed": 4.992182626825643
+        },
+        "idle": {
+          "seconds": 1.8125000949949026,
+          "engineSpeed": -0.011921823022297088,
+          "studs": 0.0924835205078125,
+          "frames": 109,
+          "rider": 0,
+          "vertical": 0,
+          "roll": 0,
+          "p95": 0,
+          "lateral": 0,
+          "carSpeed": 0
+        },
+        "stopped": {
+          "seconds": 0.6500000339001417,
+          "engineSpeed": 0.001201380056161911,
+          "studs": 0.000030517578125,
+          "frames": 39,
+          "rider": 0,
+          "vertical": 0,
+          "roll": 0,
+          "p95": 0,
+          "lateral": 0,
+          "carSpeed": 0
+        },
+        "notch2": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 13.611779542763639,
+          "studs": 13.566360473632812,
+          "frames": 60,
+          "rider": 0.047427099179184154,
+          "vertical": 0.01140355921036834,
+          "roll": 0.0498844235542657,
+          "p95": 0.09026083490656467,
+          "lateral": 0.046035731490743075,
+          "carSpeed": 13.608579917748353
+        },
+        "cruise": {
+          "seconds": 2.5000001303851604,
+          "engineSpeed": 21.51219038326568,
+          "studs": 53.73028564453125,
+          "frames": 150,
+          "rider": 0.6924020515619401,
+          "vertical": 0.6354113613206294,
+          "roll": 2.8624065820455713,
+          "p95": 1.06492109502175,
+          "lateral": 0.27508726417602153,
+          "carSpeed": 21.48934106829064
+        },
+        "notch3": {
+          "seconds": 1.0000000521540642,
+          "engineSpeed": 20.75260265668233,
+          "studs": 20.700851440429688,
+          "frames": 60,
+          "rider": 0.5833276293951655,
+          "vertical": 0.5360009144028567,
+          "roll": 2.128065392735703,
+          "p95": 0.9414605669444283,
+          "lateral": 0.2301611239438255,
+          "carSpeed": 20.790738423665363
+        }
+      },
+      "passed": true,
+      "reverseStuds": 1.9997711181640625,
+      "pulledStuds": 92.96034240722656,
+      "longFrames": 1,
+      "maxDrift": 0.31975787658691246,
+      "linkedAtStop": true,
+      "stopStartSpeed": 21.413333892822266,
+      "coupled": true,
+      "cleaned": true,
+      "test": {
+        "id": "stock-028",
+        "variant": "control"
+      },
+      "brake": {
+        "carStuds": 5.64306640625,
+        "seconds": 0.5166666936129332,
+        "engineStuds": 3.995849609375
+      },
+      "stage": "complete",
+      "maxGap": 1.029403567314148
+    }
+  ],
+  "postTest": {
+    "spawnedModelsLeft": 0,
+    "playerPositionUnchanged": true,
+    "passed": 16
+  }
+}

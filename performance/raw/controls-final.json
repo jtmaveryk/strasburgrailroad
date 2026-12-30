@@ -1,0 +1,441 @@
+{
+  "test": "Studio Play local single-player controls. First seat exit was protected while parts still moved, then the test repeated. Virtual time is in seconds. Independent guard checks use a separate fixture. GUI tests are synthetic inputs on the Play client.",
+  "previewSelection": [
+    [
+      [
+        "Model",
+        "ObjectValue",
+        "stock-083",
+        "nil"
+      ]
+    ],
+    0,
+    "Preview",
+    392,
+    4,
+    "stock-083"
+  ],
+  "left": {
+    "tested": 86,
+    "mapped": {
+      "Station 2": 3,
+      "Paradise 1": 1,
+      "Station 1": 1,
+      "Paradise 2": 1,
+      "Station 3": 2,
+      "RightSensor": 32,
+      "Yard North 1": 3,
+      "LeftSensor": 40,
+      "Yard South": 2,
+      "Paradise 3": 1
+    },
+    "invalid": [],
+    "blocked": {
+      "LeftSensor": 40
+    }
+  },
+  "right": {
+    "tested": 86,
+    "mapped": {
+      "Station 2": 3,
+      "Paradise 1": 1,
+      "Station 1": 1,
+      "Paradise 2": 1,
+      "Station 3": 2,
+      "RightSensor": 32,
+      "Yard North 1": 3,
+      "LeftSensor": 40,
+      "Yard South": 2,
+      "Paradise 3": 1
+    },
+    "invalid": [],
+    "blocked": {
+      "RightSensor": 32
+    }
+  },
+  "seat": [
+    true,
+    [
+      [
+        "TrainGui",
+        true,
+        "nil"
+      ],
+      [
+        "Car",
+        true,
+        "Drive"
+      ]
+    ]
+  ],
+  "cabFields": [
+    "action",
+    "throttle",
+    "maxSpeed",
+    "speed",
+    "position",
+    "motor rates x5"
+  ],
+  "cab": [
+    [
+      "initial",
+      0,
+      0,
+      0.008429041132330894,
+      "-674.8549194335938, 7.424243927001953, -23.198184967041016",
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "forward",
+      1,
+      2.25,
+      7.176090240478516,
+      "-666.5366821289062, 7.432858467102051, -23.19948959350586",
+      -2.25,
+      -2.25,
+      -2.25,
+      -2.25,
+      -2.25
+    ],
+    [
+      "stop",
+      1,
+      0,
+      0.006677394267171621,
+      "-661.0652465820312, 7.414306640625, -23.203420639038086",
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "reverse",
+      -1,
+      2.25,
+      7.22704553604126,
+      "-669.2278442382812, 7.390162467956543, -23.189525604248047",
+      2.25,
+      2.25,
+      2.25,
+      2.25,
+      2.25
+    ],
+    [
+      "stop",
+      -1,
+      0,
+      0.006551070138812065,
+      "-674.7130126953125, 7.4084978103637695, -23.185588836669922",
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "retirement": {
+    "before": {
+      "reseated": true,
+      "protected": true,
+      "tracked": true,
+      "reset": true,
+      "expired": false,
+      "vacant": true,
+      "occupied": true,
+      "guiRemoved": true
+    },
+    "jitter": {
+      "total": 100,
+      "roots": [
+        {
+          "path": "Workspace.SRC 90 Present Day.Model.Locomotive.Leading Truck.Axle.Connector",
+          "d": 0.012825582176446915,
+          "peak": 0.07491236925125122,
+          "mass": 6295.60888671875,
+          "bad": 1,
+          "exterior": 15,
+          "spin": 0.3034787178039551,
+          "n": 15
+        },
+        {
+          "path": "Workspace.SRC 90 Present Day.Model.Locomotive.Valve Gear.Expansion Rod.Connector",
+          "d": 0.01825154945254326,
+          "peak": 0.8467511534690857,
+          "mass": 51.6347541809082,
+          "bad": 2,
+          "exterior": 0,
+          "spin": 0.18935655057430267,
+          "n": 6
+        },
+        {
+          "path": "Workspace.SRC 90 Present Day.Model.Locomotive.Valve Gear.Expansion Rod.Connector",
+          "d": 0.02253701537847519,
+          "peak": 0.5888421535491943,
+          "mass": 52.05363082885742,
+          "bad": 1,
+          "exterior": 0,
+          "spin": 0.031333066523075104,
+          "n": 6
+        },
+        {
+          "path": "Workspace.SRC 90 Present Day.Model.Locomotive.Valve Gear.Crosshead.Part",
+          "d": 0.040589675307273865,
+          "peak": 0.63957679271698,
+          "mass": 418.1089172363281,
+          "bad": 1,
+          "exterior": 0,
+          "spin": 0.03255624324083328,
+          "n": 6
+        },
+        {
+          "path": "Workspace.SRC 90 Present Day.Model.Locomotive.AirActuatorPart.Union",
+          "d": 0.015647193416953087,
+          "peak": 0.8411858677864075,
+          "mass": 0.6674832701683044,
+          "bad": 2,
+          "exterior": 1,
+          "spin": 0.0347229428589344,
+          "n": 1
+        },
+        {
+          "path": "Workspace.SRC 90 Present Day.Model.Locomotive.Driving Axle.Wheel",
+          "d": 0.01730510964989662,
+          "peak": 0.6699081063270569,
+          "mass": 17488.572265625,
+          "bad": 1,
+          "exterior": 18,
+          "spin": 0.0570511557161808,
+          "n": 18
+        },
+        {
+          "path": "Workspace.SRC 90 Present Day.Model.Locomotive.Valve Gear.Expansion Link.Connector",
+          "d": 0.013825220987200737,
+          "peak": 0.5275619626045227,
+          "mass": 79.11781311035156,
+          "bad": 1,
+          "exterior": 0,
+          "spin": 0.026654772460460663,
+          "n": 8
+        },
+        {
+          "path": "Workspace.SRC 90 Present Day.Model.Locomotive.Valve Gear.Combo Lever.Connector",
+          "d": 0.03772105649113655,
+          "peak": 0.721099317073822,
+          "mass": 36.95863342285156,
+          "bad": 2,
+          "exterior": 0,
+          "spin": 0.2554829716682434,
+          "n": 6
+        },
+        {
+          "path": "Workspace.SRC 90 Present Day.Model.Locomotive.AirActuatorPart.Union",
+          "d": 0.01807156763970852,
+          "peak": 0.8707072138786316,
+          "mass": 0.48314565420150757,
+          "bad": 39,
+          "exterior": 1,
+          "spin": 1.497606873512268,
+          "n": 1
+        },
+        {
+          "path": "Workspace.SRC 90 Present Day.Model.Locomotive.Valve Gear.Slide.Part",
+          "d": 0.016856202855706215,
+          "peak": 1.3847993612289429,
+          "mass": 1.8000000715255737,
+          "bad": 2,
+          "exterior": 0,
+          "spin": 0.1893037110567093,
+          "n": 1
+        },
+        {
+          "path": "Workspace.SRC 90 Present Day.Model.Locomotive.Valve Gear.Expansion Link.Connector",
+          "d": 0.013867764733731747,
+          "peak": 0.67061847448349,
+          "mass": 79.11781311035156,
+          "bad": 1,
+          "exterior": 0,
+          "spin": 0.03131398931145668,
+          "n": 8
+        },
+        {
+          "path": "Workspace.SRC 90 Present Day.Model.Locomotive.Valve Gear.Combo Link.Part",
+          "d": 0.09307176619768143,
+          "peak": 0.692476212978363,
+          "mass": 13.043103218078613,
+          "bad": 1,
+          "exterior": 0,
+          "spin": 0.1719646453857422,
+          "n": 5
+        },
+        {
+          "path": "Workspace.SRC 90 Present Day.Model.Locomotive.Valve Gear.Combo Link.Part",
+          "d": 0.043018415570259094,
+          "peak": 0.5580387711524963,
+          "mass": 12.060172080993652,
+          "bad": 33,
+          "exterior": 0,
+          "spin": 1.181262731552124,
+          "n": 5
+        },
+        {
+          "path": "Workspace.SRC 90 Present Day.Model.Locomotive.AirActuatorPart.Union",
+          "d": 0.016015181317925453,
+          "peak": 0.8628228902816772,
+          "mass": 0.6783116459846497,
+          "bad": 3,
+          "exterior": 1,
+          "spin": 0.0698259249329567,
+          "n": 1
+        },
+        {
+          "path": "Workspace.SRC 90 Present Day.Model.Locomotive.Driving Axle.Wheel",
+          "d": 0.012406972236931324,
+          "peak": 0.5356143712997437,
+          "mass": 17537.693359375,
+          "bad": 1,
+          "exterior": 18,
+          "spin": 0.030822841450572014,
+          "n": 18
+        },
+        {
+          "path": "Workspace.SRC 90 Present Day.Model.Locomotive.Valve Gear.Stem.Part",
+          "d": 0.01994483731687069,
+          "peak": 0.737131655216217,
+          "mass": 40.308345794677734,
+          "bad": 1,
+          "exterior": 0,
+          "spin": 0.032309941947460175,
+          "n": 5
+        },
+        {
+          "path": "Workspace.SRC 90 Present Day.Model.Locomotive.Valve Gear.Raise Rod.Connector",
+          "d": 0.01379702240228653,
+          "peak": 0.6583518385887146,
+          "mass": 12.086090087890625,
+          "bad": 1,
+          "exterior": 0,
+          "spin": 0.03689885511994362,
+          "n": 5
+        },
+        {
+          "path": "Workspace.SRC 90 Present Day.Model.Locomotive.Valve Gear.Slide.Part",
+          "d": 0.0195274967700243,
+          "peak": 0.5407852530479431,
+          "mass": 1.8000000715255737,
+          "bad": 1,
+          "exterior": 0,
+          "spin": 0.03111407160758972,
+          "n": 1
+        },
+        {
+          "path": "Workspace.SRC 90 Present Day.Model.Locomotive.Valve Gear.Stem.Part",
+          "d": 0.01851239986717701,
+          "peak": 0.8817718029022217,
+          "mass": 40.31248092651367,
+          "bad": 2,
+          "exterior": 0,
+          "spin": 0.2616265118122101,
+          "n": 5
+        },
+        {
+          "path": "Workspace.SRC 90 Present Day.Model.Locomotive.Valve Gear.Crosshead.Part",
+          "d": 0.09263760596513748,
+          "peak": 0.7553908824920654,
+          "mass": 416.7224426269531,
+          "bad": 1,
+          "exterior": 0,
+          "spin": 0.03140890225768089,
+          "n": 6
+        },
+        {
+          "path": "Workspace.SRC 90 Present Day.Model.Locomotive.Valve Gear.Eccentric Rod.Connector",
+          "d": 0.04041847959160805,
+          "peak": 0.5432354211807251,
+          "mass": 63.24258041381836,
+          "bad": 1,
+          "exterior": 0,
+          "spin": 0.03730298951268196,
+          "n": 9
+        },
+        {
+          "path": "Workspace.SRC 90 Present Day.Model.Locomotive.Valve Gear.Raise Rod.Connector",
+          "d": 0.014205082319676876,
+          "peak": 0.5262998342514038,
+          "mass": 12.049161911010742,
+          "bad": 1,
+          "exterior": 0,
+          "spin": 0.03099466860294342,
+          "n": 5
+        },
+        {
+          "path": "Workspace.SRC 90 Present Day.Model.Locomotive.Valve Gear.Combo Lever.Connector",
+          "d": 0.09292402863502502,
+          "peak": 0.648973286151886,
+          "mass": 37.197269439697266,
+          "bad": 1,
+          "exterior": 0,
+          "spin": 0.032064829021692276,
+          "n": 6
+        }
+      ],
+      "protected": 59
+    },
+    "retest": {
+      "protected": true,
+      "tracked": true,
+      "expired": true,
+      "occupied": true,
+      "reseated": true,
+      "delayed": 0,
+      "reset": true,
+      "vacant": true,
+      "guiRemoved": true
+    },
+    "stress": {
+      "cleaned": true,
+      "sweeps": 16,
+      "checks": {
+        "boardFirst": true,
+        "reboardingReset": true,
+        "incomingRope": true,
+        "exitFirst": true,
+        "standingAtDeadline": true,
+        "oneAtDeadline": true,
+        "exitSecond": true,
+        "ownerRemained": true,
+        "occupiedAtFirstDeadline": true,
+        "boardSecond": true,
+        "moving": true,
+        "emptyRegistry": true,
+        "secondNextSweep": true,
+        "independentExpiry": true,
+        "rotating": true,
+        "standingReset": true,
+        "neverBoarded": true,
+        "beforeFirstExpiry": true
+      },
+      "maxDeleted": 1,
+      "passed": true,
+      "virtualSeconds": 3900
+    }
+  },
+  "signal": {
+    "passed": true
+  },
+  "door": {
+    "calls": 2,
+    "passed": true,
+    "checks": 10,
+    "tickets": 2,
+    "moves": 2
+  },
+  "buttons": {
+    "passed": true,
+    "checks": 13
+  }
+}

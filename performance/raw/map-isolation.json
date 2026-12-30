@@ -1,0 +1,2876 @@
+{
+  "note": "Each comparison temporarily changes one property group on the Play client, with a restored sample on either side. Exclude all unstable pairs. Shadow counts come from the separate Shadows pass.",
+  "runs": [
+    {
+      "cohort": {
+        "track": {
+          "distant": 2276,
+          "count": 2786,
+          "centersInView": 1708
+        },
+        "trees": {
+          "distant": 94,
+          "count": 94,
+          "centersInView": 78
+        },
+        "lights": {
+          "distant": 66,
+          "count": 130,
+          "centersInView": 112
+        }
+      },
+      "seconds": 26.043467500003317,
+      "pairs": [
+        {
+          "gpuSaved": 0.12772809714078903,
+          "p95Saved": -0.3366004675626755,
+          "drawDrift": 1,
+          "triDrift": 6,
+          "fpsGain": 0.06259249823928315,
+          "drawSaved": 1.5,
+          "factor": "track",
+          "triSaved": -3161,
+          "reasons": [],
+          "cpuSaved": 0.2593994140625,
+          "medianSaved": -0.0016493722796440125,
+          "stable": true,
+          "testIndex": 2
+        },
+        {
+          "gpuSaved": 0.018064049072563648,
+          "p95Saved": -0.0817514955997467,
+          "drawDrift": 3,
+          "triDrift": 5,
+          "fpsGain": -0.0021357380997173436,
+          "drawSaved": 4.5,
+          "factor": "trees",
+          "triSaved": -0.5,
+          "reasons": [],
+          "cpuSaved": 0.04019914194941521,
+          "medianSaved": 0.04509929567575455,
+          "stable": true,
+          "testIndex": 4
+        },
+        {
+          "gpuSaved": 0.09321619290858507,
+          "p95Saved": 0.2504996955394745,
+          "drawDrift": 1,
+          "triDrift": 130,
+          "fpsGain": -0.05294678736331804,
+          "drawSaved": 1.5,
+          "factor": "lights",
+          "triSaved": 91,
+          "reasons": [],
+          "cpuSaved": 0.22720079869031906,
+          "medianSaved": -0.10435003787279129,
+          "stable": true,
+          "testIndex": 6
+        },
+        {
+          "reasons": [
+            "streamed or changed parts/lights"
+          ],
+          "factor": "lights",
+          "stable": false,
+          "testIndex": 8
+        },
+        {
+          "reasons": [
+            "streamed or changed parts/lights"
+          ],
+          "factor": "trees",
+          "stable": false,
+          "testIndex": 10
+        },
+        {
+          "reasons": [
+            "streamed or changed parts/lights"
+          ],
+          "factor": "track",
+          "stable": false,
+          "testIndex": 12
+        }
+      ],
+      "dir": "+X",
+      "skipped": [],
+      "samples": [
+        {
+          "gpu": 2.4544959887862206,
+          "worst": 17.88550056517124,
+          "frames": 64,
+          "settings": {
+            "shadows": 0,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 0,
+            "reduced": 80,
+            "tagged": 130,
+            "brightness": 14.777142852544785,
+            "mismatches": 0,
+            "lit": 64
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "current",
+          "parts": 11063,
+          "tri": 4401600,
+          "beginStamp": 0,
+          "draw": 1670,
+          "pending": 0,
+          "fps": 60.03997897634153,
+          "passes": {
+            "Grass": [
+              35,
+              70612
+            ],
+            "Shadows": [
+              1849,
+              7347551
+            ],
+            "UI": [
+              98,
+              22644
+            ],
+            "Transparent": [
+              1,
+              1
+            ],
+            "Terrain": [
+              316,
+              204054
+            ],
+            "Opaque": [
+              1214,
+              4104047
+            ],
+            "Particles": [
+              1,
+              238
+            ],
+            "Cloud": [
+              5,
+              5
+            ]
+          },
+          "p95": 17.656199634075165,
+          "viewMoved": false,
+          "median": 16.603799536824226,
+          "world": 24613,
+          "stamp": 0,
+          "cpu": 11.545499786734581
+        },
+        {
+          "gpu": 2.6257920544594526,
+          "worst": 19.39070038497448,
+          "frames": 63,
+          "settings": {
+            "shadows": 0,
+            "missing": 0,
+            "trackPrecise": 2786,
+            "treesPrecise": 0,
+            "reduced": 80,
+            "tagged": 130,
+            "brightness": 14.777142852544785,
+            "mismatches": 0,
+            "lit": 64
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "track",
+          "parts": 11063,
+          "tri": 4398442,
+          "beginStamp": 0,
+          "draw": 1672,
+          "pending": 0,
+          "fps": 59.982051025774325,
+          "passes": {
+            "Grass": [
+              35,
+              70612
+            ],
+            "Shadows": [
+              1842,
+              7227653
+            ],
+            "UI": [
+              98,
+              22644
+            ],
+            "Transparent": [
+              1,
+              1
+            ],
+            "Terrain": [
+              316,
+              204054
+            ],
+            "Opaque": [
+              1216,
+              4100883
+            ],
+            "Particles": [
+              1,
+              244
+            ],
+            "Cloud": [
+              5,
+              5
+            ]
+          },
+          "p95": 17.295699566602707,
+          "viewMoved": false,
+          "median": 16.621900722384453,
+          "world": 24613,
+          "stamp": 0,
+          "cpu": 11.870799586176872
+        },
+        {
+          "gpu": 2.5416319258511066,
+          "worst": 17.883500084280968,
+          "frames": 64,
+          "settings": {
+            "shadows": 0,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 0,
+            "reduced": 80,
+            "tagged": 130,
+            "brightness": 14.777142852544785,
+            "mismatches": 0,
+            "lit": 64
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "current",
+          "parts": 11063,
+          "tri": 4401606,
+          "beginStamp": 0,
+          "draw": 1671,
+          "pending": 0,
+          "fps": 60.04930807168568,
+          "passes": {
+            "Grass": [
+              35,
+              70612
+            ],
+            "Shadows": [
+              1842,
+              7227655
+            ],
+            "UI": [
+              98,
+              22644
+            ],
+            "Transparent": [
+              2,
+              3
+            ],
+            "Terrain": [
+              316,
+              204054
+            ],
+            "Opaque": [
+              1214,
+              4104047
+            ],
+            "Particles": [
+              1,
+              238
+            ],
+            "Cloud": [
+              5,
+              5
+            ]
+          },
+          "p95": 17.6084004342556,
+          "viewMoved": false,
+          "median": 16.643300652503967,
+          "world": 24613,
+          "stamp": 0,
+          "cpu": 11.677300557494164
+        },
+        {
+          "gpu": 2.5676479563117027,
+          "worst": 17.88409985601902,
+          "frames": 64,
+          "settings": {
+            "shadows": 0,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 94,
+            "reduced": 80,
+            "tagged": 130,
+            "brightness": 14.777142852544785,
+            "mismatches": 0,
+            "lit": 64
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "trees",
+          "parts": 11063,
+          "tri": 4401603,
+          "beginStamp": 0,
+          "draw": 1674,
+          "pending": 0,
+          "fps": 60.03528756051079,
+          "passes": {
+            "Grass": [
+              35,
+              70612
+            ],
+            "Shadows": [
+              1842,
+              7227653
+            ],
+            "UI": [
+              98,
+              22644
+            ],
+            "Transparent": [
+              1,
+              1
+            ],
+            "Terrain": [
+              316,
+              204054
+            ],
+            "Opaque": [
+              1218,
+              4104047
+            ],
+            "Particles": [
+              1,
+              250
+            ],
+            "Cloud": [
+              5,
+              5
+            ]
+          },
+          "p95": 17.479699105024338,
+          "viewMoved": false,
+          "median": 16.677699983119965,
+          "world": 24613,
+          "stamp": 0,
+          "cpu": 11.7419995367527
+        },
+        {
+          "gpu": 2.5575358886271715,
+          "worst": 17.74810068309307,
+          "frames": 64,
+          "settings": {
+            "shadows": 0,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 0,
+            "reduced": 80,
+            "tagged": 130,
+            "brightness": 14.777142852544785,
+            "mismatches": 0,
+            "lit": 64
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "current",
+          "parts": 11063,
+          "tri": 4401601,
+          "beginStamp": 0,
+          "draw": 1668,
+          "pending": 0,
+          "fps": 60.016995573136455,
+          "passes": {
+            "Grass": [
+              35,
+              70612
+            ],
+            "Shadows": [
+              1738,
+              7157831
+            ],
+            "UI": [
+              98,
+              22644
+            ],
+            "Transparent": [
+              1,
+              1
+            ],
+            "Terrain": [
+              316,
+              204054
+            ],
+            "Opaque": [
+              1213,
+              4104143
+            ],
+            "Particles": [
+              1,
+              230
+            ],
+            "Cloud": [
+              5,
+              5
+            ]
+          },
+          "p95": 17.51450076699257,
+          "viewMoved": false,
+          "median": 16.621900722384453,
+          "world": 24613,
+          "stamp": 0,
+          "cpu": 11.726300232112408
+        },
+        {
+          "gpu": 2.6191361248493195,
+          "worst": 17.80799962580204,
+          "frames": 64,
+          "settings": {
+            "shadows": 56,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 0,
+            "reduced": 0,
+            "tagged": 0,
+            "brightness": 50.44000023603439,
+            "mismatches": 0,
+            "lit": 130
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "lights",
+          "parts": 11063,
+          "tri": 4401757,
+          "beginStamp": 0,
+          "draw": 1670,
+          "pending": 0,
+          "fps": 60.09011078796302,
+          "passes": {
+            "Grass": [
+              35,
+              70612
+            ],
+            "Shadows": [
+              1944,
+              7314279
+            ],
+            "UI": [
+              98,
+              22644
+            ],
+            "Transparent": [
+              1,
+              1
+            ],
+            "Terrain": [
+              316,
+              204054
+            ],
+            "Opaque": [
+              1213,
+              4104202
+            ],
+            "Particles": [
+              1,
+              240
+            ],
+            "Cloud": [
+              5,
+              5
+            ]
+          },
+          "p95": 17.70159974694252,
+          "viewMoved": false,
+          "median": 16.550499945878983,
+          "world": 24613,
+          "stamp": 0,
+          "cpu": 11.928700841963291
+        },
+        {
+          "gpu": 2.4943039752542973,
+          "worst": 17.625899985432625,
+          "frames": 64,
+          "settings": {
+            "shadows": 0,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 0,
+            "reduced": 80,
+            "tagged": 130,
+            "brightness": 14.777142852544785,
+            "mismatches": 0,
+            "lit": 64
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "current",
+          "parts": 11063,
+          "tri": 4401731,
+          "beginStamp": 0,
+          "draw": 1669,
+          "pending": 0,
+          "fps": 60.05733242806295,
+          "passes": {
+            "Grass": [
+              35,
+              70612
+            ],
+            "Shadows": [
+              1738,
+              7159039
+            ],
+            "UI": [
+              98,
+              22644
+            ],
+            "Transparent": [
+              2,
+              3
+            ],
+            "Terrain": [
+              316,
+              204054
+            ],
+            "Opaque": [
+              1212,
+              4104224
+            ],
+            "Particles": [
+              1,
+              244
+            ],
+            "Cloud": [
+              5,
+              5
+            ]
+          },
+          "p95": 17.387699335813522,
+          "viewMoved": false,
+          "median": 16.687799245119095,
+          "world": 24613,
+          "stamp": 0,
+          "cpu": 11.676699854433537
+        },
+        {
+          "gpu": 2.61990400031209,
+          "worst": 17.4064002931118,
+          "frames": 64,
+          "settings": {
+            "shadows": 56,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 0,
+            "reduced": 0,
+            "tagged": 0,
+            "brightness": 50.44000023603439,
+            "mismatches": 0,
+            "lit": 130
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "lights",
+          "parts": 11063,
+          "tri": 4401784,
+          "beginStamp": 0,
+          "draw": 1668,
+          "pending": 0,
+          "fps": 60.13444967885426,
+          "passes": {
+            "Grass": [
+              35,
+              70612
+            ],
+            "Shadows": [
+              1945,
+              7316217
+            ],
+            "UI": [
+              98,
+              22644
+            ],
+            "Transparent": [
+              1,
+              1
+            ],
+            "Terrain": [
+              316,
+              204054
+            ],
+            "Opaque": [
+              1212,
+              4104224
+            ],
+            "Particles": [
+              1,
+              236
+            ],
+            "Cloud": [
+              5,
+              5
+            ]
+          },
+          "p95": 17.331499606370926,
+          "viewMoved": false,
+          "median": 16.625599935650826,
+          "world": 24613,
+          "stamp": 0,
+          "cpu": 12.07869965583086
+        },
+        {
+          "gpu": 2.527839969843626,
+          "worst": 17.6922008395195,
+          "frames": 64,
+          "settings": {
+            "shadows": 0,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 0,
+            "reduced": 80,
+            "tagged": 130,
+            "brightness": 14.777142852544785,
+            "mismatches": 0,
+            "lit": 64
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "current",
+          "parts": 11060,
+          "tri": 4401718,
+          "beginStamp": 3,
+          "draw": 1669,
+          "pending": 0,
+          "fps": 60.12893493195059,
+          "passes": {
+            "Grass": [
+              35,
+              70612
+            ],
+            "Shadows": [
+              1739,
+              7158807
+            ],
+            "UI": [
+              98,
+              22644
+            ],
+            "Transparent": [
+              1,
+              1
+            ],
+            "Terrain": [
+              316,
+              204054
+            ],
+            "Opaque": [
+              1212,
+              4104165
+            ],
+            "Particles": [
+              1,
+              242
+            ],
+            "Cloud": [
+              5,
+              5
+            ]
+          },
+          "p95": 17.46390014886856,
+          "viewMoved": false,
+          "median": 16.625400632619858,
+          "world": 24607,
+          "stamp": 3,
+          "cpu": 11.683500371873379
+        },
+        {
+          "gpu": 2.5058561004698277,
+          "worst": 17.542099580168724,
+          "frames": 64,
+          "settings": {
+            "shadows": 0,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 94,
+            "reduced": 80,
+            "tagged": 130,
+            "brightness": 14.777142852544785,
+            "mismatches": 0,
+            "lit": 64
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "trees",
+          "parts": 11060,
+          "tri": 4401669,
+          "beginStamp": 3,
+          "draw": 1673,
+          "pending": 0,
+          "fps": 60.126827988921164,
+          "passes": {
+            "Grass": [
+              35,
+              70612
+            ],
+            "Shadows": [
+              1739,
+              7158809
+            ],
+            "UI": [
+              98,
+              22644
+            ],
+            "Transparent": [
+              2,
+              3
+            ],
+            "Terrain": [
+              316,
+              204054
+            ],
+            "Opaque": [
+              1216,
+              4104106
+            ],
+            "Particles": [
+              1,
+              242
+            ],
+            "Cloud": [
+              5,
+              5
+            ]
+          },
+          "p95": 17.38540083169937,
+          "viewMoved": false,
+          "median": 16.6058000177145,
+          "world": 24607,
+          "stamp": 3,
+          "cpu": 11.61620020866394
+        },
+        {
+          "gpu": 2.419264055788517,
+          "worst": 17.665499821305275,
+          "frames": 64,
+          "settings": {
+            "shadows": 0,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 0,
+            "reduced": 80,
+            "tagged": 130,
+            "brightness": 14.777142852544785,
+            "mismatches": 0,
+            "lit": 64
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "current",
+          "parts": 11057,
+          "tri": 4401601,
+          "beginStamp": 3,
+          "draw": 1668,
+          "pending": 0,
+          "fps": 60.10083217179923,
+          "passes": {
+            "Grass": [
+              35,
+              70612
+            ],
+            "Shadows": [
+              1739,
+              7158363
+            ],
+            "UI": [
+              98,
+              22644
+            ],
+            "Transparent": [
+              1,
+              1
+            ],
+            "Terrain": [
+              316,
+              204054
+            ],
+            "Opaque": [
+              1212,
+              4104047
+            ],
+            "Particles": [
+              1,
+              232
+            ],
+            "Cloud": [
+              6,
+              6
+            ]
+          },
+          "p95": 17.285499721765518,
+          "viewMoved": false,
+          "median": 16.681000590324402,
+          "world": 24601,
+          "stamp": 6,
+          "cpu": 11.67179923504591
+        },
+        {
+          "gpu": 2.581504173576832,
+          "worst": 17.98360049724579,
+          "frames": 64,
+          "settings": {
+            "shadows": 0,
+            "missing": 0,
+            "trackPrecise": 2786,
+            "treesPrecise": 0,
+            "reduced": 80,
+            "tagged": 130,
+            "brightness": 14.777142852544785,
+            "mismatches": 0,
+            "lit": 64
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "track",
+          "parts": 11054,
+          "tri": 4398439,
+          "beginStamp": 6,
+          "draw": 1669,
+          "pending": 0,
+          "fps": 60.10325369456014,
+          "passes": {
+            "Grass": [
+              35,
+              70612
+            ],
+            "Shadows": [
+              1842,
+              7228231
+            ],
+            "UI": [
+              98,
+              22644
+            ],
+            "Transparent": [
+              1,
+              1
+            ],
+            "Terrain": [
+              316,
+              204054
+            ],
+            "Opaque": [
+              1212,
+              4100883
+            ],
+            "Particles": [
+              1,
+              244
+            ],
+            "Cloud": [
+              5,
+              5
+            ]
+          },
+          "p95": 17.382200807332993,
+          "viewMoved": false,
+          "median": 16.60040020942688,
+          "world": 24595,
+          "stamp": 9,
+          "cpu": 11.752499267458916
+        },
+        {
+          "gpu": 2.548543969169259,
+          "worst": 17.816899344325066,
+          "frames": 64,
+          "settings": {
+            "shadows": 0,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 0,
+            "reduced": 80,
+            "tagged": 130,
+            "brightness": 14.777142852544785,
+            "mismatches": 0,
+            "lit": 64
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "current",
+          "parts": 11057,
+          "tri": 4401609,
+          "beginStamp": 9,
+          "draw": 1669,
+          "pending": 0,
+          "fps": 60.07968091284629,
+          "passes": {
+            "Grass": [
+              35,
+              70612
+            ],
+            "Shadows": [
+              1842,
+              7227655
+            ],
+            "UI": [
+              98,
+              22644
+            ],
+            "Transparent": [
+              2,
+              3
+            ],
+            "Terrain": [
+              316,
+              204054
+            ],
+            "Opaque": [
+              1212,
+              4104104
+            ],
+            "Particles": [
+              1,
+              250
+            ],
+            "Cloud": [
+              5,
+              5
+            ]
+          },
+          "p95": 17.378199845552444,
+          "viewMoved": false,
+          "median": 16.60050079226494,
+          "world": 24601,
+          "stamp": 12,
+          "cpu": 11.66240032762289
+        }
+      ],
+      "skyDraw": 39,
+      "skyTri": 16331,
+      "ignoredCanopies": 0,
+      "site": "engines",
+      "minRadius": 256,
+      "fov": 70,
+      "viewport": "1296, 764",
+      "targetRadius": 1024,
+      "restoreErrors": [],
+      "stream": true
+    },
+    {
+      "cohort": {
+        "track": {
+          "distant": 2276,
+          "count": 2786,
+          "centersInView": 1302
+        },
+        "trees": {
+          "distant": 76,
+          "count": 94,
+          "centersInView": 48
+        },
+        "lights": {
+          "distant": 48,
+          "count": 130,
+          "centersInView": 72
+        }
+      },
+      "seconds": 26.060968200003117,
+      "pairs": [
+        {
+          "reasons": [
+            "streamed or changed parts/lights"
+          ],
+          "factor": "track",
+          "stable": false,
+          "testIndex": 2
+        },
+        {
+          "reasons": [
+            "streamed or changed parts/lights"
+          ],
+          "factor": "trees",
+          "stable": false,
+          "testIndex": 4
+        },
+        {
+          "reasons": [
+            "streamed or changed parts/lights"
+          ],
+          "factor": "lights",
+          "stable": false,
+          "testIndex": 6
+        },
+        {
+          "gpuSaved": 0.17459213268011808,
+          "p95Saved": 0.06454996764659882,
+          "drawDrift": 1,
+          "triDrift": 3,
+          "fpsGain": -0.04947290070170851,
+          "drawSaved": 0.5,
+          "factor": "lights",
+          "triSaved": 4.5,
+          "reasons": [],
+          "cpuSaved": 0.5461000837385654,
+          "medianSaved": -0.0711493194103241,
+          "stable": true,
+          "testIndex": 8
+        },
+        {
+          "gpuSaved": 0.03697618376463652,
+          "p95Saved": 0.11519994586706161,
+          "drawDrift": 0,
+          "triDrift": 9,
+          "fpsGain": -0.019536190117285912,
+          "drawSaved": -1,
+          "factor": "trees",
+          "triSaved": -4.5,
+          "reasons": [],
+          "cpuSaved": 0.08560018613934517,
+          "medianSaved": 0.044150277972221375,
+          "stable": true,
+          "testIndex": 10
+        },
+        {
+          "gpuSaved": 0.031487783417105675,
+          "p95Saved": -0.006700865924358368,
+          "drawDrift": 1,
+          "triDrift": 4,
+          "fpsGain": -0.005757782859205918,
+          "drawSaved": 0.5,
+          "factor": "track",
+          "triSaved": -1528,
+          "reasons": [],
+          "cpuSaved": 0.019400380551815033,
+          "medianSaved": 0.04560127854347229,
+          "stable": true,
+          "testIndex": 12
+        }
+      ],
+      "dir": "+X",
+      "skipped": [],
+      "samples": [
+        {
+          "gpu": 2.253792015835643,
+          "worst": 17.59370043873787,
+          "frames": 64,
+          "settings": {
+            "shadows": 8,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 0,
+            "reduced": 74,
+            "tagged": 130,
+            "brightness": 23.60571438074112,
+            "mismatches": 0,
+            "lit": 82
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "current",
+          "parts": 11063,
+          "tri": 1580802,
+          "beginStamp": 0,
+          "draw": 1335,
+          "pending": 0,
+          "fps": 60.09400389470001,
+          "passes": {
+            "Grass": [
+              66,
+              207658
+            ],
+            "Shadows": [
+              2218,
+              11254508
+            ],
+            "UI": [
+              45,
+              17574
+            ],
+            "Transparent": [
+              4,
+              241
+            ],
+            "Terrain": [
+              328,
+              215938
+            ],
+            "Opaque": [
+              885,
+              1139144
+            ],
+            "Particles": [
+              1,
+              240
+            ],
+            "Cloud": [
+              6,
+              6
+            ]
+          },
+          "p95": 17.476599663496017,
+          "viewMoved": false,
+          "median": 16.62380062043667,
+          "world": 24613,
+          "stamp": 0,
+          "cpu": 11.202599853277206
+        },
+        {
+          "gpu": 2.3227520287036896,
+          "worst": 17.868999391794205,
+          "frames": 64,
+          "settings": {
+            "shadows": 8,
+            "missing": 0,
+            "trackPrecise": 2786,
+            "treesPrecise": 0,
+            "reduced": 74,
+            "tagged": 130,
+            "brightness": 23.60571438074112,
+            "mismatches": 0,
+            "lit": 82
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "track",
+          "parts": 11060,
+          "tri": 1579213,
+          "beginStamp": 3,
+          "draw": 1335,
+          "pending": 0,
+          "fps": 60.06174003730799,
+          "passes": {
+            "Grass": [
+              66,
+              207658
+            ],
+            "Shadows": [
+              2205,
+              11163384
+            ],
+            "UI": [
+              45,
+              17574
+            ],
+            "Transparent": [
+              5,
+              241
+            ],
+            "Terrain": [
+              328,
+              215938
+            ],
+            "Opaque": [
+              885,
+              1137555
+            ],
+            "Particles": [
+              1,
+              240
+            ],
+            "Cloud": [
+              5,
+              5
+            ]
+          },
+          "p95": 17.414800822734833,
+          "viewMoved": false,
+          "median": 16.697600483894348,
+          "world": 24607,
+          "stamp": 3,
+          "cpu": 11.28430012613535
+        },
+        {
+          "gpu": 2.3030079901218414,
+          "worst": 18.72830092906952,
+          "frames": 64,
+          "settings": {
+            "shadows": 8,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 0,
+            "reduced": 74,
+            "tagged": 130,
+            "brightness": 23.60571438074112,
+            "mismatches": 0,
+            "lit": 82
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "current",
+          "parts": 11060,
+          "tri": 1580745,
+          "beginStamp": 3,
+          "draw": 1334,
+          "pending": 0,
+          "fps": 60.105093818577764,
+          "passes": {
+            "Grass": [
+              66,
+              207658
+            ],
+            "Shadows": [
+              2205,
+              11163112
+            ],
+            "UI": [
+              45,
+              17574
+            ],
+            "Transparent": [
+              4,
+              241
+            ],
+            "Terrain": [
+              328,
+              215938
+            ],
+            "Opaque": [
+              885,
+              1139087
+            ],
+            "Particles": [
+              1,
+              240
+            ],
+            "Cloud": [
+              5,
+              5
+            ]
+          },
+          "p95": 17.5487007945776,
+          "viewMoved": false,
+          "median": 16.624700278043747,
+          "world": 24607,
+          "stamp": 3,
+          "cpu": 11.246000416576862
+        },
+        {
+          "gpu": 2.319487975910306,
+          "worst": 17.72579923272133,
+          "frames": 64,
+          "settings": {
+            "shadows": 8,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 94,
+            "reduced": 74,
+            "tagged": 130,
+            "brightness": 23.60571438074112,
+            "mismatches": 0,
+            "lit": 82
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "trees",
+          "parts": 11060,
+          "tri": 1580743,
+          "beginStamp": 3,
+          "draw": 1335,
+          "pending": 0,
+          "fps": 60.06979549397089,
+          "passes": {
+            "Grass": [
+              66,
+              207658
+            ],
+            "Shadows": [
+              2204,
+              11163384
+            ],
+            "UI": [
+              45,
+              17574
+            ],
+            "Transparent": [
+              4,
+              251
+            ],
+            "Terrain": [
+              328,
+              215938
+            ],
+            "Opaque": [
+              885,
+              1139085
+            ],
+            "Particles": [
+              1,
+              250
+            ],
+            "Cloud": [
+              5,
+              5
+            ]
+          },
+          "p95": 17.374200746417046,
+          "viewMoved": false,
+          "median": 16.600800678133965,
+          "world": 24607,
+          "stamp": 3,
+          "cpu": 11.380800046026707
+        },
+        {
+          "gpu": 2.2770240902900696,
+          "worst": 17.340200021862984,
+          "frames": 64,
+          "settings": {
+            "shadows": 8,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 0,
+            "reduced": 74,
+            "tagged": 130,
+            "brightness": 23.60571438074112,
+            "mismatches": 0,
+            "lit": 82
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "current",
+          "parts": 11054,
+          "tri": 1580635,
+          "beginStamp": 6,
+          "draw": 1335,
+          "pending": 0,
+          "fps": 60.12489663143983,
+          "passes": {
+            "Grass": [
+              66,
+              207658
+            ],
+            "Shadows": [
+              1802,
+              9899853
+            ],
+            "UI": [
+              45,
+              17574
+            ],
+            "Transparent": [
+              5,
+              237
+            ],
+            "Terrain": [
+              328,
+              215938
+            ],
+            "Opaque": [
+              885,
+              1138969
+            ],
+            "Particles": [
+              1,
+              236
+            ],
+            "Cloud": [
+              5,
+              5
+            ]
+          },
+          "p95": 17.268700525164604,
+          "viewMoved": false,
+          "median": 16.670500859618187,
+          "world": 24595,
+          "stamp": 9,
+          "cpu": 11.268200352787971
+        },
+        {
+          "gpu": 2.4552959948778152,
+          "worst": 17.8350992500782,
+          "frames": 64,
+          "settings": {
+            "shadows": 56,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 0,
+            "reduced": 0,
+            "tagged": 0,
+            "brightness": 50.44000023603439,
+            "mismatches": 0,
+            "lit": 130
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "lights",
+          "parts": 11054,
+          "tri": 1580625,
+          "beginStamp": 9,
+          "draw": 1334,
+          "pending": 0,
+          "fps": 60.08374697297841,
+          "passes": {
+            "Grass": [
+              66,
+              207658
+            ],
+            "Shadows": [
+              2787,
+              12481430
+            ],
+            "UI": [
+              45,
+              17574
+            ],
+            "Transparent": [
+              5,
+              245
+            ],
+            "Terrain": [
+              328,
+              215938
+            ],
+            "Opaque": [
+              885,
+              1138969
+            ],
+            "Particles": [
+              1,
+              244
+            ],
+            "Cloud": [
+              5,
+              5
+            ]
+          },
+          "p95": 17.21850037574768,
+          "viewMoved": false,
+          "median": 16.639800742268562,
+          "world": 24595,
+          "stamp": 9,
+          "cpu": 11.793600395321846
+        },
+        {
+          "gpu": 2.339232014492154,
+          "worst": 17.416000366210938,
+          "frames": 64,
+          "settings": {
+            "shadows": 8,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 0,
+            "reduced": 74,
+            "tagged": 130,
+            "brightness": 23.60571438074112,
+            "mismatches": 0,
+            "lit": 82
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "current",
+          "parts": 11054,
+          "tri": 1580615,
+          "beginStamp": 9,
+          "draw": 1334,
+          "pending": 0,
+          "fps": 60.04709410614322,
+          "passes": {
+            "Grass": [
+              66,
+              207658
+            ],
+            "Shadows": [
+              2212,
+              11251664
+            ],
+            "UI": [
+              45,
+              17574
+            ],
+            "Transparent": [
+              4,
+              235
+            ],
+            "Terrain": [
+              328,
+              215938
+            ],
+            "Opaque": [
+              885,
+              1138969
+            ],
+            "Particles": [
+              1,
+              234
+            ],
+            "Cloud": [
+              5,
+              5
+            ]
+          },
+          "p95": 17.15949922800064,
+          "viewMoved": false,
+          "median": 16.767099499702454,
+          "world": 24595,
+          "stamp": 9,
+          "cpu": 11.287500150501728
+        },
+        {
+          "gpu": 2.483552088961005,
+          "worst": 17.506299540400505,
+          "frames": 64,
+          "settings": {
+            "shadows": 56,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 0,
+            "reduced": 0,
+            "tagged": 0,
+            "brightness": 50.44000023603439,
+            "mismatches": 0,
+            "lit": 130
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "lights",
+          "parts": 11054,
+          "tri": 1580621,
+          "beginStamp": 9,
+          "draw": 1335,
+          "pending": 0,
+          "fps": 60.10286979762123,
+          "passes": {
+            "Grass": [
+              66,
+              207658
+            ],
+            "Shadows": [
+              2689,
+              12059647
+            ],
+            "UI": [
+              45,
+              17574
+            ],
+            "Transparent": [
+              4,
+              233
+            ],
+            "Terrain": [
+              328,
+              215938
+            ],
+            "Opaque": [
+              885,
+              1138969
+            ],
+            "Particles": [
+              1,
+              232
+            ],
+            "Cloud": [
+              5,
+              5
+            ]
+          },
+          "p95": 17.249099910259247,
+          "viewMoved": false,
+          "median": 16.673600301146507,
+          "world": 24595,
+          "stamp": 9,
+          "cpu": 11.844700202345848
+        },
+        {
+          "gpu": 2.27868789806962,
+          "worst": 17.38400012254715,
+          "frames": 64,
+          "settings": {
+            "shadows": 8,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 0,
+            "reduced": 74,
+            "tagged": 130,
+            "brightness": 23.60571438074112,
+            "mismatches": 0,
+            "lit": 82
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "current",
+          "parts": 11054,
+          "tri": 1580618,
+          "beginStamp": 9,
+          "draw": 1335,
+          "pending": 0,
+          "fps": 60.05969968769583,
+          "passes": {
+            "Grass": [
+              66,
+              207658
+            ],
+            "Shadows": [
+              2212,
+              11251396
+            ],
+            "UI": [
+              45,
+              17574
+            ],
+            "Transparent": [
+              5,
+              255
+            ],
+            "Terrain": [
+              328,
+              215938
+            ],
+            "Opaque": [
+              885,
+              1138969
+            ],
+            "Particles": [
+              1,
+              254
+            ],
+            "Cloud": [
+              5,
+              5
+            ]
+          },
+          "p95": 17.209600657224655,
+          "viewMoved": false,
+          "median": 16.72239974141121,
+          "world": 24595,
+          "stamp": 9,
+          "cpu": 11.309700086712837
+        },
+        {
+          "gpu": 2.2912321146577597,
+          "worst": 17.367899417877197,
+          "frames": 64,
+          "settings": {
+            "shadows": 8,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 94,
+            "reduced": 74,
+            "tagged": 130,
+            "brightness": 23.60571438074112,
+            "mismatches": 0,
+            "lit": 82
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "trees",
+          "parts": 11054,
+          "tri": 1580618,
+          "beginStamp": 9,
+          "draw": 1334,
+          "pending": 0,
+          "fps": 60.10335525486093,
+          "passes": {
+            "Grass": [
+              66,
+              207658
+            ],
+            "Shadows": [
+              2215,
+              11255160
+            ],
+            "UI": [
+              45,
+              17574
+            ],
+            "Transparent": [
+              4,
+              237
+            ],
+            "Terrain": [
+              328,
+              215938
+            ],
+            "Opaque": [
+              885,
+              1138969
+            ],
+            "Particles": [
+              1,
+              236
+            ],
+            "Cloud": [
+              5,
+              5
+            ]
+          },
+          "p95": 17.335200682282448,
+          "viewMoved": false,
+          "median": 16.760800033807755,
+          "world": 24595,
+          "stamp": 9,
+          "cpu": 11.41900010406971
+        },
+        {
+          "gpu": 2.229823963716626,
+          "worst": 17.393600195646286,
+          "frames": 64,
+          "settings": {
+            "shadows": 8,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 0,
+            "reduced": 74,
+            "tagged": 130,
+            "brightness": 23.60571438074112,
+            "mismatches": 0,
+            "lit": 82
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "current",
+          "parts": 11054,
+          "tri": 1580627,
+          "beginStamp": 9,
+          "draw": 1335,
+          "pending": 0,
+          "fps": 60.107938441791454,
+          "passes": {
+            "Grass": [
+              66,
+              207658
+            ],
+            "Shadows": [
+              1802,
+              9900117
+            ],
+            "UI": [
+              45,
+              17574
+            ],
+            "Transparent": [
+              4,
+              239
+            ],
+            "Terrain": [
+              328,
+              215938
+            ],
+            "Opaque": [
+              885,
+              1138967
+            ],
+            "Particles": [
+              1,
+              238
+            ],
+            "Cloud": [
+              6,
+              6
+            ]
+          },
+          "p95": 17.230400815606117,
+          "viewMoved": false,
+          "median": 16.710899770259857,
+          "world": 24595,
+          "stamp": 9,
+          "cpu": 11.357099749147892
+        },
+        {
+          "gpu": 2.3414718452841043,
+          "worst": 17.302699387073517,
+          "frames": 64,
+          "settings": {
+            "shadows": 8,
+            "missing": 0,
+            "trackPrecise": 2786,
+            "treesPrecise": 0,
+            "reduced": 74,
+            "tagged": 130,
+            "brightness": 23.60571438074112,
+            "mismatches": 0,
+            "lit": 82
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "track",
+          "parts": 11054,
+          "tri": 1579097,
+          "beginStamp": 9,
+          "draw": 1335,
+          "pending": 0,
+          "fps": 60.07522518922039,
+          "passes": {
+            "Grass": [
+              66,
+              207658
+            ],
+            "Shadows": [
+              2205,
+              11163116
+            ],
+            "UI": [
+              45,
+              17574
+            ],
+            "Transparent": [
+              5,
+              245
+            ],
+            "Terrain": [
+              328,
+              215938
+            ],
+            "Opaque": [
+              885,
+              1137439
+            ],
+            "Particles": [
+              1,
+              244
+            ],
+            "Cloud": [
+              5,
+              5
+            ]
+          },
+          "p95": 17.194999381899834,
+          "viewMoved": false,
+          "median": 16.734100878238678,
+          "world": 24595,
+          "stamp": 9,
+          "cpu": 11.419800110161304
+        },
+        {
+          "gpu": 2.390144160017371,
+          "worst": 17.438199371099472,
+          "frames": 64,
+          "settings": {
+            "shadows": 8,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 0,
+            "reduced": 74,
+            "tagged": 130,
+            "brightness": 23.60571438074112,
+            "mismatches": 0,
+            "lit": 82
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "current",
+          "parts": 11054,
+          "tri": 1580623,
+          "beginStamp": 9,
+          "draw": 1334,
+          "pending": 0,
+          "fps": 60.030996370930914,
+          "passes": {
+            "Grass": [
+              66,
+              207658
+            ],
+            "Shadows": [
+              2205,
+              11163384
+            ],
+            "UI": [
+              45,
+              17574
+            ],
+            "Transparent": [
+              4,
+              239
+            ],
+            "Terrain": [
+              328,
+              215938
+            ],
+            "Opaque": [
+              885,
+              1138969
+            ],
+            "Particles": [
+              1,
+              238
+            ],
+            "Cloud": [
+              5,
+              5
+            ]
+          },
+          "p95": 17.172999680042267,
+          "viewMoved": false,
+          "median": 16.666099429130554,
+          "world": 24595,
+          "stamp": 9,
+          "cpu": 11.443699710071087
+        }
+      ],
+      "skyDraw": 21,
+      "skyTri": 10170,
+      "ignoredCanopies": 0,
+      "site": "gift shop",
+      "minRadius": 256,
+      "fov": 70,
+      "viewport": "1296, 764",
+      "targetRadius": 1024,
+      "restoreErrors": [],
+      "stream": true
+    },
+    {
+      "cohort": {
+        "track": {
+          "distant": 2044,
+          "count": 2334,
+          "centersInView": 1487
+        },
+        "trees": {
+          "distant": 92,
+          "count": 92,
+          "centersInView": 84
+        },
+        "lights": {
+          "distant": 78,
+          "count": 130,
+          "centersInView": 130
+        }
+      },
+      "seconds": 26.064433600000484,
+      "pairs": [
+        {
+          "gpuSaved": 0.06849595229141414,
+          "p95Saved": 0.046100467443466187,
+          "drawDrift": 0,
+          "triDrift": 16,
+          "fpsGain": -0.08432722933623893,
+          "drawSaved": 1,
+          "factor": "track",
+          "triSaved": -3,
+          "reasons": [],
+          "cpuSaved": 0.038899015635252,
+          "medianSaved": -0.09229965507984161,
+          "stable": true,
+          "testIndex": 2
+        },
+        {
+          "gpuSaved": -0.004048022674396634,
+          "p95Saved": -0.07875077426433563,
+          "drawDrift": 1,
+          "triDrift": 7,
+          "fpsGain": -0.0814953829166285,
+          "drawSaved": -3.5,
+          "factor": "trees",
+          "triSaved": -20.5,
+          "reasons": [],
+          "cpuSaved": -0.00654999166727066,
+          "medianSaved": -0.052949413657188416,
+          "stable": true,
+          "testIndex": 4
+        },
+        {
+          "gpuSaved": 0.027680012863129377,
+          "p95Saved": 0.019049271941184998,
+          "drawDrift": 1,
+          "triDrift": 9,
+          "fpsGain": -0.07833877329620975,
+          "drawSaved": 0.5,
+          "factor": "lights",
+          "triSaved": -8.5,
+          "reasons": [],
+          "cpuSaved": 0.12949993833899498,
+          "medianSaved": 0.0023497268557548523,
+          "stable": true,
+          "testIndex": 6
+        },
+        {
+          "gpuSaved": 0.023952015908434987,
+          "p95Saved": 0.04810001701116562,
+          "drawDrift": 1,
+          "triDrift": 0,
+          "fpsGain": -0.07064994672956004,
+          "drawSaved": -0.5,
+          "factor": "lights",
+          "triSaved": 4,
+          "reasons": [],
+          "cpuSaved": 0.07430044934153557,
+          "medianSaved": -0.04389975219964981,
+          "stable": true,
+          "testIndex": 8
+        },
+        {
+          "gpuSaved": -0.0011520169209688902,
+          "p95Saved": 0.05094986408948898,
+          "drawDrift": 1,
+          "triDrift": 4,
+          "fpsGain": -0.016392422485836278,
+          "drawSaved": -3.5,
+          "factor": "trees",
+          "triSaved": -1,
+          "reasons": [],
+          "cpuSaved": 0.09775068610906601,
+          "medianSaved": -0.02670101821422577,
+          "stable": true,
+          "testIndex": 10
+        },
+        {
+          "gpuSaved": -0.0015199766494333744,
+          "p95Saved": 0.009600073099136353,
+          "drawDrift": 1,
+          "triDrift": 12,
+          "fpsGain": 0.016208308886518807,
+          "drawSaved": 0.5,
+          "factor": "track",
+          "triSaved": 6,
+          "reasons": [],
+          "cpuSaved": -0.25120051577687263,
+          "medianSaved": -0.023449771106243134,
+          "stable": true,
+          "testIndex": 12
+        }
+      ],
+      "dir": "+X",
+      "skipped": [],
+      "samples": [
+        {
+          "gpu": 1.097119995392859,
+          "worst": 17.46550016105175,
+          "frames": 63,
+          "settings": {
+            "shadows": 0,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 0,
+            "reduced": 98,
+            "tagged": 130,
+            "brightness": 6.108571335673332,
+            "mismatches": 0,
+            "lit": 52
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "current",
+          "parts": 11852,
+          "tri": 4572913,
+          "beginStamp": 0,
+          "draw": 2037,
+          "pending": 0,
+          "fps": 59.999074077419884,
+          "passes": {
+            "Grass": [
+              44,
+              173177
+            ],
+            "Shadows": [
+              1168,
+              4385780
+            ],
+            "UI": [
+              72,
+              22142
+            ],
+            "Transparent": [
+              4,
+              235
+            ],
+            "Terrain": [
+              433,
+              286952
+            ],
+            "Opaque": [
+              1478,
+              4090160
+            ],
+            "Particles": [
+              1,
+              234
+            ],
+            "Cloud": [
+              5,
+              5
+            ]
+          },
+          "p95": 17.294099554419518,
+          "viewMoved": false,
+          "median": 16.75179973244667,
+          "world": 25364,
+          "stamp": 0,
+          "cpu": 11.620400473475456
+        },
+        {
+          "gpu": 1.0962559608742595,
+          "worst": 17.43379980325699,
+          "frames": 64,
+          "settings": {
+            "shadows": 0,
+            "missing": 0,
+            "trackPrecise": 2334,
+            "treesPrecise": 0,
+            "reduced": 98,
+            "tagged": 130,
+            "brightness": 6.108571335673332,
+            "mismatches": 0,
+            "lit": 52
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "track",
+          "parts": 11852,
+          "tri": 4572918,
+          "beginStamp": 0,
+          "draw": 2038,
+          "pending": 0,
+          "fps": 60.09612530290051,
+          "passes": {
+            "Grass": [
+              44,
+              173177
+            ],
+            "Shadows": [
+              1168,
+              4385780
+            ],
+            "UI": [
+              72,
+              22142
+            ],
+            "Transparent": [
+              4,
+              235
+            ],
+            "Terrain": [
+              433,
+              286952
+            ],
+            "Opaque": [
+              1478,
+              4090160
+            ],
+            "Particles": [
+              1,
+              234
+            ],
+            "Cloud": [
+              6,
+              6
+            ]
+          },
+          "p95": 17.307400703430176,
+          "viewMoved": false,
+          "median": 16.60900004208088,
+          "world": 25364,
+          "stamp": 0,
+          "cpu": 11.643699370324612
+        },
+        {
+          "gpu": 0.9584000217728317,
+          "worst": 17.534399405121803,
+          "frames": 64,
+          "settings": {
+            "shadows": 0,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 0,
+            "reduced": 98,
+            "tagged": 130,
+            "brightness": 6.108571335673332,
+            "mismatches": 0,
+            "lit": 52
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "current",
+          "parts": 11852,
+          "tri": 4572929,
+          "beginStamp": 0,
+          "draw": 2037,
+          "pending": 0,
+          "fps": 60.02452206970866,
+          "passes": {
+            "Grass": [
+              44,
+              173177
+            ],
+            "Shadows": [
+              1168,
+              4385780
+            ],
+            "UI": [
+              72,
+              22142
+            ],
+            "Transparent": [
+              5,
+              249
+            ],
+            "Terrain": [
+              433,
+              286952
+            ],
+            "Opaque": [
+              1478,
+              4090160
+            ],
+            "Particles": [
+              1,
+              248
+            ],
+            "Cloud": [
+              5,
+              5
+            ]
+          },
+          "p95": 17.2285009175539,
+          "viewMoved": false,
+          "median": 16.65079966187477,
+          "world": 25364,
+          "stamp": 0,
+          "cpu": 11.589200235903263
+        },
+        {
+          "gpu": 0.9554559946991503,
+          "worst": 17.588399350643158,
+          "frames": 64,
+          "settings": {
+            "shadows": 0,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 92,
+            "reduced": 98,
+            "tagged": 130,
+            "brightness": 6.108571335673332,
+            "mismatches": 0,
+            "lit": 52
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "trees",
+          "parts": 11852,
+          "tri": 4572905,
+          "beginStamp": 0,
+          "draw": 2034,
+          "pending": 0,
+          "fps": 60.11272088397003,
+          "passes": {
+            "Grass": [
+              44,
+              173177
+            ],
+            "Shadows": [
+              1168,
+              4385780
+            ],
+            "UI": [
+              72,
+              22142
+            ],
+            "Transparent": [
+              4,
+              237
+            ],
+            "Terrain": [
+              433,
+              286952
+            ],
+            "Opaque": [
+              1475,
+              4090160
+            ],
+            "Particles": [
+              1,
+              236
+            ],
+            "Cloud": [
+              6,
+              6
+            ]
+          },
+          "p95": 17.18199998140335,
+          "viewMoved": false,
+          "median": 16.611000522971153,
+          "world": 25364,
+          "stamp": 0,
+          "cpu": 11.5726999938488
+        },
+        {
+          "gpu": 0.9606080129742622,
+          "worst": 17.39259995520115,
+          "frames": 64,
+          "settings": {
+            "shadows": 0,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 0,
+            "reduced": 98,
+            "tagged": 130,
+            "brightness": 6.108571335673332,
+            "mismatches": 0,
+            "lit": 52
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "current",
+          "parts": 11852,
+          "tri": 4572922,
+          "beginStamp": 0,
+          "draw": 2038,
+          "pending": 0,
+          "fps": 60.03792893239814,
+          "passes": {
+            "Grass": [
+              44,
+              173177
+            ],
+            "Shadows": [
+              1168,
+              4385780
+            ],
+            "UI": [
+              72,
+              22142
+            ],
+            "Transparent": [
+              4,
+              245
+            ],
+            "Terrain": [
+              433,
+              286952
+            ],
+            "Opaque": [
+              1478,
+              4090160
+            ],
+            "Particles": [
+              1,
+              244
+            ],
+            "Cloud": [
+              5,
+              5
+            ]
+          },
+          "p95": 17.29300059378147,
+          "viewMoved": false,
+          "median": 16.677100211381912,
+          "world": 25364,
+          "stamp": 0,
+          "cpu": 11.56929973512888
+        },
+        {
+          "gpu": 0.9879040298983455,
+          "worst": 17.53219962120056,
+          "frames": 64,
+          "settings": {
+            "shadows": 56,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 0,
+            "reduced": 0,
+            "tagged": 0,
+            "brightness": 50.44000023603439,
+            "mismatches": 0,
+            "lit": 130
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "lights",
+          "parts": 11852,
+          "tri": 4572909,
+          "beginStamp": 0,
+          "draw": 2038,
+          "pending": 0,
+          "fps": 60.11774617049403,
+          "passes": {
+            "Grass": [
+              44,
+              173177
+            ],
+            "Shadows": [
+              1168,
+              4386376
+            ],
+            "UI": [
+              72,
+              22142
+            ],
+            "Transparent": [
+              5,
+              235
+            ],
+            "Terrain": [
+              433,
+              286952
+            ],
+            "Opaque": [
+              1478,
+              4090160
+            ],
+            "Particles": [
+              1,
+              234
+            ],
+            "Cloud": [
+              6,
+              6
+            ]
+          },
+          "p95": 17.311399802565575,
+          "viewMoved": false,
+          "median": 16.664499416947365,
+          "world": 25364,
+          "stamp": 0,
+          "cpu": 11.704199947416782
+        },
+        {
+          "gpu": 0.95984002109617,
+          "worst": 17.703300341963768,
+          "frames": 64,
+          "settings": {
+            "shadows": 0,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 0,
+            "reduced": 98,
+            "tagged": 130,
+            "brightness": 6.108571335673332,
+            "mismatches": 0,
+            "lit": 52
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "current",
+          "parts": 11852,
+          "tri": 4572913,
+          "beginStamp": 0,
+          "draw": 2037,
+          "pending": 0,
+          "fps": 60.0408858619975,
+          "passes": {
+            "Grass": [
+              44,
+              173177
+            ],
+            "Shadows": [
+              1168,
+              4385780
+            ],
+            "UI": [
+              72,
+              22142
+            ],
+            "Transparent": [
+              4,
+              243
+            ],
+            "Terrain": [
+              433,
+              286952
+            ],
+            "Opaque": [
+              1478,
+              4090160
+            ],
+            "Particles": [
+              1,
+              242
+            ],
+            "Cloud": [
+              5,
+              5
+            ]
+          },
+          "p95": 17.291700467467308,
+          "viewMoved": false,
+          "median": 16.647199168801308,
+          "world": 25364,
+          "stamp": 0,
+          "cpu": 11.580100283026695
+        },
+        {
+          "gpu": 0.9853120427578688,
+          "worst": 17.353400588035583,
+          "frames": 64,
+          "settings": {
+            "shadows": 56,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 0,
+            "reduced": 0,
+            "tagged": 0,
+            "brightness": 50.44000023603439,
+            "mismatches": 0,
+            "lit": 130
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "lights",
+          "parts": 11852,
+          "tri": 4572917,
+          "beginStamp": 0,
+          "draw": 2037,
+          "pending": 0,
+          "fps": 60.12239393706465,
+          "passes": {
+            "Grass": [
+              44,
+              173177
+            ],
+            "Shadows": [
+              1168,
+              4385780
+            ],
+            "UI": [
+              72,
+              22142
+            ],
+            "Transparent": [
+              4,
+              233
+            ],
+            "Terrain": [
+              433,
+              286952
+            ],
+            "Opaque": [
+              1478,
+              4090160
+            ],
+            "Particles": [
+              1,
+              232
+            ],
+            "Cloud": [
+              6,
+              6
+            ]
+          },
+          "p95": 17.30320043861866,
+          "viewMoved": false,
+          "median": 16.60129986703396,
+          "world": 25364,
+          "stamp": 0,
+          "cpu": 11.641300283372402
+        },
+        {
+          "gpu": 0.9628800326026976,
+          "worst": 17.2605998814106,
+          "frames": 64,
+          "settings": {
+            "shadows": 0,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 0,
+            "reduced": 98,
+            "tagged": 130,
+            "brightness": 6.108571335673332,
+            "mismatches": 0,
+            "lit": 52
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "current",
+          "parts": 11852,
+          "tri": 4572913,
+          "beginStamp": 0,
+          "draw": 2038,
+          "pending": 0,
+          "fps": 60.06260211867268,
+          "passes": {
+            "Grass": [
+              44,
+              173177
+            ],
+            "Shadows": [
+              1168,
+              4385780
+            ],
+            "UI": [
+              72,
+              22142
+            ],
+            "Transparent": [
+              4,
+              231
+            ],
+            "Terrain": [
+              433,
+              286952
+            ],
+            "Opaque": [
+              1478,
+              4090160
+            ],
+            "Particles": [
+              1,
+              230
+            ],
+            "Cloud": [
+              5,
+              5
+            ]
+          },
+          "p95": 17.21850037574768,
+          "viewMoved": false,
+          "median": 16.64320006966591,
+          "world": 25364,
+          "stamp": 0,
+          "cpu": 11.553899385035038
+        },
+        {
+          "gpu": 0.9621439967304468,
+          "worst": 17.468400299549103,
+          "frames": 64,
+          "settings": {
+            "shadows": 0,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 92,
+            "reduced": 98,
+            "tagged": 130,
+            "brightness": 6.108571335673332,
+            "mismatches": 0,
+            "lit": 52
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "trees",
+          "parts": 11852,
+          "tri": 4572914,
+          "beginStamp": 0,
+          "draw": 2034,
+          "pending": 0,
+          "fps": 60.09720374851712,
+          "passes": {
+            "Grass": [
+              44,
+              173177
+            ],
+            "Shadows": [
+              1168,
+              4385780
+            ],
+            "UI": [
+              72,
+              22142
+            ],
+            "Transparent": [
+              5,
+              239
+            ],
+            "Terrain": [
+              433,
+              286952
+            ],
+            "Opaque": [
+              1475,
+              4090160
+            ],
+            "Particles": [
+              1,
+              238
+            ],
+            "Cloud": [
+              5,
+              5
+            ]
+          },
+          "p95": 17.254600301384926,
+          "viewMoved": false,
+          "median": 16.611099243164062,
+          "world": 25364,
+          "stamp": 0,
+          "cpu": 11.613000184297562
+        },
+        {
+          "gpu": 0.9637119947001338,
+          "worst": 17.60919950902462,
+          "frames": 64,
+          "settings": {
+            "shadows": 0,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 0,
+            "reduced": 98,
+            "tagged": 130,
+            "brightness": 6.108571335673332,
+            "mismatches": 0,
+            "lit": 52
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "current",
+          "parts": 11852,
+          "tri": 4572917,
+          "beginStamp": 0,
+          "draw": 2037,
+          "pending": 0,
+          "fps": 60.09902053338988,
+          "passes": {
+            "Grass": [
+              44,
+              173177
+            ],
+            "Shadows": [
+              1168,
+              4385780
+            ],
+            "UI": [
+              72,
+              22142
+            ],
+            "Transparent": [
+              4,
+              245
+            ],
+            "Terrain": [
+              433,
+              286952
+            ],
+            "Opaque": [
+              1478,
+              4090160
+            ],
+            "Particles": [
+              1,
+              244
+            ],
+            "Cloud": [
+              5,
+              5
+            ]
+          },
+          "p95": 17.188800498843193,
+          "viewMoved": false,
+          "median": 16.632400453090668,
+          "world": 25364,
+          "stamp": 0,
+          "cpu": 11.476599611341953
+        },
+        {
+          "gpu": 0.9624320082366467,
+          "worst": 17.791099846363068,
+          "frames": 64,
+          "settings": {
+            "shadows": 0,
+            "missing": 0,
+            "trackPrecise": 2334,
+            "treesPrecise": 0,
+            "reduced": 98,
+            "tagged": 130,
+            "brightness": 6.108571335673332,
+            "mismatches": 0,
+            "lit": 52
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "track",
+          "parts": 11852,
+          "tri": 4572917,
+          "beginStamp": 0,
+          "draw": 2038,
+          "pending": 0,
+          "fps": 60.07221462135567,
+          "passes": {
+            "Grass": [
+              44,
+              173177
+            ],
+            "Shadows": [
+              1168,
+              4385780
+            ],
+            "UI": [
+              72,
+              22142
+            ],
+            "Transparent": [
+              4,
+              237
+            ],
+            "Terrain": [
+              433,
+              286952
+            ],
+            "Opaque": [
+              1478,
+              4090160
+            ],
+            "Particles": [
+              1,
+              236
+            ],
+            "Cloud": [
+              5,
+              5
+            ]
+          },
+          "p95": 17.279500141739845,
+          "viewMoved": false,
+          "median": 16.605600714683533,
+          "world": 25364,
+          "stamp": 0,
+          "cpu": 11.293899267911911
+        },
+        {
+          "gpu": 0.9641919750720263,
+          "worst": 18.0417001247406,
+          "frames": 64,
+          "settings": {
+            "shadows": 0,
+            "missing": 0,
+            "trackPrecise": 0,
+            "treesPrecise": 0,
+            "reduced": 98,
+            "tagged": 130,
+            "brightness": 6.108571335673332,
+            "mismatches": 0,
+            "lit": 52
+          },
+          "beforeMismatch": 0,
+          "clock": 9.100000381469727,
+          "mode": "current",
+          "parts": 11852,
+          "tri": 4572905,
+          "beginStamp": 0,
+          "draw": 2038,
+          "pending": 0,
+          "fps": 60.077825327094494,
+          "passes": {
+            "Grass": [
+              44,
+              173177
+            ],
+            "Shadows": [
+              1168,
+              4385780
+            ],
+            "UI": [
+              72,
+              22142
+            ],
+            "Transparent": [
+              5,
+              245
+            ],
+            "Terrain": [
+              433,
+              286952
+            ],
+            "Opaque": [
+              1478,
+              4090160
+            ],
+            "Particles": [
+              1,
+              244
+            ],
+            "Cloud": [
+              5,
+              5
+            ]
+          },
+          "p95": 17.350999638438225,
+          "viewMoved": false,
+          "median": 16.625700518488884,
+          "world": 25364,
+          "stamp": 0,
+          "cpu": 11.613599956035614
+        }
+      ],
+      "skyDraw": 15,
+      "skyTri": 8250,
+      "ignoredCanopies": 0,
+      "site": "freight",
+      "minRadius": 256,
+      "fov": 70,
+      "viewport": "1296, 764",
+      "targetRadius": 1024,
+      "restoreErrors": [],
+      "stream": true
+    }
+  ]
+}

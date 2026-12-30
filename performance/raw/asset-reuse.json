@@ -1,0 +1,1238 @@
+{
+  "note": "Selectable catalog only, in Edit. IDs are unique referenced assets in each category, not downloaded bytes. SameLayer groups equal decal properties under the same parent. It does not test tile offsets or script use and cannot authorize removal.",
+  "before": {
+    "models": 83,
+    "sameLayer": 72,
+    "appearance": 0,
+    "nonStandard": [],
+    "invisible": 17,
+    "items": {
+      "image": {
+        "unique": 5,
+        "top": [
+          [
+            "135897471",
+            134
+          ],
+          [
+            "269487147",
+            82
+          ],
+          [
+            "269487170",
+            82
+          ],
+          [
+            "135896139",
+            69
+          ],
+          [
+            "224413104",
+            41
+          ]
+        ],
+        "mixedIDs": 0,
+        "uses": 408,
+        "distinctStrings": 5,
+        "classes": {
+          "ImageButton": 82,
+          "ImageLabel": 326
+        }
+      },
+      "audio": {
+        "unique": 79,
+        "top": [
+          [
+            "5240156284",
+            227
+          ],
+          [
+            "398970552",
+            158
+          ],
+          [
+            "5088463592",
+            68
+          ],
+          [
+            "5677185355",
+            47
+          ],
+          [
+            "1005854950",
+            44
+          ],
+          [
+            "990752151",
+            35
+          ],
+          [
+            "5753460942",
+            28
+          ],
+          [
+            "5656824237",
+            25
+          ],
+          [
+            "600920493",
+            24
+          ],
+          [
+            "5753605128",
+            22
+          ]
+        ],
+        "mixedIDs": 0,
+        "uses": 1057,
+        "distinctStrings": 79,
+        "classes": {
+          "Sound": 1057
+        }
+      },
+      "effects": {
+        "unique": 10,
+        "top": [
+          [
+            "5681013209",
+            461
+          ],
+          [
+            "258128463",
+            384
+          ],
+          [
+            "248625108",
+            129
+          ],
+          [
+            "243660373",
+            90
+          ],
+          [
+            "rbxasset://textures/particles/smoke_main.dds",
+            69
+          ],
+          [
+            "134531274",
+            40
+          ],
+          [
+            "8073306083",
+            7
+          ],
+          [
+            "319311816",
+            5
+          ],
+          [
+            "254711773",
+            4
+          ],
+          [
+            "10034873151",
+            1
+          ]
+        ],
+        "mixedIDs": 2,
+        "uses": 1190,
+        "distinctStrings": 12,
+        "classes": {
+          "ParticleEmitter": 1190
+        }
+      },
+      "mesh": {
+        "unique": 250,
+        "top": [
+          [
+            "3203025581",
+            1145
+          ],
+          [
+            "5002937900",
+            563
+          ],
+          [
+            "1052928114",
+            382
+          ],
+          [
+            "991124063",
+            368
+          ],
+          [
+            "5535716690",
+            322
+          ],
+          [
+            "3253933538",
+            304
+          ],
+          [
+            "1241602063",
+            275
+          ],
+          [
+            "13160225",
+            267
+          ],
+          [
+            "4758068060",
+            240
+          ],
+          [
+            "514528087",
+            170
+          ]
+        ],
+        "mixedIDs": 0,
+        "uses": 7704,
+        "distinctStrings": 250,
+        "classes": {
+          "SpecialMesh": 389,
+          "MeshPart": 7315
+        }
+      },
+      "texture": {
+        "unique": 281,
+        "top": [
+          [
+            "321649430",
+            10146
+          ],
+          [
+            "319943116",
+            851
+          ],
+          [
+            "714266702",
+            780
+          ],
+          [
+            "2173477207",
+            491
+          ],
+          [
+            "10371675",
+            401
+          ],
+          [
+            "2103969695",
+            387
+          ],
+          [
+            "147149580",
+            321
+          ],
+          [
+            "299427211",
+            276
+          ],
+          [
+            "659155421",
+            241
+          ],
+          [
+            "250037586",
+            216
+          ]
+        ],
+        "mixedIDs": 0,
+        "uses": 16808,
+        "distinctStrings": 281,
+        "classes": {
+          "Decal": 2787,
+          "MeshPart": 43,
+          "SpecialMesh": 6,
+          "Texture": 13972
+        }
+      }
+    },
+    "emptyDecal": 38
+  },
+  "after": {
+    "models": 83,
+    "sameLayer": 72,
+    "appearance": 0,
+    "nonStandard": [],
+    "invisible": 17,
+    "items": {
+      "image": {
+        "unique": 5,
+        "top": [
+          [
+            "135897471",
+            134
+          ],
+          [
+            "269487147",
+            82
+          ],
+          [
+            "269487170",
+            82
+          ],
+          [
+            "135896139",
+            69
+          ],
+          [
+            "224413104",
+            41
+          ]
+        ],
+        "mixedIDs": 0,
+        "uses": 408,
+        "distinctStrings": 5,
+        "classes": {
+          "ImageButton": 82,
+          "ImageLabel": 326
+        }
+      },
+      "audio": {
+        "unique": 64,
+        "top": [
+          [
+            "5240156284",
+            227
+          ],
+          [
+            "398970552",
+            158
+          ],
+          [
+            "5677185355",
+            47
+          ],
+          [
+            "1005854950",
+            44
+          ],
+          [
+            "990752151",
+            35
+          ],
+          [
+            "600920493",
+            24
+          ],
+          [
+            "5753605128",
+            22
+          ],
+          [
+            "7401187710",
+            18
+          ],
+          [
+            "5088182493",
+            17
+          ],
+          [
+            "6158817988",
+            17
+          ]
+        ],
+        "mixedIDs": 0,
+        "uses": 852,
+        "distinctStrings": 64,
+        "classes": {
+          "Sound": 852
+        }
+      },
+      "effects": {
+        "unique": 10,
+        "top": [
+          [
+            "5681013209",
+            461
+          ],
+          [
+            "258128463",
+            384
+          ],
+          [
+            "248625108",
+            129
+          ],
+          [
+            "243660373",
+            90
+          ],
+          [
+            "rbxasset://textures/particles/smoke_main.dds",
+            69
+          ],
+          [
+            "134531274",
+            40
+          ],
+          [
+            "8073306083",
+            7
+          ],
+          [
+            "319311816",
+            5
+          ],
+          [
+            "254711773",
+            4
+          ],
+          [
+            "10034873151",
+            1
+          ]
+        ],
+        "mixedIDs": 2,
+        "uses": 1190,
+        "distinctStrings": 12,
+        "classes": {
+          "ParticleEmitter": 1190
+        }
+      },
+      "mesh": {
+        "unique": 250,
+        "top": [
+          [
+            "3203025581",
+            1145
+          ],
+          [
+            "5002937900",
+            563
+          ],
+          [
+            "1052928114",
+            382
+          ],
+          [
+            "991124063",
+            368
+          ],
+          [
+            "5535716690",
+            322
+          ],
+          [
+            "3253933538",
+            304
+          ],
+          [
+            "1241602063",
+            275
+          ],
+          [
+            "13160225",
+            267
+          ],
+          [
+            "4758068060",
+            240
+          ],
+          [
+            "514528087",
+            170
+          ]
+        ],
+        "mixedIDs": 0,
+        "uses": 7704,
+        "distinctStrings": 250,
+        "classes": {
+          "SpecialMesh": 389,
+          "MeshPart": 7315
+        }
+      },
+      "texture": {
+        "unique": 281,
+        "top": [
+          [
+            "321649430",
+            10146
+          ],
+          [
+            "319943116",
+            851
+          ],
+          [
+            "714266702",
+            780
+          ],
+          [
+            "2173477207",
+            491
+          ],
+          [
+            "10371675",
+            401
+          ],
+          [
+            "2103969695",
+            387
+          ],
+          [
+            "147149580",
+            321
+          ],
+          [
+            "299427211",
+            276
+          ],
+          [
+            "659155421",
+            241
+          ],
+          [
+            "250037586",
+            216
+          ]
+        ],
+        "mixedIDs": 0,
+        "uses": 16808,
+        "distinctStrings": 281,
+        "classes": {
+          "Decal": 2787,
+          "MeshPart": 43,
+          "SpecialMesh": 6,
+          "Texture": 13972
+        }
+      }
+    },
+    "emptyDecal": 38
+  },
+  "weathering": {
+    "layers": [],
+    "main": {
+      "stock-042": 1338,
+      "stock-030": 82,
+      "stock-057": 12,
+      "stock-096": 64,
+      "stock-097": 168,
+      "stock-040": 82,
+      "stock-037": 82,
+      "stock-050": 90,
+      "stock-078": 168,
+      "stock-081": 139,
+      "stock-088": 139,
+      "stock-036": 82,
+      "stock-024": 102,
+      "stock-027": 144,
+      "stock-071": 82,
+      "stock-094": 6,
+      "stock-033": 600,
+      "stock-059": 27,
+      "stock-052": 90,
+      "stock-049": 84,
+      "stock-048": 156,
+      "stock-085": 168,
+      "stock-017": 12,
+      "stock-086": 121,
+      "stock-001": 94,
+      "stock-047": 156,
+      "stock-101": 109,
+      "stock-066": 27,
+      "stock-041": 1338,
+      "stock-035": 82,
+      "stock-084": 139,
+      "stock-080": 140,
+      "stock-090": 48,
+      "stock-079": 168,
+      "stock-092": 140,
+      "stock-058": 48,
+      "stock-019": 60,
+      "stock-028": 36,
+      "stock-051": 90,
+      "stock-002": 168,
+      "stock-075": 17,
+      "stock-021": 120,
+      "stock-018": 36,
+      "stock-038": 82,
+      "stock-043": 75,
+      "stock-029": 72,
+      "stock-072": 82,
+      "stock-039": 82,
+      "stock-069": 82,
+      "stock-054": 96,
+      "stock-073": 17,
+      "stock-099": 109,
+      "stock-074": 17,
+      "stock-077": 168,
+      "stock-034": 82,
+      "stock-004": 12,
+      "stock-070": 82,
+      "stock-098": 88,
+      "stock-056": 60,
+      "stock-100": 109,
+      "stock-060": 139,
+      "stock-068": 82,
+      "stock-025": 102,
+      "stock-023": 114,
+      "stock-032": 318,
+      "stock-022": 120,
+      "stock-067": 82,
+      "stock-020": 48,
+      "stock-087": 140,
+      "stock-082": 140,
+      "stock-003": 109,
+      "stock-063": 17,
+      "stock-091": 120,
+      "stock-062": 17,
+      "stock-064": 17,
+      "stock-026": 72,
+      "stock-083": 140
+    },
+    "seen": {
+      "Part/Part/Enum.Material.DiamondPlate": 72,
+      "rungus/MeshPart/Enum.Material.Metal": 12,
+      "Switch2/UnionOperation/Enum.Material.SmoothPlastic": 6,
+      "Low-Poly 80/MeshPart/Enum.Material.Metal": 288,
+      "Union/UnionOperation/Enum.Material.Metal": 4162,
+      "Side Skirting/UnionOperation/Enum.Material.Metal": 24,
+      "Meshes/model (3)/MeshPart/Enum.Material.Metal": 1410,
+      "Part/Part/Enum.Material.Metal": 3665,
+      "MeshPart/MeshPart/Enum.Material.Metal": 303,
+      "Part/Part/Enum.Material.Neon": 12,
+      "Lesslag Coil Spring/UnionOperation/Enum.Material.Metal": 4,
+      "Switch1/UnionOperation/Enum.Material.SmoothPlastic": 6,
+      "Bell/MeshPart/Enum.Material.SmoothPlastic": 6,
+      "Draft Box/UnionOperation/Enum.Material.Metal": 36,
+      "Part/Part/Enum.Material.SmoothPlastic": 60,
+      "THE STACK TALK WAS LOUD AND ECHOING LIKE CHUFF CHUHNGB CHUF CUHNFG/UnionOperation/Enum.Material.Metal": 8,
+      "60/MeshPart/Enum.Material.Metal": 6,
+      "70/MeshPart/Enum.Material.Metal": 6,
+      "Union/UnionOperation/Enum.Material.DiamondPlate": 24,
+      "union/UnionOperation/Enum.Material.Metal": 12,
+      "Side Skirting Outlines/UnionOperation/Enum.Material.SmoothPlastic": 24
+    },
+    "examples": {
+      "stock-042": [
+        "ServerStorage.RailroadStock.N&W Class J #611 Snow.Model.Model.Part",
+        "0.5639589428901672, 2.452598810195923, 55.62318801879883",
+        "Texture",
+        "1, 1, 1",
+        6,
+        false
+      ],
+      "stock-030": [
+        "ServerStorage.RailroadStock.IV 475 (1999).ex. USRA Tender.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-057": [
+        "ServerStorage.RailroadStock.Percy.Model.Percy.Strasburg Dummy Percy.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-096": [
+        "ServerStorage.RailroadStock.The bite of 475.ex. USRA Tender.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-097": [
+        "ServerStorage.RailroadStock.USATC  89.ex. GTW E12.Part",
+        "7.600005626678467, 6.850000858306885, 6.849998474121094",
+        "Texture",
+        "1, 1, 1",
+        11,
+        false
+      ],
+      "stock-040": [
+        "ServerStorage.RailroadStock.N&W 475 Snow.ex. USRA Tender.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-037": [
+        "ServerStorage.RailroadStock.N&W 475 (2019).ex. USRA Tender.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-050": [
+        "ServerStorage.RailroadStock.PRR 7002 1902.7002.Small Tender Base.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-078": [
+        "ServerStorage.RailroadStock.SRC 89 Christmas Lights.Model.Model.ex. GTW E12.Part",
+        "7.600005626678467, 6.850000858306885, 6.849998474121094",
+        "Texture",
+        "1, 1, 1",
+        11,
+        false
+      ],
+      "stock-081": [
+        "ServerStorage.RailroadStock.SRC 90 Christmas Lights.GWoC 90.ex. GW 90.Union",
+        "14.256832122802734, 9.789968490600586, 9.53093147277832",
+        "Texture",
+        "1, 1, 1",
+        5,
+        false
+      ],
+      "stock-088": [
+        "ServerStorage.RailroadStock.SRC GW 90 2013.GWoC 90 w/ regen.GWoC 90 w/ delete.GWoC 90.ex. GW 90.Union",
+        "14.256832122802734, 9.789968490600586, 9.53093147277832",
+        "Texture",
+        "1, 1, 1",
+        5,
+        false
+      ],
+      "stock-036": [
+        "ServerStorage.RailroadStock.N&W 475 (2017-2018).ex. USRA Tender.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-024": [
+        "ServerStorage.RailroadStock.GMR V4.ex. GTW E12.Part",
+        "7.600005626678467, 6.850000858306885, 6.849998474121094",
+        "Texture",
+        "1, 1, 1",
+        11,
+        false
+      ],
+      "stock-027": [
+        "ServerStorage.RailroadStock.Hello Dolly.Small Tender Base.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-071": [
+        "ServerStorage.RailroadStock.SRC 475 (2014 1).ex. USRA Tender.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-094": [
+        "ServerStorage.RailroadStock.Strasburg Thomas.Model.Strasburg Thomas.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        7,
+        false
+      ],
+      "stock-033": [
+        "ServerStorage.RailroadStock.Mixed Freight Set Paradise.Model.Box Car?.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-059": [
+        "ServerStorage.RailroadStock.RDG 1887.Model.SRC 4 Tender.Meshes/model (3)",
+        "5.86124324798584, 1.7583730220794678, 2.3444972038269043",
+        "Texture",
+        "1, 1, 1",
+        6,
+        false
+      ],
+      "stock-052": [
+        "ServerStorage.RailroadStock.PRR 8063.7002.Small Tender Base.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-049": [
+        "ServerStorage.RailroadStock.PRR 3730 K4.Small Tender Base.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-048": [
+        "ServerStorage.RailroadStock.PRR 1223 Penn Special.Locomotive.Part",
+        "1.9499993324279785, 0.10000000149011612, 2.7250001430511475",
+        "Texture",
+        "1, 1, 1",
+        6,
+        false
+      ],
+      "stock-085": [
+        "ServerStorage.RailroadStock.SRC 911.ex. GTW E12.Part",
+        "7.600005626678467, 6.850000858306885, 6.849998474121094",
+        "Texture",
+        "1, 1, 1",
+        11,
+        false
+      ],
+      "stock-017": [
+        "ServerStorage.RailroadStock.Dummy Thomas.Thomas.Strasburg Dummy Thomas.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        7,
+        false
+      ],
+      "stock-086": [
+        "ServerStorage.RailroadStock.SRC Egg 89.ex. GTW E12.Part",
+        "7.600005626678467, 6.850000858306885, 6.849998474121094",
+        "Texture",
+        "1, 1, 1",
+        10,
+        false
+      ],
+      "stock-001": [
+        "ServerStorage.RailroadStock.N&W 475 (Excursion Livery W/ Whitewalls).ex. USRA Tender.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-047": [
+        "ServerStorage.RailroadStock.PRR 1223.Locomotive.Part",
+        "1.9499993324279785, 0.10000000149011612, 2.7250001430511475",
+        "Texture",
+        "1, 1, 1",
+        6,
+        false
+      ],
+      "stock-101": [
+        "ServerStorage.RailroadStock.Yellow V3 89.ex. GTW E12.Part",
+        "7.600005626678467, 6.850000858306885, 6.849998474121094",
+        "Texture",
+        "1, 1, 1",
+        10,
+        false
+      ],
+      "stock-066": [
+        "ServerStorage.RailroadStock.SRC 4.Model.SRC 4 Tender.Meshes/model (3)",
+        "5.86124324798584, 1.7583730220794678, 2.3444972038269043",
+        "Texture",
+        "1, 1, 1",
+        6,
+        false
+      ],
+      "stock-041": [
+        "ServerStorage.RailroadStock.N&W Class J #611.Model.Model.Part",
+        "0.5639589428901672, 2.452598810195923, 55.62318801879883",
+        "Texture",
+        "1, 1, 1",
+        6,
+        false
+      ],
+      "stock-035": [
+        "ServerStorage.RailroadStock.N&W \"382\" (2019).ex. USRA Tender.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-084": [
+        "ServerStorage.RailroadStock.SRC 90 Snow.GWoC 90.ex. GW 90.Union",
+        "14.256832122802734, 9.789968490600586, 9.53093147277832",
+        "Texture",
+        "1, 1, 1",
+        5,
+        false
+      ],
+      "stock-080": [
+        "ServerStorage.RailroadStock.SRC 90 1980s.90 with ultra coal.Tender.Meshes/model (3)",
+        "5.288968086242676, 1.5866905450820923, 2.1155872344970703",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-090": [
+        "ServerStorage.RailroadStock.Santa Fe Coaches.Model.ATSF Business Coach 1102.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-079": [
+        "ServerStorage.RailroadStock.SRC 89 Snow.Model.Model.ex. GTW E12.Part",
+        "7.600005626678467, 6.850000858306885, 6.849998474121094",
+        "Texture",
+        "1, 1, 1",
+        11,
+        false
+      ],
+      "stock-092": [
+        "ServerStorage.RailroadStock.Slopeback 90.Locomotive.Union",
+        "14.256832122802734, 9.789968490600586, 9.53093147277832",
+        "Texture",
+        "1, 1, 1",
+        5,
+        false
+      ],
+      "stock-058": [
+        "ServerStorage.RailroadStock.Powhatan Arrow.Intermediate Carriage.Truck.Meshes/model (3)",
+        "5.75565767288208, 1.7266970872879028, 2.302263021469116",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-019": [
+        "ServerStorage.RailroadStock.FlatCar Freight Set.1937 Built 52 Foot Bethlehem Steel Flatcar.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-028": [
+        "ServerStorage.RailroadStock.Hopper Freight.Model.CEFX 3 bay round hatch.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-051": [
+        "ServerStorage.RailroadStock.PRR 7002 1939.7002.Small Tender Base.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-002": [
+        "ServerStorage.RailroadStock.AT&SF 576.ex. GTW E12.Part",
+        "7.400000095367432, 6.850000858306885, 6.849998474121094",
+        "Texture",
+        "1, 1, 1",
+        6,
+        false
+      ],
+      "stock-075": [
+        "ServerStorage.RailroadStock.SRC 7312 Snow.SRC 7312.Tender.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-021": [
+        "ServerStorage.RailroadStock.GMR V1 .ex. GTW E12.Part",
+        "7.600005626678467, 6.850000858306885, 6.849998474121094",
+        "Texture",
+        "1, 1, 1",
+        11,
+        false
+      ],
+      "stock-018": [
+        "ServerStorage.RailroadStock.Empty FlatCar Freight Set Paradise.1937 Built 52 Foot Bethlehem Steel Flatcar.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-038": [
+        "ServerStorage.RailroadStock.N&W 475 (2020-2021).ex. USRA Tender.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-043": [
+        "ServerStorage.RailroadStock.N&W M Class #475 repaired.ex. USRA Tender.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-029": [
+        "ServerStorage.RailroadStock.Hourly Coaches.squarian.Model.Truck.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-072": [
+        "ServerStorage.RailroadStock.SRC 475 (2014 2).ex. USRA Tender.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-039": [
+        "ServerStorage.RailroadStock.N&W 475 Christmas Lights.ex. USRA Tender.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-069": [
+        "ServerStorage.RailroadStock.SRC 475 (2005-2012).ex. USRA Tender.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-054": [
+        "ServerStorage.RailroadStock.PRR 94.Model.Model.Low-Poly 80",
+        "0.1907239556312561, 0.19072388112545013, 0.1907239407300949",
+        "Texture",
+        "1, 1, 1",
+        7,
+        false
+      ],
+      "stock-073": [
+        "ServerStorage.RailroadStock.SRC 7312.Locomotive.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-099": [
+        "ServerStorage.RailroadStock.Yellow V1 89.ex. GTW E12.Part",
+        "7.600005626678467, 6.850000858306885, 6.849998474121094",
+        "Texture",
+        "1, 1, 1",
+        10,
+        false
+      ],
+      "stock-074": [
+        "ServerStorage.RailroadStock.SRC 7312 Christmas Lights.SRC 7312.Tender.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-077": [
+        "ServerStorage.RailroadStock.SRC 89.Model.Model.ex. GTW E12.Part",
+        "7.600005626678467, 6.850000858306885, 6.849998474121094",
+        "Texture",
+        "1, 1, 1",
+        11,
+        false
+      ],
+      "stock-034": [
+        "ServerStorage.RailroadStock.N&W \"382\" (2010).ex. USRA Tender.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-004": [
+        "ServerStorage.RailroadStock.BoxCar Freight Set.Model.N5b IL DRGW scheme.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-070": [
+        "ServerStorage.RailroadStock.SRC 475 (2013>2015-2016).ex. USRA Tender.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-098": [
+        "ServerStorage.RailroadStock.Vintage Freight.Model.SRC Vintage Set \"Big Loop Plug\" Flatcar.Truck.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-056": [
+        "ServerStorage.RailroadStock.Pennsylvania Coach Set.PRR Business Coach 1102.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-100": [
+        "ServerStorage.RailroadStock.Yellow V2 89.ex. GTW E12.Part",
+        "7.600005626678467, 6.850000858306885, 6.849998474121094",
+        "Texture",
+        "1, 1, 1",
+        10,
+        false
+      ],
+      "stock-060": [
+        "ServerStorage.RailroadStock.SRC  90 13-23.GWoC 90.ex. GW 90.Union",
+        "14.256832122802734, 9.789968490600586, 9.53093147277832",
+        "Texture",
+        "1, 1, 1",
+        5,
+        false
+      ],
+      "stock-068": [
+        "ServerStorage.RailroadStock.SRC 475 (1996-1998/2000-2004).ex. USRA Tender.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-025": [
+        "ServerStorage.RailroadStock.GMR V5.ex. GTW E12.Part",
+        "7.600005626678467, 6.850000858306885, 6.849998474121094",
+        "Texture",
+        "1, 1, 1",
+        11,
+        false
+      ],
+      "stock-023": [
+        "ServerStorage.RailroadStock.GMR V3 .ex. GTW E12.Part",
+        "7.600005626678467, 6.850000858306885, 6.849998474121094",
+        "Texture",
+        "1, 1, 1",
+        11,
+        false
+      ],
+      "stock-032": [
+        "ServerStorage.RailroadStock.Mixed Freight Set.Model.Box Car?.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-022": [
+        "ServerStorage.RailroadStock.GMR V2.ex. GTW E12.Part",
+        "7.600005626678467, 6.850000858306885, 6.849998474121094",
+        "Texture",
+        "1, 1, 1",
+        11,
+        false
+      ],
+      "stock-067": [
+        "ServerStorage.RailroadStock.SRC 475 (1993-1995).ex. USRA Tender.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-020": [
+        "ServerStorage.RailroadStock.FlatCar Freight Set Paradise.1937 Built 52 Foot Bethlehem Steel Flatcar.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-087": [
+        "ServerStorage.RailroadStock.SRC GW 90.Model.Locomotive.Union",
+        "14.256832122802734, 9.789968490600586, 9.53093147277832",
+        "Texture",
+        "1, 1, 1",
+        5,
+        false
+      ],
+      "stock-082": [
+        "ServerStorage.RailroadStock.SRC 90 Egg.Foam Lord 90.Tender.Meshes/model (3)",
+        "5.288968086242676, 1.5866905450820923, 2.1155872344970703",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-003": [
+        "ServerStorage.RailroadStock.Black Livery 89.ex. GTW E12.Part",
+        "7.600005626678467, 6.850000858306885, 6.849998474121094",
+        "Texture",
+        "1, 1, 1",
+        10,
+        false
+      ],
+      "stock-063": [
+        "ServerStorage.RailroadStock.SRC 31 (60's).SRC 7312.Tender.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-091": [
+        "ServerStorage.RailroadStock.SilverStar.ex. GTW E12.Part",
+        "7.400000095367432, 6.850000858306885, 6.849998474121094",
+        "Texture",
+        "1, 1, 1",
+        6,
+        false
+      ],
+      "stock-062": [
+        "ServerStorage.RailroadStock.SRC 31 (2000).SRC 7312.Tender.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-064": [
+        "ServerStorage.RailroadStock.SRC 31 (80's).SRC 7312.Tender.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-026": [
+        "ServerStorage.RailroadStock.Half Hourly Coaches.Model.Meshes/model (3)",
+        "5, 1.5, 2",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ],
+      "stock-083": [
+        "ServerStorage.RailroadStock.SRC 90 Present Day.Model.Tender.Meshes/model (3)",
+        "5.288968086242676, 1.5866905450820923, 2.1155872344970703",
+        "Texture",
+        "1, 1, 1",
+        8,
+        false
+      ]
+    },
+    "data": {
+      "Texture/0/8/8": 118,
+      "Texture/0.699999988079071/1/0.5": 30,
+      "Texture/0.6499999761581421/8/8": 24,
+      "Texture/0.8700000047683716/8/8": 12,
+      "Texture/0.8500000238418579/8/8": 264,
+      "Texture/0.550000011920929/8/8": 1049,
+      "Texture/0.75/8/8": 810,
+      "Texture/0.699999988079071/8/8": 6399,
+      "Texture/0.800000011920929/8/8": 1410,
+      "Texture/0.6000000238418579/8/8": 30
+    }
+  }
+}

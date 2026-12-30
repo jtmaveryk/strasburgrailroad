@@ -1,0 +1,6470 @@
+{
+  "note": "Intermediate benchmark prior to the PRR fixes, last binding pass and final schedule. See catalog-pairs for the release comparison.",
+  "stock": {
+    "stock-041": {
+      "before": {
+        "spin": 4.900697231292725,
+        "worst": 132.44330883026123,
+        "wheels": 16,
+        "anchored": 3,
+        "welds": 6102,
+        "mass": 586386.4045349248,
+        "scripts": 40,
+        "collision": 72,
+        "parts": 5921,
+        "create": 100.98429999925429,
+        "over32": 19,
+        "axles": 0,
+        "drives": {
+          "GOING": [
+            0,
+            5000000000,
+            -662.8060302734375,
+            6.583661079406738,
+            -48.62950897216797
+          ],
+          "Drive": [
+            9,
+            5000000000,
+            -687.117919921875,
+            12.945281028747559,
+            -43.03629684448242
+          ]
+        },
+        "hinges": 43,
+        "seats": 5,
+        "low": 0.8273564577102661,
+        "moving": 2.3639049530029297,
+        "name": "N&W Class J #611",
+        "high": 0.9452786445617676,
+        "broken": 1,
+        "roots": 35,
+        "loose": 0,
+        "motors": 4
+      },
+      "name": "N&W Class J #611",
+      "after": {
+        "spin": 0,
+        "worst": 209.76658165454865,
+        "wheels": 16,
+        "anchored": 3,
+        "welds": 5616,
+        "mass": 586386.404440511,
+        "scripts": 17,
+        "collision": 72,
+        "parts": 5649,
+        "create": 801.8378000015218,
+        "over32": 7,
+        "axles": 0,
+        "drives": {
+          "GOING": [
+            0,
+            5000000000,
+            -662.85107421875,
+            6.5515289306640625,
+            -48.607666015625
+          ],
+          "Drive": [
+            9,
+            5000000000,
+            -687.1544189453125,
+            12.91797924041748,
+            -42.98310089111328
+          ]
+        },
+        "hinges": 43,
+        "seats": 5,
+        "low": 0.8051734566688538,
+        "moving": 0,
+        "name": "N&W Class J #611",
+        "high": 0.9373390674591064,
+        "broken": 1,
+        "roots": 35,
+        "loose": 0,
+        "motors": 4
+      }
+    },
+    "stock-083": {
+      "before": {
+        "spin": 9.78488540649414,
+        "worst": 61.25590205192566,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1969,
+        "mass": 1295545.3724812865,
+        "scripts": 26,
+        "collision": 910,
+        "parts": 1880,
+        "create": 40.285000002768356,
+        "over32": 3,
+        "axles": 0,
+        "drives": {
+          "GOING": [
+            0,
+            255000000,
+            -674.968505859375,
+            7.424707412719727,
+            -23.181306838989258
+          ],
+          "Drive": [
+            18,
+            255000000,
+            -690.1699829101562,
+            11.682570457458496,
+            -17.9925537109375
+          ]
+        },
+        "hinges": 32,
+        "seats": 3,
+        "low": 0.5115318298339844,
+        "moving": 0.26858294010162354,
+        "name": "SRC 90 Present Day",
+        "high": 0.6882660388946533,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      },
+      "name": "SRC 90 Present Day",
+      "after": {
+        "spin": 0.7925283312797546,
+        "worst": 43.8530407845974,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1916,
+        "mass": 1295545.3119344115,
+        "scripts": 10,
+        "collision": 424,
+        "parts": 1880,
+        "create": 220.52889999758918,
+        "over32": 2,
+        "axles": 0,
+        "drives": {
+          "GOING": [
+            0,
+            255000000,
+            -674.8635864257812,
+            7.425192832946777,
+            -23.184967041015625
+          ],
+          "Drive": [
+            18,
+            255000000,
+            -690.064697265625,
+            11.677041053771973,
+            -17.990236282348633
+          ]
+        },
+        "hinges": 32,
+        "seats": 3,
+        "low": 0.5228924751281738,
+        "moving": 0.02401774935424328,
+        "name": "SRC 90 Present Day",
+        "high": 0.6897308826446533,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      }
+    },
+    "stock-026": {
+      "before": {
+        "spin": 0.3805645704269409,
+        "worst": 71.57504558563232,
+        "wheels": 90,
+        "anchored": 0,
+        "welds": 1513,
+        "mass": 805834.9557800293,
+        "scripts": 97,
+        "collision": 332,
+        "parts": 1480,
+        "create": 44.42229999767733,
+        "over32": 2,
+        "axles": 0,
+        "drives": [],
+        "hinges": 50,
+        "seats": 213,
+        "low": 0.3251664638519287,
+        "moving": 4.282480239868164,
+        "name": "Half Hourly Coaches",
+        "high": 3.3455920219421387,
+        "broken": 5,
+        "roots": 51,
+        "loose": 0,
+        "motors": 0
+      },
+      "name": "Half Hourly Coaches",
+      "after": {
+        "spin": 1.0321158170700073,
+        "worst": 88.02074193954468,
+        "wheels": 90,
+        "anchored": 0,
+        "welds": 1429,
+        "mass": 805834.9596862793,
+        "scripts": 13,
+        "collision": 332,
+        "parts": 1480,
+        "create": 186.0584000023664,
+        "over32": 2,
+        "axles": 0,
+        "drives": [],
+        "hinges": 50,
+        "seats": 213,
+        "low": 0.26642727851867676,
+        "moving": 2.1964261531829834,
+        "name": "Half Hourly Coaches",
+        "high": 3.3447628021240234,
+        "broken": 5,
+        "roots": 51,
+        "loose": 0,
+        "motors": 0
+      }
+    },
+    "stock-029": {
+      "before": {
+        "spin": 0.07120700925588608,
+        "worst": 92.0523926615715,
+        "wheels": 111,
+        "anchored": 0,
+        "welds": 2063,
+        "mass": 1030456.8159484863,
+        "scripts": 126,
+        "collision": 447,
+        "parts": 2038,
+        "create": 65.40719999975408,
+        "over32": 1,
+        "axles": 0,
+        "drives": [],
+        "hinges": 65,
+        "seats": 299,
+        "low": 0.41935300827026367,
+        "moving": 0.9007582068443298,
+        "name": "Hourly Coaches",
+        "high": 3.310532569885254,
+        "broken": 8,
+        "roots": 65,
+        "loose": 0,
+        "motors": 0
+      },
+      "name": "Hourly Coaches",
+      "after": {
+        "spin": 0.001412688521668315,
+        "worst": 69.90834325551987,
+        "wheels": 111,
+        "anchored": 0,
+        "welds": 1973,
+        "mass": 1030456.8139953613,
+        "scripts": 18,
+        "collision": 447,
+        "parts": 2038,
+        "create": 307.5779999999213,
+        "over32": 3,
+        "axles": 0,
+        "drives": [],
+        "hinges": 65,
+        "seats": 299,
+        "low": 0.3919942378997803,
+        "moving": 0.10185500234365463,
+        "name": "Hourly Coaches",
+        "high": 3.3075644969940186,
+        "broken": 8,
+        "roots": 65,
+        "loose": 0,
+        "motors": 0
+      }
+    },
+    "stock-042": {
+      "before": {
+        "spin": 0.26633304357528687,
+        "worst": 151.23766660690308,
+        "wheels": 16,
+        "anchored": 3,
+        "welds": 6113,
+        "mass": 586940.6389099248,
+        "scripts": 40,
+        "collision": 72,
+        "parts": 5932,
+        "create": 100.79509999923175,
+        "over32": 6,
+        "axles": 0,
+        "drives": {
+          "GOING": [
+            0,
+            5000000000,
+            -662.8397216796875,
+            6.583409786224365,
+            -48.630184173583984
+          ],
+          "Drive": [
+            9,
+            5000000000,
+            -687.1533813476562,
+            12.94274616241455,
+            -43.04213333129883
+          ]
+        },
+        "hinges": 43,
+        "seats": 5,
+        "low": 0.8114714622497559,
+        "moving": 1.6532056331634521,
+        "name": "N&W Class J #611 Snow",
+        "high": 0.9445629119873047,
+        "broken": 1,
+        "roots": 35,
+        "loose": 0,
+        "motors": 4
+      },
+      "name": "N&W Class J #611 Snow",
+      "after": {
+        "spin": 0,
+        "worst": 117.81109124422073,
+        "wheels": 16,
+        "anchored": 3,
+        "welds": 5627,
+        "mass": 586940.654440511,
+        "scripts": 17,
+        "collision": 72,
+        "parts": 5660,
+        "create": 649.1986000000907,
+        "over32": 4,
+        "axles": 0,
+        "drives": {
+          "GOING": [
+            0,
+            5000000000,
+            -662.85107421875,
+            6.5515522956848145,
+            -48.6076545715332
+          ],
+          "Drive": [
+            9,
+            5000000000,
+            -687.1544189453125,
+            12.918006896972656,
+            -42.983089447021484
+          ]
+        },
+        "hinges": 43,
+        "seats": 5,
+        "low": 0.8051955699920654,
+        "moving": 0,
+        "name": "N&W Class J #611 Snow",
+        "high": 0.937371015548706,
+        "broken": 1,
+        "roots": 35,
+        "loose": 0,
+        "motors": 4
+      }
+    },
+    "stock-033": {
+      "before": {
+        "spin": 0.015705257654190063,
+        "worst": 28.904996812343597,
+        "wheels": 20,
+        "anchored": 0,
+        "welds": 697,
+        "mass": 82646.12286376953,
+        "scripts": 43,
+        "collision": 435,
+        "parts": 697,
+        "create": 18.461999999999534,
+        "over32": 0,
+        "axles": 70,
+        "drives": [],
+        "hinges": 0,
+        "seats": 0,
+        "low": 6.473750591278076,
+        "moving": 0.12488348037004471,
+        "name": "Mixed Freight Set Paradise",
+        "high": 6.50083065032959,
+        "broken": 0,
+        "roots": 35,
+        "loose": 0,
+        "motors": 0
+      },
+      "name": "Mixed Freight Set Paradise",
+      "after": {
+        "spin": 0,
+        "worst": 20.982086658477783,
+        "wheels": 20,
+        "anchored": 0,
+        "welds": 662,
+        "mass": 82646.12969970703,
+        "scripts": 13,
+        "collision": 435,
+        "parts": 697,
+        "create": 102.59539999970002,
+        "over32": 0,
+        "axles": 70,
+        "drives": [],
+        "hinges": 0,
+        "seats": 0,
+        "low": 6.473233222961426,
+        "moving": 0,
+        "name": "Mixed Freight Set Paradise",
+        "high": 6.501243591308594,
+        "broken": 0,
+        "roots": 35,
+        "loose": 0,
+        "motors": 0
+      }
+    },
+    "stock-032": {
+      "before": {
+        "spin": 0,
+        "worst": 30.357956886291504,
+        "wheels": 16,
+        "anchored": 0,
+        "welds": 947,
+        "mass": 62214.257080078125,
+        "scripts": 34,
+        "collision": 732,
+        "parts": 947,
+        "create": 18.626699999003904,
+        "over32": 0,
+        "axles": 56,
+        "drives": [],
+        "hinges": 0,
+        "seats": 0,
+        "low": 0.7191629409790039,
+        "moving": 0,
+        "name": "Mixed Freight Set",
+        "high": 0.7235996723175049,
+        "broken": 0,
+        "roots": 28,
+        "loose": 0,
+        "motors": 0
+      },
+      "name": "Mixed Freight Set",
+      "after": {
+        "spin": 0,
+        "worst": 25.657324120402336,
+        "wheels": 16,
+        "anchored": 0,
+        "welds": 919,
+        "mass": 62214.260986328125,
+        "scripts": 10,
+        "collision": 732,
+        "parts": 947,
+        "create": 118.26170000131242,
+        "over32": 0,
+        "axles": 56,
+        "drives": [],
+        "hinges": 0,
+        "seats": 0,
+        "low": 0.7191702127456665,
+        "moving": 0,
+        "name": "Mixed Freight Set",
+        "high": 0.7236925363540649,
+        "broken": 0,
+        "roots": 28,
+        "loose": 0,
+        "motors": 0
+      }
+    },
+    "stock-018": {
+      "before": {
+        "spin": 0,
+        "worst": 20.01439966261387,
+        "wheels": 12,
+        "anchored": 0,
+        "welds": 111,
+        "mass": 385442.40234375,
+        "scripts": 21,
+        "collision": 54,
+        "parts": 111,
+        "create": 4.081399998540292,
+        "over32": 0,
+        "axles": 36,
+        "drives": [],
+        "hinges": 6,
+        "seats": 0,
+        "low": 10.328076362609863,
+        "moving": 0,
+        "name": "Empty FlatCar Freight Set Paradise",
+        "high": 11.51336669921875,
+        "broken": 0,
+        "roots": 9,
+        "loose": 0,
+        "motors": 0
+      },
+      "name": "Empty FlatCar Freight Set Paradise",
+      "after": {
+        "spin": 0,
+        "worst": 18.587468191981316,
+        "wheels": 12,
+        "anchored": 0,
+        "welds": 102,
+        "mass": 385442.40234375,
+        "scripts": 0,
+        "collision": 54,
+        "parts": 111,
+        "create": 17.463399999542162,
+        "over32": 0,
+        "axles": 36,
+        "drives": [],
+        "hinges": 6,
+        "seats": 0,
+        "low": 10.328065872192383,
+        "moving": 0,
+        "name": "Empty FlatCar Freight Set Paradise",
+        "high": 11.513373374938965,
+        "broken": 0,
+        "roots": 9,
+        "loose": 0,
+        "motors": 0
+      }
+    },
+    "stock-020": {
+      "before": {
+        "spin": 0,
+        "worst": 18.502064049243927,
+        "wheels": 16,
+        "anchored": 0,
+        "welds": 171,
+        "mass": 1005413.78125,
+        "scripts": 28,
+        "collision": 86,
+        "parts": 171,
+        "create": 6.127600001491373,
+        "over32": 0,
+        "axles": 48,
+        "drives": [],
+        "hinges": 8,
+        "seats": 0,
+        "low": 5.421711444854736,
+        "moving": 0,
+        "name": "FlatCar Freight Set Paradise",
+        "high": 6.183593273162842,
+        "broken": 0,
+        "roots": 12,
+        "loose": 0,
+        "motors": 0
+      },
+      "name": "FlatCar Freight Set Paradise",
+      "after": {
+        "spin": 0,
+        "worst": 18.046872690320015,
+        "wheels": 16,
+        "anchored": 0,
+        "welds": 159,
+        "mass": 1005413.78125,
+        "scripts": 0,
+        "collision": 86,
+        "parts": 171,
+        "create": 17.13000000017928,
+        "over32": 0,
+        "axles": 48,
+        "drives": [],
+        "hinges": 8,
+        "seats": 0,
+        "low": 5.421915531158447,
+        "moving": 0,
+        "name": "FlatCar Freight Set Paradise",
+        "high": 6.183591365814209,
+        "broken": 0,
+        "roots": 12,
+        "loose": 0,
+        "motors": 0
+      }
+    },
+    "stock-090": {
+      "before": {
+        "spin": 0.0018351346952840686,
+        "worst": 36.939170211553574,
+        "wheels": 53,
+        "anchored": 0,
+        "welds": 1482,
+        "mass": 354564.37145996094,
+        "scripts": 40,
+        "collision": 854,
+        "parts": 1478,
+        "create": 29.789300002448726,
+        "over32": 1,
+        "axles": 16,
+        "drives": [],
+        "hinges": 41,
+        "seats": 15,
+        "low": 0.5707234144210815,
+        "moving": 0.07701841741800308,
+        "name": "Santa Fe Coaches",
+        "high": 3.3980817794799805,
+        "broken": 8,
+        "roots": 32,
+        "loose": 0,
+        "motors": 0
+      },
+      "name": "Santa Fe Coaches",
+      "after": {
+        "spin": 0,
+        "worst": 47.31977730989456,
+        "wheels": 53,
+        "anchored": 0,
+        "welds": 1449,
+        "mass": 354564.38122558594,
+        "scripts": 8,
+        "collision": 854,
+        "parts": 1478,
+        "create": 170.01750000054017,
+        "over32": 2,
+        "axles": 16,
+        "drives": [],
+        "hinges": 41,
+        "seats": 15,
+        "low": 0.5808501243591309,
+        "moving": 0,
+        "name": "Santa Fe Coaches",
+        "high": 3.3845484256744385,
+        "broken": 8,
+        "roots": 32,
+        "loose": 0,
+        "motors": 0
+      }
+    },
+    "stock-001": {
+      "before": {
+        "spin": 0,
+        "worst": 46.858999878168106,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 983,
+        "mass": 985028.1818219423,
+        "scripts": 30,
+        "collision": 156,
+        "parts": 942,
+        "create": 31.403799999679904,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -682.4728393554688,
+            4.819733619689941,
+            -48.086753845214844
+          ],
+          "Drive": [
+            18,
+            300000000,
+            -683.7604370117188,
+            11.491039276123047,
+            -43.4576301574707
+          ]
+        },
+        "hinges": 45,
+        "seats": 7,
+        "low": 0.6188619136810303,
+        "moving": 0,
+        "name": "N&W 475 (Excursion Livery W/ Whitewalls)",
+        "high": 0.6256108283996582,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      },
+      "name": "N&W 475 (Excursion Livery W/ Whitewalls)",
+      "after": {
+        "spin": 0,
+        "worst": 50.87652802467346,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 921,
+        "mass": 985028.181699872,
+        "scripts": 10,
+        "collision": 156,
+        "parts": 942,
+        "create": 118.64350000178092,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -682.4855346679688,
+            4.8251848220825195,
+            -47.98740005493164
+          ],
+          "Drive": [
+            18,
+            300000000,
+            -683.7559204101562,
+            11.497471809387207,
+            -43.35493469238281
+          ]
+        },
+        "hinges": 45,
+        "seats": 7,
+        "low": 0.6203718185424805,
+        "moving": 0,
+        "name": "N&W 475 (Excursion Livery W/ Whitewalls)",
+        "high": 0.62557053565979,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      }
+    },
+    "stock-003": {
+      "before": {
+        "spin": 0,
+        "worst": 41.53212159872055,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1158,
+        "mass": 689263.6211216897,
+        "scripts": 24,
+        "collision": 151,
+        "parts": 1113,
+        "create": 26.276199998392258,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            70,
+            200000000,
+            -682.9254760742188,
+            11.567520141601562,
+            -18.017169952392578
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -680.4677734375,
+            5.189350605010986,
+            -23.243450164794922
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.6085638999938965,
+        "moving": 0,
+        "name": "Black Livery 89",
+        "high": 0.8699369430541992,
+        "broken": 2,
+        "roots": 28,
+        "loose": 0,
+        "motors": 3
+      },
+      "name": "Black Livery 89",
+      "after": {
+        "spin": 0,
+        "worst": 63.861824572086334,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1088,
+        "mass": 689263.6836216897,
+        "scripts": 8,
+        "collision": 150,
+        "parts": 1093,
+        "create": 154.24939999866183,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            70,
+            200000000,
+            -682.902587890625,
+            11.560428619384766,
+            -18.0114803314209
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -680.444580078125,
+            5.184432029724121,
+            -23.240259170532227
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.6103019714355469,
+        "moving": 0,
+        "name": "Black Livery 89",
+        "high": 0.8662638664245605,
+        "broken": 2,
+        "roots": 28,
+        "loose": 0,
+        "motors": 3
+      }
+    },
+    "stock-002": {
+      "before": {
+        "spin": 0,
+        "worst": 37.49027103185654,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1134,
+        "mass": 829105.2165644616,
+        "scripts": 24,
+        "collision": 107,
+        "parts": 1093,
+        "create": 21.74650000233669,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            70,
+            200000000,
+            -688.37744140625,
+            11.555835723876953,
+            -43.94684982299805
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -685.9215087890625,
+            5.184441566467285,
+            -48.33183670043945
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.5997679233551025,
+        "moving": 0,
+        "name": "AT&SF 576",
+        "high": 0.8536741733551025,
+        "broken": 2,
+        "roots": 27,
+        "loose": 0,
+        "motors": 3
+      },
+      "name": "AT&SF 576",
+      "after": {
+        "spin": 0,
+        "worst": 105.35109788179398,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1062,
+        "mass": 829105.2790644616,
+        "scripts": 8,
+        "collision": 107,
+        "parts": 1073,
+        "create": 136.33029999982682,
+        "over32": 2,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            70,
+            200000000,
+            -688.3433227539062,
+            11.55369758605957,
+            -43.94594192504883
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -685.8869018554688,
+            5.182380199432373,
+            -48.33076477050781
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.6013185977935791,
+        "moving": 0,
+        "name": "AT&SF 576",
+        "high": 0.8538012504577637,
+        "broken": 2,
+        "roots": 27,
+        "loose": 0,
+        "motors": 3
+      }
+    },
+    "stock-017": {
+      "before": {
+        "spin": 0,
+        "worst": 21.088577806949615,
+        "wheels": 2,
+        "anchored": 0,
+        "welds": 154,
+        "mass": 81818.79755395651,
+        "scripts": 26,
+        "collision": 72,
+        "parts": 136,
+        "create": 8.677999998326413,
+        "over32": 0,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            50,
+            300000000,
+            -719.4954223632812,
+            10.110379219055176,
+            -20.961151123046875
+          ],
+          "GOING": [
+            0,
+            300000000,
+            -716.1972045898438,
+            9.618508338928223,
+            -23.510379791259766
+          ]
+        },
+        "hinges": 13,
+        "seats": 4,
+        "low": 0.940455436706543,
+        "moving": 0,
+        "name": "Dummy Thomas",
+        "high": 0.940946102142334,
+        "broken": 0,
+        "roots": 10,
+        "loose": 0,
+        "motors": 3
+      },
+      "name": "Dummy Thomas",
+      "after": {
+        "spin": 0,
+        "worst": 20.012959837913513,
+        "wheels": 2,
+        "anchored": 0,
+        "welds": 138,
+        "mass": 81818.79755395651,
+        "scripts": 11,
+        "collision": 72,
+        "parts": 136,
+        "create": 20.65740000034566,
+        "over32": 0,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            50,
+            300000000,
+            -719.495361328125,
+            10.110384941101074,
+            -20.961145401000977
+          ],
+          "GOING": [
+            0,
+            300000000,
+            -716.1971435546875,
+            9.618515968322754,
+            -23.510374069213867
+          ]
+        },
+        "hinges": 13,
+        "seats": 4,
+        "low": 0.9404652118682861,
+        "moving": 0,
+        "name": "Dummy Thomas",
+        "high": 0.9409403800964355,
+        "broken": 0,
+        "roots": 10,
+        "loose": 0,
+        "motors": 3
+      }
+    },
+    "stock-004": {
+      "before": {
+        "spin": 0,
+        "worst": 18.99348385632038,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 168,
+        "mass": 231588.38403320312,
+        "scripts": 28,
+        "collision": 38,
+        "parts": 168,
+        "create": 5.18730000112555,
+        "over32": 0,
+        "axles": 0,
+        "drives": [],
+        "hinges": 0,
+        "seats": 0,
+        "low": 0.7721996307373047,
+        "moving": 0,
+        "name": "BoxCar Freight Set",
+        "high": 0.7751216888427734,
+        "broken": 0,
+        "roots": 4,
+        "loose": 0,
+        "motors": 0
+      },
+      "name": "BoxCar Freight Set",
+      "after": {
+        "spin": 0,
+        "worst": 18.02104152739048,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 164,
+        "mass": 231588.38403320312,
+        "scripts": 0,
+        "collision": 38,
+        "parts": 168,
+        "create": 17.329899998003384,
+        "over32": 0,
+        "axles": 0,
+        "drives": [],
+        "hinges": 0,
+        "seats": 0,
+        "low": 0.7722005844116211,
+        "moving": 0,
+        "name": "BoxCar Freight Set",
+        "high": 0.7751226425170898,
+        "broken": 0,
+        "roots": 4,
+        "loose": 0,
+        "motors": 0
+      }
+    },
+    "stock-023": {
+      "before": {
+        "spin": 0,
+        "worst": 43.479740619659424,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1214,
+        "mass": 690534.5335688144,
+        "scripts": 25,
+        "collision": 151,
+        "parts": 1167,
+        "create": 27.271899998595472,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            70,
+            200000000,
+            -682.914306640625,
+            11.55128002166748,
+            -18.11826515197754
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -680.4679565429688,
+            5.187796115875244,
+            -23.36773109436035
+          ]
+        },
+        "hinges": 30,
+        "seats": 4,
+        "low": 0.6099073886871338,
+        "moving": 0,
+        "name": "GMR V3 ",
+        "high": 0.8577041625976562,
+        "broken": 2,
+        "roots": 25,
+        "loose": 0,
+        "motors": 3
+      },
+      "name": "GMR V3 ",
+      "after": {
+        "spin": 0,
+        "worst": 71.3801234960556,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1144,
+        "mass": 690534.5335688144,
+        "scripts": 9,
+        "collision": 151,
+        "parts": 1147,
+        "create": 169.38130000198726,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            70,
+            200000000,
+            -682.853515625,
+            11.550676345825195,
+            -18.132625579833984
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -680.4059448242188,
+            5.184875011444092,
+            -23.37871742248535
+          ]
+        },
+        "hinges": 30,
+        "seats": 4,
+        "low": 0.6142439842224121,
+        "moving": 0,
+        "name": "GMR V3 ",
+        "high": 0.8553104400634766,
+        "broken": 2,
+        "roots": 25,
+        "loose": 0,
+        "motors": 3
+      }
+    },
+    "stock-024": {
+      "before": {
+        "spin": 0,
+        "worst": 41.17365553975105,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1241,
+        "mass": 690605.2053339928,
+        "scripts": 24,
+        "collision": 157,
+        "parts": 1191,
+        "create": 25.15069999935804,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            70,
+            200000000,
+            -682.916015625,
+            11.548869132995605,
+            -18.086681365966797
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -680.4675903320312,
+            5.186702728271484,
+            -23.336740493774414
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.6099898815155029,
+        "moving": 0,
+        "name": "GMR V4",
+        "high": 0.9667339324951172,
+        "broken": 2,
+        "roots": 27,
+        "loose": 0,
+        "motors": 3
+      },
+      "name": "GMR V4",
+      "after": {
+        "spin": 0,
+        "worst": 43.89653727412224,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1169,
+        "mass": 690605.1740839928,
+        "scripts": 8,
+        "collision": 157,
+        "parts": 1171,
+        "create": 137.3490000005404,
+        "over32": 2,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            70,
+            200000000,
+            -682.8563842773438,
+            11.549781799316406,
+            -18.10044288635254
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -680.4067993164062,
+            5.184859752655029,
+            -23.346630096435547
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.6141533851623535,
+        "moving": 0,
+        "name": "GMR V4",
+        "high": 0.9648115634918213,
+        "broken": 2,
+        "roots": 27,
+        "loose": 0,
+        "motors": 3
+      }
+    },
+    "stock-022": {
+      "before": {
+        "spin": 0,
+        "worst": 40.01614823937416,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1212,
+        "mass": 691458.9398188144,
+        "scripts": 25,
+        "collision": 126,
+        "parts": 1165,
+        "create": 25.08509999825037,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            70,
+            200000000,
+            -682.9158325195312,
+            11.550043106079102,
+            -18.083293914794922
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -680.4677734375,
+            5.187153339385986,
+            -23.33268928527832
+          ]
+        },
+        "hinges": 30,
+        "seats": 4,
+        "low": 0.609938383102417,
+        "moving": 0,
+        "name": "GMR V2",
+        "high": 0.8601362705230713,
+        "broken": 2,
+        "roots": 25,
+        "loose": 0,
+        "motors": 3
+      },
+      "name": "GMR V2",
+      "after": {
+        "spin": 0,
+        "worst": 79.69200611114502,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1142,
+        "mass": 691459.0648188144,
+        "scripts": 9,
+        "collision": 126,
+        "parts": 1145,
+        "create": 137.4891999985266,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            70,
+            200000000,
+            -682.8549194335938,
+            11.549849510192871,
+            -18.0957088470459
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -680.4056396484375,
+            5.185476303100586,
+            -23.34271812438965
+          ]
+        },
+        "hinges": 30,
+        "seats": 4,
+        "low": 0.6142280101776123,
+        "moving": 0,
+        "name": "GMR V2",
+        "high": 0.8609504699707031,
+        "broken": 2,
+        "roots": 25,
+        "loose": 0,
+        "motors": 3
+      }
+    },
+    "stock-019": {
+      "before": {
+        "spin": 0,
+        "worst": 18.987193703651428,
+        "wheels": 20,
+        "anchored": 0,
+        "welds": 232,
+        "mass": 1205761.26953125,
+        "scripts": 35,
+        "collision": 120,
+        "parts": 232,
+        "create": 7.629299998370698,
+        "over32": 0,
+        "axles": 60,
+        "drives": [],
+        "hinges": 10,
+        "seats": 0,
+        "low": 0.690030574798584,
+        "moving": 0,
+        "name": "FlatCar Freight Set",
+        "high": 0.721062183380127,
+        "broken": 0,
+        "roots": 15,
+        "loose": 0,
+        "motors": 0
+      },
+      "name": "FlatCar Freight Set",
+      "after": {
+        "spin": 0,
+        "worst": 19.0600398927927,
+        "wheels": 20,
+        "anchored": 0,
+        "welds": 217,
+        "mass": 1205761.26953125,
+        "scripts": 0,
+        "collision": 120,
+        "parts": 232,
+        "create": 17.815600000176346,
+        "over32": 0,
+        "axles": 60,
+        "drives": [],
+        "hinges": 10,
+        "seats": 0,
+        "low": 0.6900310516357422,
+        "moving": 0,
+        "name": "FlatCar Freight Set",
+        "high": 0.6963248252868652,
+        "broken": 0,
+        "roots": 15,
+        "loose": 0,
+        "motors": 0
+      }
+    },
+    "stock-021": {
+      "before": {
+        "spin": 0,
+        "worst": 38.380127400159836,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1190,
+        "mass": 691238.4085688144,
+        "scripts": 25,
+        "collision": 124,
+        "parts": 1143,
+        "create": 25.175599999784026,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            70,
+            200000000,
+            -682.9158325195312,
+            11.550036430358887,
+            -18.083324432373047
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -680.4676513671875,
+            5.1871490478515625,
+            -23.332679748535156
+          ]
+        },
+        "hinges": 30,
+        "seats": 4,
+        "low": 0.609959602355957,
+        "moving": 0,
+        "name": "GMR V1 ",
+        "high": 0.8601517677307129,
+        "broken": 2,
+        "roots": 25,
+        "loose": 0,
+        "motors": 3
+      },
+      "name": "GMR V1 ",
+      "after": {
+        "spin": 0,
+        "worst": 73.54234158992767,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1120,
+        "mass": 691238.5023188144,
+        "scripts": 9,
+        "collision": 124,
+        "parts": 1123,
+        "create": 135.7787000015378,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            70,
+            200000000,
+            -682.8549194335938,
+            11.54987907409668,
+            -18.095584869384766
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -680.4055786132812,
+            5.185436725616455,
+            -23.342504501342773
+          ]
+        },
+        "hinges": 30,
+        "seats": 4,
+        "low": 0.6142282485961914,
+        "moving": 0,
+        "name": "GMR V1 ",
+        "high": 0.861011266708374,
+        "broken": 2,
+        "roots": 25,
+        "loose": 0,
+        "motors": 3
+      }
+    },
+    "stock-030": {
+      "before": {
+        "spin": 0,
+        "worst": 43.16326975822449,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 969,
+        "mass": 951317.5872174501,
+        "scripts": 30,
+        "collision": 153,
+        "parts": 933,
+        "create": 27.559099999052705,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -647.7815551757812,
+            4.82613468170166,
+            -48.004947662353516
+          ],
+          "Drive": [
+            18,
+            300000000,
+            -648.9857177734375,
+            11.497438430786133,
+            -43.353450775146484
+          ]
+        },
+        "hinges": 45,
+        "seats": 7,
+        "low": 0.583310604095459,
+        "moving": 0,
+        "name": "IV 475 (1999)",
+        "high": 0.6254332065582275,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      },
+      "name": "IV 475 (1999)",
+      "after": {
+        "spin": 0,
+        "worst": 65.89314341545105,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 913,
+        "mass": 951317.5870953798,
+        "scripts": 10,
+        "collision": 153,
+        "parts": 933,
+        "create": 118.21469999995315,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -647.7109375,
+            4.827386856079102,
+            -47.851318359375
+          ],
+          "Drive": [
+            18,
+            300000000,
+            -648.9351196289062,
+            11.499335289001465,
+            -43.20597457885742
+          ]
+        },
+        "hinges": 45,
+        "seats": 7,
+        "low": 0.6222639083862305,
+        "moving": 0,
+        "name": "IV 475 (1999)",
+        "high": 0.6268734931945801,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      }
+    },
+    "stock-027": {
+      "before": {
+        "spin": 0,
+        "worst": 70.2396035194397,
+        "wheels": 8,
+        "anchored": 0,
+        "welds": 3073,
+        "mass": 270912.91384112835,
+        "scripts": 24,
+        "collision": 89,
+        "parts": 3061,
+        "create": 44.76470000008703,
+        "over32": 4,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            45,
+            1500000026624,
+            -708.9579467773438,
+            11.467575073242188,
+            -43.501983642578125
+          ],
+          "GOING": [
+            0,
+            1500000026624,
+            -701.3666381835938,
+            6.913297653198242,
+            -48.56418991088867
+          ]
+        },
+        "hinges": 23,
+        "seats": 3,
+        "low": 0.5759530067443848,
+        "moving": 0,
+        "name": "Hello Dolly",
+        "high": 0.6198991537094116,
+        "broken": 0,
+        "roots": 30,
+        "loose": 0,
+        "motors": 2
+      },
+      "name": "Hello Dolly",
+      "after": {
+        "spin": 0,
+        "worst": 74.81647282838821,
+        "wheels": 8,
+        "anchored": 0,
+        "welds": 2890,
+        "mass": 270912.5582460165,
+        "scripts": 11,
+        "collision": 78,
+        "parts": 2916,
+        "create": 392.7962000016123,
+        "over32": 3,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            45,
+            1500000026624,
+            -709.0454711914062,
+            11.466867446899414,
+            -43.470306396484375
+          ],
+          "GOING": [
+            0,
+            1500000026624,
+            -701.464111328125,
+            6.914422988891602,
+            -48.549007415771484
+          ]
+        },
+        "hinges": 23,
+        "seats": 3,
+        "low": 0.575505256652832,
+        "moving": 0,
+        "name": "Hello Dolly",
+        "high": 0.6220822334289551,
+        "broken": 0,
+        "roots": 30,
+        "loose": 0,
+        "motors": 2
+      }
+    },
+    "stock-025": {
+      "before": {
+        "spin": 0,
+        "worst": 35.200655460357666,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1241,
+        "mass": 690605.0803339928,
+        "scripts": 24,
+        "collision": 157,
+        "parts": 1191,
+        "create": 26.671499999793014,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            70,
+            200000000,
+            -682.916015625,
+            11.548882484436035,
+            -18.086694717407227
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -680.4675903320312,
+            5.186690807342529,
+            -23.336753845214844
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.6099801063537598,
+        "moving": 0,
+        "name": "GMR V5",
+        "high": 0.9667487144470215,
+        "broken": 2,
+        "roots": 27,
+        "loose": 0,
+        "motors": 3
+      },
+      "name": "GMR V5",
+      "after": {
+        "spin": 0,
+        "worst": 44.959720224142075,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1169,
+        "mass": 690605.0490839928,
+        "scripts": 8,
+        "collision": 157,
+        "parts": 1171,
+        "create": 137.3252000012144,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            70,
+            200000000,
+            -682.8565673828125,
+            11.549810409545898,
+            -18.10045051574707
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -680.406982421875,
+            5.184854030609131,
+            -23.34663200378418
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.6141152381896973,
+        "moving": 0,
+        "name": "GMR V5",
+        "high": 0.9648189544677734,
+        "broken": 2,
+        "roots": 27,
+        "loose": 0,
+        "motors": 3
+      }
+    },
+    "stock-031": {
+      "before": {
+        "spin": 0,
+        "worst": 21.974369883537292,
+        "wheels": 0,
+        "anchored": 0,
+        "welds": 125,
+        "mass": 150342.50885746162,
+        "scripts": 22,
+        "collision": 8,
+        "parts": 113,
+        "create": 7.813799998984905,
+        "over32": 0,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            50,
+            300000000,
+            -708.92919921875,
+            8.983814239501953,
+            -20.511333465576172
+          ],
+          "GOING": [
+            0,
+            300000000,
+            -707.5488891601562,
+            11.942520141601562,
+            -23.18017578125
+          ]
+        },
+        "hinges": 10,
+        "seats": 4,
+        "moving": 0,
+        "name": "Lady",
+        "broken": 0,
+        "roots": 9,
+        "loose": 0,
+        "motors": 2
+      },
+      "name": "Lady",
+      "after": {
+        "spin": 0,
+        "worst": 18.119214102625847,
+        "wheels": 0,
+        "anchored": 0,
+        "welds": 109,
+        "mass": 150342.50885746162,
+        "scripts": 6,
+        "collision": 8,
+        "parts": 113,
+        "create": 16.465900000184774,
+        "over32": 0,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            50,
+            300000000,
+            -708.9312133789062,
+            8.981270790100098,
+            -20.510698318481445
+          ],
+          "GOING": [
+            0,
+            300000000,
+            -707.5517578125,
+            11.941325187683105,
+            -23.178483963012695
+          ]
+        },
+        "hinges": 10,
+        "seats": 4,
+        "moving": 0,
+        "name": "Lady",
+        "broken": 0,
+        "roots": 9,
+        "loose": 0,
+        "motors": 2
+      }
+    },
+    "stock-028": {
+      "before": {
+        "spin": 0.00705919461324811,
+        "worst": 20.999936386942863,
+        "wheels": 12,
+        "anchored": 0,
+        "welds": 339,
+        "mass": 277692.95068359375,
+        "scripts": 18,
+        "collision": 81,
+        "parts": 336,
+        "create": 9.974799999326933,
+        "over32": 0,
+        "axles": 24,
+        "drives": [],
+        "hinges": 6,
+        "seats": 0,
+        "low": 0.7903648614883423,
+        "moving": 0.10741103440523148,
+        "name": "Hopper Freight",
+        "high": 0.7945172786712646,
+        "broken": 0,
+        "roots": 9,
+        "loose": 0,
+        "motors": 0
+      },
+      "name": "Hopper Freight",
+      "after": {
+        "spin": 0,
+        "worst": 23.925576359033585,
+        "wheels": 12,
+        "anchored": 0,
+        "welds": 327,
+        "mass": 277692.95068359375,
+        "scripts": 0,
+        "collision": 81,
+        "parts": 336,
+        "create": 33.600400001887465,
+        "over32": 0,
+        "axles": 24,
+        "drives": [],
+        "hinges": 6,
+        "seats": 0,
+        "low": 0.7788324356079102,
+        "moving": 0,
+        "name": "Hopper Freight",
+        "high": 0.7789077758789062,
+        "broken": 0,
+        "roots": 9,
+        "loose": 0,
+        "motors": 0
+      }
+    },
+    "stock-034": {
+      "before": {
+        "spin": 0,
+        "worst": 39.58674147725105,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 962,
+        "mass": 987151.0090924501,
+        "scripts": 30,
+        "collision": 148,
+        "parts": 925,
+        "create": 22.703399998135865,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -667.0074462890625,
+            4.804513931274414,
+            -48.46867370605469
+          ],
+          "Drive": [
+            18,
+            300000000,
+            -668.2935791015625,
+            11.477775573730469,
+            -43.84208679199219
+          ]
+        },
+        "hinges": 45,
+        "seats": 7,
+        "low": 0.5964047908782959,
+        "moving": 0,
+        "name": "N&W \"382\" (2010)",
+        "high": 0.6138153076171875,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      },
+      "name": "N&W \"382\" (2010)",
+      "after": {
+        "spin": 0,
+        "worst": 38.04408013820648,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 906,
+        "mass": 987151.0245953798,
+        "scripts": 10,
+        "collision": 148,
+        "parts": 925,
+        "create": 120.24530000053346,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -667.0288696289062,
+            4.805341720581055,
+            -48.47606658935547
+          ],
+          "Drive": [
+            18,
+            300000000,
+            -668.3175048828125,
+            11.479866027832031,
+            -43.851985931396484
+          ]
+        },
+        "hinges": 45,
+        "seats": 7,
+        "low": 0.5998492240905762,
+        "moving": 0,
+        "name": "N&W \"382\" (2010)",
+        "high": 0.6143691539764404,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      }
+    },
+    "stock-037": {
+      "before": {
+        "spin": 0,
+        "worst": 35.52688658237457,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 959,
+        "mass": 979535.2278424501,
+        "scripts": 30,
+        "collision": 149,
+        "parts": 923,
+        "create": 24.355100002139807,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -667.0370483398438,
+            4.806120872497559,
+            -48.46910095214844
+          ],
+          "Drive": [
+            18,
+            300000000,
+            -668.3228149414062,
+            11.479957580566406,
+            -43.843162536621094
+          ]
+        },
+        "hinges": 45,
+        "seats": 7,
+        "low": 0.5980813503265381,
+        "moving": 0,
+        "name": "N&W 475 (2019)",
+        "high": 0.6219866275787354,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      },
+      "name": "N&W 475 (2019)",
+      "after": {
+        "spin": 0,
+        "worst": 47.14988172054291,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 903,
+        "mass": 979535.1652203798,
+        "scripts": 10,
+        "collision": 149,
+        "parts": 923,
+        "create": 118.55450000075507,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -667.0572509765625,
+            4.805700302124023,
+            -48.470115661621094
+          ],
+          "Drive": [
+            18,
+            300000000,
+            -668.3445434570312,
+            11.479887008666992,
+            -43.84510040283203
+          ]
+        },
+        "hinges": 45,
+        "seats": 7,
+        "low": 0.6014132499694824,
+        "moving": 0,
+        "name": "N&W 475 (2019)",
+        "high": 0.623795747756958,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      }
+    },
+    "stock-038": {
+      "before": {
+        "spin": 0,
+        "worst": 38.04316744208336,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 961,
+        "mass": 979751.9153424501,
+        "scripts": 30,
+        "collision": 149,
+        "parts": 925,
+        "create": 25.134699997579446,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -688.1629028320312,
+            4.8349504470825195,
+            -48.27862548828125
+          ],
+          "Drive": [
+            18,
+            300000000,
+            -689.4469604492188,
+            11.511781692504883,
+            -43.656471252441406
+          ]
+        },
+        "hinges": 45,
+        "seats": 7,
+        "low": 0.5813632011413574,
+        "moving": 0,
+        "name": "N&W 475 (2020-2021)",
+        "high": 0.6304440498352051,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      },
+      "name": "N&W 475 (2020-2021)",
+      "after": {
+        "spin": 0,
+        "worst": 35.07843613624573,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 905,
+        "mass": 979751.9152203798,
+        "scripts": 10,
+        "collision": 149,
+        "parts": 925,
+        "create": 103.59880000032717,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -688.1515502929688,
+            4.830645561218262,
+            -48.200843811035156
+          ],
+          "Drive": [
+            18,
+            300000000,
+            -689.4299926757812,
+            11.505146026611328,
+            -43.573760986328125
+          ]
+        },
+        "hinges": 45,
+        "seats": 7,
+        "low": 0.5851132869720459,
+        "moving": 0,
+        "name": "N&W 475 (2020-2021)",
+        "high": 0.6279664039611816,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      }
+    },
+    "stock-035": {
+      "before": {
+        "spin": 0,
+        "worst": 38.992393761873245,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 958,
+        "mass": 979364.2278424501,
+        "scripts": 30,
+        "collision": 150,
+        "parts": 923,
+        "create": 25.713099999848055,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -667.0372314453125,
+            4.805136680603027,
+            -48.46873092651367
+          ],
+          "Drive": [
+            18,
+            300000000,
+            -668.3230590820312,
+            11.47824478149414,
+            -43.841705322265625
+          ]
+        },
+        "hinges": 45,
+        "seats": 7,
+        "low": 0.5968718528747559,
+        "moving": 0,
+        "name": "N&W \"382\" (2019)",
+        "high": 0.6219155788421631,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      },
+      "name": "N&W \"382\" (2019)",
+      "after": {
+        "spin": 0,
+        "worst": 30.868373811244965,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 902,
+        "mass": 979364.2277203798,
+        "scripts": 10,
+        "collision": 150,
+        "parts": 923,
+        "create": 120.13609999848995,
+        "over32": 0,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -667.0571899414062,
+            4.805675506591797,
+            -48.47011947631836
+          ],
+          "Drive": [
+            18,
+            300000000,
+            -668.344482421875,
+            11.479899406433105,
+            -43.84511184692383
+          ]
+        },
+        "hinges": 45,
+        "seats": 7,
+        "low": 0.601412296295166,
+        "moving": 0,
+        "name": "N&W \"382\" (2019)",
+        "high": 0.6238179206848145,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      }
+    },
+    "stock-036": {
+      "before": {
+        "spin": 0,
+        "worst": 35.16729921102524,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 959,
+        "mass": 974382.7590924501,
+        "scripts": 30,
+        "collision": 149,
+        "parts": 923,
+        "create": 23.085299999365816,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -667.0372314453125,
+            4.806366920471191,
+            -48.469520568847656
+          ],
+          "Drive": [
+            18,
+            300000000,
+            -668.3228759765625,
+            11.480127334594727,
+            -43.84343719482422
+          ]
+        },
+        "hinges": 45,
+        "seats": 7,
+        "low": 0.5980901718139648,
+        "moving": 0,
+        "name": "N&W 475 (2017-2018)",
+        "high": 0.6221578121185303,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      },
+      "name": "N&W 475 (2017-2018)",
+      "after": {
+        "spin": 0,
+        "worst": 39.19659182429314,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 903,
+        "mass": 974382.6964703798,
+        "scripts": 10,
+        "collision": 149,
+        "parts": 923,
+        "create": 119.15980000048876,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -667.0575561523438,
+            4.805926322937012,
+            -48.47047424316406
+          ],
+          "Drive": [
+            18,
+            300000000,
+            -668.3447265625,
+            11.480016708374023,
+            -43.845279693603516
+          ]
+        },
+        "hinges": 45,
+        "seats": 7,
+        "low": 0.6013064384460449,
+        "moving": 0,
+        "name": "N&W 475 (2017-2018)",
+        "high": 0.6240241527557373,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      }
+    },
+    "stock-039": {
+      "before": {
+        "spin": 0,
+        "worst": 47.88542538881302,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1410,
+        "mass": 979887.3840924501,
+        "scripts": 277,
+        "collision": 396,
+        "parts": 1374,
+        "create": 40.01749999952153,
+        "over32": 2,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -679.7572021484375,
+            4.803154945373535,
+            -48.329498291015625
+          ],
+          "Drive": [
+            18,
+            300000000,
+            -681.04345703125,
+            11.47773551940918,
+            -43.704734802246094
+          ]
+        },
+        "hinges": 45,
+        "seats": 7,
+        "low": 0.5973043441772461,
+        "moving": 0,
+        "name": "N&W 475 Christmas Lights",
+        "high": 0.6267142295837402,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      },
+      "name": "N&W 475 Christmas Lights",
+      "after": {
+        "spin": 0,
+        "worst": 74.77159053087234,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1354,
+        "mass": 979887.3839703798,
+        "scripts": 10,
+        "collision": 396,
+        "parts": 1374,
+        "create": 229.21099999803118,
+        "over32": 3,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -679.7808837890625,
+            4.804248809814453,
+            -48.332298278808594
+          ],
+          "Drive": [
+            18,
+            300000000,
+            -681.0685424804688,
+            11.478886604309082,
+            -43.70800018310547
+          ]
+        },
+        "hinges": 45,
+        "seats": 7,
+        "low": 0.6011877059936523,
+        "moving": 0,
+        "name": "N&W 475 Christmas Lights",
+        "high": 0.6265008449554443,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      }
+    },
+    "stock-047": {
+      "before": {
+        "spin": 0.0011373130837455392,
+        "worst": 83.44962447881699,
+        "wheels": 8,
+        "anchored": 0,
+        "welds": 3598,
+        "mass": 413662.04482257366,
+        "scripts": 21,
+        "collision": 382,
+        "parts": 3583,
+        "create": 56.95719999857829,
+        "over32": 5,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            70,
+            1500000026624,
+            -709.246337890625,
+            11.451570510864258,
+            -43.495323181152344
+          ],
+          "GOING": [
+            0,
+            1500000026624,
+            -701.6708984375,
+            6.905386924743652,
+            -48.588340759277344
+          ]
+        },
+        "hinges": 23,
+        "seats": 3,
+        "low": 0.5729265213012695,
+        "moving": 0.01920911855995655,
+        "name": "PRR 1223",
+        "high": 0.6135857105255127,
+        "broken": 0,
+        "roots": 30,
+        "loose": 0,
+        "motors": 2
+      },
+      "name": "PRR 1223",
+      "after": {
+        "spin": 0,
+        "worst": 139.20773565769196,
+        "wheels": 8,
+        "anchored": 0,
+        "welds": 3319,
+        "mass": 413660.1853212118,
+        "scripts": 6,
+        "collision": 371,
+        "parts": 3344,
+        "create": 382.0192000021052,
+        "over32": 3,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            70,
+            1500000026624,
+            -709.043701171875,
+            11.456610679626465,
+            -43.48296356201172
+          ],
+          "GOING": [
+            0,
+            1500000026624,
+            -701.4716186523438,
+            6.9082489013671875,
+            -48.579078674316406
+          ]
+        },
+        "hinges": 23,
+        "seats": 3,
+        "low": 0.5750408172607422,
+        "moving": 0,
+        "name": "PRR 1223",
+        "high": 0.6158342361450195,
+        "broken": 0,
+        "roots": 30,
+        "loose": 0,
+        "motors": 2
+      }
+    },
+    "stock-043": {
+      "before": {
+        "spin": 0,
+        "worst": 38.31813484430313,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 957,
+        "mass": 511074.68877995014,
+        "scripts": 30,
+        "collision": 137,
+        "parts": 920,
+        "create": 25.612099998397753,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -665.91796875,
+            4.824769973754883,
+            -47.97840881347656
+          ],
+          "Drive": [
+            28.5,
+            300000000,
+            -667.2059936523438,
+            11.496222496032715,
+            -43.349979400634766
+          ]
+        },
+        "hinges": 45,
+        "seats": 7,
+        "low": 0.6126759052276611,
+        "moving": 0,
+        "name": "N&W M Class #475 repaired",
+        "high": 0.6285247802734375,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      },
+      "name": "N&W M Class #475 repaired",
+      "after": {
+        "spin": 0,
+        "worst": 66.14106893539429,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 901,
+        "mass": 511074.68475162983,
+        "scripts": 10,
+        "collision": 137,
+        "parts": 920,
+        "create": 119.3249999996624,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -665.9444580078125,
+            4.826871871948242,
+            -47.9677848815918
+          ],
+          "Drive": [
+            28.5,
+            300000000,
+            -667.2280883789062,
+            11.498428344726562,
+            -43.33827209472656
+          ]
+        },
+        "hinges": 45,
+        "seats": 7,
+        "low": 0.6148629188537598,
+        "moving": 0,
+        "name": "N&W M Class #475 repaired",
+        "high": 0.627579927444458,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      }
+    },
+    "stock-040": {
+      "before": {
+        "spin": 0,
+        "worst": 43.960005044937134,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 982,
+        "mass": 979879.5715924501,
+        "scripts": 30,
+        "collision": 149,
+        "parts": 946,
+        "create": 30.162699997163145,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -679.7572631835938,
+            4.803157806396484,
+            -48.329490661621094
+          ],
+          "Drive": [
+            18,
+            300000000,
+            -681.0435180664062,
+            11.477739334106445,
+            -43.70472717285156
+          ]
+        },
+        "hinges": 45,
+        "seats": 7,
+        "low": 0.597315788269043,
+        "moving": 0,
+        "name": "N&W 475 Snow",
+        "high": 0.6267087459564209,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      },
+      "name": "N&W 475 Snow",
+      "after": {
+        "spin": 0,
+        "worst": 40.009960532188416,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 926,
+        "mass": 979879.5714703798,
+        "scripts": 10,
+        "collision": 149,
+        "parts": 946,
+        "create": 136.27659999838215,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -679.7808837890625,
+            4.804234504699707,
+            -48.33225631713867
+          ],
+          "Drive": [
+            18,
+            300000000,
+            -681.0685424804688,
+            11.478864669799805,
+            -43.70794677734375
+          ]
+        },
+        "hinges": 45,
+        "seats": 7,
+        "low": 0.6011888980865479,
+        "moving": 0,
+        "name": "N&W 475 Snow",
+        "high": 0.6265153884887695,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      }
+    },
+    "stock-048": {
+      "before": {
+        "spin": 0,
+        "worst": 82.485131919384,
+        "wheels": 8,
+        "anchored": 0,
+        "welds": 3624,
+        "mass": 414704.81044757366,
+        "scripts": 24,
+        "collision": 387,
+        "parts": 3605,
+        "create": 52.32780000005732,
+        "over32": 6,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            70,
+            1500000026624,
+            -709.2454833984375,
+            11.452330589294434,
+            -43.52570343017578
+          ],
+          "GOING": [
+            0,
+            1500000026624,
+            -701.6591186523438,
+            6.9047746658325195,
+            -48.60134506225586
+          ]
+        },
+        "hinges": 23,
+        "seats": 3,
+        "low": 0.5743699073791504,
+        "moving": 0,
+        "name": "PRR 1223 Penn Special",
+        "high": 0.6191787719726562,
+        "broken": 0,
+        "roots": 30,
+        "loose": 0,
+        "motors": 2
+      },
+      "name": "PRR 1223 Penn Special",
+      "after": {
+        "spin": 0,
+        "worst": 70.6213116645813,
+        "wheels": 8,
+        "anchored": 0,
+        "welds": 3359,
+        "mass": 414702.8728212118,
+        "scripts": 7,
+        "collision": 376,
+        "parts": 3384,
+        "create": 442.18779999937396,
+        "over32": 3,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            70,
+            1500000026624,
+            -709.0836791992188,
+            11.453685760498047,
+            -43.580753326416016
+          ],
+          "GOING": [
+            0,
+            1500000026624,
+            -701.4786987304688,
+            6.906389236450195,
+            -48.628662109375
+          ]
+        },
+        "hinges": 23,
+        "seats": 3,
+        "low": 0.5757770538330078,
+        "moving": 0,
+        "name": "PRR 1223 Penn Special",
+        "high": 0.6188516616821289,
+        "broken": 0,
+        "roots": 30,
+        "loose": 0,
+        "motors": 2
+      }
+    },
+    "stock-049": {
+      "before": {
+        "spin": 0,
+        "worst": 56.610118597745895,
+        "wheels": 9,
+        "anchored": 0,
+        "welds": 3024,
+        "mass": 352275.9498158395,
+        "scripts": 23,
+        "collision": 70,
+        "parts": 3002,
+        "create": 44.744999999238644,
+        "over32": 4,
+        "axles": 3,
+        "drives": {
+          "GOING": [
+            0,
+            200000,
+            -656.162353515625,
+            6.10015869140625,
+            -23.2387752532959
+          ],
+          "Drive": [
+            45,
+            200000,
+            -699.33740234375,
+            11.93332290649414,
+            -19.250886917114258
+          ]
+        },
+        "hinges": 25,
+        "seats": 3,
+        "low": 0.6098178625106812,
+        "moving": 0,
+        "name": "PRR 3730 K4",
+        "high": 0.9187679290771484,
+        "broken": 1,
+        "roots": 33,
+        "loose": 0,
+        "motors": 0
+      },
+      "name": "PRR 3730 K4",
+      "after": {
+        "spin": 0,
+        "worst": 50.05355179309845,
+        "wheels": 9,
+        "anchored": 0,
+        "welds": 2936,
+        "mass": 362675.9498167932,
+        "scripts": 10,
+        "collision": 70,
+        "parts": 2956,
+        "create": 307.83470000096713,
+        "over32": 2,
+        "axles": 3,
+        "drives": {
+          "GOING": [
+            0,
+            200000,
+            -656.1773071289062,
+            6.105616569519043,
+            -23.242361068725586
+          ],
+          "Drive": [
+            45,
+            200000,
+            -699.35400390625,
+            11.923269271850586,
+            -19.250099182128906
+          ]
+        },
+        "hinges": 25,
+        "seats": 3,
+        "low": 0.5988699793815613,
+        "moving": 0,
+        "name": "PRR 3730 K4",
+        "high": 0.9232559204101562,
+        "broken": 1,
+        "roots": 33,
+        "loose": 0,
+        "motors": 0
+      }
+    },
+    "stock-051": {
+      "before": {
+        "spin": 0,
+        "worst": 59.125907719135284,
+        "wheels": 9,
+        "anchored": 0,
+        "welds": 2624,
+        "mass": 529765.3212889433,
+        "scripts": 25,
+        "collision": 105,
+        "parts": 2600,
+        "create": 38.56429999723332,
+        "over32": 1,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            24,
+            1500000026624,
+            -692.6782836914062,
+            12.341817855834961,
+            -43.197174072265625
+          ],
+          "GOING": [
+            0,
+            1500000026624,
+            -675.1114501953125,
+            8.277631759643555,
+            -48.30132293701172
+          ]
+        },
+        "hinges": 13,
+        "seats": 4,
+        "low": 0.6007788777351379,
+        "moving": 0,
+        "name": "PRR 7002 1939",
+        "high": 0.7418828010559082,
+        "broken": 0,
+        "roots": 20,
+        "loose": 0,
+        "motors": 2
+      },
+      "name": "PRR 7002 1939",
+      "after": {
+        "spin": 0,
+        "worst": 51.856741309165955,
+        "wheels": 9,
+        "anchored": 0,
+        "welds": 2548,
+        "mass": 529765.094604373,
+        "scripts": 9,
+        "collision": 80,
+        "parts": 2559,
+        "create": 275.43969999896945,
+        "over32": 2,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            24,
+            1500000026624,
+            -692.6763305664062,
+            12.341849327087402,
+            -43.196956634521484
+          ],
+          "GOING": [
+            0,
+            1500000026624,
+            -675.1095581054688,
+            8.277599334716797,
+            -48.30135726928711
+          ]
+        },
+        "hinges": 13,
+        "seats": 4,
+        "low": 0.6086199283599854,
+        "moving": 0,
+        "name": "PRR 7002 1939",
+        "high": 0.7418599128723145,
+        "broken": 0,
+        "roots": 20,
+        "loose": 0,
+        "motors": 2
+      }
+    },
+    "stock-050": {
+      "before": {
+        "spin": 8.083398818969727,
+        "worst": 56.65317922830582,
+        "wheels": 9,
+        "anchored": 0,
+        "welds": 2407,
+        "mass": 572862.9351338148,
+        "scripts": 25,
+        "collision": 99,
+        "parts": 2382,
+        "create": 35.62430000238237,
+        "over32": 2,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            24,
+            1500000026624,
+            -653.1126098632812,
+            20.42530059814453,
+            -49.42855453491211
+          ],
+          "GOING": [
+            0,
+            1500000026624,
+            -646.259765625,
+            16.30844497680664,
+            -66.42051696777344
+          ]
+        },
+        "hinges": 11,
+        "seats": 4,
+        "low": 3.5757575035095215,
+        "moving": 39.28440475463867,
+        "name": "PRR 7002 1902",
+        "high": 20.454547882080078,
+        "broken": 0,
+        "roots": 16,
+        "loose": 0,
+        "motors": 2
+      },
+      "name": "PRR 7002 1902",
+      "after": {
+        "spin": 16.9722843170166,
+        "worst": 61.05288863182068,
+        "wheels": 9,
+        "anchored": 0,
+        "welds": 2385,
+        "mass": 572919.1561278105,
+        "scripts": 9,
+        "collision": 74,
+        "parts": 2396,
+        "create": 254.95779999982915,
+        "over32": 3,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            24,
+            1500000026624,
+            -680.6385498046875,
+            12.608529090881348,
+            -46.88057327270508
+          ],
+          "GOING": [
+            0,
+            1500000026624,
+            -662.5150756835938,
+            10.281764030456543,
+            -51.212074279785156
+          ]
+        },
+        "hinges": 13,
+        "seats": 4,
+        "low": 0.2035207748413086,
+        "moving": 47.510475158691406,
+        "name": "PRR 7002 1902",
+        "high": 6.789846420288086,
+        "broken": 0,
+        "roots": 20,
+        "loose": 0,
+        "motors": 2
+      }
+    },
+    "stock-052": {
+      "before": {
+        "spin": 0,
+        "worst": 59.417061507701874,
+        "wheels": 9,
+        "anchored": 0,
+        "welds": 2626,
+        "mass": 529750.9228514433,
+        "scripts": 24,
+        "collision": 113,
+        "parts": 2598,
+        "create": 37.30589999759104,
+        "over32": 1,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            24,
+            1500000026624,
+            -688.1751098632812,
+            12.342018127441406,
+            -43.16758346557617
+          ],
+          "GOING": [
+            0,
+            1500000026624,
+            -670.6091918945312,
+            8.276872634887695,
+            -48.274593353271484
+          ]
+        },
+        "hinges": 13,
+        "seats": 3,
+        "low": 0.6099030375480652,
+        "moving": 0,
+        "name": "PRR 8063",
+        "high": 0.7423014640808105,
+        "broken": 0,
+        "roots": 20,
+        "loose": 0,
+        "motors": 2
+      },
+      "name": "PRR 8063",
+      "after": {
+        "spin": 0,
+        "worst": 59.11032855510712,
+        "wheels": 9,
+        "anchored": 0,
+        "welds": 2588,
+        "mass": 529750.930541873,
+        "scripts": 9,
+        "collision": 88,
+        "parts": 2598,
+        "create": 305.71799999961513,
+        "over32": 2,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            24,
+            1500000026624,
+            -688.173583984375,
+            12.342896461486816,
+            -43.16856384277344
+          ],
+          "GOING": [
+            0,
+            1500000026624,
+            -670.6077880859375,
+            8.276604652404785,
+            -48.27503967285156
+          ]
+        },
+        "hinges": 13,
+        "seats": 3,
+        "low": 0.6135382652282715,
+        "moving": 0,
+        "name": "PRR 8063",
+        "high": 0.7429847717285156,
+        "broken": 0,
+        "roots": 20,
+        "loose": 0,
+        "motors": 2
+      }
+    },
+    "stock-053": {
+      "before": {
+        "spin": 0,
+        "worst": 20.01168020069599,
+        "wheels": 4,
+        "anchored": 0,
+        "welds": 232,
+        "mass": 322323.396484375,
+        "scripts": 11,
+        "collision": 14,
+        "parts": 228,
+        "create": 9.362900000269292,
+        "over32": 0,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            41.327362060546875,
+            1654338224128,
+            -712.843505859375,
+            11.920284271240234,
+            -18.75946807861328
+          ],
+          "GOING": [
+            0,
+            1654338224128,
+            -708.899169921875,
+            14.188283920288086,
+            -23.52301788330078
+          ]
+        },
+        "hinges": 6,
+        "seats": 4,
+        "low": 0.6251916885375977,
+        "moving": 0,
+        "name": "PRR 9331",
+        "high": 0.8320746421813965,
+        "broken": 0,
+        "roots": 7,
+        "loose": 0,
+        "motors": 4
+      },
+      "name": "PRR 9331",
+      "after": {
+        "spin": 0,
+        "worst": 20.025400444865227,
+        "wheels": 4,
+        "anchored": 0,
+        "welds": 222,
+        "mass": 322323.396484375,
+        "scripts": 0,
+        "collision": 14,
+        "parts": 228,
+        "create": 16.940299999987474,
+        "over32": 0,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            41.327362060546875,
+            1654338224128,
+            -712.865234375,
+            11.926359176635742,
+            -18.759485244750977
+          ],
+          "GOING": [
+            0,
+            1654338224128,
+            -708.9188232421875,
+            14.189681053161621,
+            -23.52353858947754
+          ]
+        },
+        "hinges": 6,
+        "seats": 4,
+        "low": 0.6264536380767822,
+        "moving": 0,
+        "name": "PRR 9331",
+        "high": 0.83333420753479,
+        "broken": 0,
+        "roots": 7,
+        "loose": 0,
+        "motors": 4
+      }
+    },
+    "stock-057": {
+      "before": {
+        "spin": 0,
+        "worst": 21.013230085372925,
+        "wheels": 2,
+        "anchored": 0,
+        "welds": 168,
+        "mass": 42476.46231138706,
+        "scripts": 26,
+        "collision": 69,
+        "parts": 149,
+        "create": 9.904100003041094,
+        "over32": 0,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            50,
+            300000000,
+            -721.9324951171875,
+            8.82803726196289,
+            -19.75090789794922
+          ],
+          "GOING": [
+            0,
+            300000000,
+            -718.7754516601562,
+            11.185704231262207,
+            -23.585546493530273
+          ]
+        },
+        "hinges": 16,
+        "seats": 4,
+        "low": 0.9318454265594482,
+        "moving": 0,
+        "name": "Percy",
+        "high": 0.9327428340911865,
+        "broken": 2,
+        "roots": 13,
+        "loose": 0,
+        "motors": 2
+      },
+      "name": "Percy",
+      "after": {
+        "spin": 0,
+        "worst": 18.066564574837685,
+        "wheels": 2,
+        "anchored": 0,
+        "welds": 148,
+        "mass": 42476.46231138706,
+        "scripts": 11,
+        "collision": 69,
+        "parts": 149,
+        "create": 16.802099999040365,
+        "over32": 0,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            50,
+            300000000,
+            -721.9324951171875,
+            8.828038215637207,
+            -19.75088882446289
+          ],
+          "GOING": [
+            0,
+            300000000,
+            -718.7754516601562,
+            11.18570613861084,
+            -23.585529327392578
+          ]
+        },
+        "hinges": 16,
+        "seats": 4,
+        "low": 0.9318408966064453,
+        "moving": 0,
+        "name": "Percy",
+        "high": 0.9327447414398193,
+        "broken": 2,
+        "roots": 13,
+        "loose": 0,
+        "motors": 2
+      }
+    },
+    "stock-059": {
+      "before": {
+        "spin": 0,
+        "worst": 30.320189893245697,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 540,
+        "mass": 132141.37622499466,
+        "scripts": 25,
+        "collision": 67,
+        "parts": 506,
+        "create": 19.32669999951031,
+        "over32": 0,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            70,
+            8000000000,
+            -650.1362915039062,
+            9.121623992919922,
+            -19.20073890686035
+          ],
+          "GOING": [
+            0,
+            8000000000,
+            -647.6949462890625,
+            2.7497496604919434,
+            -23.593027114868164
+          ]
+        },
+        "hinges": 47,
+        "seats": 4,
+        "low": 0.8302605152130127,
+        "moving": 0,
+        "name": "RDG 1887",
+        "high": 0.8434009552001953,
+        "broken": 9,
+        "roots": 33,
+        "loose": 0,
+        "motors": 2
+      },
+      "name": "RDG 1887",
+      "after": {
+        "spin": 0,
+        "worst": 30.97076714038849,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 491,
+        "mass": 132141.37231874466,
+        "scripts": 10,
+        "collision": 67,
+        "parts": 506,
+        "create": 41.08970000015688,
+        "over32": 0,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            70,
+            8000000000,
+            -650.1358642578125,
+            9.121346473693848,
+            -19.20008087158203
+          ],
+          "GOING": [
+            0,
+            8000000000,
+            -647.6943359375,
+            2.749638557434082,
+            -23.592533111572266
+          ]
+        },
+        "hinges": 47,
+        "seats": 4,
+        "low": 0.8303072452545166,
+        "moving": 0,
+        "name": "RDG 1887",
+        "high": 0.8430829048156738,
+        "broken": 9,
+        "roots": 33,
+        "loose": 0,
+        "motors": 2
+      }
+    },
+    "stock-056": {
+      "before": {
+        "spin": 1.2624809741973877,
+        "worst": 67.93655455112457,
+        "wheels": 65,
+        "anchored": 0,
+        "welds": 1882,
+        "mass": 612615.3549804688,
+        "scripts": 65,
+        "collision": 1038,
+        "parts": 1877,
+        "create": 45.47360000287881,
+        "over32": 2,
+        "axles": 0,
+        "drives": [],
+        "hinges": 45,
+        "seats": 15,
+        "low": 0.5799832344055176,
+        "moving": 1.5239379405975342,
+        "name": "Pennsylvania Coach Set",
+        "high": 3.353325605392456,
+        "broken": 10,
+        "roots": 39,
+        "loose": 0,
+        "motors": 0
+      },
+      "name": "Pennsylvania Coach Set",
+      "after": {
+        "spin": 1.5913615226745605,
+        "worst": 58.318205177783966,
+        "wheels": 65,
+        "anchored": 0,
+        "welds": 1842,
+        "mass": 612615.3588867188,
+        "scripts": 10,
+        "collision": 1038,
+        "parts": 1877,
+        "create": 224.73539999919012,
+        "over32": 2,
+        "axles": 0,
+        "drives": [],
+        "hinges": 45,
+        "seats": 15,
+        "low": 0.5766584873199463,
+        "moving": 2.004093647003174,
+        "name": "Pennsylvania Coach Set",
+        "high": 3.3541219234466553,
+        "broken": 10,
+        "roots": 39,
+        "loose": 0,
+        "motors": 0
+      }
+    },
+    "stock-058": {
+      "before": {
+        "spin": 0.45840010046958923,
+        "worst": 29.443655163049698,
+        "wheels": 16,
+        "anchored": 0,
+        "welds": 721,
+        "mass": 89163.2490234375,
+        "scripts": 46,
+        "collision": 160,
+        "parts": 635,
+        "create": 17.21679999900516,
+        "over32": 0,
+        "axles": 0,
+        "drives": [],
+        "hinges": 8,
+        "seats": 10,
+        "low": 0.5269241333007812,
+        "moving": 4.176077365875244,
+        "name": "Powhatan Arrow",
+        "high": 0.5856678485870361,
+        "broken": 0,
+        "roots": 12,
+        "loose": 0,
+        "motors": 0
+      },
+      "name": "Powhatan Arrow",
+      "after": {
+        "spin": 0.5015162229537964,
+        "worst": 31.982142478227615,
+        "wheels": 16,
+        "anchored": 0,
+        "welds": 690,
+        "mass": 89163.24951171875,
+        "scripts": 18,
+        "collision": 160,
+        "parts": 635,
+        "create": 53.04450000039651,
+        "over32": 0,
+        "axles": 0,
+        "drives": [],
+        "hinges": 8,
+        "seats": 10,
+        "low": 0.5249710083007812,
+        "moving": 5.854217052459717,
+        "name": "Powhatan Arrow",
+        "high": 0.5766072273254395,
+        "broken": 0,
+        "roots": 12,
+        "loose": 0,
+        "motors": 0
+      }
+    },
+    "stock-054": {
+      "before": {
+        "spin": 0,
+        "worst": 37.07762435078621,
+        "wheels": 7,
+        "anchored": 0,
+        "welds": 1697,
+        "mass": 973568.8675081134,
+        "scripts": 25,
+        "collision": 317,
+        "parts": 1670,
+        "create": 29.412399999273475,
+        "over32": 1,
+        "axles": 8,
+        "drives": {
+          "Drive": [
+            22.5,
+            1500000000,
+            -654.1784057617188,
+            10.546879768371582,
+            -18.69272232055664
+          ],
+          "GOING": [
+            0,
+            1500000000,
+            -648.9510498046875,
+            4.547959804534912,
+            -23.361385345458984
+          ]
+        },
+        "hinges": 29,
+        "seats": 4,
+        "low": 0.6889235973358154,
+        "moving": 0,
+        "name": "PRR 94",
+        "high": 0.89835524559021,
+        "broken": 6,
+        "roots": 28,
+        "loose": 0,
+        "motors": 2
+      },
+      "name": "PRR 94",
+      "after": {
+        "spin": 0,
+        "worst": 44.94469612836838,
+        "wheels": 7,
+        "anchored": 0,
+        "welds": 1651,
+        "mass": 973568.8675081134,
+        "scripts": 10,
+        "collision": 317,
+        "parts": 1670,
+        "create": 203.91220000237809,
+        "over32": 2,
+        "axles": 8,
+        "drives": {
+          "Drive": [
+            22.5,
+            1500000000,
+            -654.050537109375,
+            10.553572654724121,
+            -18.692808151245117
+          ],
+          "GOING": [
+            0,
+            1500000000,
+            -648.8143310546875,
+            4.556993007659912,
+            -23.354534149169922
+          ]
+        },
+        "hinges": 29,
+        "seats": 4,
+        "low": 0.6974594593048096,
+        "moving": 0,
+        "name": "PRR 94",
+        "high": 0.9091944694519043,
+        "broken": 6,
+        "roots": 28,
+        "loose": 0,
+        "motors": 2
+      }
+    },
+    "stock-062": {
+      "before": {
+        "spin": 0,
+        "worst": 32.015103846788406,
+        "wheels": 5,
+        "anchored": 0,
+        "welds": 951,
+        "mass": 314582.045027107,
+        "scripts": 28,
+        "collision": 112,
+        "parts": 917,
+        "create": 20.05239999925834,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            25,
+            170000000,
+            -723.5523681640625,
+            11.6181640625,
+            -43.60459899902344
+          ],
+          "GOING": [
+            0,
+            170000000,
+            -718.4769287109375,
+            4.687443256378174,
+            -48.20444107055664
+          ]
+        },
+        "hinges": 23,
+        "seats": 6,
+        "low": 0.6227748394012451,
+        "moving": 0,
+        "name": "SRC 31 (2000)",
+        "high": 0.6637728214263916,
+        "broken": 6,
+        "roots": 19,
+        "loose": 0,
+        "motors": 3
+      },
+      "name": "SRC 31 (2000)",
+      "after": {
+        "spin": 0,
+        "worst": 54.318707436323166,
+        "wheels": 5,
+        "anchored": 0,
+        "welds": 909,
+        "mass": 314582.045027107,
+        "scripts": 10,
+        "collision": 112,
+        "parts": 917,
+        "create": 119.4020000002638,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            25,
+            170000000,
+            -723.6071166992188,
+            11.600973129272461,
+            -43.628623962402344
+          ],
+          "GOING": [
+            0,
+            170000000,
+            -718.5196533203125,
+            4.676979064941406,
+            -48.22528076171875
+          ]
+        },
+        "hinges": 23,
+        "seats": 6,
+        "low": 0.6227076053619385,
+        "moving": 0,
+        "name": "SRC 31 (2000)",
+        "high": 0.6672747135162354,
+        "broken": 6,
+        "roots": 19,
+        "loose": 0,
+        "motors": 3
+      }
+    },
+    "stock-061": {
+      "before": {
+        "spin": 0.000003165554971928941,
+        "worst": 19.474593922495842,
+        "wheels": 2,
+        "anchored": 0,
+        "welds": 136,
+        "mass": 11746.5888671875,
+        "scripts": 9,
+        "collision": 15,
+        "parts": 136,
+        "create": 3.5432000004220754,
+        "over32": 0,
+        "axles": 0,
+        "drives": [],
+        "hinges": 0,
+        "seats": 40,
+        "low": 0.7591861486434937,
+        "moving": 0.0006612591678276658,
+        "name": "SRC \"Cinder Catcher\" Lounge Car w/ regen ANTILAG",
+        "high": 0.7591979503631592,
+        "broken": 0,
+        "roots": 1,
+        "loose": 0,
+        "motors": 0
+      },
+      "name": "SRC \"Cinder Catcher\" Lounge Car w/ regen ANTILAG",
+      "after": {
+        "spin": 0.000026223708118777722,
+        "worst": 20.007019862532616,
+        "wheels": 2,
+        "anchored": 0,
+        "welds": 135,
+        "mass": 11746.5888671875,
+        "scripts": 2,
+        "collision": 15,
+        "parts": 136,
+        "create": 17.08880000296631,
+        "over32": 0,
+        "axles": 0,
+        "drives": [],
+        "hinges": 0,
+        "seats": 40,
+        "low": 0.7602887153625488,
+        "moving": 0.0005795434699393809,
+        "name": "SRC \"Cinder Catcher\" Lounge Car w/ regen ANTILAG",
+        "high": 0.7602953910827637,
+        "broken": 0,
+        "roots": 1,
+        "loose": 0,
+        "motors": 0
+      }
+    },
+    "stock-064": {
+      "before": {
+        "spin": 0,
+        "worst": 32.714683562517166,
+        "wheels": 5,
+        "anchored": 0,
+        "welds": 1003,
+        "mass": 314736.8838942945,
+        "scripts": 28,
+        "collision": 125,
+        "parts": 969,
+        "create": 20.524999999906868,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            25,
+            170000000,
+            -723.53515625,
+            11.733413696289062,
+            -43.65718460083008
+          ],
+          "GOING": [
+            0,
+            170000000,
+            -718.4736938476562,
+            4.734183311462402,
+            -48.167842864990234
+          ]
+        },
+        "hinges": 23,
+        "seats": 6,
+        "low": 0.6236402988433838,
+        "moving": 0,
+        "name": "SRC 31 (80's)",
+        "high": 0.731391429901123,
+        "broken": 6,
+        "roots": 19,
+        "loose": 0,
+        "motors": 3
+      },
+      "name": "SRC 31 (80's)",
+      "after": {
+        "spin": 0,
+        "worst": 29.300302267074585,
+        "wheels": 5,
+        "anchored": 0,
+        "welds": 961,
+        "mass": 314736.8838942945,
+        "scripts": 10,
+        "collision": 125,
+        "parts": 969,
+        "create": 129.12299999879906,
+        "over32": 0,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            25,
+            170000000,
+            -723.55126953125,
+            11.729568481445312,
+            -43.652549743652344
+          ],
+          "GOING": [
+            0,
+            170000000,
+            -718.4898681640625,
+            4.730982780456543,
+            -48.1642951965332
+          ]
+        },
+        "hinges": 23,
+        "seats": 6,
+        "low": 0.619020938873291,
+        "moving": 0,
+        "name": "SRC 31 (80's)",
+        "high": 0.7349255084991455,
+        "broken": 6,
+        "roots": 19,
+        "loose": 0,
+        "motors": 3
+      }
+    },
+    "stock-063": {
+      "before": {
+        "spin": 0,
+        "worst": 37.063345313072205,
+        "wheels": 5,
+        "anchored": 0,
+        "welds": 1016,
+        "mass": 307917.8760817945,
+        "scripts": 28,
+        "collision": 131,
+        "parts": 982,
+        "create": 22.7236000027915,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            25,
+            170000000,
+            -723.5335693359375,
+            11.731327056884766,
+            -43.65359878540039
+          ],
+          "GOING": [
+            0,
+            170000000,
+            -718.4733276367188,
+            4.733254909515381,
+            -48.1673469543457
+          ]
+        },
+        "hinges": 23,
+        "seats": 6,
+        "low": 0.6239230632781982,
+        "moving": 0,
+        "name": "SRC 31 (60's)",
+        "high": 0.7303886413574219,
+        "broken": 6,
+        "roots": 19,
+        "loose": 0,
+        "motors": 3
+      },
+      "name": "SRC 31 (60's)",
+      "after": {
+        "spin": 0,
+        "worst": 28.04289571940899,
+        "wheels": 5,
+        "anchored": 0,
+        "welds": 974,
+        "mass": 307917.8760817945,
+        "scripts": 10,
+        "collision": 131,
+        "parts": 982,
+        "create": 120.24359999850276,
+        "over32": 0,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            25,
+            170000000,
+            -723.5518188476562,
+            11.72035026550293,
+            -43.6474609375
+          ],
+          "GOING": [
+            0,
+            170000000,
+            -718.4925537109375,
+            4.726839542388916,
+            -48.169410705566406
+          ]
+        },
+        "hinges": 23,
+        "seats": 6,
+        "low": 0.6198379993438721,
+        "moving": 0,
+        "name": "SRC 31 (60's)",
+        "high": 0.7307369709014893,
+        "broken": 6,
+        "roots": 19,
+        "loose": 0,
+        "motors": 3
+      }
+    },
+    "stock-060": {
+      "before": {
+        "spin": 0.2191380113363266,
+        "worst": 41.1464124917984,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1477,
+        "mass": 1174773.9964023344,
+        "scripts": 28,
+        "collision": 527,
+        "parts": 1449,
+        "create": 30.598500001360662,
+        "over32": 2,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            18,
+            255000000,
+            -693.933349609375,
+            11.687847137451172,
+            -18.15226173400879
+          ],
+          "GOING": [
+            0,
+            255000000,
+            -678.7249145507812,
+            7.42552375793457,
+            -23.317546844482422
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.5068550109863281,
+        "moving": 0.019268527626991272,
+        "name": "SRC  90 13-23",
+        "high": 0.6862859725952148,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      },
+      "name": "SRC  90 13-23",
+      "after": {
+        "spin": 4.865629196166992,
+        "worst": 57.18279629945755,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1421,
+        "mass": 1174773.9651530497,
+        "scripts": 10,
+        "collision": 395,
+        "parts": 1449,
+        "create": 187.8383000002941,
+        "over32": 3,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            18,
+            255000000,
+            -693.86669921875,
+            11.679255485534668,
+            -18.04817008972168
+          ],
+          "GOING": [
+            0,
+            255000000,
+            -678.6741333007812,
+            7.426311492919922,
+            -23.267488479614258
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.5223240852355957,
+        "moving": 0.14105358719825745,
+        "name": "SRC  90 13-23",
+        "high": 0.6869363784790039,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      }
+    },
+    "stock-068": {
+      "before": {
+        "spin": 0,
+        "worst": 36.952897906303406,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 969,
+        "mass": 951017.0403424501,
+        "scripts": 30,
+        "collision": 153,
+        "parts": 933,
+        "create": 25.446999999985565,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -667.0376586914062,
+            4.80583381652832,
+            -48.467567443847656
+          ],
+          "Drive": [
+            18,
+            300000000,
+            -668.323486328125,
+            11.480228424072266,
+            -43.84236145019531
+          ]
+        },
+        "hinges": 45,
+        "seats": 7,
+        "low": 0.5978677272796631,
+        "moving": 0,
+        "name": "SRC 475 (1996-1998/2000-2004)",
+        "high": 0.6233437061309814,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      },
+      "name": "SRC 475 (1996-1998/2000-2004)",
+      "after": {
+        "spin": 0,
+        "worst": 33.91799330711365,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 913,
+        "mass": 951017.0402203798,
+        "scripts": 10,
+        "collision": 153,
+        "parts": 933,
+        "create": 102.21369999999297,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -667.0579223632812,
+            4.806637763977051,
+            -48.47297286987305
+          ],
+          "Drive": [
+            18,
+            300000000,
+            -668.345947265625,
+            11.481918334960938,
+            -43.84965133666992
+          ]
+        },
+        "hinges": 45,
+        "seats": 7,
+        "low": 0.6006908416748047,
+        "moving": 0,
+        "name": "SRC 475 (1996-1998/2000-2004)",
+        "high": 0.6249754428863525,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      }
+    },
+    "stock-065": {
+      "before": {
+        "spin": 0,
+        "worst": 20.930426195263863,
+        "wheels": 4,
+        "anchored": 0,
+        "welds": 226,
+        "mass": 343235.916015625,
+        "scripts": 11,
+        "collision": 18,
+        "parts": 221,
+        "create": 10.059000000183005,
+        "over32": 0,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            41.327362060546875,
+            1654338224128,
+            -713.8563842773438,
+            11.937715530395508,
+            -18.687618255615234
+          ],
+          "GOING": [
+            0,
+            1654338224128,
+            -709.904541015625,
+            14.166587829589844,
+            -23.463478088378906
+          ]
+        },
+        "hinges": 6,
+        "seats": 4,
+        "low": 0.6048011779785156,
+        "moving": 0,
+        "name": "SRC 33",
+        "high": 0.8121507167816162,
+        "broken": 0,
+        "roots": 7,
+        "loose": 0,
+        "motors": 4
+      },
+      "name": "SRC 33",
+      "after": {
+        "spin": 0,
+        "worst": 18.192093819379807,
+        "wheels": 4,
+        "anchored": 0,
+        "welds": 216,
+        "mass": 343235.931640625,
+        "scripts": 0,
+        "collision": 18,
+        "parts": 221,
+        "create": 34.18969999984256,
+        "over32": 0,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            41.327362060546875,
+            1654338224128,
+            -713.8560180664062,
+            11.93756103515625,
+            -18.687393188476562
+          ],
+          "GOING": [
+            0,
+            1654338224128,
+            -709.904052734375,
+            14.166377067565918,
+            -23.46316146850586
+          ]
+        },
+        "hinges": 6,
+        "seats": 4,
+        "low": 0.6041936874389648,
+        "moving": 0,
+        "name": "SRC 33",
+        "high": 0.8118429183959961,
+        "broken": 0,
+        "roots": 7,
+        "loose": 0,
+        "motors": 4
+      }
+    },
+    "stock-067": {
+      "before": {
+        "spin": 0,
+        "worst": 51.93255469202995,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 969,
+        "mass": 951017.0403424501,
+        "scripts": 30,
+        "collision": 152,
+        "parts": 933,
+        "create": 24.406800002907403,
+        "over32": 2,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -667.036865234375,
+            4.806952476501465,
+            -48.47059631347656
+          ],
+          "Drive": [
+            18,
+            300000000,
+            -668.3229370117188,
+            11.481155395507812,
+            -43.84514617919922
+          ]
+        },
+        "hinges": 45,
+        "seats": 7,
+        "low": 0.597846269607544,
+        "moving": 0,
+        "name": "SRC 475 (1993-1995)",
+        "high": 0.6236059665679932,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      },
+      "name": "SRC 475 (1993-1995)",
+      "after": {
+        "spin": 0,
+        "worst": 44.74618285894394,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 913,
+        "mass": 951017.0402203798,
+        "scripts": 10,
+        "collision": 152,
+        "parts": 933,
+        "create": 119.06570000064676,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -667.0578002929688,
+            4.803592681884766,
+            -48.4704475402832
+          ],
+          "Drive": [
+            18,
+            300000000,
+            -668.3457641601562,
+            11.478270530700684,
+            -43.84621047973633
+          ]
+        },
+        "hinges": 45,
+        "seats": 7,
+        "low": 0.6006174087524414,
+        "moving": 0,
+        "name": "SRC 475 (1993-1995)",
+        "high": 0.6250448226928711,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      }
+    },
+    "stock-069": {
+      "before": {
+        "spin": 0,
+        "worst": 34.49522331357002,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 961,
+        "mass": 960310.8684674501,
+        "scripts": 30,
+        "collision": 149,
+        "parts": 925,
+        "create": 22.81780000339495,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -667.0369262695312,
+            4.8063764572143555,
+            -48.46950149536133
+          ],
+          "Drive": [
+            18,
+            300000000,
+            -668.3226928710938,
+            11.480159759521484,
+            -43.84346008300781
+          ]
+        },
+        "hinges": 45,
+        "seats": 7,
+        "low": 0.5980923175811768,
+        "moving": 0,
+        "name": "SRC 475 (2005-2012)",
+        "high": 0.6242196559906006,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      },
+      "name": "SRC 475 (2005-2012)",
+      "after": {
+        "spin": 0,
+        "worst": 57.35987424850464,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 905,
+        "mass": 960310.8683453798,
+        "scripts": 10,
+        "collision": 149,
+        "parts": 925,
+        "create": 119.03470000106608,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -667.0573120117188,
+            4.805990219116211,
+            -48.47044372558594
+          ],
+          "Drive": [
+            18,
+            300000000,
+            -668.3445434570312,
+            11.480104446411133,
+            -43.84528350830078
+          ]
+        },
+        "hinges": 45,
+        "seats": 7,
+        "low": 0.6012609004974365,
+        "moving": 0,
+        "name": "SRC 475 (2005-2012)",
+        "high": 0.6244223117828369,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      }
+    },
+    "stock-066": {
+      "before": {
+        "spin": 0,
+        "worst": 31.279921531677246,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 578,
+        "mass": 161601.0634444952,
+        "scripts": 25,
+        "collision": 63,
+        "parts": 544,
+        "create": 18.495500000426546,
+        "over32": 0,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            70,
+            80000000,
+            -650.1431274414062,
+            9.115089416503906,
+            -19.201637268066406
+          ],
+          "GOING": [
+            0,
+            80000000,
+            -647.693603515625,
+            2.746037483215332,
+            -23.5936336517334
+          ]
+        },
+        "hinges": 47,
+        "seats": 4,
+        "low": 0.8304557800292969,
+        "moving": 0,
+        "name": "SRC 4",
+        "high": 0.83553147315979,
+        "broken": 9,
+        "roots": 32,
+        "loose": 0,
+        "motors": 2
+      },
+      "name": "SRC 4",
+      "after": {
+        "spin": 0,
+        "worst": 31.010478734970093,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 530,
+        "mass": 161601.0634444952,
+        "scripts": 10,
+        "collision": 63,
+        "parts": 544,
+        "create": 52.387700001418125,
+        "over32": 0,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            70,
+            80000000,
+            -650.1435546875,
+            9.115110397338867,
+            -19.201366424560547
+          ],
+          "GOING": [
+            0,
+            80000000,
+            -647.6940307617188,
+            2.745980739593506,
+            -23.593233108520508
+          ]
+        },
+        "hinges": 47,
+        "seats": 4,
+        "low": 0.8303959369659424,
+        "moving": 0,
+        "name": "SRC 4",
+        "high": 0.8355839252471924,
+        "broken": 9,
+        "roots": 32,
+        "loose": 0,
+        "motors": 2
+      }
+    },
+    "stock-073": {
+      "before": {
+        "spin": 0,
+        "worst": 31.075794249773026,
+        "wheels": 5,
+        "anchored": 0,
+        "welds": 928,
+        "mass": 335370.466902107,
+        "scripts": 28,
+        "collision": 109,
+        "parts": 894,
+        "create": 18.980299999384442,
+        "over32": 0,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            25,
+            170000000,
+            -723.6296997070312,
+            11.596187591552734,
+            -43.633235931396484
+          ],
+          "GOING": [
+            0,
+            170000000,
+            -718.5653686523438,
+            4.675174236297607,
+            -48.25999450683594
+          ]
+        },
+        "hinges": 23,
+        "seats": 6,
+        "low": 0.6230919361114502,
+        "moving": 0,
+        "name": "SRC 7312",
+        "high": 0.6682446002960205,
+        "broken": 6,
+        "roots": 19,
+        "loose": 0,
+        "motors": 3
+      },
+      "name": "SRC 7312",
+      "after": {
+        "spin": 0,
+        "worst": 34.94882956147194,
+        "wheels": 5,
+        "anchored": 0,
+        "welds": 886,
+        "mass": 335370.482527107,
+        "scripts": 10,
+        "collision": 109,
+        "parts": 894,
+        "create": 102.65179999987595,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            25,
+            170000000,
+            -723.5475463867188,
+            11.605260848999023,
+            -43.59765625
+          ],
+          "GOING": [
+            0,
+            170000000,
+            -718.4928588867188,
+            4.67941427230835,
+            -48.22767639160156
+          ]
+        },
+        "hinges": 23,
+        "seats": 6,
+        "low": 0.5980205535888672,
+        "moving": 0,
+        "name": "SRC 7312",
+        "high": 0.6615495681762695,
+        "broken": 6,
+        "roots": 19,
+        "loose": 0,
+        "motors": 3
+      }
+    },
+    "stock-070": {
+      "before": {
+        "spin": 0,
+        "worst": 31.114134937524796,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 959,
+        "mass": 959791.2434674501,
+        "scripts": 30,
+        "collision": 149,
+        "parts": 923,
+        "create": 24.457600000459934,
+        "over32": 0,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -667.0375366210938,
+            4.80623722076416,
+            -48.46938705444336
+          ],
+          "Drive": [
+            18,
+            300000000,
+            -668.3233642578125,
+            11.480005264282227,
+            -43.84345626831055
+          ]
+        },
+        "hinges": 45,
+        "seats": 7,
+        "low": 0.5981638431549072,
+        "moving": 0,
+        "name": "SRC 475 (2013>2015-2016)",
+        "high": 0.6228547096252441,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      },
+      "name": "SRC 475 (2013>2015-2016)",
+      "after": {
+        "spin": 0,
+        "worst": 31.155483797192574,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 903,
+        "mass": 959791.1808453798,
+        "scripts": 10,
+        "collision": 149,
+        "parts": 923,
+        "create": 103.25400000147056,
+        "over32": 0,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -667.057373046875,
+            4.805908203125,
+            -48.47035598754883
+          ],
+          "Drive": [
+            18,
+            300000000,
+            -668.3446044921875,
+            11.480010986328125,
+            -43.84531021118164
+          ]
+        },
+        "hinges": 45,
+        "seats": 7,
+        "low": 0.6013045310974121,
+        "moving": 0,
+        "name": "SRC 475 (2013>2015-2016)",
+        "high": 0.6246168613433838,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      }
+    },
+    "stock-071": {
+      "before": {
+        "spin": 0,
+        "worst": 34.91887077689171,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 959,
+        "mass": 959796.8059674501,
+        "scripts": 30,
+        "collision": 149,
+        "parts": 923,
+        "create": 22.884199999680277,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -667.0374755859375,
+            4.806221961975098,
+            -48.469398498535156
+          ],
+          "Drive": [
+            18,
+            300000000,
+            -668.3233032226562,
+            11.479972839355469,
+            -43.843345642089844
+          ]
+        },
+        "hinges": 45,
+        "seats": 7,
+        "low": 0.5981705188751221,
+        "moving": 0,
+        "name": "SRC 475 (2014 1)",
+        "high": 0.6228315830230713,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      },
+      "name": "SRC 475 (2014 1)",
+      "after": {
+        "spin": 0,
+        "worst": 39.860330522060394,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 903,
+        "mass": 959796.8058453798,
+        "scripts": 10,
+        "collision": 149,
+        "parts": 923,
+        "create": 102.38640000170562,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -667.0575561523438,
+            4.805907249450684,
+            -48.47035217285156
+          ],
+          "Drive": [
+            18,
+            300000000,
+            -668.3448486328125,
+            11.479994773864746,
+            -43.845184326171875
+          ]
+        },
+        "hinges": 45,
+        "seats": 7,
+        "low": 0.6013040542602539,
+        "moving": 0,
+        "name": "SRC 475 (2014 1)",
+        "high": 0.6245832443237305,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      }
+    },
+    "stock-074": {
+      "before": {
+        "spin": 0,
+        "worst": 40.88861122727394,
+        "wheels": 5,
+        "anchored": 0,
+        "welds": 1168,
+        "mass": 332491.466902107,
+        "scripts": 142,
+        "collision": 223,
+        "parts": 1134,
+        "create": 27.728900000511203,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            25,
+            170000000,
+            -705.6704711914062,
+            11.62287712097168,
+            -43.521270751953125
+          ],
+          "GOING": [
+            0,
+            170000000,
+            -700.5971069335938,
+            4.690478801727295,
+            -48.12063980102539
+          ]
+        },
+        "hinges": 23,
+        "seats": 6,
+        "low": 0.6211404800415039,
+        "moving": 0,
+        "name": "SRC 7312 Christmas Lights",
+        "high": 0.6648731231689453,
+        "broken": 6,
+        "roots": 19,
+        "loose": 0,
+        "motors": 3
+      },
+      "name": "SRC 7312 Christmas Lights",
+      "after": {
+        "spin": 0,
+        "worst": 219.11559998989105,
+        "wheels": 5,
+        "anchored": 0,
+        "welds": 1126,
+        "mass": 332491.154402107,
+        "scripts": 10,
+        "collision": 223,
+        "parts": 1134,
+        "create": 135.24359999792068,
+        "over32": 3,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            25,
+            170000000,
+            -705.7039184570312,
+            11.604442596435547,
+            -43.530792236328125
+          ],
+          "GOING": [
+            0,
+            170000000,
+            -700.62451171875,
+            4.679945945739746,
+            -48.1353645324707
+          ]
+        },
+        "hinges": 23,
+        "seats": 6,
+        "low": 0.6222844123840332,
+        "moving": 0,
+        "name": "SRC 7312 Christmas Lights",
+        "high": 0.6690733432769775,
+        "broken": 6,
+        "roots": 19,
+        "loose": 0,
+        "motors": 3
+      }
+    },
+    "stock-072": {
+      "before": {
+        "spin": 0,
+        "worst": 37.53072768449783,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 958,
+        "mass": 959784.6184674501,
+        "scripts": 30,
+        "collision": 149,
+        "parts": 923,
+        "create": 23.5246999982337,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -667.0377197265625,
+            4.80623722076416,
+            -48.469459533691406
+          ],
+          "Drive": [
+            18,
+            300000000,
+            -668.3235473632812,
+            11.479986190795898,
+            -43.843406677246094
+          ]
+        },
+        "hinges": 45,
+        "seats": 7,
+        "low": 0.5981814861297607,
+        "moving": 0,
+        "name": "SRC 475 (2014 2)",
+        "high": 0.6228318214416504,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      },
+      "name": "SRC 475 (2014 2)",
+      "after": {
+        "spin": 0,
+        "worst": 34.0568833053112,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 902,
+        "mass": 959784.5558453798,
+        "scripts": 10,
+        "collision": 149,
+        "parts": 923,
+        "create": 120.1742999983253,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -667.0574951171875,
+            4.805924415588379,
+            -48.470420837402344
+          ],
+          "Drive": [
+            18,
+            300000000,
+            -668.3447875976562,
+            11.480010986328125,
+            -43.845252990722656
+          ]
+        },
+        "hinges": 45,
+        "seats": 7,
+        "low": 0.601323127746582,
+        "moving": 0,
+        "name": "SRC 475 (2014 2)",
+        "high": 0.6245851516723633,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      }
+    },
+    "stock-075": {
+      "before": {
+        "spin": 0,
+        "worst": 57.453032582998276,
+        "wheels": 5,
+        "anchored": 0,
+        "welds": 935,
+        "mass": 332485.904402107,
+        "scripts": 28,
+        "collision": 109,
+        "parts": 901,
+        "create": 21.325800000340678,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            25,
+            170000000,
+            -705.6702880859375,
+            11.622851371765137,
+            -43.52139663696289
+          ],
+          "GOING": [
+            0,
+            170000000,
+            -700.596923828125,
+            4.6903791427612305,
+            -48.120643615722656
+          ]
+        },
+        "hinges": 23,
+        "seats": 6,
+        "low": 0.6211140155792236,
+        "moving": 0,
+        "name": "SRC 7312 Snow",
+        "high": 0.6648459434509277,
+        "broken": 6,
+        "roots": 19,
+        "loose": 0,
+        "motors": 3
+      },
+      "name": "SRC 7312 Snow",
+      "after": {
+        "spin": 0,
+        "worst": 67.03413277864456,
+        "wheels": 5,
+        "anchored": 0,
+        "welds": 893,
+        "mass": 332485.904402107,
+        "scripts": 10,
+        "collision": 109,
+        "parts": 901,
+        "create": 120.28690000079223,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            25,
+            170000000,
+            -705.7047119140625,
+            11.604022979736328,
+            -43.53167724609375
+          ],
+          "GOING": [
+            0,
+            170000000,
+            -700.6246948242188,
+            4.679689407348633,
+            -48.13584899902344
+          ]
+        },
+        "hinges": 23,
+        "seats": 6,
+        "low": 0.6222398281097412,
+        "moving": 0,
+        "name": "SRC 7312 Snow",
+        "high": 0.6694514751434326,
+        "broken": 6,
+        "roots": 19,
+        "loose": 0,
+        "motors": 3
+      }
+    },
+    "stock-078": {
+      "before": {
+        "spin": 0,
+        "worst": 54.80051413178444,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1552,
+        "mass": 717838.2790644616,
+        "scripts": 214,
+        "collision": 299,
+        "parts": 1511,
+        "create": 38.11570000107167,
+        "over32": 2,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            70,
+            200000000,
+            -684.160400390625,
+            11.5802640914917,
+            -43.775970458984375
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -681.7061157226562,
+            5.213008880615234,
+            -48.16792678833008
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.6235880851745605,
+        "moving": 0,
+        "name": "SRC 89 Christmas Lights",
+        "high": 0.872835636138916,
+        "broken": 2,
+        "roots": 27,
+        "loose": 0,
+        "motors": 3
+      },
+      "name": "SRC 89 Christmas Lights",
+      "after": {
+        "spin": 0,
+        "worst": 58.47577750682831,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1500,
+        "mass": 717838.3103144616,
+        "scripts": 8,
+        "collision": 298,
+        "parts": 1511,
+        "create": 206.67350000076112,
+        "over32": 3,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            70,
+            200000000,
+            -684.148681640625,
+            11.58816909790039,
+            -43.78022384643555
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -681.6937255859375,
+            5.22029447555542,
+            -48.17089080810547
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.6218562126159668,
+        "moving": 0,
+        "name": "SRC 89 Christmas Lights",
+        "high": 0.8743579387664795,
+        "broken": 2,
+        "roots": 27,
+        "loose": 0,
+        "motors": 3
+      }
+    },
+    "stock-076": {
+      "before": {
+        "spin": 0.000932124035898596,
+        "worst": 22.96600677073002,
+        "wheels": 4,
+        "anchored": 0,
+        "welds": 374,
+        "mass": 287417.48046875,
+        "scripts": 12,
+        "collision": 92,
+        "parts": 369,
+        "create": 10.444200001074933,
+        "over32": 0,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            40,
+            1500000026624,
+            -715.2210083007812,
+            12.416757583618164,
+            -18.65771484375
+          ],
+          "GOING": [
+            0,
+            1500000026624,
+            -711.3939208984375,
+            14.633928298950195,
+            -23.249752044677734
+          ]
+        },
+        "hinges": 6,
+        "seats": 4,
+        "low": 0.6985342502593994,
+        "moving": 0.023003075271844864,
+        "name": "SRC 8618",
+        "high": 0.7162759304046631,
+        "broken": 0,
+        "roots": 7,
+        "loose": 0,
+        "motors": 4
+      },
+      "name": "SRC 8618",
+      "after": {
+        "spin": 0,
+        "worst": 20.03907971084118,
+        "wheels": 4,
+        "anchored": 0,
+        "welds": 364,
+        "mass": 287417.48046875,
+        "scripts": 1,
+        "collision": 92,
+        "parts": 369,
+        "create": 34.39810000054422,
+        "over32": 0,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            40,
+            1500000026624,
+            -715.2262573242188,
+            12.432512283325195,
+            -18.661792755126953
+          ],
+          "GOING": [
+            0,
+            1500000026624,
+            -711.4004516601562,
+            14.647795677185059,
+            -23.25579071044922
+          ]
+        },
+        "hinges": 6,
+        "seats": 4,
+        "low": 0.7146143913269043,
+        "moving": 0,
+        "name": "SRC 8618",
+        "high": 0.7294809818267822,
+        "broken": 0,
+        "roots": 7,
+        "loose": 0,
+        "motors": 4
+      }
+    },
+    "stock-077": {
+      "before": {
+        "spin": 0,
+        "worst": 40.05704075098038,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1139,
+        "mass": 717761.1853144616,
+        "scripts": 24,
+        "collision": 107,
+        "parts": 1098,
+        "create": 23.755599999276455,
+        "over32": 2,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            70,
+            200000000,
+            -701.3744506835938,
+            11.564650535583496,
+            -18.88165855407715
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -698.9180908203125,
+            5.187945365905762,
+            -23.258792877197266
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.6102705001831055,
+        "moving": 0,
+        "name": "SRC 89",
+        "high": 0.8576083183288574,
+        "broken": 2,
+        "roots": 27,
+        "loose": 0,
+        "motors": 3
+      },
+      "name": "SRC 89",
+      "after": {
+        "spin": 0,
+        "worst": 66.81206822395325,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1067,
+        "mass": 717761.3728144616,
+        "scripts": 8,
+        "collision": 107,
+        "parts": 1078,
+        "create": 136.46030000018072,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            70,
+            200000000,
+            -701.33837890625,
+            11.55923080444336,
+            -18.874773025512695
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -698.8819580078125,
+            5.184671878814697,
+            -23.25499153137207
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.6129693984985352,
+        "moving": 0,
+        "name": "SRC 89",
+        "high": 0.8560271263122559,
+        "broken": 2,
+        "roots": 27,
+        "loose": 0,
+        "motors": 3
+      }
+    },
+    "stock-079": {
+      "before": {
+        "spin": 0,
+        "worst": 39.07474875450134,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1161,
+        "mass": 717830.5603144616,
+        "scripts": 24,
+        "collision": 109,
+        "parts": 1120,
+        "create": 25.73159999883501,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            70,
+            200000000,
+            -684.1466674804688,
+            11.581275939941406,
+            -43.77587890625
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -681.6925048828125,
+            5.214087009429932,
+            -48.167999267578125
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.6243596076965332,
+        "moving": 0,
+        "name": "SRC 89 Snow",
+        "high": 0.8727357387542725,
+        "broken": 2,
+        "roots": 27,
+        "loose": 0,
+        "motors": 3
+      },
+      "name": "SRC 89 Snow",
+      "after": {
+        "spin": 0,
+        "worst": 80.30273765325546,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1109,
+        "mass": 717830.5290644616,
+        "scripts": 8,
+        "collision": 108,
+        "parts": 1120,
+        "create": 137.33399999910034,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            70,
+            200000000,
+            -684.1868896484375,
+            11.581425666809082,
+            -43.772186279296875
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -681.7307739257812,
+            5.217456817626953,
+            -48.16785430908203
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.6190197467803955,
+        "moving": 0,
+        "name": "SRC 89 Snow",
+        "high": 0.8703000545501709,
+        "broken": 2,
+        "roots": 27,
+        "loose": 0,
+        "motors": 3
+      }
+    },
+    "stock-082": {
+      "before": {
+        "spin": 7.097802639007568,
+        "worst": 58.898814022541046,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1938,
+        "mass": 1419882.2903012633,
+        "scripts": 26,
+        "collision": 926,
+        "parts": 1918,
+        "create": 38.926099998207064,
+        "over32": 3,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            25,
+            255000000,
+            -693.9089965820312,
+            11.684161186218262,
+            -18.029815673828125
+          ],
+          "GOING": [
+            0,
+            255000000,
+            -678.7241821289062,
+            7.422463893890381,
+            -23.264711380004883
+          ]
+        },
+        "hinges": 32,
+        "seats": 3,
+        "low": 0.5038950443267822,
+        "moving": 0.19053657352924347,
+        "name": "SRC 90 Egg",
+        "high": 0.6875050067901611,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      },
+      "name": "SRC 90 Egg",
+      "after": {
+        "spin": 0.4098699986934662,
+        "worst": 95.57792544364929,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1886,
+        "mass": 1419882.2922543883,
+        "scripts": 10,
+        "collision": 440,
+        "parts": 1918,
+        "create": 329.9908000008145,
+        "over32": 2,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            25,
+            255000000,
+            -693.8345336914062,
+            11.68252944946289,
+            -18.080278396606445
+          ],
+          "GOING": [
+            0,
+            255000000,
+            -678.6343383789062,
+            7.425215244293213,
+            -23.27383041381836
+          ]
+        },
+        "hinges": 32,
+        "seats": 3,
+        "low": 0.5172486305236816,
+        "moving": 0.026001188904047012,
+        "name": "SRC 90 Egg",
+        "high": 0.6889774799346924,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      }
+    },
+    "stock-085": {
+      "before": {
+        "spin": 0,
+        "worst": 86.78780496120453,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1252,
+        "mass": 718075.9494746178,
+        "scripts": 24,
+        "collision": 132,
+        "parts": 1211,
+        "create": 27.27199999935692,
+        "over32": 7,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            70,
+            200000000,
+            -701.623779296875,
+            11.5587158203125,
+            -18.96126365661621
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -699.168212890625,
+            5.188381195068359,
+            -23.348133087158203
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.609886646270752,
+        "moving": 0,
+        "name": "SRC 911",
+        "high": 0.8569052219390869,
+        "broken": 2,
+        "roots": 27,
+        "loose": 0,
+        "motors": 3
+      },
+      "name": "SRC 911",
+      "after": {
+        "spin": 0,
+        "worst": 142.76795089244843,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1202,
+        "mass": 718075.9494746178,
+        "scripts": 8,
+        "collision": 124,
+        "parts": 1211,
+        "create": 476.86980000071344,
+        "over32": 12,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            70,
+            200000000,
+            -701.58251953125,
+            11.556997299194336,
+            -18.96143341064453
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -699.1267700195312,
+            5.186126232147217,
+            -23.347429275512695
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.6128940582275391,
+        "moving": 0,
+        "name": "SRC 911",
+        "high": 0.8580713272094727,
+        "broken": 2,
+        "roots": 27,
+        "loose": 0,
+        "motors": 3
+      }
+    },
+    "stock-080": {
+      "before": {
+        "spin": 1.6938362121582031,
+        "worst": 252.558171749115,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1914,
+        "mass": 1298132.8215512633,
+        "scripts": 26,
+        "collision": 909,
+        "parts": 1894,
+        "create": 38.23229999761679,
+        "over32": 24,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            18,
+            255000000,
+            -693.9210815429688,
+            11.683735847473145,
+            -18.064218521118164
+          ],
+          "GOING": [
+            0,
+            255000000,
+            -678.7249145507812,
+            7.423719882965088,
+            -23.266735076904297
+          ]
+        },
+        "hinges": 32,
+        "seats": 3,
+        "low": 0.508551836013794,
+        "moving": 0.04770583286881447,
+        "name": "SRC 90 1980s",
+        "high": 0.6885414123535156,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      },
+      "name": "SRC 90 1980s",
+      "after": {
+        "spin": 0.9132606387138367,
+        "worst": 175.03654956817627,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1862,
+        "mass": 1298132.6672543883,
+        "scripts": 10,
+        "collision": 423,
+        "parts": 1894,
+        "create": 1080.8328000020992,
+        "over32": 23,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            18,
+            255000000,
+            -693.8646240234375,
+            11.678077697753906,
+            -18.06616973876953
+          ],
+          "GOING": [
+            0,
+            255000000,
+            -678.66552734375,
+            7.424211025238037,
+            -23.26523208618164
+          ]
+        },
+        "hinges": 32,
+        "seats": 3,
+        "low": 0.5195424556732178,
+        "moving": 0.025921760126948357,
+        "name": "SRC 90 1980s",
+        "high": 0.6883118152618408,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      }
+    },
+    "stock-081": {
+      "before": {
+        "spin": 7.886599063873291,
+        "worst": 81.18990808725357,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1880,
+        "mass": 1175176.7151523344,
+        "scripts": 218,
+        "collision": 717,
+        "parts": 1852,
+        "create": 58.29040000025998,
+        "over32": 5,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            18,
+            255000000,
+            -689.1810302734375,
+            11.682475090026855,
+            -43.20636749267578
+          ],
+          "GOING": [
+            0,
+            255000000,
+            -674.0057373046875,
+            7.425752639770508,
+            -48.47248840332031
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.5168600082397461,
+        "moving": 0.21382883191108704,
+        "name": "SRC 90 Christmas Lights",
+        "high": 0.6844656467437744,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      },
+      "name": "SRC 90 Christmas Lights",
+      "after": {
+        "spin": 1.1952041387557983,
+        "worst": 86.75263077020645,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1824,
+        "mass": 1175179.0901530497,
+        "scripts": 10,
+        "collision": 585,
+        "parts": 1852,
+        "create": 288.6919999982638,
+        "over32": 3,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            18,
+            255000000,
+            -689.0911254882812,
+            11.681584358215332,
+            -43.174354553222656
+          ],
+          "GOING": [
+            0,
+            255000000,
+            -673.9119262695312,
+            7.427472114562988,
+            -48.431373596191406
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.5230872631072998,
+        "moving": 0.040827490389347076,
+        "name": "SRC 90 Christmas Lights",
+        "high": 0.6883337497711182,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      }
+    },
+    "stock-084": {
+      "before": {
+        "spin": 5.2448225021362305,
+        "worst": 49.19375106692314,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1489,
+        "mass": 1175170.5276523344,
+        "scripts": 28,
+        "collision": 527,
+        "parts": 1461,
+        "create": 31.33689999958733,
+        "over32": 2,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            18,
+            255000000,
+            -689.1490478515625,
+            11.678815841674805,
+            -43.181434631347656
+          ],
+          "GOING": [
+            0,
+            255000000,
+            -673.9542236328125,
+            7.423337936401367,
+            -48.391963958740234
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.5156748294830322,
+        "moving": 0.14681075513362885,
+        "name": "SRC 90 Snow",
+        "high": 0.6870086193084717,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      },
+      "name": "SRC 90 Snow",
+      "after": {
+        "spin": 1.1482303142547607,
+        "worst": 101.1468693614006,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1433,
+        "mass": 1175170.4651530497,
+        "scripts": 10,
+        "collision": 395,
+        "parts": 1461,
+        "create": 244.60200000248733,
+        "over32": 3,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            18,
+            255000000,
+            -689.0155639648438,
+            11.680818557739258,
+            -43.00190353393555
+          ],
+          "GOING": [
+            0,
+            255000000,
+            -673.8448486328125,
+            7.427105903625488,
+            -48.28364181518555
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.5228023529052734,
+        "moving": 0.03564682975411415,
+        "name": "SRC 90 Snow",
+        "high": 0.6881129741668701,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      }
+    },
+    "stock-087": {
+      "before": {
+        "spin": 1.0371482372283936,
+        "worst": 55.040646344423294,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1910,
+        "mass": 1362318.0930356383,
+        "scripts": 26,
+        "collision": 915,
+        "parts": 1889,
+        "create": 36.87780000109342,
+        "over32": 3,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            25,
+            255000000,
+            -678.7080688476562,
+            11.674884796142578,
+            -18.05389976501465
+          ],
+          "GOING": [
+            0,
+            255000000,
+            -663.5067138671875,
+            7.423978328704834,
+            -23.250442504882812
+          ]
+        },
+        "hinges": 32,
+        "seats": 3,
+        "low": 0.5238633155822754,
+        "moving": 0.0274349395185709,
+        "name": "SRC GW 90",
+        "high": 0.6884922981262207,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      },
+      "name": "SRC GW 90",
+      "after": {
+        "spin": 5.342363357543945,
+        "worst": 142.2531008720398,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1857,
+        "mass": 1362318.0949887633,
+        "scripts": 10,
+        "collision": 429,
+        "parts": 1889,
+        "create": 227.48580000188667,
+        "over32": 3,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            25,
+            255000000,
+            -678.5473022460938,
+            11.676575660705566,
+            -18.016109466552734
+          ],
+          "GOING": [
+            0,
+            255000000,
+            -663.3439331054688,
+            7.425641059875488,
+            -23.206741333007812
+          ]
+        },
+        "hinges": 32,
+        "seats": 3,
+        "low": 0.5249526500701904,
+        "moving": 0.1438630223274231,
+        "name": "SRC GW 90",
+        "high": 0.6890058517456055,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      }
+    },
+    "stock-086": {
+      "before": {
+        "spin": 0,
+        "worst": 35.079728811979294,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1280,
+        "mass": 688748.4195511788,
+        "scripts": 24,
+        "collision": 153,
+        "parts": 1235,
+        "create": 27.24540000053821,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            70,
+            200000000,
+            -682.9159545898438,
+            11.549112319946289,
+            -18.08684539794922
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -680.4675903320312,
+            5.188595771789551,
+            -23.338912963867188
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.6088480949401855,
+        "moving": 0,
+        "name": "SRC Egg 89",
+        "high": 0.8462982177734375,
+        "broken": 2,
+        "roots": 28,
+        "loose": 0,
+        "motors": 3
+      },
+      "name": "SRC Egg 89",
+      "after": {
+        "spin": 0,
+        "worst": 73.17639887332916,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1210,
+        "mass": 688748.4508011788,
+        "scripts": 8,
+        "collision": 153,
+        "parts": 1215,
+        "create": 136.48700000339886,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            70,
+            200000000,
+            -682.8397216796875,
+            11.547477722167969,
+            -18.09434700012207
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -680.3887939453125,
+            5.186123847961426,
+            -23.344192504882812
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.6134757995605469,
+        "moving": 0,
+        "name": "SRC Egg 89",
+        "high": 0.8473808765411377,
+        "broken": 2,
+        "roots": 28,
+        "loose": 0,
+        "motors": 3
+      }
+    },
+    "stock-088": {
+      "before": {
+        "spin": 0,
+        "worst": 63.96154314279556,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1480,
+        "mass": 1183301.6214023344,
+        "scripts": 28,
+        "collision": 531,
+        "parts": 1452,
+        "create": 38.88649999862537,
+        "over32": 4,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            18,
+            255000000,
+            -693.9349365234375,
+            11.676554679870605,
+            -18.1223087310791
+          ],
+          "GOING": [
+            0,
+            255000000,
+            -678.7238159179688,
+            7.4230194091796875,
+            -23.288118362426758
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.516610860824585,
+        "moving": 0,
+        "name": "SRC GW 90 2013",
+        "high": 0.6869983673095703,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      },
+      "name": "SRC GW 90 2013",
+      "after": {
+        "spin": 6.241592884063721,
+        "worst": 88.50070089101791,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 1424,
+        "mass": 1183301.6214030497,
+        "scripts": 10,
+        "collision": 399,
+        "parts": 1452,
+        "create": 203.39719999901718,
+        "over32": 2,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            18,
+            255000000,
+            -693.8911743164062,
+            11.69279670715332,
+            -18.11965560913086
+          ],
+          "GOING": [
+            0,
+            255000000,
+            -678.6829223632812,
+            7.428911209106445,
+            -23.28534698486328
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.508434534072876,
+        "moving": 0.18148435652256012,
+        "name": "SRC GW 90 2013",
+        "high": 0.687075138092041,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      }
+    },
+    "stock-092": {
+      "before": {
+        "spin": 2.4343011379241943,
+        "worst": 62.12902069091797,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 2143,
+        "mass": 1456338.3215512633,
+        "scripts": 26,
+        "collision": 1151,
+        "parts": 2123,
+        "create": 39.724300000671064,
+        "over32": 4,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            19.5,
+            255000000,
+            -695.440185546875,
+            11.6842622756958,
+            -43.1224250793457
+          ],
+          "GOING": [
+            0,
+            255000000,
+            -680.2471923828125,
+            7.423146724700928,
+            -48.33434295654297
+          ]
+        },
+        "hinges": 32,
+        "seats": 3,
+        "low": 0.50669264793396,
+        "moving": 0.0684005543589592,
+        "name": "Slopeback 90",
+        "high": 0.6442306041717529,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      },
+      "name": "Slopeback 90",
+      "after": {
+        "spin": 1.6852641105651855,
+        "worst": 79.73305881023407,
+        "wheels": 3,
+        "anchored": 0,
+        "welds": 2091,
+        "mass": 1456339.6985043883,
+        "scripts": 10,
+        "collision": 665,
+        "parts": 2123,
+        "create": 341.86639999825275,
+        "over32": 3,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            19.5,
+            255000000,
+            -694.829833984375,
+            11.695711135864258,
+            -43.15118408203125
+          ],
+          "GOING": [
+            0,
+            255000000,
+            -679.6328735351562,
+            7.430126667022705,
+            -48.34795379638672
+          ]
+        },
+        "hinges": 32,
+        "seats": 3,
+        "low": 0.508037805557251,
+        "moving": 0.03916998580098152,
+        "name": "Slopeback 90",
+        "high": 0.6436622142791748,
+        "broken": 0,
+        "roots": 38,
+        "loose": 0,
+        "motors": 5
+      }
+    },
+    "stock-091": {
+      "before": {
+        "spin": 0,
+        "worst": 37.90990263223648,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1048,
+        "mass": 967694.2790644616,
+        "scripts": 20,
+        "collision": 99,
+        "parts": 1015,
+        "create": 24.656199999299133,
+        "over32": 2,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            100,
+            200000000,
+            -685.7572021484375,
+            11.555541038513184,
+            -43.96688461303711
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -683.3014526367188,
+            5.191789150238037,
+            -48.36297607421875
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.5991649627685547,
+        "moving": 0,
+        "name": "SilverStar",
+        "high": 0.8478543758392334,
+        "broken": 2,
+        "roots": 27,
+        "loose": 0,
+        "motors": 3
+      },
+      "name": "SilverStar",
+      "after": {
+        "spin": 0,
+        "worst": 75.98277181386948,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1004,
+        "mass": 967694.0290644616,
+        "scripts": 6,
+        "collision": 99,
+        "parts": 1015,
+        "create": 121.43149999974412,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            100,
+            200000000,
+            -685.7174682617188,
+            11.557394027709961,
+            -43.97382736206055
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -683.2620239257812,
+            5.190372467041016,
+            -48.3653564453125
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.5979559421539307,
+        "moving": 0,
+        "name": "SilverStar",
+        "high": 0.8502390384674072,
+        "broken": 2,
+        "roots": 27,
+        "loose": 0,
+        "motors": 3
+      }
+    },
+    "stock-094": {
+      "before": {
+        "spin": 0,
+        "worst": 23.944992572069168,
+        "wheels": 2,
+        "anchored": 0,
+        "welds": 356,
+        "mass": 471523.8705205023,
+        "scripts": 29,
+        "collision": 59,
+        "parts": 332,
+        "create": 12.850299997808179,
+        "over32": 0,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            10,
+            40000000,
+            -725.0115966796875,
+            9.096214294433594,
+            -19.666154861450195
+          ],
+          "GOING": [
+            0,
+            40000000,
+            -722.7762451171875,
+            12.45501708984375,
+            -23.203044891357422
+          ]
+        },
+        "hinges": 40,
+        "seats": 5,
+        "low": 0.9219350814819336,
+        "moving": 0,
+        "name": "Strasburg Thomas",
+        "high": 0.9292516708374023,
+        "broken": 0,
+        "roots": 32,
+        "loose": 0,
+        "motors": 3
+      },
+      "name": "Strasburg Thomas",
+      "after": {
+        "spin": 0,
+        "worst": 22.05878309905529,
+        "wheels": 2,
+        "anchored": 0,
+        "welds": 314,
+        "mass": 471523.9003056586,
+        "scripts": 13,
+        "collision": 59,
+        "parts": 332,
+        "create": 34.012100000836654,
+        "over32": 0,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            10,
+            40000000,
+            -725.0108642578125,
+            9.095976829528809,
+            -19.666805267333984
+          ],
+          "GOING": [
+            0,
+            40000000,
+            -722.7752685546875,
+            12.454845428466797,
+            -23.203493118286133
+          ]
+        },
+        "hinges": 40,
+        "seats": 5,
+        "low": 0.9218037128448486,
+        "moving": 0,
+        "name": "Strasburg Thomas",
+        "high": 0.9293720722198486,
+        "broken": 0,
+        "roots": 32,
+        "loose": 0,
+        "motors": 3
+      }
+    },
+    "stock-096": {
+      "before": {
+        "spin": 0,
+        "worst": 37.05664724111557,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1045,
+        "mass": 504817.68877995014,
+        "scripts": 30,
+        "collision": 193,
+        "parts": 954,
+        "create": 24.42689999952563,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -703.441162109375,
+            4.815406799316406,
+            -47.97010040283203
+          ],
+          "Drive": [
+            28.5,
+            300000000,
+            -704.7271118164062,
+            11.491289138793945,
+            -43.34749221801758
+          ]
+        },
+        "hinges": 47,
+        "seats": 7,
+        "low": 0.6130390167236328,
+        "moving": 0,
+        "name": "The bite of 475",
+        "high": 0.6280648708343506,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      },
+      "name": "The bite of 475",
+      "after": {
+        "spin": 0,
+        "worst": 36.023255437612534,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 989,
+        "mass": 504817.68475162983,
+        "scripts": 10,
+        "collision": 193,
+        "parts": 954,
+        "create": 119.25580000024638,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "GOING": [
+            0,
+            300000000,
+            -703.465087890625,
+            4.813896179199219,
+            -47.96957015991211
+          ],
+          "Drive": [
+            28.5,
+            300000000,
+            -704.7525024414062,
+            11.48912239074707,
+            -43.34642028808594
+          ]
+        },
+        "hinges": 47,
+        "seats": 7,
+        "low": 0.614910364151001,
+        "moving": 0,
+        "name": "The bite of 475",
+        "high": 0.6275534629821777,
+        "broken": 8,
+        "roots": 37,
+        "loose": 0,
+        "motors": 4
+      }
+    },
+    "stock-098": {
+      "before": {
+        "spin": 0.30167248845100403,
+        "worst": 41.35042056441307,
+        "wheels": 28,
+        "anchored": 0,
+        "welds": 1584,
+        "mass": 313303.51025390625,
+        "scripts": 55,
+        "collision": 1159,
+        "parts": 1570,
+        "create": 25.85009999893373,
+        "over32": 1,
+        "axles": 38,
+        "drives": [],
+        "hinges": 10,
+        "seats": 4,
+        "low": 0.10279536247253418,
+        "moving": 2.831481695175171,
+        "name": "Vintage Freight",
+        "high": 0.8158259391784668,
+        "broken": 0,
+        "roots": 29,
+        "loose": 0,
+        "motors": 0
+      },
+      "name": "Vintage Freight",
+      "after": {
+        "spin": 0,
+        "worst": 59.30774658918381,
+        "wheels": 28,
+        "anchored": 0,
+        "welds": 1553,
+        "mass": 313303.55505371094,
+        "scripts": 2,
+        "collision": 1159,
+        "parts": 1570,
+        "create": 209.74149999892688,
+        "over32": 2,
+        "axles": 38,
+        "drives": [],
+        "hinges": 10,
+        "seats": 4,
+        "low": 0.08187294006347656,
+        "moving": 0,
+        "name": "Vintage Freight",
+        "high": 0.849205732345581,
+        "broken": 0,
+        "roots": 29,
+        "loose": 0,
+        "motors": 0
+      }
+    },
+    "stock-097": {
+      "before": {
+        "spin": 0,
+        "worst": 40.666647255420685,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1398,
+        "mass": 671712.4182246178,
+        "scripts": 24,
+        "collision": 209,
+        "parts": 1356,
+        "create": 26.27080000092974,
+        "over32": 2,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            70,
+            200000000,
+            -701.6248779296875,
+            11.5665283203125,
+            -18.28225326538086
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -699.168212890625,
+            5.18870210647583,
+            -23.25495719909668
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.6098413467407227,
+        "moving": 0,
+        "name": "USATC  89",
+        "high": 0.863248348236084,
+        "broken": 2,
+        "roots": 27,
+        "loose": 0,
+        "motors": 3
+      },
+      "name": "USATC  89",
+      "after": {
+        "spin": 0,
+        "worst": 85.59572696685791,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1346,
+        "mass": 671712.4182246178,
+        "scripts": 8,
+        "collision": 201,
+        "parts": 1356,
+        "create": 154.70369999820832,
+        "over32": 2,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            70,
+            200000000,
+            -701.5868530273438,
+            11.560729026794434,
+            -18.276185989379883
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -699.1301879882812,
+            5.185245037078857,
+            -23.25188636779785
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.6129891872406006,
+        "moving": 0,
+        "name": "USATC  89",
+        "high": 0.8618550300598145,
+        "broken": 2,
+        "roots": 27,
+        "loose": 0,
+        "motors": 3
+      }
+    },
+    "stock-093": {
+      "before": {
+        "spin": 0,
+        "worst": 23.01534079015255,
+        "wheels": 4,
+        "anchored": 0,
+        "welds": 372,
+        "mass": 289570.13671875,
+        "scripts": 12,
+        "collision": 92,
+        "parts": 367,
+        "create": 10.213599998678546,
+        "over32": 0,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            40,
+            1500000026624,
+            -708.2882690429688,
+            12.444215774536133,
+            -18.612693786621094
+          ],
+          "GOING": [
+            0,
+            1500000026624,
+            -704.461669921875,
+            14.659724235534668,
+            -23.206111907958984
+          ]
+        },
+        "hinges": 6,
+        "seats": 4,
+        "low": 0.7088913917541504,
+        "moving": 0,
+        "name": "Strasburg Mavis",
+        "high": 0.7247791290283203,
+        "broken": 0,
+        "roots": 7,
+        "loose": 0,
+        "motors": 4
+      },
+      "name": "Strasburg Mavis",
+      "after": {
+        "spin": 0,
+        "worst": 20.030459389090538,
+        "wheels": 4,
+        "anchored": 0,
+        "welds": 362,
+        "mass": 289570.16796875,
+        "scripts": 1,
+        "collision": 92,
+        "parts": 367,
+        "create": 34.05890000067302,
+        "over32": 0,
+        "axles": 0,
+        "drives": {
+          "Drive": [
+            40,
+            1500000026624,
+            -708.31787109375,
+            12.4462890625,
+            -18.613842010498047
+          ],
+          "GOING": [
+            0,
+            1500000026624,
+            -704.48828125,
+            14.661155700683594,
+            -23.205089569091797
+          ]
+        },
+        "hinges": 6,
+        "seats": 4,
+        "low": 0.7125091552734375,
+        "moving": 0,
+        "name": "Strasburg Mavis",
+        "high": 0.7262146472930908,
+        "broken": 0,
+        "roots": 7,
+        "loose": 0,
+        "motors": 4
+      }
+    },
+    "stock-100": {
+      "before": {
+        "spin": 0,
+        "worst": 42.83346235752106,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1177,
+        "mass": 687773.1561234444,
+        "scripts": 24,
+        "collision": 140,
+        "parts": 1132,
+        "create": 28.033800001139753,
+        "over32": 3,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            70,
+            200000000,
+            -682.9153442382812,
+            11.550228118896484,
+            -18.08212661743164
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -680.46728515625,
+            5.186120510101318,
+            -23.330005645751953
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.6088526248931885,
+        "moving": 0,
+        "name": "Yellow V2 89",
+        "high": 0.8554573059082031,
+        "broken": 2,
+        "roots": 28,
+        "loose": 0,
+        "motors": 3
+      },
+      "name": "Yellow V2 89",
+      "after": {
+        "spin": 0,
+        "worst": 52.09646001458168,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1107,
+        "mass": 687773.1248734444,
+        "scripts": 8,
+        "collision": 139,
+        "parts": 1112,
+        "create": 137.18510000035167,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            70,
+            200000000,
+            -682.8474731445312,
+            11.548961639404297,
+            -18.091259002685547
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -680.3973999023438,
+            5.184800148010254,
+            -23.338117599487305
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.6129112243652344,
+        "moving": 0,
+        "name": "Yellow V2 89",
+        "high": 0.8574502468109131,
+        "broken": 2,
+        "roots": 28,
+        "loose": 0,
+        "motors": 3
+      }
+    },
+    "stock-101": {
+      "before": {
+        "spin": 0,
+        "worst": 43.14938187599182,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1237,
+        "mass": 688131.2498734444,
+        "scripts": 24,
+        "collision": 196,
+        "parts": 1192,
+        "create": 26.712799997767434,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            70,
+            200000000,
+            -682.9156494140625,
+            11.54942512512207,
+            -18.08191680908203
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -680.46728515625,
+            5.185559272766113,
+            -23.329944610595703
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.6088974475860596,
+        "moving": 0,
+        "name": "Yellow V3 89",
+        "high": 0.8553011417388916,
+        "broken": 2,
+        "roots": 28,
+        "loose": 0,
+        "motors": 3
+      },
+      "name": "Yellow V3 89",
+      "after": {
+        "spin": 0,
+        "worst": 47.98296093940735,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1167,
+        "mass": 688131.2811234444,
+        "scripts": 8,
+        "collision": 195,
+        "parts": 1172,
+        "create": 136.20159999845782,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            70,
+            200000000,
+            -682.8475341796875,
+            11.5489501953125,
+            -18.091222763061523
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -680.3974609375,
+            5.18479585647583,
+            -23.338085174560547
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.6125342845916748,
+        "moving": 0,
+        "name": "Yellow V3 89",
+        "high": 0.8574516773223877,
+        "broken": 2,
+        "roots": 28,
+        "loose": 0,
+        "motors": 3
+      }
+    },
+    "stock-099": {
+      "before": {
+        "spin": 0,
+        "worst": 33.09302777051926,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1229,
+        "mass": 688146.3748734444,
+        "scripts": 24,
+        "collision": 198,
+        "parts": 1184,
+        "create": 26.718900000560097,
+        "over32": 1,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            70,
+            200000000,
+            -682.9155883789062,
+            11.549405097961426,
+            -18.081912994384766
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -680.4672241210938,
+            5.185539722442627,
+            -23.329940795898438
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.6089000701904297,
+        "moving": 0,
+        "name": "Yellow V1 89",
+        "high": 0.8552978038787842,
+        "broken": 2,
+        "roots": 28,
+        "loose": 0,
+        "motors": 3
+      },
+      "name": "Yellow V1 89",
+      "after": {
+        "spin": 0,
+        "worst": 54.81690540909767,
+        "wheels": 6,
+        "anchored": 0,
+        "welds": 1159,
+        "mass": 688146.4998734444,
+        "scripts": 8,
+        "collision": 197,
+        "parts": 1164,
+        "create": 159.1645000007702,
+        "over32": 2,
+        "axles": 12,
+        "drives": {
+          "Drive": [
+            70,
+            200000000,
+            -682.8475341796875,
+            11.548957824707031,
+            -18.09122085571289
+          ],
+          "GOING": [
+            0,
+            200000000,
+            -680.3974609375,
+            5.184803485870361,
+            -23.338088989257812
+          ]
+        },
+        "hinges": 32,
+        "seats": 4,
+        "low": 0.6125438213348389,
+        "moving": 0,
+        "name": "Yellow V1 89",
+        "high": 0.857452392578125,
+        "broken": 2,
+        "roots": 28,
+        "loose": 0,
+        "motors": 3
+      }
+    }
+  }
+}

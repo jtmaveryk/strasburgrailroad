@@ -1,0 +1,2374 @@
+{
+  "sources": {
+    "files": {
+      "MainController.server.luau": {
+        "hash": 3657716784,
+        "path": "Workspace.Man Made Objects.Railroad Crossing Signal (w/Gate).ControlBox.MainController",
+        "count": 4
+      },
+      "RankGUI.server.luau": {
+        "hash": 85480571,
+        "path": "Workspace.Running Scripts.RankGUI",
+        "count": 1
+      },
+      "SensorScript.server.luau": {
+        "hash": 2959328971,
+        "path": "Workspace.Man Made Objects.Signal.SensorScript",
+        "count": 1
+      },
+      "SpawnerMenu.client.luau": {
+        "hash": 1640022399,
+        "path": "Workspace.Spawners.Paradise Freight Spawner.ClickDetector.Script.ScreenGui.LocalScript",
+        "count": 4
+      },
+      "StockKeys.client.luau": {
+        "hash": 144802852,
+        "path": "StarterPlayer.StarterPlayerScripts.StockKeys",
+        "count": 1
+      },
+      "Foliage.client.luau": {
+        "hash": 2167857949,
+        "path": "StarterGui.Foliage Hider.Frame.ImageButton.LocalScript",
+        "count": 1
+      },
+      "TruckParking.server.luau": {
+        "hash": 3902799213,
+        "path": "Workspace.Roads.Amish Truck.2018 Kenworth W900.Body.VehicleSeat.ATSGiver",
+        "count": 1
+      },
+      "RemainSeated.client.luau": {
+        "hash": 1364965324,
+        "path": "ServerStorage.RailroadStock.Hourly Coaches.squarian.Model.Control.RemainSeated",
+        "count": 24
+      },
+      "TruckReverse.server.luau": {
+        "hash": 670873424,
+        "path": "Workspace.Roads.Amish Truck.2018 Kenworth W900.Lights.Reverse.Part.Rev.Script",
+        "count": 1
+      },
+      "TruckLights.server.luau": {
+        "hash": 2457419484,
+        "path": "Workspace.Roads.Amish Truck.2018 Kenworth W900.Lights.HiBeams.Part.Lights.Script",
+        "count": 29
+      },
+      "Badge.server.luau": {
+        "hash": 1669184843,
+        "path": "Workspace.Badge Giver (open me).Script (click me)",
+        "count": 2
+      },
+      "RailroadTickets.server.luau": {
+        "hash": 1666520670,
+        "path": "ServerScriptService.RailroadTickets",
+        "count": 1
+      },
+      "RailroadEffects.client.luau": {
+        "hash": 2302411068,
+        "path": "StarterPlayer.StarterPlayerScripts.RailroadEffects",
+        "count": 1
+      },
+      "TrainRemote.server.luau": {
+        "hash": 669732697,
+        "path": "ServerScriptService.TrainRemote",
+        "count": 1
+      },
+      "FlasherCircuitControl.server.luau": {
+        "hash": 2559487049,
+        "path": "Workspace.Man Made Objects.Railroad Crossing Signal (w/Gate).ControlBox.FlasherCircuit.FlasherCircuitControl",
+        "count": 4
+      },
+      "Whistle.client.luau": {
+        "hash": 1479092483,
+        "path": "ServerStorage.RailroadStock.SRC 7312 Christmas Lights.SRC 7312.Locomotive.GUI Drive.Drive.StockWhistle.LocalScript",
+        "count": 83
+      },
+      "Cab.client.luau": {
+        "hash": 2603547472,
+        "path": "ServerStorage.RailroadStock.PRR 9331.Body.GUI Drive.Drive.Car.Frame.LocalScript",
+        "count": 69
+      },
+      "BlinkScript.server.luau": {
+        "hash": 757986542,
+        "path": "Workspace.Man Made Objects.Signal.MasterScript.BlinkScript",
+        "count": 1
+      },
+      "ChatTag.client.luau": {
+        "hash": 726466963,
+        "path": "StarterPlayer.StarterPlayerScripts.ChatTag",
+        "count": 1
+      },
+      "StockPreview.luau": {
+        "hash": 2958803069,
+        "path": "ServerScriptService.StockPreview",
+        "count": 1
+      },
+      "Lamps.server.luau": {
+        "hash": 2476603547,
+        "path": "Workspace.Man Made Objects.Railroad Crossing Signal (w/Gate).Crossing Lights.Lights.Controller",
+        "count": 8
+      },
+      "Loading.client.luau": {
+        "hash": 1476313732,
+        "path": "StarterGui.ScreenGui.LocalScript",
+        "count": 1
+      },
+      "Travel.client.luau": {
+        "hash": 2963431428,
+        "path": "StarterGui.Fast Travel Menu.Travel",
+        "count": 1
+      },
+      "TruckSeat.server.luau": {
+        "hash": 501786998,
+        "path": "Workspace.Roads.Amish Truck.2018 Kenworth W900.Body.VehicleSeat.SeatPermission",
+        "count": 1
+      },
+      "FreecamScript.client.luau": {
+        "hash": 1536234690,
+        "path": "StarterGui.Freecam.FreecamScript",
+        "count": 1
+      },
+      "StockFactory.luau": {
+        "hash": 1466716970,
+        "path": "ServerScriptService.StockFactory",
+        "count": 1
+      },
+      "RailroadSpawners.server.luau": {
+        "hash": 627855578,
+        "path": "ServerScriptService.RailroadSpawners",
+        "count": 1
+      },
+      "EngineerEffects.client.luau": {
+        "hash": 3551369301,
+        "path": "StarterPlayer.StarterPlayerScripts.EngineerEffects",
+        "count": 1
+      },
+      "RouteFlags.client.luau": {
+        "hash": 978310861,
+        "path": "StarterPlayer.StarterPlayerScripts.RouteFlags",
+        "count": 1
+      },
+      "StockRetirement.luau": {
+        "hash": 1262082846,
+        "path": "ServerScriptService.StockRetirement",
+        "count": 1
+      },
+      "EngineerCab.client.luau": {
+        "hash": 703802362,
+        "path": "ServerStorage.RailroadStock.90 (Engineer V2).Model.Locomotive.GUI Drive.Drive.Car.Frame.LocalScript",
+        "count": 1
+      },
+      "NightLighting.client.luau": {
+        "hash": 271750889,
+        "path": "StarterPlayer.StarterPlayerScripts.NightLighting",
+        "count": 1
+      },
+      "Sprint.client.luau": {
+        "hash": 104702642,
+        "path": "StarterPlayer.StarterPlayerScripts.Sprint",
+        "count": 1
+      },
+      "StockControls.luau": {
+        "hash": 2087158536,
+        "path": "ServerScriptService.StockControls",
+        "count": 1
+      },
+      "RemoteCab.client.luau": {
+        "hash": 621739005,
+        "path": "ServerScriptService.TrainRemote.Train Remote.RemoteCab",
+        "count": 1
+      },
+      "CrossingOccupancy.server.luau": {
+        "hash": 2974495164,
+        "path": "Workspace.Man Made Objects.Railroad Crossing Signal (w/Gate).CrossingOccupancy",
+        "count": 4
+      },
+      "StockEngineer.luau": {
+        "hash": 2686264494,
+        "path": "ServerScriptService.StockEngineer",
+        "count": 1
+      },
+      "StockRig.luau": {
+        "hash": 64508522,
+        "path": "ServerScriptService.StockRig",
+        "count": 1
+      }
+    },
+    "missing": []
+  },
+  "save": {
+    "location": "TeamCreate",
+    "status": "Saved",
+    "version": 6182,
+    "message": "Saved to Roblox."
+  },
+  "simulated": {
+    "SRC 90 Present Day": {
+      "distanceChecked": true,
+      "operators": 3,
+      "sharedSteps": 2,
+      "finalReset": true,
+      "remotes": 2,
+      "whistleHeld": true,
+      "deniedBelow250": true
+    },
+    "90 (Engineer V2)": {
+      "distanceChecked": true,
+      "operators": 3,
+      "sharedSteps": 2,
+      "finalReset": true,
+      "remotes": 2,
+      "whistleHeld": true,
+      "deniedBelow250": true
+    }
+  },
+  "server": {
+    "OperatorCount": 1,
+    "Direction": 1,
+    "Brake": 4,
+    "RemoteCount": 0,
+    "WhistleActive": false,
+    "BellActive": false,
+    "Stoker": 31,
+    "Emergency": true,
+    "AutoFireman": true,
+    "Regulator": 0
+  },
+  "client": {
+    "OperatorCount": 1,
+    "Direction": 1,
+    "Brake": 4,
+    "RemoteCount": 0,
+    "WhistleActive": false,
+    "BellActive": false,
+    "Stoker": 31,
+    "Emergency": true,
+    "AutoFireman": true,
+    "Regulator": 0
+  },
+  "keyServer": {
+    "OperatorCount": 1,
+    "Direction": 1,
+    "Brake": 0,
+    "RemoteCount": 0,
+    "WhistleActive": true,
+    "BellActive": true,
+    "Stoker": 48,
+    "Emergency": false,
+    "AutoFireman": true,
+    "Regulator": 5
+  },
+  "keyClient": {
+    "OperatorCount": 1,
+    "Direction": 1,
+    "Brake": 0,
+    "RemoteCount": 0,
+    "WhistleActive": true,
+    "BellActive": true,
+    "Stoker": 48,
+    "Emergency": false,
+    "AutoFireman": true,
+    "Regulator": 5
+  },
+  "release": {
+    "OperatorCount": 1,
+    "Direction": 1,
+    "Brake": 3,
+    "RemoteCount": 0,
+    "WhistleActive": false,
+    "BellActive": false,
+    "Stoker": 30,
+    "Emergency": false,
+    "AutoFireman": true,
+    "Regulator": 0
+  },
+  "mix": {
+    "sounds": {
+      "AirRelease": [
+        22.049999237060547,
+        350,
+        "InverseTapered",
+        true
+      ],
+      "CylinderCockRush": [
+        28.350000381469727,
+        450,
+        "InverseTapered",
+        true
+      ],
+      "SafetyValveHiss": [
+        35.279998779296875,
+        560,
+        "InverseTapered",
+        true
+      ],
+      "No90Slow4": [
+        66.77999877929688,
+        1060,
+        "InverseTapered",
+        true
+      ],
+      "FirstBellStroke": [
+        47.25,
+        750,
+        "InverseTapered",
+        true
+      ],
+      "WheelSlip": [
+        26.145000457763672,
+        415,
+        "InverseTapered",
+        true
+      ],
+      "RunningGear": [
+        28.979999542236328,
+        460,
+        "InverseTapered",
+        true
+      ],
+      "BrakePipeExhaust": [
+        25.829999923706055,
+        410,
+        "InverseTapered",
+        true
+      ],
+      "No90Pump": [
+        26.459999084472656,
+        420,
+        "InverseTapered",
+        true
+      ],
+      "No90Slow3": [
+        66.77999877929688,
+        1060,
+        "InverseTapered",
+        true
+      ],
+      "Sound": [
+        92,
+        1650,
+        "InverseTapered",
+        true
+      ],
+      "No90Power1": [
+        66.77999877929688,
+        1060,
+        "InverseTapered",
+        true
+      ],
+      "SteamAirCompressor": [
+        22.68000030517578,
+        360,
+        "InverseTapered",
+        true
+      ],
+      "Firebox": [
+        19,
+        270,
+        "InverseTapered",
+        true
+      ],
+      "No90Power2": [
+        66.77999877929688,
+        1060,
+        "InverseTapered",
+        true
+      ],
+      "No90Slow1": [
+        66.77999877929688,
+        1060,
+        "InverseTapered",
+        true
+      ],
+      "CylinderSteam": [
+        24.56999969482422,
+        390,
+        "InverseTapered",
+        true
+      ],
+      "BrakeShoes": [
+        32.7599983215332,
+        520,
+        "InverseTapered",
+        true
+      ],
+      "Exhaust6": [
+        66.77999877929688,
+        1060,
+        "InverseTapered",
+        true
+      ],
+      "Exhaust5": [
+        66.77999877929688,
+        1060,
+        "InverseTapered",
+        true
+      ],
+      "BellLoop": [
+        47,
+        750,
+        "InverseTapered",
+        true
+      ],
+      "Exhaust4": [
+        66.77999877929688,
+        1060,
+        "InverseTapered",
+        true
+      ],
+      "Exhaust3": [
+        66.77999877929688,
+        1060,
+        "InverseTapered",
+        true
+      ],
+      "Exhaust2": [
+        66.77999877929688,
+        1060,
+        "InverseTapered",
+        true
+      ],
+      "No90Slow2": [
+        66.77999877929688,
+        1060,
+        "InverseTapered",
+        true
+      ],
+      "Exhaust1": [
+        66.77999877929688,
+        1060,
+        "InverseTapered",
+        true
+      ],
+      "No90Power4": [
+        66.77999877929688,
+        1060,
+        "InverseTapered",
+        true
+      ],
+      "No90Power3": [
+        66.77999877929688,
+        1060,
+        "InverseTapered",
+        true
+      ]
+    },
+    "eq": -2.799999952316284,
+    "group": "No90Outdoor",
+    "decay": 1.3200000524520874,
+    "wet": -19
+  },
+  "audioTrial": {
+    "rows": [
+      [
+        0,
+        -9049.9,
+        0,
+        0,
+        false,
+        false,
+        4,
+        199,
+        63,
+        26,
+        0,
+        34.5
+      ],
+      [
+        0.25,
+        -9049.9,
+        0,
+        0,
+        false,
+        false,
+        0,
+        199,
+        63,
+        26,
+        0,
+        34.5
+      ],
+      [
+        0.55,
+        -9049.9,
+        0,
+        0,
+        false,
+        false,
+        0,
+        199,
+        63,
+        28,
+        0,
+        34.5
+      ],
+      [
+        0.8,
+        -9049.9,
+        0,
+        0,
+        false,
+        false,
+        0,
+        199,
+        63,
+        31,
+        0,
+        34.5
+      ],
+      [
+        1.1,
+        -9049.9,
+        0,
+        8.9,
+        false,
+        false,
+        0,
+        198,
+        63,
+        34,
+        0,
+        34.5
+      ],
+      [
+        1.4,
+        -9049.9,
+        0,
+        8.9,
+        false,
+        false,
+        0,
+        198,
+        63,
+        37,
+        0,
+        34.5
+      ],
+      [
+        1.7,
+        -9049.9,
+        0,
+        8.9,
+        true,
+        false,
+        0,
+        198,
+        63,
+        40,
+        0,
+        34.5
+      ],
+      [
+        2,
+        -9049.9,
+        0,
+        8.9,
+        true,
+        false,
+        0,
+        198,
+        63,
+        42,
+        0,
+        34.5
+      ],
+      [
+        2.25,
+        -9049.9,
+        0,
+        8.9,
+        true,
+        false,
+        0,
+        198,
+        63,
+        45,
+        0,
+        34.5
+      ],
+      [
+        3.19,
+        -9049.9,
+        0.1,
+        0.1,
+        true,
+        false,
+        0,
+        198,
+        63,
+        47,
+        0,
+        34.5
+      ],
+      [
+        3.47,
+        -9049.6,
+        0.9,
+        0.9,
+        false,
+        false,
+        0,
+        197,
+        62,
+        50,
+        0,
+        34.5
+      ],
+      [
+        3.74,
+        -9049.1,
+        1,
+        1,
+        false,
+        false,
+        0,
+        197,
+        62,
+        51,
+        0,
+        34.5
+      ],
+      [
+        4.02,
+        -9048.4,
+        1.5,
+        1.5,
+        false,
+        false,
+        0,
+        197,
+        62,
+        54,
+        0,
+        34.5
+      ],
+      [
+        4.29,
+        -9047.4,
+        2.1,
+        2.1,
+        false,
+        false,
+        0,
+        197,
+        62,
+        56,
+        0,
+        34.5
+      ],
+      [
+        4.57,
+        -9046.1,
+        2.5,
+        2.5,
+        false,
+        false,
+        0,
+        197,
+        62,
+        57,
+        0,
+        34.5
+      ],
+      [
+        4.82,
+        -9044.8,
+        2.9,
+        2.9,
+        false,
+        false,
+        0,
+        197,
+        62,
+        59,
+        0,
+        34.5
+      ],
+      [
+        5.12,
+        -9042.8,
+        3.5,
+        3.5,
+        false,
+        false,
+        0,
+        197,
+        62,
+        61,
+        0,
+        34.5
+      ],
+      [
+        5.37,
+        -9040.9,
+        4,
+        4,
+        false,
+        false,
+        0,
+        197,
+        62,
+        62,
+        0,
+        34.5
+      ],
+      [
+        5.67,
+        -9038.4,
+        4.5,
+        4.5,
+        false,
+        false,
+        0,
+        197,
+        62,
+        64,
+        0,
+        34.5
+      ],
+      [
+        5.92,
+        -9036,
+        4.9,
+        4.9,
+        false,
+        false,
+        0,
+        197,
+        62,
+        65,
+        0,
+        34.5
+      ],
+      [
+        6.22,
+        -9032.9,
+        5.5,
+        5.5,
+        false,
+        false,
+        0,
+        196,
+        62,
+        67,
+        0,
+        34.5
+      ],
+      [
+        6.5,
+        -9029.6,
+        6,
+        6,
+        false,
+        false,
+        0,
+        196,
+        62,
+        68,
+        0,
+        34.5
+      ],
+      [
+        6.8,
+        -9025.9,
+        6.6,
+        6.6,
+        false,
+        false,
+        0,
+        196,
+        62,
+        70,
+        0,
+        34.5
+      ],
+      [
+        7.1,
+        -9021.8,
+        7,
+        7,
+        false,
+        false,
+        0,
+        196,
+        62,
+        71,
+        0,
+        34.5
+      ],
+      [
+        7.35,
+        -9018.1,
+        7.5,
+        7.6,
+        false,
+        false,
+        0,
+        196,
+        62,
+        72,
+        0,
+        34.5
+      ],
+      [
+        7.6,
+        -9014.3,
+        8,
+        8,
+        false,
+        false,
+        0,
+        196,
+        62,
+        73,
+        0,
+        34.5
+      ],
+      [
+        7.9,
+        -9009.3,
+        8.5,
+        8.5,
+        false,
+        false,
+        0,
+        196,
+        62,
+        74,
+        0,
+        34.5
+      ],
+      [
+        8.15,
+        -9005,
+        8.9,
+        8.9,
+        false,
+        false,
+        0,
+        196,
+        62,
+        75,
+        0,
+        34.5
+      ],
+      [
+        8.45,
+        -8999.5,
+        9.4,
+        9.4,
+        false,
+        false,
+        0,
+        196,
+        62,
+        76,
+        0,
+        34.5
+      ],
+      [
+        8.75,
+        -8993.6,
+        10,
+        10,
+        false,
+        false,
+        0,
+        196,
+        61,
+        77,
+        0,
+        34.5
+      ],
+      [
+        9.05,
+        -8987.5,
+        10.5,
+        10.6,
+        false,
+        false,
+        0,
+        196,
+        61,
+        78,
+        0,
+        34.5
+      ],
+      [
+        9.35,
+        -8981,
+        11.1,
+        11.1,
+        false,
+        false,
+        0,
+        196,
+        61,
+        79,
+        0,
+        34.5
+      ],
+      [
+        9.6,
+        -8975.3,
+        11.4,
+        11.5,
+        false,
+        false,
+        0,
+        196,
+        61,
+        80,
+        0,
+        34.5
+      ],
+      [
+        9.9,
+        -8968.3,
+        12,
+        12.1,
+        false,
+        false,
+        0,
+        196,
+        61,
+        80,
+        0,
+        34.5
+      ],
+      [
+        10.15,
+        -8962.1,
+        12.4,
+        12.5,
+        false,
+        false,
+        0,
+        196,
+        61,
+        81,
+        0,
+        34.5
+      ],
+      [
+        10.45,
+        -8954.5,
+        12.9,
+        13,
+        false,
+        false,
+        0,
+        196,
+        61,
+        82,
+        0,
+        34.5
+      ],
+      [
+        10.75,
+        -8946.5,
+        13.5,
+        13.6,
+        false,
+        false,
+        0,
+        196,
+        61,
+        83,
+        0,
+        34.5
+      ],
+      [
+        11.04,
+        -8938.6,
+        14.1,
+        14.1,
+        false,
+        false,
+        0,
+        195,
+        61,
+        83,
+        0,
+        34.5
+      ],
+      [
+        11.33,
+        -8930,
+        14.7,
+        14.7,
+        false,
+        false,
+        0,
+        195,
+        61,
+        84,
+        0,
+        34.5
+      ],
+      [
+        11.58,
+        -8922.5,
+        15,
+        15,
+        false,
+        false,
+        0,
+        195,
+        61,
+        84,
+        0,
+        34.5
+      ],
+      [
+        11.88,
+        -8913.2,
+        15.7,
+        15.7,
+        false,
+        false,
+        0,
+        195,
+        61,
+        85,
+        0,
+        34.5
+      ],
+      [
+        12.19,
+        -8903.7,
+        16.1,
+        16.1,
+        false,
+        false,
+        0,
+        195,
+        61,
+        86,
+        0,
+        34.5
+      ],
+      [
+        12.48,
+        -8893.8,
+        16.6,
+        16.6,
+        false,
+        false,
+        0,
+        195,
+        61,
+        86,
+        0,
+        34.5
+      ],
+      [
+        12.73,
+        -8885.3,
+        16.8,
+        17,
+        false,
+        false,
+        0,
+        195,
+        61,
+        87,
+        0,
+        34.5
+      ],
+      [
+        13.03,
+        -8874.9,
+        17.6,
+        17.6,
+        false,
+        false,
+        0,
+        195,
+        61,
+        87,
+        0,
+        34.5
+      ],
+      [
+        13.32,
+        -8864.7,
+        18.1,
+        18.2,
+        false,
+        false,
+        0,
+        195,
+        60,
+        88,
+        0,
+        34.5
+      ],
+      [
+        13.57,
+        -8855.5,
+        18.6,
+        18.6,
+        false,
+        false,
+        0,
+        195,
+        60,
+        88,
+        0,
+        34.5
+      ],
+      [
+        13.85,
+        -8844.6,
+        19.1,
+        19.1,
+        false,
+        false,
+        0,
+        195,
+        60,
+        89,
+        0,
+        34.5
+      ],
+      [
+        14.15,
+        -8832.9,
+        19.6,
+        19.6,
+        false,
+        false,
+        0,
+        195,
+        60,
+        89,
+        0,
+        34.5
+      ],
+      [
+        14.45,
+        -8820.9,
+        20.2,
+        20.2,
+        false,
+        false,
+        0,
+        195,
+        60,
+        89,
+        0,
+        34.5
+      ],
+      [
+        14.7,
+        -8810.7,
+        20.6,
+        20.6,
+        false,
+        false,
+        0,
+        195,
+        60,
+        90,
+        0,
+        34.5
+      ],
+      [
+        14.98,
+        -8798.8,
+        21.2,
+        21.2,
+        false,
+        false,
+        0,
+        195,
+        60,
+        90,
+        0,
+        34.5
+      ],
+      [
+        15.23,
+        -8788,
+        21.5,
+        21.5,
+        false,
+        false,
+        0,
+        195,
+        60,
+        90,
+        0,
+        34.5
+      ],
+      [
+        15.53,
+        -8774.9,
+        22.2,
+        22.2,
+        false,
+        false,
+        0,
+        195,
+        60,
+        91,
+        0,
+        34.5
+      ],
+      [
+        15.83,
+        -8761.3,
+        22.7,
+        22.7,
+        false,
+        false,
+        0,
+        195,
+        60,
+        91,
+        0,
+        34.5
+      ],
+      [
+        16.08,
+        -8749.8,
+        23.2,
+        23.2,
+        false,
+        false,
+        0,
+        195,
+        60,
+        92,
+        0,
+        34.5
+      ],
+      [
+        16.38,
+        -8735.9,
+        23.6,
+        23.6,
+        false,
+        false,
+        0,
+        195,
+        60,
+        92,
+        0,
+        34.5
+      ],
+      [
+        16.63,
+        -8723.8,
+        24,
+        24.1,
+        false,
+        false,
+        0,
+        195,
+        60,
+        92,
+        0,
+        34.5
+      ],
+      [
+        16.93,
+        -8709.1,
+        24.4,
+        24.4,
+        false,
+        false,
+        4,
+        195,
+        60,
+        92,
+        0,
+        34.5
+      ],
+      [
+        17.18,
+        -8696.9,
+        24.3,
+        24.3,
+        false,
+        false,
+        4,
+        195,
+        60,
+        90,
+        0,
+        34.5
+      ],
+      [
+        17.48,
+        -8682.3,
+        24,
+        24,
+        false,
+        false,
+        4,
+        196,
+        60,
+        86,
+        0,
+        34.5
+      ],
+      [
+        17.77,
+        -8668.7,
+        23.8,
+        23.8,
+        false,
+        false,
+        4,
+        197,
+        59,
+        84,
+        0,
+        34.5
+      ],
+      [
+        18.07,
+        -8654.5,
+        23.4,
+        23.4,
+        false,
+        false,
+        4,
+        198,
+        59,
+        81,
+        0,
+        34.5
+      ],
+      [
+        18.37,
+        -8640.5,
+        23,
+        23,
+        false,
+        false,
+        4,
+        199,
+        59,
+        78,
+        0,
+        34.5
+      ],
+      [
+        18.67,
+        -8626.8,
+        22.5,
+        22.5,
+        false,
+        false,
+        4,
+        199,
+        59,
+        75,
+        0,
+        34.5
+      ],
+      [
+        18.95,
+        -8614.1,
+        22,
+        22,
+        false,
+        false,
+        4,
+        200,
+        59,
+        73,
+        2,
+        34.5
+      ],
+      [
+        19.25,
+        -8600.9,
+        21.6,
+        21.6,
+        false,
+        false,
+        4,
+        199,
+        59,
+        71,
+        2,
+        34.5
+      ],
+      [
+        19.5,
+        -8590.4,
+        21.2,
+        21.2,
+        false,
+        false,
+        4,
+        199,
+        59,
+        69,
+        2,
+        34.5
+      ],
+      [
+        19.8,
+        -8577.7,
+        20.7,
+        20.7,
+        false,
+        false,
+        4,
+        198,
+        59,
+        67,
+        2,
+        34.5
+      ],
+      [
+        20.05,
+        -8567.2,
+        20.4,
+        20.4,
+        false,
+        false,
+        4,
+        198,
+        59,
+        65,
+        2,
+        34.5
+      ],
+      [
+        20.35,
+        -8555.1,
+        19.9,
+        19.9,
+        false,
+        false,
+        4,
+        197,
+        59,
+        63,
+        2,
+        34.5
+      ],
+      [
+        20.63,
+        -8543.9,
+        19.5,
+        19.5,
+        false,
+        false,
+        4,
+        196,
+        59,
+        61,
+        2,
+        34.5
+      ],
+      [
+        20.93,
+        -8532.5,
+        19,
+        19,
+        false,
+        false,
+        4,
+        195,
+        59,
+        60,
+        2,
+        34.5
+      ],
+      [
+        21.23,
+        -8521.1,
+        18.4,
+        18.5,
+        false,
+        false,
+        4,
+        194,
+        59,
+        58,
+        2,
+        34.5
+      ],
+      [
+        21.48,
+        -8511.9,
+        18.1,
+        18.1,
+        false,
+        false,
+        4,
+        193,
+        59,
+        57,
+        0,
+        34.5
+      ],
+      [
+        21.78,
+        -8501.1,
+        17.6,
+        17.6,
+        false,
+        false,
+        4,
+        193,
+        59,
+        56,
+        0,
+        34.5
+      ],
+      [
+        22.07,
+        -8491.2,
+        17.1,
+        17.2,
+        false,
+        false,
+        4,
+        193,
+        59,
+        55,
+        0,
+        34.5
+      ],
+      [
+        22.37,
+        -8481.2,
+        16.7,
+        16.7,
+        false,
+        false,
+        4,
+        193,
+        59,
+        53,
+        0,
+        34.5
+      ],
+      [
+        22.62,
+        -8472.7,
+        16.3,
+        16.3,
+        false,
+        false,
+        4,
+        193,
+        59,
+        52,
+        0,
+        34.5
+      ],
+      [
+        22.92,
+        -8463.2,
+        15.9,
+        15.9,
+        false,
+        false,
+        4,
+        194,
+        59,
+        51,
+        0,
+        34.5
+      ],
+      [
+        23.17,
+        -8455.2,
+        15.4,
+        15.4,
+        false,
+        false,
+        4,
+        194,
+        58,
+        50,
+        0,
+        34.5
+      ],
+      [
+        23.47,
+        -8446,
+        15,
+        15,
+        false,
+        false,
+        4,
+        194,
+        58,
+        50,
+        0,
+        34.5
+      ],
+      [
+        23.77,
+        -8437.2,
+        14.5,
+        14.5,
+        false,
+        false,
+        4,
+        194,
+        58,
+        49,
+        0,
+        34.5
+      ],
+      [
+        24.02,
+        -8429.9,
+        14.2,
+        14.1,
+        false,
+        false,
+        4,
+        194,
+        58,
+        48,
+        0,
+        34.5
+      ],
+      [
+        24.3,
+        -8422,
+        13.6,
+        13.7,
+        false,
+        false,
+        4,
+        194,
+        58,
+        47,
+        0,
+        34.5
+      ],
+      [
+        24.6,
+        -8413.9,
+        13.2,
+        13.2,
+        false,
+        false,
+        4,
+        194,
+        58,
+        46,
+        0,
+        34.5
+      ],
+      [
+        24.85,
+        -8407.3,
+        12.9,
+        12.9,
+        false,
+        false,
+        4,
+        194,
+        58,
+        46,
+        0,
+        34.5
+      ],
+      [
+        25.15,
+        -8399.8,
+        12.3,
+        12.3,
+        false,
+        false,
+        4,
+        194,
+        58,
+        45,
+        0,
+        34.5
+      ],
+      [
+        25.4,
+        -8393.6,
+        12,
+        12,
+        false,
+        false,
+        4,
+        194,
+        58,
+        44,
+        0,
+        34.5
+      ],
+      [
+        25.7,
+        -8386.6,
+        11.6,
+        11.6,
+        false,
+        false,
+        4,
+        194,
+        58,
+        43,
+        0,
+        34.5
+      ],
+      [
+        26,
+        -8379.8,
+        11,
+        11,
+        false,
+        false,
+        4,
+        194,
+        58,
+        43,
+        0,
+        34.5
+      ],
+      [
+        26.3,
+        -8373.3,
+        10.5,
+        10.5,
+        false,
+        false,
+        4,
+        195,
+        58,
+        42,
+        0,
+        34.5
+      ],
+      [
+        26.6,
+        -8367.1,
+        10.1,
+        10.1,
+        false,
+        false,
+        4,
+        195,
+        58,
+        41,
+        0,
+        34.5
+      ],
+      [
+        26.87,
+        -8361.8,
+        9.7,
+        9.7,
+        false,
+        false,
+        4,
+        195,
+        58,
+        41,
+        0,
+        34.5
+      ],
+      [
+        27.17,
+        -8356.1,
+        9.3,
+        9.3,
+        false,
+        false,
+        4,
+        195,
+        58,
+        40,
+        0,
+        34.5
+      ],
+      [
+        27.42,
+        -8351.5,
+        8.8,
+        8.8,
+        false,
+        false,
+        4,
+        195,
+        58,
+        40,
+        0,
+        34.5
+      ],
+      [
+        27.67,
+        -8347.2,
+        8.4,
+        8.4,
+        false,
+        false,
+        4,
+        195,
+        58,
+        39,
+        0,
+        34.5
+      ],
+      [
+        27.97,
+        -8342.3,
+        8,
+        8,
+        false,
+        false,
+        4,
+        195,
+        58,
+        39,
+        0,
+        34.5
+      ],
+      [
+        28.22,
+        -8338.4,
+        7.6,
+        7.6,
+        false,
+        false,
+        4,
+        195,
+        58,
+        38,
+        0,
+        34.5
+      ],
+      [
+        28.52,
+        -8334,
+        7.1,
+        7.1,
+        false,
+        false,
+        4,
+        195,
+        58,
+        38,
+        0,
+        34.5
+      ],
+      [
+        28.77,
+        -8330.6,
+        6.7,
+        6.7,
+        false,
+        false,
+        4,
+        195,
+        58,
+        37,
+        0,
+        34.5
+      ],
+      [
+        29.02,
+        -8327.3,
+        6.3,
+        6.3,
+        false,
+        false,
+        4,
+        195,
+        58,
+        37,
+        0,
+        34.5
+      ],
+      [
+        29.32,
+        -8323.6,
+        5.8,
+        5.8,
+        false,
+        false,
+        4,
+        195,
+        58,
+        37,
+        0,
+        34.5
+      ],
+      [
+        29.62,
+        -8320.2,
+        5.4,
+        5.4,
+        false,
+        false,
+        4,
+        195,
+        58,
+        36,
+        0,
+        34.5
+      ],
+      [
+        29.92,
+        -8317.2,
+        4.9,
+        4.9,
+        false,
+        false,
+        4,
+        196,
+        58,
+        36,
+        0,
+        34.5
+      ],
+      [
+        30.22,
+        -8314.3,
+        4.4,
+        4.4,
+        false,
+        false,
+        4,
+        196,
+        58,
+        35,
+        0,
+        34.5
+      ],
+      [
+        30.52,
+        -8311.8,
+        3.9,
+        3.9,
+        false,
+        false,
+        4,
+        196,
+        58,
+        35,
+        0,
+        34.5
+      ],
+      [
+        30.82,
+        -8309.6,
+        3.5,
+        3.5,
+        false,
+        false,
+        4,
+        196,
+        58,
+        35,
+        0,
+        34.5
+      ],
+      [
+        31.12,
+        -8307.6,
+        3,
+        3,
+        false,
+        false,
+        4,
+        196,
+        58,
+        34,
+        0,
+        34.5
+      ],
+      [
+        31.37,
+        -8306.2,
+        2.6,
+        2.6,
+        false,
+        false,
+        4,
+        196,
+        58,
+        34,
+        0,
+        34.5
+      ],
+      [
+        31.62,
+        -8305,
+        2.3,
+        2.3,
+        false,
+        false,
+        4,
+        196,
+        58,
+        34,
+        0,
+        34.5
+      ],
+      [
+        31.9,
+        -8303.8,
+        1.9,
+        1.9,
+        false,
+        false,
+        4,
+        196,
+        58,
+        33,
+        0,
+        34.5
+      ],
+      [
+        32.2,
+        -8302.9,
+        1.3,
+        1.3,
+        false,
+        false,
+        4,
+        196,
+        58,
+        33,
+        0,
+        34.5
+      ],
+      [
+        32.5,
+        -8302.2,
+        0.8,
+        0.8,
+        false,
+        false,
+        4,
+        196,
+        58,
+        33,
+        0,
+        34.5
+      ],
+      [
+        32.75,
+        -8301.9,
+        0.5,
+        0.5,
+        false,
+        false,
+        4,
+        196,
+        58,
+        33,
+        0,
+        34.5
+      ]
+    ],
+    "voices": {
+      "No90Power2": [
+        8.11,
+        8.321,
+        390.7565176486969,
+        48
+      ],
+      "No90Slow1": [
+        9.519,
+        9.7,
+        295.58390378952026,
+        20
+      ],
+      "CylinderCockRush": [
+        3.77,
+        7.375,
+        103.39511185884476,
+        61
+      ],
+      "SafetyValveHiss": [
+        0.01,
+        1.65,
+        38.96082192659378,
+        61
+      ],
+      "No90Slow2": [
+        9.992,
+        10.179,
+        309.3969523906708,
+        20
+      ],
+      "FirstBellStroke": [
+        11.687,
+        12.476,
+        188.8456791639328,
+        17
+      ],
+      "No90Power3": [
+        8.572,
+        8.773,
+        319.21806931495667,
+        46
+      ],
+      "BrakePipeExhaust": [
+        0.045,
+        1.531,
+        40.64631462097168,
+        30
+      ],
+      "No90Pump": [
+        0.001,
+        3.417,
+        225.1289337873459,
+        87
+      ],
+      "No90Power4": [
+        9.034000396728516,
+        9.228,
+        307.9475164413452,
+        50
+      ],
+      "No90Slow3": [
+        10.465,
+        10.654,
+        301.2487590312958,
+        23
+      ],
+      "No90Slow4": [
+        10.915,
+        11.128,
+        288.262277841568,
+        22
+      ],
+      "No90Power1": [
+        7.648,
+        7.86,
+        317.6158666610718,
+        50
+      ]
+    },
+    "brakeTime": 16.634326500003226
+  },
+  "trialDelayMsEachWay": 60,
+  "restoredNetwork": {
+    "OutboundNetworkMinDelayMs": 0,
+    "OutboundNetworkJitterMs": 0,
+    "OutboundNetworkLossPercent": 0,
+    "InboundNetworkMinDelayMs": 0,
+    "InboundNetworkLossPercent": 0,
+    "InboundNetworkJitterMs": 0
+  },
+  "viewport": {
+    "driver": {
+      "coverage": 16.247388424512458,
+      "screenX": 1296,
+      "clipped": [],
+      "panels": {
+        "Frame": [
+          443,
+          545,
+          409,
+          91
+        ],
+        "Driver": [
+          21,
+          403,
+          248,
+          233
+        ],
+        "Steam": [
+          1027,
+          371,
+          248,
+          265
+        ]
+      },
+      "screenY": 764
+    },
+    "fireman": {
+      "coverage": 18.392357012535673,
+      "screenX": 1296,
+      "clipped": [],
+      "panels": {
+        "Frame": [
+          443,
+          545,
+          409,
+          91
+        ],
+        "Fireman": [
+          917,
+          393,
+          358,
+          243
+        ],
+        "Driver": [
+          21,
+          403,
+          248,
+          233
+        ]
+      },
+      "screenY": 764
+    },
+    "minimal": {
+      "coverage": 4.842351622373451,
+      "screenX": 1296,
+      "clipped": [],
+      "panels": {
+        "Quick": [
+          1057,
+          587,
+          218,
+          49
+        ],
+        "Frame": [
+          443,
+          545,
+          409,
+          91
+        ]
+      },
+      "screenY": 764
+    },
+    "legacy": {
+      "coverage": 8.51859894568008,
+      "screenX": 1296,
+      "clipped": [],
+      "panels": {
+        "Frame": [
+          465,
+          545,
+          367,
+          91
+        ],
+        "Signals": [
+          1047,
+          534,
+          229,
+          102
+        ],
+        "Driver": [
+          20,
+          534,
+          271,
+          102
+        ]
+      },
+      "screenY": 764
+    },
+    "remote": {
+      "coverage": 16.247388424512458,
+      "screenX": 1296,
+      "clipped": [],
+      "panels": {
+        "Frame": [
+          443,
+          545,
+          409,
+          91
+        ],
+        "Driver": [
+          21,
+          403,
+          248,
+          233
+        ],
+        "Steam": [
+          1027,
+          371,
+          248,
+          265
+        ]
+      },
+      "screenY": 764
+    }
+  },
+  "remote": {
+    "standardOn": {
+      "highlight": false,
+      "control": true,
+      "seat": false,
+      "speed": 2.25,
+      "signal": 1
+    },
+    "standardOff": {
+      "highlight": false,
+      "control": false,
+      "seat": false,
+      "speed": 0,
+      "signal": 0
+    },
+    "pilotOn": {
+      "OperatorCount": 1,
+      "Direction": 0,
+      "Brake": 4,
+      "RemoteCount": 1,
+      "WhistleActive": false,
+      "BellActive": true,
+      "Stoker": 38,
+      "Emergency": false,
+      "fire": true,
+      "AutoFireman": true,
+      "Regulator": 0
+    },
+    "pilotOff": {
+      "OperatorCount": 0,
+      "Direction": 0,
+      "Brake": 4,
+      "RemoteCount": 0,
+      "WhistleActive": false,
+      "BellActive": false,
+      "Stoker": 43,
+      "Emergency": false,
+      "AutoFireman": true,
+      "Regulator": 0
+    }
+  },
+  "logs": {
+    "keyRunClient": {
+      "other": [],
+      "audio": [],
+      "unresolved": [],
+      "loads": 0,
+      "count": 0
+    },
+    "keyRunServer": {
+      "other": [],
+      "audio": [],
+      "unresolved": [],
+      "loads": 0,
+      "count": 0
+    },
+    "newClassicLogServer": {
+      "other": [],
+      "audio": [],
+      "unresolved": [],
+      "loads": 0,
+      "count": 0
+    },
+    "newClassicLogClient": {
+      "other": [],
+      "audio": [],
+      "unresolved": [],
+      "loads": 0,
+      "count": 0
+    },
+    "newV2LogServer": {
+      "other": [],
+      "audio": [],
+      "unresolved": [],
+      "loads": 0,
+      "count": 0
+    },
+    "newV2LogClient": {
+      "other": [],
+      "audio": [],
+      "unresolved": [],
+      "loads": 0,
+      "count": 0
+    }
+  }
+}

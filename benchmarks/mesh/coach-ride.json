@@ -1,0 +1,4323 @@
+{
+  "placeId": 5690559708,
+  "date": "2026-12-19",
+  "environment": "Roblox Studio Play Server, pre-mesh templates, one client parked at engine spawner",
+  "files": [
+    "CoachRide.luau",
+    "RideBalance.luau"
+  ],
+  "stock": {
+    "stock-019": "FlatCar Freight Set",
+    "stock-026": "Half Hourly Coaches",
+    "stock-028": "Hopper Freight",
+    "stock-029": "Hourly Coaches",
+    "stock-056": "Pennsylvania Coach Set"
+  },
+  "method": [
+    "Factory-spawned disposable clones with fixed server ownership for measurement. All test instances were destroyed. Final Workspace stock count was zero.",
+    "Initial impulse and a world X line actuator at each car body center of mass hold a matched straight-line speed. Only independently rotating axles receive initial spin. Fixed freight wheels never receive spin.",
+    "Reference points are 2.2 studs above two far-apart seats per car, or a frame point for each car without seats. The freight measurements describe the body. They are not occupied-seat or camera readings.",
+    "Stock couplers and rail guidance were untouched. Couplers were in their default open state during the matched passes. Coupled and curve behavior, braking distances and player-owned physics were not measured.",
+    "For release20, candidate ran before control. For release30, control ran before candidate. One matched pair per speed per set uses the exact candidate source. Additional exploratory passes are listed separately.",
+    "The 30 studs/s pairs each covered 120 simulation frames with no frames over 33.33 ms. Two release20 baselines had slower frame cadence, Hourly and Pennsylvania, so use 30 for the main comparison.",
+    "Do not combine screening passes with the final pairs. The initial coast and front-only pulls did not maintain matched speeds. The flatcar trial was rejected because RMS reference speed increased at 30.",
+    "Half Hourly coasting changed in an exploratory unpowered run. Its frame-to-frame residual rose by 0.00014 stud at 30 despite lower overall vibration and lower 95th percentile speed."
+  ],
+  "metrics": {
+    "rider": "Time-weighted RMS vertical and lateral speed at reference points in studs/s",
+    "p95": "95th percentile of the same speed across reference point samples, in studs/s",
+    "positionJitter": "RMS lateral and vertical deviation from time-interpolated adjacent frames, in studs. Compare only at matched frame cadence.",
+    "roll": "RMS rotation about world X in degrees/s",
+    "pitch": "RMS rotation about world Z in degrees/s",
+    "accel": "RMS finite difference of vertical and lateral velocity in studs/s²",
+    "sideDrift": "Maximum change in reference Z position from start of pass in studs",
+    "minStuds": "Minimum measured longitudinal displacement among cars",
+    "maxStuds": "Maximum measured longitudinal displacement among cars",
+    "mass": "Sum of non-anchored assembly masses",
+    "links": "Number of rope constraints with both endpoints assigned, including self-loops. coupledRopes counts distinct endpoints.",
+    "axles": "Number of distinct wheel assembly roots. Fixed freight cylinders share a root on each truck.",
+    "summary": "Each metric array gives control, candidate, and rounded percent change. n gives control and candidate pass counts. A null percent change means a zero control value."
+  },
+  "summary": {
+    "stock-028 @20": {
+      "n": [
+        1,
+        1
+      ],
+      "rider": [
+        1.897099,
+        0.805174,
+        -58
+      ],
+      "p95": [
+        3.182479,
+        1.33846,
+        -58
+      ],
+      "positionJitter": [
+        0.046879,
+        0.001454,
+        -97
+      ],
+      "roll": [
+        2.977466,
+        0.788721,
+        -74
+      ],
+      "pitch": [
+        3.412566,
+        0.263319,
+        -92
+      ],
+      "accel": [
+        136.251946,
+        8.911258,
+        -93
+      ],
+      "lateral": [
+        0.354189,
+        0.144723,
+        -59
+      ],
+      "vertical": [
+        1.863742,
+        0.79206,
+        -58
+      ],
+      "wheelVertical": [
+        2.56796,
+        0.803065,
+        -69
+      ],
+      "sideDrift": [
+        0.119343,
+        0.089905,
+        -25
+      ],
+      "maxRopeStretch": [
+        0,
+        0,
+        null
+      ],
+      "maxVertical": [
+        3.894063,
+        1.71766,
+        -56
+      ],
+      "idle": [
+        0.054354,
+        0,
+        -100
+      ],
+      "mass": [
+        277692.950684,
+        277692.960938,
+        0
+      ]
+    },
+    "stock-056 @20": {
+      "n": [
+        1,
+        1
+      ],
+      "rider": [
+        0.160134,
+        0.100099,
+        -37
+      ],
+      "p95": [
+        0.388525,
+        0.141297,
+        -64
+      ],
+      "positionJitter": [
+        0.001141,
+        0.000897,
+        -21
+      ],
+      "roll": [
+        0.77664,
+        0.530417,
+        -32
+      ],
+      "pitch": [
+        0.113716,
+        0.098966,
+        -13
+      ],
+      "accel": [
+        9.198245,
+        7.735958,
+        -16
+      ],
+      "lateral": [
+        0.107085,
+        0.080101,
+        -25
+      ],
+      "vertical": [
+        0.119062,
+        0.06003,
+        -50
+      ],
+      "wheelVertical": [
+        0.132039,
+        0.079537,
+        -40
+      ],
+      "sideDrift": [
+        0.082851,
+        0.134802,
+        63
+      ],
+      "maxRopeStretch": [
+        0,
+        0,
+        null
+      ],
+      "maxVertical": [
+        0.765865,
+        0.878777,
+        15
+      ],
+      "idle": [
+        0,
+        0,
+        null
+      ],
+      "mass": [
+        612615.351074,
+        612615.351563,
+        0
+      ]
+    },
+    "stock-026 @20": {
+      "n": [
+        1,
+        1
+      ],
+      "rider": [
+        0.222264,
+        0.141284,
+        -36
+      ],
+      "p95": [
+        0.453248,
+        0.155492,
+        -66
+      ],
+      "positionJitter": [
+        0.001346,
+        0.001253,
+        -7
+      ],
+      "roll": [
+        0.821998,
+        0.524131,
+        -36
+      ],
+      "pitch": [
+        0.124409,
+        0.10923,
+        -12
+      ],
+      "accel": [
+        11.259315,
+        11.116428,
+        -1
+      ],
+      "lateral": [
+        0.139661,
+        0.091101,
+        -35
+      ],
+      "vertical": [
+        0.172905,
+        0.10799,
+        -38
+      ],
+      "wheelVertical": [
+        0.151991,
+        0.078845,
+        -48
+      ],
+      "sideDrift": [
+        0.156027,
+        0.091335,
+        -41
+      ],
+      "maxRopeStretch": [
+        0,
+        0,
+        null
+      ],
+      "maxVertical": [
+        1.871273,
+        2.091682,
+        12
+      ],
+      "idle": [
+        0,
+        0,
+        null
+      ],
+      "mass": [
+        805834.955902,
+        805834.953735,
+        0
+      ]
+    },
+    "stock-029 @20": {
+      "n": [
+        1,
+        1
+      ],
+      "rider": [
+        0.187297,
+        0.100562,
+        -46
+      ],
+      "p95": [
+        0.270997,
+        0.162505,
+        -40
+      ],
+      "positionJitter": [
+        0.002538,
+        0.000703,
+        -72
+      ],
+      "roll": [
+        0.61753,
+        0.257428,
+        -58
+      ],
+      "pitch": [
+        0.189003,
+        0.092192,
+        -51
+      ],
+      "accel": [
+        6.36393,
+        6.769155,
+        6
+      ],
+      "lateral": [
+        0.119854,
+        0.07286,
+        -39
+      ],
+      "vertical": [
+        0.143927,
+        0.069311,
+        -52
+      ],
+      "wheelVertical": [
+        0.14651,
+        0.084925,
+        -42
+      ],
+      "sideDrift": [
+        0.3442,
+        0.294962,
+        -14
+      ],
+      "maxRopeStretch": [
+        0,
+        0,
+        null
+      ],
+      "maxVertical": [
+        2.043313,
+        1.567575,
+        -23
+      ],
+      "idle": [
+        0.171981,
+        0,
+        -100
+      ],
+      "mass": [
+        1030456.802277,
+        1030456.805176,
+        0
+      ]
+    },
+    "stock-026 @30": {
+      "n": [
+        1,
+        1
+      ],
+      "rider": [
+        0.171101,
+        0.123444,
+        -28
+      ],
+      "p95": [
+        0.318259,
+        0.158106,
+        -50
+      ],
+      "positionJitter": [
+        0.001027,
+        0.001167,
+        14
+      ],
+      "roll": [
+        0.542597,
+        0.47542,
+        -12
+      ],
+      "pitch": [
+        0.086587,
+        0.096803,
+        12
+      ],
+      "accel": [
+        8.195748,
+        10.942766,
+        34
+      ],
+      "lateral": [
+        0.100163,
+        0.080747,
+        -19
+      ],
+      "vertical": [
+        0.138719,
+        0.093372,
+        -33
+      ],
+      "wheelVertical": [
+        0.167129,
+        0.072058,
+        -57
+      ],
+      "sideDrift": [
+        0.158966,
+        0.109859,
+        -31
+      ],
+      "maxRopeStretch": [
+        0,
+        0,
+        null
+      ],
+      "maxVertical": [
+        0.954318,
+        1.652165,
+        73
+      ],
+      "idle": [
+        0,
+        0,
+        null
+      ],
+      "mass": [
+        805834.955902,
+        805834.953735,
+        0
+      ]
+    },
+    "stock-029 @30": {
+      "n": [
+        1,
+        1
+      ],
+      "rider": [
+        1.239234,
+        0.231191,
+        -81
+      ],
+      "p95": [
+        3.164648,
+        0.499642,
+        -84
+      ],
+      "positionJitter": [
+        0.009737,
+        0.001933,
+        -80
+      ],
+      "roll": [
+        2.332641,
+        0.738011,
+        -68
+      ],
+      "pitch": [
+        1.563678,
+        0.169383,
+        -89
+      ],
+      "accel": [
+        69.473359,
+        16.577161,
+        -76
+      ],
+      "lateral": [
+        0.405106,
+        0.174194,
+        -57
+      ],
+      "vertical": [
+        1.171149,
+        0.152006,
+        -87
+      ],
+      "wheelVertical": [
+        0.782102,
+        0.125679,
+        -84
+      ],
+      "sideDrift": [
+        0.397884,
+        0.296633,
+        -25
+      ],
+      "maxRopeStretch": [
+        0,
+        0,
+        null
+      ],
+      "maxVertical": [
+        8.068016,
+        1.336136,
+        -83
+      ],
+      "idle": [
+        0.172482,
+        0,
+        -100
+      ],
+      "mass": [
+        1030456.802277,
+        1030456.805176,
+        0
+      ]
+    },
+    "stock-056 @30": {
+      "n": [
+        1,
+        1
+      ],
+      "rider": [
+        0.69446,
+        0.327032,
+        -53
+      ],
+      "p95": [
+        1.705767,
+        0.732472,
+        -57
+      ],
+      "positionJitter": [
+        0.005957,
+        0.00279,
+        -53
+      ],
+      "roll": [
+        2.653896,
+        1.713531,
+        -35
+      ],
+      "pitch": [
+        1.952951,
+        0.252088,
+        -87
+      ],
+      "accel": [
+        36.502512,
+        27.446878,
+        -25
+      ],
+      "lateral": [
+        0.318762,
+        0.208871,
+        -34
+      ],
+      "vertical": [
+        0.616981,
+        0.251641,
+        -59
+      ],
+      "wheelVertical": [
+        0.793646,
+        0.19917,
+        -75
+      ],
+      "sideDrift": [
+        0.138351,
+        0.135136,
+        -2
+      ],
+      "maxRopeStretch": [
+        0,
+        0,
+        null
+      ],
+      "maxVertical": [
+        3.08183,
+        1.278498,
+        -59
+      ],
+      "idle": [
+        0,
+        0,
+        null
+      ],
+      "mass": [
+        612615.351074,
+        612615.351563,
+        0
+      ]
+    },
+    "stock-028 @30": {
+      "n": [
+        1,
+        1
+      ],
+      "rider": [
+        1.969707,
+        1.320934,
+        -33
+      ],
+      "p95": [
+        2.977302,
+        1.337046,
+        -55
+      ],
+      "positionJitter": [
+        0.04521,
+        0.00074,
+        -98
+      ],
+      "roll": [
+        1.340992,
+        0.206263,
+        -85
+      ],
+      "pitch": [
+        4.860576,
+        0.023981,
+        -100
+      ],
+      "accel": [
+        96.109231,
+        1.759888,
+        -98
+      ],
+      "lateral": [
+        0.15824,
+        0.126949,
+        -20
+      ],
+      "vertical": [
+        1.963341,
+        1.31482,
+        -33
+      ],
+      "wheelVertical": [
+        3.20071,
+        1.320392,
+        -59
+      ],
+      "sideDrift": [
+        0.132874,
+        0.048412,
+        -64
+      ],
+      "maxRopeStretch": [
+        0,
+        0,
+        null
+      ],
+      "maxVertical": [
+        3.663368,
+        1.425061,
+        -61
+      ],
+      "idle": [
+        0,
+        0,
+        null
+      ],
+      "mass": [
+        277692.950684,
+        277692.960938,
+        0
+      ]
+    }
+  },
+  "release20": [
+    {
+      "cleaned": true,
+      "tune": {
+        "wheels": 24,
+        "moved": 59004.85546875,
+        "massError": 0,
+        "trucks": 6
+      },
+      "test": {
+        "seconds": 2.5,
+        "idle": 0.5,
+        "id": "stock-028",
+        "release": true,
+        "settle": 1.75
+      },
+      "roll": {
+        "pitch": 0.263319,
+        "endSpeed": -19.999523,
+        "wheelDrop": 0.013387,
+        "minStuds": 50.319336,
+        "frames": 151,
+        "vertical": 0.79206,
+        "maxDtMs": 20.833334,
+        "simSec": 2.516667,
+        "longFrames": 0,
+        "accel": 8.911258,
+        "maxStuds": 50.3302,
+        "maxVertical": 1.71766,
+        "positionJitter": 0.001454,
+        "studs": -50.3302,
+        "maxRopeStretch": 0,
+        "sideDrift": 0.089905,
+        "wallSec": 2.516019,
+        "maxSide": 0.907319,
+        "rider": 0.805174,
+        "lateral": 0.144723,
+        "coupledRopes": 0,
+        "deltaV": 0.148604,
+        "p95": 1.33846,
+        "wheelVertical": 0.803065,
+        "roll": 0.788721,
+        "wheelRise": 0.016163
+      },
+      "idle": {
+        "pitch": 0,
+        "endSpeed": 0,
+        "wheelDrop": 0,
+        "minStuds": 0,
+        "frames": 30,
+        "vertical": 0,
+        "maxDtMs": 20.833334,
+        "simSec": 0.5,
+        "longFrames": 0,
+        "accel": 0,
+        "maxStuds": 0,
+        "maxVertical": 0,
+        "positionJitter": 0,
+        "studs": 0,
+        "maxRopeStretch": 0,
+        "sideDrift": 0,
+        "wallSec": 0.499759,
+        "maxSide": 0,
+        "rider": 0,
+        "lateral": 0,
+        "coupledRopes": 0,
+        "deltaV": 0,
+        "p95": 0,
+        "wheelVertical": 0,
+        "roll": 0,
+        "wheelRise": 0
+      },
+      "rig": {
+        "mass": 277692.9609375,
+        "cars": 3,
+        "riders": 3,
+        "axles": 6,
+        "roots": 9,
+        "wheels": 24,
+        "links": 6
+      }
+    },
+    {
+      "cleaned": true,
+      "tune": {
+        "wheels": 24,
+        "moved": 0,
+        "massError": 0,
+        "trucks": 6
+      },
+      "test": {
+        "id": "stock-028",
+        "seconds": 2.5,
+        "idle": 0.5,
+        "settle": 1.75
+      },
+      "roll": {
+        "pitch": 3.412566,
+        "endSpeed": -19.999922,
+        "wheelDrop": 0.124345,
+        "minStuds": 50.269775,
+        "frames": 151,
+        "vertical": 1.863742,
+        "maxDtMs": 20.833334,
+        "simSec": 2.516667,
+        "longFrames": 0,
+        "accel": 136.251946,
+        "maxStuds": 50.308838,
+        "maxVertical": 3.894063,
+        "positionJitter": 0.046879,
+        "studs": -50.281799,
+        "maxRopeStretch": 0,
+        "sideDrift": 0.119343,
+        "wallSec": 2.517294,
+        "maxSide": 1.354464,
+        "rider": 1.897099,
+        "lateral": 0.354189,
+        "coupledRopes": 0,
+        "deltaV": 2.2254,
+        "p95": 3.182479,
+        "wheelVertical": 2.56796,
+        "roll": 2.977466,
+        "wheelRise": 0.083292
+      },
+      "idle": {
+        "pitch": 0.001391,
+        "endSpeed": 0,
+        "wheelDrop": 0.000983,
+        "minStuds": 0,
+        "frames": 30,
+        "vertical": 0.040198,
+        "maxDtMs": 20.833334,
+        "simSec": 0.504167,
+        "longFrames": 0,
+        "accel": 0.613691,
+        "maxStuds": 0,
+        "maxVertical": 0.053173,
+        "positionJitter": 0.000151,
+        "studs": 0,
+        "maxRopeStretch": 0,
+        "sideDrift": 0.006596,
+        "wallSec": 0.500486,
+        "maxSide": 0.073052,
+        "rider": 0.054354,
+        "lateral": 0.036585,
+        "coupledRopes": 0,
+        "deltaV": 0.01038,
+        "p95": 0.089034,
+        "wheelVertical": 0.037655,
+        "roll": 0.140259,
+        "wheelRise": 0.002562
+      },
+      "rig": {
+        "mass": 277692.95068359375,
+        "cars": 3,
+        "riders": 3,
+        "axles": 6,
+        "roots": 9,
+        "wheels": 24,
+        "links": 6
+      }
+    },
+    {
+      "cleaned": true,
+      "tune": {
+        "wheels": 48,
+        "moved": 13345.58560180664,
+        "massError": 0.000762939453125,
+        "trucks": 10
+      },
+      "test": {
+        "seconds": 2.5,
+        "idle": 0.5,
+        "id": "stock-056",
+        "release": true,
+        "settle": 1.75
+      },
+      "roll": {
+        "pitch": 0.098966,
+        "endSpeed": -19.995295,
+        "wheelDrop": 0.042045,
+        "minStuds": 50.245575,
+        "frames": 151,
+        "vertical": 0.06003,
+        "maxDtMs": 20.833334,
+        "simSec": 2.5125,
+        "longFrames": 0,
+        "accel": 7.735958,
+        "maxStuds": 50.25235,
+        "maxVertical": 0.878777,
+        "positionJitter": 0.000897,
+        "studs": -50.245575,
+        "maxRopeStretch": 0,
+        "sideDrift": 0.134802,
+        "wallSec": 2.514393,
+        "maxSide": 0.587153,
+        "rider": 0.100099,
+        "lateral": 0.080101,
+        "coupledRopes": 0,
+        "deltaV": 0.13002,
+        "p95": 0.141297,
+        "wheelVertical": 0.079537,
+        "roll": 0.530417,
+        "wheelRise": 0.02512
+      },
+      "idle": {
+        "pitch": 0,
+        "endSpeed": 0,
+        "wheelDrop": 0,
+        "minStuds": 0,
+        "frames": 31,
+        "vertical": 0,
+        "maxDtMs": 20.833334,
+        "simSec": 0.5125,
+        "longFrames": 0,
+        "accel": 0,
+        "maxStuds": 0,
+        "maxVertical": 0,
+        "positionJitter": 0,
+        "studs": 0,
+        "maxRopeStretch": 0,
+        "sideDrift": 0,
+        "wallSec": 0.51643,
+        "maxSide": 0,
+        "rider": 0,
+        "lateral": 0,
+        "coupledRopes": 0,
+        "deltaV": 0,
+        "p95": 0,
+        "wheelVertical": 0,
+        "roll": 0,
+        "wheelRise": 0
+      },
+      "rig": {
+        "mass": 612615.3515625,
+        "cars": 5,
+        "riders": 6,
+        "axles": 24,
+        "roots": 39,
+        "wheels": 48,
+        "links": 10
+      }
+    },
+    {
+      "cleaned": true,
+      "tune": {
+        "wheels": 48,
+        "moved": 0,
+        "massError": 0,
+        "trucks": 10
+      },
+      "test": {
+        "id": "stock-056",
+        "seconds": 2.5,
+        "idle": 0.5,
+        "settle": 1.75
+      },
+      "roll": {
+        "pitch": 0.113716,
+        "endSpeed": -20.001522,
+        "wheelDrop": 0.02224,
+        "minStuds": 50.244507,
+        "frames": 107,
+        "vertical": 0.119062,
+        "maxDtMs": 66.66667,
+        "simSec": 2.5125,
+        "longFrames": 17,
+        "accel": 9.198245,
+        "maxStuds": 50.251343,
+        "maxVertical": 0.765865,
+        "positionJitter": 0.001141,
+        "studs": -50.244507,
+        "maxRopeStretch": 0,
+        "sideDrift": 0.082851,
+        "wallSec": 3.166107,
+        "maxSide": 1.352793,
+        "rider": 0.160134,
+        "lateral": 0.107085,
+        "coupledRopes": 0,
+        "deltaV": 0.167682,
+        "p95": 0.388525,
+        "wheelVertical": 0.132039,
+        "roll": 0.77664,
+        "wheelRise": 0.033416
+      },
+      "idle": {
+        "pitch": 0,
+        "endSpeed": 0,
+        "wheelDrop": 0,
+        "minStuds": 0,
+        "frames": 30,
+        "vertical": 0,
+        "maxDtMs": 20.833334,
+        "simSec": 0.504167,
+        "longFrames": 0,
+        "accel": 0,
+        "maxStuds": 0,
+        "maxVertical": 0,
+        "positionJitter": 0,
+        "studs": 0,
+        "maxRopeStretch": 0,
+        "sideDrift": 0,
+        "wallSec": 0.500279,
+        "maxSide": 0,
+        "rider": 0,
+        "lateral": 0,
+        "coupledRopes": 0,
+        "deltaV": 0,
+        "p95": 0,
+        "wheelVertical": 0,
+        "roll": 0,
+        "wheelRise": 0
+      },
+      "rig": {
+        "mass": 612615.3510742188,
+        "cars": 5,
+        "riders": 6,
+        "axles": 24,
+        "roots": 39,
+        "wheels": 48,
+        "links": 10
+      }
+    },
+    {
+      "cleaned": true,
+      "tune": {
+        "wheels": 60,
+        "moved": 17488.915145874023,
+        "massError": 0.0030364990234375,
+        "trucks": 14
+      },
+      "test": {
+        "seconds": 2.5,
+        "idle": 0.5,
+        "id": "stock-026",
+        "release": true,
+        "settle": 1.75
+      },
+      "roll": {
+        "pitch": 0.10923,
+        "endSpeed": -19.999342,
+        "wheelDrop": 0.038125,
+        "minStuds": 49.994171,
+        "frames": 150,
+        "vertical": 0.10799,
+        "maxDtMs": 20.833334,
+        "simSec": 2.5,
+        "longFrames": 0,
+        "accel": 11.116428,
+        "maxStuds": 50.007843,
+        "maxVertical": 2.091682,
+        "positionJitter": 0.001253,
+        "studs": -49.998108,
+        "maxRopeStretch": 0,
+        "sideDrift": 0.091335,
+        "wallSec": 2.499914,
+        "maxSide": 1.182542,
+        "rider": 0.141284,
+        "lateral": 0.091101,
+        "coupledRopes": 0,
+        "deltaV": 0.185509,
+        "p95": 0.155492,
+        "wheelVertical": 0.078845,
+        "roll": 0.524131,
+        "wheelRise": 0.02306
+      },
+      "idle": {
+        "pitch": 0,
+        "endSpeed": 0,
+        "wheelDrop": 0,
+        "minStuds": 0,
+        "frames": 30,
+        "vertical": 0,
+        "maxDtMs": 20.833334,
+        "simSec": 0.5,
+        "longFrames": 0,
+        "accel": 0,
+        "maxStuds": 0,
+        "maxVertical": 0,
+        "positionJitter": 0,
+        "studs": 0,
+        "maxRopeStretch": 0,
+        "sideDrift": 0,
+        "wallSec": 0.499757,
+        "maxSide": 0,
+        "rider": 0,
+        "lateral": 0,
+        "coupledRopes": 0,
+        "deltaV": 0,
+        "p95": 0,
+        "wheelVertical": 0,
+        "roll": 0,
+        "wheelRise": 0
+      },
+      "rig": {
+        "mass": 805834.9537353516,
+        "cars": 7,
+        "riders": 14,
+        "axles": 30,
+        "roots": 51,
+        "wheels": 60,
+        "links": 14
+      }
+    },
+    {
+      "cleaned": true,
+      "tune": {
+        "wheels": 60,
+        "moved": 0,
+        "massError": 0,
+        "trucks": 14
+      },
+      "test": {
+        "id": "stock-026",
+        "seconds": 2.5,
+        "idle": 0.5,
+        "settle": 1.75
+      },
+      "roll": {
+        "pitch": 0.124409,
+        "endSpeed": -19.999109,
+        "wheelDrop": 0.014855,
+        "minStuds": 49.984695,
+        "frames": 150,
+        "vertical": 0.172905,
+        "maxDtMs": 20.833334,
+        "simSec": 2.5,
+        "longFrames": 0,
+        "accel": 11.259315,
+        "maxStuds": 50.0065,
+        "maxVertical": 1.871273,
+        "positionJitter": 0.001346,
+        "studs": -49.996674,
+        "maxRopeStretch": 0,
+        "sideDrift": 0.156027,
+        "wallSec": 2.500019,
+        "maxSide": 1.193137,
+        "rider": 0.222264,
+        "lateral": 0.139661,
+        "coupledRopes": 0,
+        "deltaV": 0.189472,
+        "p95": 0.453248,
+        "wheelVertical": 0.151991,
+        "roll": 0.821998,
+        "wheelRise": 0.051858
+      },
+      "idle": {
+        "pitch": 0,
+        "endSpeed": 0,
+        "wheelDrop": 0,
+        "minStuds": 0,
+        "frames": 29,
+        "vertical": 0,
+        "maxDtMs": 45.833334,
+        "simSec": 0.5,
+        "longFrames": 1,
+        "accel": 0,
+        "maxStuds": 0,
+        "maxVertical": 0,
+        "positionJitter": 0,
+        "studs": 0,
+        "maxRopeStretch": 0,
+        "sideDrift": 0,
+        "wallSec": 0.500089,
+        "maxSide": 0,
+        "rider": 0,
+        "lateral": 0,
+        "coupledRopes": 0,
+        "deltaV": 0,
+        "p95": 0,
+        "wheelVertical": 0,
+        "roll": 0,
+        "wheelRise": 0
+      },
+      "rig": {
+        "mass": 805834.9559020996,
+        "cars": 7,
+        "riders": 14,
+        "axles": 30,
+        "roots": 51,
+        "wheels": 60,
+        "links": 14
+      }
+    },
+    {
+      "cleaned": true,
+      "tune": {
+        "wheels": 76,
+        "moved": 20552.20149230957,
+        "massError": 0.0018463134765625,
+        "trucks": 18
+      },
+      "test": {
+        "seconds": 2.5,
+        "idle": 0.5,
+        "id": "stock-029",
+        "release": true,
+        "settle": 1.75
+      },
+      "roll": {
+        "pitch": 0.092192,
+        "endSpeed": -19.999949,
+        "wheelDrop": 0.04242,
+        "minStuds": 49.991913,
+        "frames": 150,
+        "vertical": 0.069311,
+        "maxDtMs": 20.833334,
+        "simSec": 2.5,
+        "longFrames": 0,
+        "accel": 6.769155,
+        "maxStuds": 50.013519,
+        "maxVertical": 1.567575,
+        "positionJitter": 0.000703,
+        "studs": -49.996857,
+        "maxRopeStretch": 0,
+        "sideDrift": 0.294962,
+        "wallSec": 2.500373,
+        "maxSide": 0.597259,
+        "rider": 0.100562,
+        "lateral": 0.07286,
+        "coupledRopes": 0,
+        "deltaV": 0.113164,
+        "p95": 0.162505,
+        "wheelVertical": 0.084925,
+        "roll": 0.257428,
+        "wheelRise": 0.015358
+      },
+      "idle": {
+        "pitch": 0,
+        "endSpeed": 0,
+        "wheelDrop": 0,
+        "minStuds": 0,
+        "frames": 30,
+        "vertical": 0,
+        "maxDtMs": 20.833334,
+        "simSec": 0.504167,
+        "longFrames": 0,
+        "accel": 0,
+        "maxStuds": 0,
+        "maxVertical": 0,
+        "positionJitter": 0,
+        "studs": 0,
+        "maxRopeStretch": 0,
+        "sideDrift": 0,
+        "wallSec": 0.500792,
+        "maxSide": 0,
+        "rider": 0,
+        "lateral": 0,
+        "coupledRopes": 0,
+        "deltaV": 0,
+        "p95": 0,
+        "wheelVertical": 0,
+        "roll": 0,
+        "wheelRise": 0
+      },
+      "rig": {
+        "mass": 1030456.8051757812,
+        "cars": 9,
+        "riders": 18,
+        "axles": 38,
+        "roots": 65,
+        "wheels": 76,
+        "links": 18
+      }
+    },
+    {
+      "cleaned": true,
+      "tune": {
+        "wheels": 76,
+        "moved": 0,
+        "massError": 0,
+        "trucks": 18
+      },
+      "test": {
+        "id": "stock-029",
+        "seconds": 2.5,
+        "idle": 0.5,
+        "settle": 1.75
+      },
+      "roll": {
+        "pitch": 0.189003,
+        "endSpeed": -19.999945,
+        "wheelDrop": 0.039101,
+        "minStuds": 50.577302,
+        "frames": 73,
+        "vertical": 0.143927,
+        "maxDtMs": 66.66667,
+        "simSec": 2.529167,
+        "longFrames": 33,
+        "accel": 6.36393,
+        "maxStuds": 50.609192,
+        "maxVertical": 2.043313,
+        "positionJitter": 0.002538,
+        "studs": -50.609192,
+        "maxRopeStretch": 0,
+        "sideDrift": 0.3442,
+        "wallSec": 2.719247,
+        "maxSide": 1.167606,
+        "rider": 0.187297,
+        "lateral": 0.119854,
+        "coupledRopes": 0,
+        "deltaV": 0.242705,
+        "p95": 0.270997,
+        "wheelVertical": 0.14651,
+        "roll": 0.61753,
+        "wheelRise": 0.027123
+      },
+      "idle": {
+        "pitch": 0.128866,
+        "endSpeed": -0.003199,
+        "wheelDrop": 0.037597,
+        "minStuds": 0,
+        "frames": 30,
+        "vertical": 0.152427,
+        "maxDtMs": 20.833334,
+        "simSec": 0.5,
+        "longFrames": 0,
+        "accel": 8.829869,
+        "maxStuds": 0.002289,
+        "maxVertical": 1.792672,
+        "positionJitter": 0.001159,
+        "studs": -0.002289,
+        "maxRopeStretch": 0,
+        "sideDrift": 0.020145,
+        "wallSec": 0.49931,
+        "maxSide": 0.754242,
+        "rider": 0.171981,
+        "lateral": 0.079645,
+        "coupledRopes": 0,
+        "deltaV": 0.147456,
+        "p95": 0.169657,
+        "wheelVertical": 0.069022,
+        "roll": 0.350701,
+        "wheelRise": 0.050291
+      },
+      "rig": {
+        "mass": 1030456.8022766113,
+        "cars": 9,
+        "riders": 18,
+        "axles": 38,
+        "roots": 65,
+        "wheels": 76,
+        "links": 18
+      }
+    }
+  ],
+  "release30": [
+    {
+      "cleaned": true,
+      "tune": {
+        "wheels": 60,
+        "moved": 0,
+        "massError": 0,
+        "trucks": 14
+      },
+      "test": {
+        "seconds": 2,
+        "idle": 0.5,
+        "id": "stock-026",
+        "speed": -30,
+        "settle": 1.75
+      },
+      "roll": {
+        "pitch": 0.086587,
+        "endSpeed": -29.999866,
+        "wheelDrop": 0.015422,
+        "minStuds": 59.984741,
+        "frames": 120,
+        "vertical": 0.138719,
+        "maxDtMs": 20.833334,
+        "simSec": 2,
+        "longFrames": 0,
+        "accel": 8.195748,
+        "maxStuds": 60.008324,
+        "maxVertical": 0.954318,
+        "positionJitter": 0.001027,
+        "studs": -59.999023,
+        "maxRopeStretch": 0,
+        "sideDrift": 0.158966,
+        "wallSec": 1.999782,
+        "maxSide": 0.923157,
+        "rider": 0.171101,
+        "lateral": 0.100163,
+        "coupledRopes": 0,
+        "deltaV": 0.136597,
+        "p95": 0.318259,
+        "wheelVertical": 0.167129,
+        "roll": 0.542597,
+        "wheelRise": 0.021453
+      },
+      "idle": {
+        "pitch": 0,
+        "endSpeed": 0,
+        "wheelDrop": 0,
+        "minStuds": 0,
+        "frames": 30,
+        "vertical": 0,
+        "maxDtMs": 16.666668,
+        "simSec": 0.5,
+        "longFrames": 0,
+        "accel": 0,
+        "maxStuds": 0,
+        "maxVertical": 0,
+        "positionJitter": 0,
+        "studs": 0,
+        "maxRopeStretch": 0,
+        "sideDrift": 0,
+        "wallSec": 0.500149,
+        "maxSide": 0,
+        "rider": 0,
+        "lateral": 0,
+        "coupledRopes": 0,
+        "deltaV": 0,
+        "p95": 0,
+        "wheelVertical": 0,
+        "roll": 0,
+        "wheelRise": 0
+      },
+      "rig": {
+        "mass": 805834.9559020996,
+        "cars": 7,
+        "riders": 14,
+        "axles": 30,
+        "roots": 51,
+        "wheels": 60,
+        "links": 14
+      }
+    },
+    {
+      "cleaned": true,
+      "tune": {
+        "wheels": 60,
+        "moved": 17488.915145874023,
+        "massError": 0.0030364990234375,
+        "trucks": 14
+      },
+      "test": {
+        "seconds": 2,
+        "idle": 0.5,
+        "id": "stock-026",
+        "release": true,
+        "speed": -30,
+        "settle": 1.75
+      },
+      "roll": {
+        "pitch": 0.096803,
+        "endSpeed": -30.000051,
+        "wheelDrop": 0.020377,
+        "minStuds": 59.992249,
+        "frames": 120,
+        "vertical": 0.093372,
+        "maxDtMs": 16.666668,
+        "simSec": 2,
+        "longFrames": 0,
+        "accel": 10.942766,
+        "maxStuds": 60.005249,
+        "maxVertical": 1.652165,
+        "positionJitter": 0.001167,
+        "studs": -59.999695,
+        "maxRopeStretch": 0,
+        "sideDrift": 0.109859,
+        "wallSec": 1.999389,
+        "maxSide": 0.989532,
+        "rider": 0.123444,
+        "lateral": 0.080747,
+        "coupledRopes": 0,
+        "deltaV": 0.182379,
+        "p95": 0.158106,
+        "wheelVertical": 0.072058,
+        "roll": 0.47542,
+        "wheelRise": 0.017492
+      },
+      "idle": {
+        "pitch": 0,
+        "endSpeed": 0,
+        "wheelDrop": 0,
+        "minStuds": 0,
+        "frames": 30,
+        "vertical": 0,
+        "maxDtMs": 20.833334,
+        "simSec": 0.5,
+        "longFrames": 0,
+        "accel": 0,
+        "maxStuds": 0,
+        "maxVertical": 0,
+        "positionJitter": 0,
+        "studs": 0,
+        "maxRopeStretch": 0,
+        "sideDrift": 0,
+        "wallSec": 0.49895,
+        "maxSide": 0,
+        "rider": 0,
+        "lateral": 0,
+        "coupledRopes": 0,
+        "deltaV": 0,
+        "p95": 0,
+        "wheelVertical": 0,
+        "roll": 0,
+        "wheelRise": 0
+      },
+      "rig": {
+        "mass": 805834.9537353516,
+        "cars": 7,
+        "riders": 14,
+        "axles": 30,
+        "roots": 51,
+        "wheels": 60,
+        "links": 14
+      }
+    },
+    {
+      "cleaned": true,
+      "tune": {
+        "wheels": 76,
+        "moved": 0,
+        "massError": 0,
+        "trucks": 18
+      },
+      "test": {
+        "seconds": 2,
+        "idle": 0.5,
+        "id": "stock-029",
+        "speed": -30,
+        "settle": 1.75
+      },
+      "roll": {
+        "pitch": 1.563678,
+        "endSpeed": -29.999933,
+        "wheelDrop": 0.046267,
+        "minStuds": 59.982147,
+        "frames": 120,
+        "vertical": 1.171149,
+        "maxDtMs": 16.666668,
+        "simSec": 2,
+        "longFrames": 0,
+        "accel": 69.473359,
+        "maxStuds": 60.022583,
+        "maxVertical": 8.068016,
+        "positionJitter": 0.009737,
+        "studs": -60.022583,
+        "maxRopeStretch": 0,
+        "sideDrift": 0.397884,
+        "wallSec": 1.999891,
+        "maxSide": 3.977224,
+        "rider": 1.239234,
+        "lateral": 0.405106,
+        "coupledRopes": 0,
+        "deltaV": 1.157889,
+        "p95": 3.164648,
+        "wheelVertical": 0.782102,
+        "roll": 2.332641,
+        "wheelRise": 0.167464
+      },
+      "idle": {
+        "pitch": 0.128858,
+        "endSpeed": -0.004548,
+        "wheelDrop": 0.0409,
+        "minStuds": 0,
+        "frames": 30,
+        "vertical": 0.152926,
+        "maxDtMs": 16.666668,
+        "simSec": 0.5,
+        "longFrames": 0,
+        "accel": 8.81825,
+        "maxStuds": 0.00238,
+        "maxVertical": 1.792672,
+        "positionJitter": 0.001159,
+        "studs": -0.00238,
+        "maxRopeStretch": 0,
+        "sideDrift": 0.023281,
+        "wallSec": 0.498858,
+        "maxSide": 0.754242,
+        "rider": 0.172482,
+        "lateral": 0.079773,
+        "coupledRopes": 0,
+        "deltaV": 0.146971,
+        "p95": 0.167799,
+        "wheelVertical": 0.07209,
+        "roll": 0.351412,
+        "wheelRise": 0.050291
+      },
+      "rig": {
+        "mass": 1030456.8022766113,
+        "cars": 9,
+        "riders": 18,
+        "axles": 38,
+        "roots": 65,
+        "wheels": 76,
+        "links": 18
+      }
+    },
+    {
+      "cleaned": true,
+      "tune": {
+        "wheels": 76,
+        "moved": 20552.20149230957,
+        "massError": 0.0018463134765625,
+        "trucks": 18
+      },
+      "test": {
+        "seconds": 2,
+        "idle": 0.5,
+        "id": "stock-029",
+        "release": true,
+        "speed": -30,
+        "settle": 1.75
+      },
+      "roll": {
+        "pitch": 0.169383,
+        "endSpeed": -29.999985,
+        "wheelDrop": 0.023914,
+        "minStuds": 59.983643,
+        "frames": 120,
+        "vertical": 0.152006,
+        "maxDtMs": 16.666668,
+        "simSec": 2,
+        "longFrames": 0,
+        "accel": 16.577161,
+        "maxStuds": 60.026005,
+        "maxVertical": 1.336136,
+        "positionJitter": 0.001933,
+        "studs": -59.995728,
+        "maxRopeStretch": 0,
+        "sideDrift": 0.296633,
+        "wallSec": 1.999601,
+        "maxSide": 1.405028,
+        "rider": 0.231191,
+        "lateral": 0.174194,
+        "coupledRopes": 0,
+        "deltaV": 0.276286,
+        "p95": 0.499642,
+        "wheelVertical": 0.125679,
+        "roll": 0.738011,
+        "wheelRise": 0.019877
+      },
+      "idle": {
+        "pitch": 0,
+        "endSpeed": 0,
+        "wheelDrop": 0,
+        "minStuds": 0,
+        "frames": 30,
+        "vertical": 0,
+        "maxDtMs": 16.666668,
+        "simSec": 0.5,
+        "longFrames": 0,
+        "accel": 0,
+        "maxStuds": 0,
+        "maxVertical": 0,
+        "positionJitter": 0,
+        "studs": 0,
+        "maxRopeStretch": 0,
+        "sideDrift": 0,
+        "wallSec": 0.49959,
+        "maxSide": 0,
+        "rider": 0,
+        "lateral": 0,
+        "coupledRopes": 0,
+        "deltaV": 0,
+        "p95": 0,
+        "wheelVertical": 0,
+        "roll": 0,
+        "wheelRise": 0
+      },
+      "rig": {
+        "mass": 1030456.8051757812,
+        "cars": 9,
+        "riders": 18,
+        "axles": 38,
+        "roots": 65,
+        "wheels": 76,
+        "links": 18
+      }
+    },
+    {
+      "cleaned": true,
+      "tune": {
+        "wheels": 48,
+        "moved": 0,
+        "massError": 0,
+        "trucks": 10
+      },
+      "test": {
+        "seconds": 2,
+        "idle": 0.5,
+        "id": "stock-056",
+        "speed": -30,
+        "settle": 1.75
+      },
+      "roll": {
+        "pitch": 1.952951,
+        "endSpeed": -30.003693,
+        "wheelDrop": 0.052552,
+        "minStuds": 59.992172,
+        "frames": 120,
+        "vertical": 0.616981,
+        "maxDtMs": 16.666668,
+        "simSec": 2,
+        "longFrames": 0,
+        "accel": 36.502512,
+        "maxStuds": 60.014008,
+        "maxVertical": 3.08183,
+        "positionJitter": 0.005957,
+        "studs": -59.992172,
+        "maxRopeStretch": 0,
+        "sideDrift": 0.138351,
+        "wallSec": 2.000581,
+        "maxSide": 2.094656,
+        "rider": 0.69446,
+        "lateral": 0.318762,
+        "coupledRopes": 0,
+        "deltaV": 0.608375,
+        "p95": 1.705767,
+        "wheelVertical": 0.793646,
+        "roll": 2.653896,
+        "wheelRise": 0.101794
+      },
+      "idle": {
+        "pitch": 0,
+        "endSpeed": 0,
+        "wheelDrop": 0,
+        "minStuds": 0,
+        "frames": 30,
+        "vertical": 0,
+        "maxDtMs": 16.666668,
+        "simSec": 0.5,
+        "longFrames": 0,
+        "accel": 0,
+        "maxStuds": 0,
+        "maxVertical": 0,
+        "positionJitter": 0,
+        "studs": 0,
+        "maxRopeStretch": 0,
+        "sideDrift": 0,
+        "wallSec": 0.500596,
+        "maxSide": 0,
+        "rider": 0,
+        "lateral": 0,
+        "coupledRopes": 0,
+        "deltaV": 0,
+        "p95": 0,
+        "wheelVertical": 0,
+        "roll": 0,
+        "wheelRise": 0
+      },
+      "rig": {
+        "mass": 612615.3510742188,
+        "cars": 5,
+        "riders": 6,
+        "axles": 24,
+        "roots": 39,
+        "wheels": 48,
+        "links": 10
+      }
+    },
+    {
+      "cleaned": true,
+      "tune": {
+        "wheels": 48,
+        "moved": 13345.58560180664,
+        "massError": 0.000762939453125,
+        "trucks": 10
+      },
+      "test": {
+        "seconds": 2,
+        "idle": 0.5,
+        "id": "stock-056",
+        "release": true,
+        "speed": -30,
+        "settle": 1.75
+      },
+      "roll": {
+        "pitch": 0.252088,
+        "endSpeed": -29.98632,
+        "wheelDrop": 0.015594,
+        "minStuds": 59.992416,
+        "frames": 120,
+        "vertical": 0.251641,
+        "maxDtMs": 16.666668,
+        "simSec": 2,
+        "longFrames": 0,
+        "accel": 27.446878,
+        "maxStuds": 60.003418,
+        "maxVertical": 1.278498,
+        "positionJitter": 0.00279,
+        "studs": -59.992416,
+        "maxRopeStretch": 0,
+        "sideDrift": 0.135136,
+        "wallSec": 1.999971,
+        "maxSide": 1.250735,
+        "rider": 0.327032,
+        "lateral": 0.208871,
+        "coupledRopes": 0,
+        "deltaV": 0.457448,
+        "p95": 0.732472,
+        "wheelVertical": 0.19917,
+        "roll": 1.713531,
+        "wheelRise": 0.019486
+      },
+      "idle": {
+        "pitch": 0,
+        "endSpeed": 0,
+        "wheelDrop": 0,
+        "minStuds": 0,
+        "frames": 30,
+        "vertical": 0,
+        "maxDtMs": 16.666668,
+        "simSec": 0.5,
+        "longFrames": 0,
+        "accel": 0,
+        "maxStuds": 0,
+        "maxVertical": 0,
+        "positionJitter": 0,
+        "studs": 0,
+        "maxRopeStretch": 0,
+        "sideDrift": 0,
+        "wallSec": 0.499968,
+        "maxSide": 0,
+        "rider": 0,
+        "lateral": 0,
+        "coupledRopes": 0,
+        "deltaV": 0,
+        "p95": 0,
+        "wheelVertical": 0,
+        "roll": 0,
+        "wheelRise": 0
+      },
+      "rig": {
+        "mass": 612615.3515625,
+        "cars": 5,
+        "riders": 6,
+        "axles": 24,
+        "roots": 39,
+        "wheels": 48,
+        "links": 10
+      }
+    },
+    {
+      "cleaned": true,
+      "tune": {
+        "wheels": 24,
+        "moved": 0,
+        "massError": 0,
+        "trucks": 6
+      },
+      "test": {
+        "seconds": 2,
+        "idle": 0.5,
+        "id": "stock-028",
+        "speed": -30,
+        "settle": 1.75
+      },
+      "roll": {
+        "pitch": 4.860576,
+        "endSpeed": -29.996222,
+        "wheelDrop": 0.12201,
+        "minStuds": 60.183472,
+        "frames": 120,
+        "vertical": 1.963341,
+        "maxDtMs": 16.666668,
+        "simSec": 2,
+        "longFrames": 0,
+        "accel": 96.109231,
+        "maxStuds": 60.198242,
+        "maxVertical": 3.663368,
+        "positionJitter": 0.04521,
+        "studs": -60.192505,
+        "maxRopeStretch": 0,
+        "sideDrift": 0.132874,
+        "wallSec": 2.000476,
+        "maxSide": 0.909456,
+        "rider": 1.969707,
+        "lateral": 0.15824,
+        "coupledRopes": 0,
+        "deltaV": 1.601821,
+        "p95": 2.977302,
+        "wheelVertical": 3.20071,
+        "roll": 1.340992,
+        "wheelRise": 0.056991
+      },
+      "idle": {
+        "pitch": 0,
+        "endSpeed": 0,
+        "wheelDrop": 0,
+        "minStuds": 0,
+        "frames": 30,
+        "vertical": 0,
+        "maxDtMs": 16.666668,
+        "simSec": 0.5,
+        "longFrames": 0,
+        "accel": 0,
+        "maxStuds": 0,
+        "maxVertical": 0,
+        "positionJitter": 0,
+        "studs": 0,
+        "maxRopeStretch": 0,
+        "sideDrift": 0,
+        "wallSec": 0.499366,
+        "maxSide": 0,
+        "rider": 0,
+        "lateral": 0,
+        "coupledRopes": 0,
+        "deltaV": 0,
+        "p95": 0,
+        "wheelVertical": 0,
+        "roll": 0,
+        "wheelRise": 0
+      },
+      "rig": {
+        "mass": 277692.95068359375,
+        "cars": 3,
+        "riders": 3,
+        "axles": 6,
+        "roots": 9,
+        "wheels": 24,
+        "links": 6
+      }
+    },
+    {
+      "cleaned": true,
+      "tune": {
+        "wheels": 24,
+        "moved": 59004.85546875,
+        "massError": 0,
+        "trucks": 6
+      },
+      "test": {
+        "seconds": 2,
+        "idle": 0.5,
+        "id": "stock-028",
+        "release": true,
+        "speed": -30,
+        "settle": 1.75
+      },
+      "roll": {
+        "pitch": 0.023981,
+        "endSpeed": -30,
+        "wheelDrop": 0.018049,
+        "minStuds": 59.999573,
+        "frames": 120,
+        "vertical": 1.31482,
+        "maxDtMs": 16.666668,
+        "simSec": 2,
+        "longFrames": 0,
+        "accel": 1.759888,
+        "maxStuds": 60.000244,
+        "maxVertical": 1.425061,
+        "positionJitter": 0.00074,
+        "studs": -59.999573,
+        "maxRopeStretch": 0,
+        "sideDrift": 0.048412,
+        "wallSec": 1.999893,
+        "maxSide": 0.335453,
+        "rider": 1.320934,
+        "lateral": 0.126949,
+        "coupledRopes": 0,
+        "deltaV": 0.029331,
+        "p95": 1.337046,
+        "wheelVertical": 1.320392,
+        "roll": 0.206263,
+        "wheelRise": 0.007203
+      },
+      "idle": {
+        "pitch": 0,
+        "endSpeed": 0,
+        "wheelDrop": 0,
+        "minStuds": 0,
+        "frames": 30,
+        "vertical": 0,
+        "maxDtMs": 16.666668,
+        "simSec": 0.5,
+        "longFrames": 0,
+        "accel": 0,
+        "maxStuds": 0,
+        "maxVertical": 0,
+        "positionJitter": 0,
+        "studs": 0,
+        "maxRopeStretch": 0,
+        "sideDrift": 0,
+        "wallSec": 0.499763,
+        "maxSide": 0,
+        "rider": 0,
+        "lateral": 0,
+        "coupledRopes": 0,
+        "deltaV": 0,
+        "p95": 0,
+        "wheelVertical": 0,
+        "roll": 0,
+        "wheelRise": 0
+      },
+      "rig": {
+        "mass": 277692.9609375,
+        "cars": 3,
+        "riders": 3,
+        "axles": 6,
+        "roots": 9,
+        "wheels": 24,
+        "links": 6
+      }
+    }
+  ],
+  "screening": {
+    "screen": [
+      {
+        "cleaned": true,
+        "tune": {
+          "wheels": 60,
+          "moved": 0,
+          "massError": 0,
+          "trucks": 14
+        },
+        "test": {
+          "id": "stock-026",
+          "detail": true
+        },
+        "roll": {
+          "pitch": 0.080825,
+          "endSpeed": 0,
+          "wheelDrop": 0.014482,
+          "frames": 180,
+          "byCar": {
+            "12": 0.125367,
+            "SRC \"Cherry Crest\" Coach Car w/ regen": 0.099463,
+            "SRC \"William McFarlan\" Coach Car w/ regen": 0.102868,
+            "Model": 0.001836,
+            "SRC \"Grasshopper Level\" Coach Car w/ regen": 0.326033,
+            "Philadelphia & Reading \"Susquehanna\" Coach Car": 0.100257,
+            "SRC \"Pleasant View\" Open Air Car": 0.124035
+          },
+          "vertical": 0.115522,
+          "maxDtMs": 16.666668,
+          "simSec": 3,
+          "longFrames": 0,
+          "accel": 6.202454,
+          "maxVertical": 1.132755,
+          "positionJitter": 0.000807,
+          "studs": -3.316589,
+          "maxRopeStretch": 0,
+          "wallSec": 2.998251,
+          "sideDrift": 0.061985,
+          "rider": 0.142614,
+          "lateral": 0.083627,
+          "p95": 0.140909,
+          "maxSide": 1.447792,
+          "deltaV": 0.103374,
+          "roll": 0.483503,
+          "wheelVertical": 0.103582,
+          "wheelRise": 0.043077
+        },
+        "idle": {
+          "pitch": 0,
+          "endSpeed": 0,
+          "wheelDrop": 0,
+          "frames": 60,
+          "byCar": {
+            "12": 0,
+            "SRC \"Cherry Crest\" Coach Car w/ regen": 0,
+            "SRC \"William McFarlan\" Coach Car w/ regen": 0,
+            "Model": 0,
+            "SRC \"Grasshopper Level\" Coach Car w/ regen": 0,
+            "Philadelphia & Reading \"Susquehanna\" Coach Car": 0,
+            "SRC \"Pleasant View\" Open Air Car": 0
+          },
+          "vertical": 0,
+          "maxDtMs": 16.666668,
+          "simSec": 1,
+          "longFrames": 0,
+          "accel": 0,
+          "maxVertical": 0,
+          "positionJitter": 0,
+          "studs": 0,
+          "maxRopeStretch": 0,
+          "wallSec": 1.000024,
+          "sideDrift": 0,
+          "rider": 0,
+          "lateral": 0,
+          "p95": 0,
+          "maxSide": 0,
+          "deltaV": 0,
+          "roll": 0,
+          "wheelVertical": 0,
+          "wheelRise": 0
+        },
+        "rig": {
+          "mass": 805834.9559020996,
+          "cars": 7,
+          "riders": 14,
+          "axles": 30,
+          "roots": 51,
+          "wheels": 60,
+          "links": 14
+        }
+      },
+      {
+        "cleaned": true,
+        "tune": {
+          "wheels": 60,
+          "moved": 0,
+          "massError": 0,
+          "trucks": 14
+        },
+        "test": {
+          "id": "stock-026",
+          "rebound": true
+        },
+        "roll": {
+          "pitch": 0.037488,
+          "endSpeed": 0,
+          "wheelDrop": 0.01286,
+          "frames": 177,
+          "vertical": 0.100213,
+          "maxDtMs": 66.66667,
+          "simSec": 3.004167,
+          "longFrames": 1,
+          "accel": 3.36495,
+          "maxVertical": 0.657023,
+          "positionJitter": 0.000439,
+          "studs": -3.296112,
+          "maxRopeStretch": 0,
+          "wallSec": 3.015693,
+          "sideDrift": 0.058716,
+          "rider": 0.113051,
+          "lateral": 0.052324,
+          "p95": 0.136506,
+          "maxSide": 0.859533,
+          "deltaV": 0.056718,
+          "roll": 0.31268,
+          "wheelVertical": 0.099379,
+          "wheelRise": 0.034977
+        },
+        "idle": {
+          "pitch": 0,
+          "endSpeed": 0,
+          "wheelDrop": 0,
+          "frames": 60,
+          "vertical": 0,
+          "maxDtMs": 16.666668,
+          "simSec": 1,
+          "longFrames": 0,
+          "accel": 0,
+          "maxVertical": 0,
+          "positionJitter": 0,
+          "studs": 0,
+          "maxRopeStretch": 0,
+          "wallSec": 1.000589,
+          "sideDrift": 0,
+          "rider": 0,
+          "lateral": 0,
+          "p95": 0,
+          "maxSide": 0,
+          "deltaV": 0,
+          "roll": 0,
+          "wheelVertical": 0,
+          "wheelRise": 0
+        },
+        "rig": {
+          "mass": 805834.9559020996,
+          "cars": 7,
+          "riders": 14,
+          "axles": 30,
+          "roots": 51,
+          "wheels": 60,
+          "links": 14
+        }
+      },
+      {
+        "cleaned": true,
+        "tune": {
+          "wheels": 60,
+          "moved": 17488.915145874023,
+          "massError": 0.0030364990234375,
+          "trucks": 14
+        },
+        "test": {
+          "id": "stock-026",
+          "share": 0.03
+        },
+        "roll": {
+          "pitch": 0.01319,
+          "endSpeed": 0,
+          "wheelDrop": 0.037265,
+          "frames": 180,
+          "vertical": 0.028569,
+          "maxDtMs": 20.833334,
+          "simSec": 3,
+          "longFrames": 0,
+          "accel": 3.040907,
+          "maxVertical": 0.625043,
+          "positionJitter": 0.000341,
+          "studs": -7.76767,
+          "maxRopeStretch": 0.006931,
+          "wallSec": 2.998378,
+          "sideDrift": 0.028767,
+          "rider": 0.045916,
+          "lateral": 0.035946,
+          "p95": 0.036011,
+          "maxSide": 0.665215,
+          "deltaV": 0.052466,
+          "roll": 0.14869,
+          "wheelVertical": 0.024378,
+          "wheelRise": 0.007489
+        },
+        "idle": {
+          "pitch": 0,
+          "endSpeed": 0,
+          "wheelDrop": 0,
+          "frames": 60,
+          "vertical": 0,
+          "maxDtMs": 20.833334,
+          "simSec": 1,
+          "longFrames": 0,
+          "accel": 0,
+          "maxVertical": 0,
+          "positionJitter": 0,
+          "studs": 0,
+          "maxRopeStretch": 0,
+          "wallSec": 0.999314,
+          "sideDrift": 0,
+          "rider": 0,
+          "lateral": 0,
+          "p95": 0,
+          "maxSide": 0,
+          "deltaV": 0,
+          "roll": 0,
+          "wheelVertical": 0,
+          "wheelRise": 0
+        },
+        "rig": {
+          "mass": 805834.9537353516,
+          "cars": 7,
+          "riders": 14,
+          "axles": 30,
+          "roots": 51,
+          "wheels": 60,
+          "links": 14
+        }
+      },
+      {
+        "cleaned": true,
+        "tune": {
+          "wheels": 60,
+          "moved": 17488.915145874023,
+          "massError": 0.0030364990234375,
+          "trucks": 14
+        },
+        "test": {
+          "id": "stock-026",
+          "share": 0.03,
+          "rebound": true
+        },
+        "roll": {
+          "pitch": 0.017021,
+          "endSpeed": 0,
+          "wheelDrop": 0.037167,
+          "frames": 180,
+          "vertical": 0.029956,
+          "maxDtMs": 20.833334,
+          "simSec": 3,
+          "longFrames": 0,
+          "accel": 3.223879,
+          "maxVertical": 0.595859,
+          "positionJitter": 0.000332,
+          "studs": -7.76767,
+          "maxRopeStretch": 0.011179,
+          "wallSec": 2.998638,
+          "sideDrift": 0.028135,
+          "rider": 0.04726,
+          "lateral": 0.036553,
+          "p95": 0.035479,
+          "maxSide": 0.787187,
+          "deltaV": 0.054715,
+          "roll": 0.143045,
+          "wheelVertical": 0.023698,
+          "wheelRise": 0.005722
+        },
+        "idle": {
+          "pitch": 0,
+          "endSpeed": 0,
+          "wheelDrop": 0,
+          "frames": 60,
+          "vertical": 0,
+          "maxDtMs": 20.833334,
+          "simSec": 1,
+          "longFrames": 0,
+          "accel": 0,
+          "maxVertical": 0,
+          "positionJitter": 0,
+          "studs": 0,
+          "maxRopeStretch": 0,
+          "wallSec": 1.000769,
+          "sideDrift": 0,
+          "rider": 0,
+          "lateral": 0,
+          "p95": 0,
+          "maxSide": 0,
+          "deltaV": 0,
+          "roll": 0,
+          "wheelVertical": 0,
+          "wheelRise": 0
+        },
+        "rig": {
+          "mass": 805834.9537353516,
+          "cars": 7,
+          "riders": 14,
+          "axles": 30,
+          "roots": 51,
+          "wheels": 60,
+          "links": 14
+        }
+      }
+    ],
+    "pilotpull": [
+      {
+        "cleaned": true,
+        "tune": {
+          "wheels": 60,
+          "moved": 0,
+          "massError": 0,
+          "trucks": 14
+        },
+        "test": {
+          "id": "stock-026",
+          "seconds": 2,
+          "idle": 0,
+          "detail": true
+        },
+        "roll": {
+          "pitch": 0.098365,
+          "endSpeed": 0,
+          "wheelDrop": 0.014488,
+          "minStuds": 3.315979,
+          "frames": 120,
+          "byCar": {
+            "12": 0.142603,
+            "SRC \"Cherry Crest\" Coach Car w/ regen": 0.100696,
+            "SRC \"William McFarlan\" Coach Car w/ regen": 0.108416,
+            "Model": 0.00226,
+            "SRC \"Grasshopper Level\" Coach Car w/ regen": 0.38989,
+            "Philadelphia & Reading \"Susquehanna\" Coach Car": 0.102524,
+            "SRC \"Pleasant View\" Open Air Car": 0.132645
+          },
+          "vertical": 0.126272,
+          "maxDtMs": 29.166669,
+          "simSec": 2,
+          "longFrames": 0,
+          "accel": 7.58751,
+          "maxVertical": 1.133413,
+          "positionJitter": 0.000994,
+          "studs": -3.315979,
+          "maxStuds": 39.99668,
+          "maxRopeStretch": 0,
+          "wallSec": 1.998201,
+          "sideDrift": 0.06114,
+          "rider": 0.162771,
+          "lateral": 0.102711,
+          "p95": 0.184885,
+          "maxSide": 1.448252,
+          "deltaV": 0.128564,
+          "roll": 0.596147,
+          "wheelVertical": 0.110616,
+          "wheelRise": 0.043045
+        },
+        "rig": {
+          "mass": 805834.9559020996,
+          "cars": 7,
+          "riders": 14,
+          "axles": 30,
+          "roots": 51,
+          "wheels": 60,
+          "links": 14
+        }
+      },
+      {
+        "cleaned": true,
+        "tune": {
+          "wheels": 60,
+          "moved": 17488.915145874023,
+          "massError": 0.0030364990234375,
+          "trucks": 14
+        },
+        "test": {
+          "share": 0.03,
+          "seconds": 2,
+          "idle": 0,
+          "id": "stock-026",
+          "detail": true
+        },
+        "roll": {
+          "pitch": 0.016818,
+          "endSpeed": 0,
+          "wheelDrop": 0.036951,
+          "minStuds": 7.767365,
+          "frames": 120,
+          "byCar": {
+            "12": 0.04973,
+            "SRC \"Cherry Crest\" Coach Car w/ regen": 0.095038,
+            "SRC \"William McFarlan\" Coach Car w/ regen": 0.091614,
+            "Model": 0.030259,
+            "SRC \"Grasshopper Level\" Coach Car w/ regen": 0.105796,
+            "Philadelphia & Reading \"Susquehanna\" Coach Car": 0.028792,
+            "SRC \"Pleasant View\" Open Air Car": 0.032524
+          },
+          "vertical": 0.03404,
+          "maxDtMs": 25.000002,
+          "simSec": 2,
+          "longFrames": 0,
+          "accel": 3.816703,
+          "maxVertical": 0.669747,
+          "positionJitter": 0.000433,
+          "studs": -7.767365,
+          "maxStuds": 39.99993,
+          "maxRopeStretch": 0.006675,
+          "wallSec": 1.999968,
+          "sideDrift": 0.028779,
+          "rider": 0.057067,
+          "lateral": 0.045802,
+          "p95": 0.053477,
+          "maxSide": 0.665364,
+          "deltaV": 0.063872,
+          "roll": 0.19661,
+          "wheelVertical": 0.025575,
+          "wheelRise": 0.007474
+        },
+        "rig": {
+          "mass": 805834.9537353516,
+          "cars": 7,
+          "riders": 14,
+          "axles": 30,
+          "roots": 51,
+          "wheels": 60,
+          "links": 14
+        }
+      }
+    ],
+    "screenall": [
+      {
+        "cleaned": true,
+        "tune": {
+          "wheels": 60,
+          "moved": 0,
+          "massError": 0,
+          "trucks": 14
+        },
+        "test": {
+          "seconds": 2.5,
+          "idle": 0,
+          "id": "stock-026",
+          "all": true,
+          "settle": 1.5,
+          "detail": true
+        },
+        "roll": {
+          "pitch": 0.124008,
+          "endSpeed": -19.999731,
+          "wheelDrop": 0.014857,
+          "minStuds": 49.984573,
+          "frames": 150,
+          "byCar": {
+            "12": 0.144085,
+            "SRC \"Cherry Crest\" Coach Car w/ regen": 0.38305,
+            "SRC \"William McFarlan\" Coach Car w/ regen": 0.106446,
+            "Model": 0.099357,
+            "SRC \"Grasshopper Level\" Coach Car w/ regen": 0.335171,
+            "Philadelphia & Reading \"Susquehanna\" Coach Car": 0.115988,
+            "SRC \"Pleasant View\" Open Air Car": 0.307988
+          },
+          "vertical": 0.174197,
+          "maxDtMs": 20.833334,
+          "simSec": 2.5,
+          "longFrames": 0,
+          "accel": 11.19053,
+          "maxVertical": 1.872667,
+          "positionJitter": 0.001355,
+          "studs": -49.996613,
+          "maxStuds": 50.006439,
+          "maxRopeStretch": 0,
+          "wallSec": 2.500448,
+          "sideDrift": 0.155758,
+          "rider": 0.223869,
+          "lateral": 0.140617,
+          "p95": 0.449436,
+          "maxSide": 1.244329,
+          "deltaV": 0.186735,
+          "roll": 0.824372,
+          "wheelVertical": 0.14935,
+          "wheelRise": 0.051948
+        },
+        "rig": {
+          "mass": 805834.9559020996,
+          "cars": 7,
+          "riders": 14,
+          "axles": 30,
+          "roots": 51,
+          "wheels": 60,
+          "links": 14
+        }
+      },
+      {
+        "cleaned": true,
+        "tune": {
+          "wheels": 60,
+          "moved": 0,
+          "massError": 0,
+          "trucks": 14
+        },
+        "test": {
+          "seconds": 2.5,
+          "idle": 0,
+          "rebound": true,
+          "id": "stock-026",
+          "all": true,
+          "settle": 1.5
+        },
+        "roll": {
+          "pitch": 0.109719,
+          "endSpeed": -19.999763,
+          "wheelDrop": 0.013522,
+          "minStuds": 49.98584,
+          "frames": 150,
+          "vertical": 0.161781,
+          "maxDtMs": 20.833334,
+          "simSec": 2.5,
+          "longFrames": 0,
+          "accel": 10.165682,
+          "maxVertical": 1.511423,
+          "positionJitter": 0.001244,
+          "studs": -49.997192,
+          "maxStuds": 50.007965,
+          "maxRopeStretch": 0,
+          "wallSec": 2.499709,
+          "sideDrift": 0.137526,
+          "rider": 0.205121,
+          "lateral": 0.126102,
+          "p95": 0.411063,
+          "maxSide": 1.173827,
+          "deltaV": 0.169433,
+          "roll": 0.724958,
+          "wheelVertical": 0.145222,
+          "wheelRise": 0.034378
+        },
+        "rig": {
+          "mass": 805834.9559020996,
+          "cars": 7,
+          "riders": 14,
+          "axles": 30,
+          "roots": 51,
+          "wheels": 60,
+          "links": 14
+        }
+      },
+      {
+        "cleaned": true,
+        "tune": {
+          "wheels": 60,
+          "moved": 17488.915145874023,
+          "massError": 0.0030364990234375,
+          "trucks": 14
+        },
+        "test": {
+          "share": 0.03,
+          "seconds": 2.5,
+          "idle": 0,
+          "id": "stock-026",
+          "all": true,
+          "settle": 1.5
+        },
+        "roll": {
+          "pitch": 0.153356,
+          "endSpeed": -19.999727,
+          "wheelDrop": 0.038162,
+          "minStuds": 49.994385,
+          "frames": 150,
+          "vertical": 0.141901,
+          "maxDtMs": 16.666668,
+          "simSec": 2.5,
+          "longFrames": 0,
+          "accel": 14.341448,
+          "maxVertical": 2.524659,
+          "positionJitter": 0.001608,
+          "studs": -49.998291,
+          "maxStuds": 50.008026,
+          "maxRopeStretch": 0,
+          "wallSec": 2.498819,
+          "sideDrift": 0.089273,
+          "rider": 0.175819,
+          "lateral": 0.103809,
+          "p95": 0.140323,
+          "maxSide": 1.380895,
+          "deltaV": 0.239024,
+          "roll": 0.607012,
+          "wheelVertical": 0.093206,
+          "wheelRise": 0.036748
+        },
+        "rig": {
+          "mass": 805834.9537353516,
+          "cars": 7,
+          "riders": 14,
+          "axles": 30,
+          "roots": 51,
+          "wheels": 60,
+          "links": 14
+        }
+      },
+      {
+        "cleaned": true,
+        "tune": {
+          "wheels": 60,
+          "moved": 17488.915145874023,
+          "massError": 0.0030364990234375,
+          "trucks": 14
+        },
+        "test": {
+          "share": 0.03,
+          "seconds": 2.5,
+          "idle": 0,
+          "rebound": true,
+          "id": "stock-026",
+          "all": true,
+          "settle": 1.5
+        },
+        "roll": {
+          "pitch": 0.102378,
+          "endSpeed": -19.999727,
+          "wheelDrop": 0.038122,
+          "minStuds": 49.994049,
+          "frames": 150,
+          "vertical": 0.102661,
+          "maxDtMs": 20.833334,
+          "simSec": 2.5,
+          "longFrames": 0,
+          "accel": 10.433917,
+          "maxVertical": 2.093681,
+          "positionJitter": 0.001202,
+          "studs": -49.998291,
+          "maxStuds": 50.007904,
+          "maxRopeStretch": 0,
+          "wallSec": 2.500614,
+          "sideDrift": 0.091391,
+          "rider": 0.135646,
+          "lateral": 0.088659,
+          "p95": 0.127954,
+          "maxSide": 1.183388,
+          "deltaV": 0.173899,
+          "roll": 0.508464,
+          "wheelVertical": 0.07665,
+          "wheelRise": 0.023122
+        },
+        "rig": {
+          "mass": 805834.9537353516,
+          "cars": 7,
+          "riders": 14,
+          "axles": 30,
+          "roots": 51,
+          "wheels": 60,
+          "links": 14
+        }
+      }
+    ],
+    "screenother": [
+      {
+        "cleaned": true,
+        "tune": {
+          "wheels": 76,
+          "moved": 0,
+          "massError": 0,
+          "trucks": 18
+        },
+        "test": {
+          "id": "stock-029",
+          "seconds": 2.5,
+          "idle": 0,
+          "detail": true
+        },
+        "roll": {
+          "pitch": 0.148684,
+          "endSpeed": -20.000067,
+          "wheelDrop": 0.039082,
+          "minStuds": 49.994263,
+          "frames": 145,
+          "byCar": {
+            "Modingdong": 0.069232,
+            "SRC \"Walnut Hollow\" Coach Car w/ regen": 0.208759,
+            "SRC \"Henry K Long\" Lounge/Dining Car w/ regen": 0.255003,
+            "squarian": 0.250524,
+            "Philadelphia & Reading \"Susquehanna\" Coach Car w/ regen": 0.099329,
+            "SRC \"Hello Dolly\" Open Air Observation Car + Regen": 0.162215,
+            "Model": 0.271968,
+            "SRC \"Valley View\" Open Air Car w/ regen": 0.131277
+          },
+          "vertical": 0.127882,
+          "maxDtMs": 50.000004,
+          "simSec": 2.5,
+          "longFrames": 5,
+          "accel": 8.729448,
+          "maxStuds": 50.024475,
+          "maxVertical": 2.04923,
+          "positionJitter": 0.001543,
+          "studs": -50.024475,
+          "maxRopeStretch": 0,
+          "sideDrift": 0.340258,
+          "wallSec": 2.499712,
+          "maxSide": 1.233885,
+          "rider": 0.165479,
+          "lateral": 0.105022,
+          "coupledRopes": 0,
+          "deltaV": 0.184566,
+          "p95": 0.257508,
+          "wheelVertical": 0.143055,
+          "roll": 0.550595,
+          "wheelRise": 0.031914
+        },
+        "rig": {
+          "mass": 1030456.8022766113,
+          "cars": 9,
+          "riders": 18,
+          "axles": 38,
+          "roots": 65,
+          "wheels": 76,
+          "links": 18
+        }
+      },
+      {
+        "cleaned": true,
+        "tune": {
+          "wheels": 76,
+          "moved": 20552.20149230957,
+          "massError": 0.0018463134765625,
+          "trucks": 18
+        },
+        "test": {
+          "share": 0.03,
+          "seconds": 2.5,
+          "idle": 0,
+          "rebound": true,
+          "id": "stock-029",
+          "detail": true
+        },
+        "roll": {
+          "pitch": 0.093062,
+          "endSpeed": -19.9998,
+          "wheelDrop": 0.042181,
+          "minStuds": 49.992462,
+          "frames": 145,
+          "byCar": {
+            "Modingdong": 0.07045,
+            "SRC \"Walnut Hollow\" Coach Car w/ regen": 0.172701,
+            "SRC \"Henry K Long\" Lounge/Dining Car w/ regen": 0.181289,
+            "squarian": 0.039086,
+            "Philadelphia & Reading \"Susquehanna\" Coach Car w/ regen": 0.042379,
+            "SRC \"Hello Dolly\" Open Air Observation Car + Regen": 0.176429,
+            "Model": 0.145851,
+            "SRC \"Valley View\" Open Air Car w/ regen": 0.115579
+          },
+          "vertical": 0.070914,
+          "maxDtMs": 62.5,
+          "simSec": 2.5,
+          "longFrames": 2,
+          "accel": 6.824528,
+          "maxStuds": 50.013687,
+          "maxVertical": 1.579538,
+          "positionJitter": 0.000781,
+          "studs": -49.996826,
+          "maxRopeStretch": 0,
+          "sideDrift": 0.293907,
+          "wallSec": 2.499644,
+          "maxSide": 0.619591,
+          "rider": 0.103225,
+          "lateral": 0.075011,
+          "coupledRopes": 0,
+          "deltaV": 0.114701,
+          "p95": 0.186812,
+          "wheelVertical": 0.075558,
+          "roll": 0.271426,
+          "wheelRise": 0.021369
+        },
+        "rig": {
+          "mass": 1030456.8051757812,
+          "cars": 9,
+          "riders": 18,
+          "axles": 38,
+          "roots": 65,
+          "wheels": 76,
+          "links": 18
+        }
+      },
+      {
+        "test": {
+          "id": "stock-019",
+          "seconds": 2.5,
+          "idle": 0,
+          "detail": true
+        },
+        "error": "AssistantCommand:117: assertion failed!",
+        "tune": {
+          "wheels": 40,
+          "moved": 0,
+          "massError": 0,
+          "trucks": 10
+        },
+        "cleaned": true
+      }
+    ],
+    "flatinspect": [
+      {
+        "test": {
+          "id": "stock-019"
+        },
+        "error": "AssistantCommand:119: {\"counts\":{\"mass\":1205761.26953125,\"cars\":5,\"riders\":5,\"axles\":10,\"roots\":15,\"wheels\":40,\"links\":10},\"roots\":[[\"Part\",\"Collider\",27017,12],[\"Part\",\"Collider\",27017,12],[\"Part\",\"Collider\",27017,12],[\"Part\",\"Collider\",27017,12],[\"Part\",\"Collider\",27017,12],[\"Part\",\"Collider\",27017,12],[\"Part\",\"Collider\",27017,12],[\"Part\",\"Collider\",27017,12],[\"Part\",\"Collider\",27017,12],[\"Part\",\"Collider\",27017,12]]}",
+        "tune": {
+          "wheels": 40,
+          "moved": 0,
+          "massError": 0,
+          "trucks": 10
+        },
+        "cleaned": true
+      }
+    ],
+    "fcontrol": [
+      {
+        "cleaned": true,
+        "tune": {
+          "wheels": 40,
+          "moved": 0,
+          "massError": 0,
+          "trucks": 10
+        },
+        "test": {
+          "seconds": 2.5,
+          "idle": 0.6,
+          "id": "stock-019",
+          "settle": 1.5,
+          "detail": true
+        },
+        "roll": {
+          "pitch": 1.409451,
+          "endSpeed": -20,
+          "wheelDrop": 0.029628,
+          "minStuds": 50.067749,
+          "frames": 150,
+          "byCar": {
+            "1937 Built 52 Foot Bethlehem Steel Flatcar": 1.390171
+          },
+          "vertical": 1.0894,
+          "maxDtMs": 16.666668,
+          "simSec": 2.5,
+          "longFrames": 0,
+          "accel": 26.323789,
+          "maxStuds": 50.08429,
+          "maxVertical": 2.105365,
+          "positionJitter": 0.003172,
+          "studs": -50.071167,
+          "maxRopeStretch": 0,
+          "sideDrift": 0.269096,
+          "wallSec": 2.500389,
+          "maxSide": 1.18306,
+          "rider": 1.11198,
+          "lateral": 0.222952,
+          "coupledRopes": 0,
+          "deltaV": 0.43873,
+          "p95": 1.458197,
+          "wheelVertical": 1.263178,
+          "roll": 2.29341,
+          "wheelRise": 0.018444
+        },
+        "idle": {
+          "pitch": 0,
+          "endSpeed": 0,
+          "wheelDrop": 0,
+          "minStuds": 0,
+          "frames": 36,
+          "byCar": {
+            "1937 Built 52 Foot Bethlehem Steel Flatcar": 0
+          },
+          "vertical": 0,
+          "maxDtMs": 16.666668,
+          "simSec": 0.6,
+          "longFrames": 0,
+          "accel": 0,
+          "maxStuds": 0,
+          "maxVertical": 0,
+          "positionJitter": 0,
+          "studs": 0,
+          "maxRopeStretch": 0,
+          "sideDrift": 0,
+          "wallSec": 0.59891,
+          "maxSide": 0,
+          "rider": 0,
+          "lateral": 0,
+          "coupledRopes": 0,
+          "deltaV": 0,
+          "p95": 0,
+          "wheelVertical": 0,
+          "roll": 0,
+          "wheelRise": 0
+        },
+        "rig": {
+          "mass": 1205761.26953125,
+          "cars": 5,
+          "riders": 5,
+          "axles": 10,
+          "roots": 15,
+          "wheels": 40,
+          "links": 10
+        }
+      },
+      {
+        "cleaned": true,
+        "tune": {
+          "wheels": 40,
+          "moved": 0,
+          "massError": 0,
+          "trucks": 10
+        },
+        "test": {
+          "seconds": 2.5,
+          "idle": 0.6,
+          "rebound": true,
+          "id": "stock-019",
+          "settle": 1.5,
+          "detail": true
+        },
+        "roll": {
+          "pitch": 1.59,
+          "endSpeed": -19.996687,
+          "wheelDrop": 0.029591,
+          "minStuds": 50.066162,
+          "frames": 150,
+          "byCar": {
+            "1937 Built 52 Foot Bethlehem Steel Flatcar": 1.252577
+          },
+          "vertical": 0.85921,
+          "maxDtMs": 16.666668,
+          "simSec": 2.5,
+          "longFrames": 0,
+          "accel": 35.378274,
+          "maxStuds": 50.080322,
+          "maxVertical": 2.079848,
+          "positionJitter": 0.004234,
+          "studs": -50.069702,
+          "maxRopeStretch": 0,
+          "sideDrift": 0.225273,
+          "wallSec": 2.499299,
+          "maxSide": 0.890563,
+          "rider": 0.903178,
+          "lateral": 0.278371,
+          "coupledRopes": 0,
+          "deltaV": 0.589638,
+          "p95": 1.508958,
+          "wheelVertical": 1.121901,
+          "roll": 6.275056,
+          "wheelRise": 0.031298
+        },
+        "idle": {
+          "pitch": 0,
+          "endSpeed": 0,
+          "wheelDrop": 0,
+          "minStuds": 0,
+          "frames": 36,
+          "byCar": {
+            "1937 Built 52 Foot Bethlehem Steel Flatcar": 0
+          },
+          "vertical": 0,
+          "maxDtMs": 16.666668,
+          "simSec": 0.6,
+          "longFrames": 0,
+          "accel": 0,
+          "maxStuds": 0,
+          "maxVertical": 0,
+          "positionJitter": 0,
+          "studs": 0,
+          "maxRopeStretch": 0,
+          "sideDrift": 0,
+          "wallSec": 0.59992,
+          "maxSide": 0,
+          "rider": 0,
+          "lateral": 0,
+          "coupledRopes": 0,
+          "deltaV": 0,
+          "p95": 0,
+          "wheelVertical": 0,
+          "roll": 0,
+          "wheelRise": 0
+        },
+        "rig": {
+          "mass": 1205761.26953125,
+          "cars": 5,
+          "riders": 5,
+          "axles": 10,
+          "roots": 15,
+          "wheels": 40,
+          "links": 10
+        }
+      },
+      {
+        "cleaned": true,
+        "tune": {
+          "wheels": 24,
+          "moved": 0,
+          "massError": 0,
+          "trucks": 6
+        },
+        "test": {
+          "seconds": 2.5,
+          "idle": 0.6,
+          "id": "stock-028",
+          "settle": 1.5,
+          "detail": true
+        },
+        "roll": {
+          "pitch": 3.377033,
+          "endSpeed": -19.997084,
+          "wheelDrop": 0.310585,
+          "minStuds": 49.218933,
+          "frames": 150,
+          "byCar": {
+            "Model": 3.063406
+          },
+          "vertical": 2.098379,
+          "maxDtMs": 20.833334,
+          "simSec": 2.5,
+          "longFrames": 0,
+          "accel": 136.567198,
+          "maxStuds": 49.739868,
+          "maxVertical": 10.377275,
+          "positionJitter": 0.048682,
+          "studs": -49.218933,
+          "maxRopeStretch": 0,
+          "sideDrift": 1.160046,
+          "wallSec": 2.499844,
+          "maxSide": 5.065984,
+          "rider": 2.522597,
+          "lateral": 1.400107,
+          "coupledRopes": 0,
+          "deltaV": 2.271841,
+          "p95": 4.865771,
+          "wheelVertical": 2.702356,
+          "roll": 6.763972,
+          "wheelRise": 0.88603
+        },
+        "idle": {
+          "pitch": 0,
+          "endSpeed": 0,
+          "wheelDrop": 0,
+          "minStuds": 0,
+          "frames": 36,
+          "byCar": {
+            "Model": 0
+          },
+          "vertical": 0,
+          "maxDtMs": 16.666668,
+          "simSec": 0.6,
+          "longFrames": 0,
+          "accel": 0,
+          "maxStuds": 0,
+          "maxVertical": 0,
+          "positionJitter": 0,
+          "studs": 0,
+          "maxRopeStretch": 0,
+          "sideDrift": 0,
+          "wallSec": 0.600433,
+          "maxSide": 0,
+          "rider": 0,
+          "lateral": 0,
+          "coupledRopes": 0,
+          "deltaV": 0,
+          "p95": 0,
+          "wheelVertical": 0,
+          "roll": 0,
+          "wheelRise": 0
+        },
+        "rig": {
+          "mass": 277692.95068359375,
+          "cars": 3,
+          "riders": 3,
+          "axles": 6,
+          "roots": 9,
+          "wheels": 24,
+          "links": 6
+        }
+      },
+      {
+        "cleaned": true,
+        "tune": {
+          "wheels": 24,
+          "moved": 0,
+          "massError": 0,
+          "trucks": 6
+        },
+        "test": {
+          "seconds": 2.5,
+          "idle": 0.6,
+          "rebound": true,
+          "id": "stock-028",
+          "settle": 1.5,
+          "detail": true
+        },
+        "roll": {
+          "pitch": 2.435799,
+          "endSpeed": -19.997253,
+          "wheelDrop": 0.263539,
+          "minStuds": 49.781738,
+          "frames": 150,
+          "byCar": {
+            "Model": 2.28812
+          },
+          "vertical": 1.406228,
+          "maxDtMs": 16.666668,
+          "simSec": 2.5,
+          "longFrames": 0,
+          "accel": 97.50692,
+          "maxStuds": 50.05719,
+          "maxVertical": 6.567554,
+          "positionJitter": 0.04694,
+          "studs": -50.05719,
+          "maxRopeStretch": 0,
+          "sideDrift": 1.894798,
+          "wallSec": 2.499423,
+          "maxSide": 4.908262,
+          "rider": 1.817275,
+          "lateral": 1.151092,
+          "coupledRopes": 0,
+          "deltaV": 1.625115,
+          "p95": 3.484922,
+          "wheelVertical": 1.858115,
+          "roll": 7.207265,
+          "wheelRise": 0.340191
+        },
+        "idle": {
+          "pitch": 0.000311,
+          "endSpeed": 0,
+          "wheelDrop": 0,
+          "minStuds": 0,
+          "frames": 36,
+          "byCar": {
+            "Model": 0.024807
+          },
+          "vertical": 0.018872,
+          "maxDtMs": 16.666668,
+          "simSec": 0.6,
+          "longFrames": 0,
+          "accel": 0.626727,
+          "maxStuds": 0.000122,
+          "maxVertical": 0.05145,
+          "positionJitter": 0.000012,
+          "studs": -0.000122,
+          "maxRopeStretch": 0,
+          "sideDrift": 0.000984,
+          "wallSec": 0.600491,
+          "maxSide": 0.049967,
+          "rider": 0.024786,
+          "lateral": 0.016068,
+          "coupledRopes": 0,
+          "deltaV": 0.010445,
+          "p95": 0.068839,
+          "wheelVertical": 0.01727,
+          "roll": 0.076573,
+          "wheelRise": 0
+        },
+        "rig": {
+          "mass": 277692.95068359375,
+          "cars": 3,
+          "riders": 3,
+          "axles": 6,
+          "roots": 9,
+          "wheels": 24,
+          "links": 6
+        }
+      }
+    ],
+    "val30": [
+      {
+        "cleaned": true,
+        "tune": {
+          "wheels": 60,
+          "moved": 17488.915145874023,
+          "massError": 0.0030364990234375,
+          "trucks": 14
+        },
+        "test": {
+          "share": 0.03,
+          "seconds": 2,
+          "idle": 0.75,
+          "rebound": true,
+          "id": "stock-026",
+          "speed": -30,
+          "settle": 1.75
+        },
+        "roll": {
+          "pitch": 0.096944,
+          "endSpeed": -29.999969,
+          "wheelDrop": 0.020425,
+          "minStuds": 59.992249,
+          "frames": 120,
+          "vertical": 0.093443,
+          "maxDtMs": 16.666668,
+          "simSec": 2,
+          "longFrames": 0,
+          "accel": 10.98033,
+          "maxStuds": 60.005524,
+          "maxVertical": 1.652745,
+          "positionJitter": 0.001179,
+          "studs": -59.999115,
+          "maxRopeStretch": 0,
+          "sideDrift": 0.109463,
+          "wallSec": 1.999678,
+          "maxSide": 0.990784,
+          "rider": 0.123647,
+          "lateral": 0.080975,
+          "coupledRopes": 0,
+          "deltaV": 0.183006,
+          "p95": 0.158793,
+          "wheelVertical": 0.071994,
+          "roll": 0.476862,
+          "wheelRise": 0.017519
+        },
+        "idle": {
+          "pitch": 0,
+          "endSpeed": 0,
+          "wheelDrop": 0,
+          "minStuds": 0,
+          "frames": 45,
+          "vertical": 0,
+          "maxDtMs": 16.666668,
+          "simSec": 0.75,
+          "longFrames": 0,
+          "accel": 0,
+          "maxStuds": 0,
+          "maxVertical": 0,
+          "positionJitter": 0,
+          "studs": 0,
+          "maxRopeStretch": 0,
+          "sideDrift": 0,
+          "wallSec": 0.750056,
+          "maxSide": 0,
+          "rider": 0,
+          "lateral": 0,
+          "coupledRopes": 0,
+          "deltaV": 0,
+          "p95": 0,
+          "wheelVertical": 0,
+          "roll": 0,
+          "wheelRise": 0
+        },
+        "rig": {
+          "mass": 805834.9537353516,
+          "cars": 7,
+          "riders": 14,
+          "axles": 30,
+          "roots": 51,
+          "wheels": 60,
+          "links": 14
+        }
+      },
+      {
+        "cleaned": true,
+        "tune": {
+          "wheels": 60,
+          "moved": 0,
+          "massError": 0,
+          "trucks": 14
+        },
+        "test": {
+          "seconds": 2,
+          "idle": 0.75,
+          "id": "stock-026",
+          "speed": -30,
+          "settle": 1.75
+        },
+        "roll": {
+          "pitch": 0.088169,
+          "endSpeed": -29.99918,
+          "wheelDrop": 0.01543,
+          "minStuds": 59.98465,
+          "frames": 120,
+          "vertical": 0.139118,
+          "maxDtMs": 20.833334,
+          "simSec": 2,
+          "longFrames": 0,
+          "accel": 8.132807,
+          "maxStuds": 60.00827,
+          "maxVertical": 0.955729,
+          "positionJitter": 0.001019,
+          "studs": -59.99884,
+          "maxRopeStretch": 0,
+          "sideDrift": 0.159092,
+          "wallSec": 2.000283,
+          "maxSide": 0.920808,
+          "rider": 0.17151,
+          "lateral": 0.100308,
+          "coupledRopes": 0,
+          "deltaV": 0.136917,
+          "p95": 0.318803,
+          "wheelVertical": 0.170307,
+          "roll": 0.541094,
+          "wheelRise": 0.021381
+        },
+        "idle": {
+          "pitch": 0,
+          "endSpeed": 0,
+          "wheelDrop": 0,
+          "minStuds": 0,
+          "frames": 45,
+          "vertical": 0,
+          "maxDtMs": 20.833334,
+          "simSec": 0.75,
+          "longFrames": 0,
+          "accel": 0,
+          "maxStuds": 0,
+          "maxVertical": 0,
+          "positionJitter": 0,
+          "studs": 0,
+          "maxRopeStretch": 0,
+          "sideDrift": 0,
+          "wallSec": 0.750153,
+          "maxSide": 0,
+          "rider": 0,
+          "lateral": 0,
+          "coupledRopes": 0,
+          "deltaV": 0,
+          "p95": 0,
+          "wheelVertical": 0,
+          "roll": 0,
+          "wheelRise": 0
+        },
+        "rig": {
+          "mass": 805834.9559020996,
+          "cars": 7,
+          "riders": 14,
+          "axles": 30,
+          "roots": 51,
+          "wheels": 60,
+          "links": 14
+        }
+      },
+      {
+        "cleaned": true,
+        "tune": {
+          "wheels": 76,
+          "moved": 20552.20149230957,
+          "massError": 0.0018463134765625,
+          "trucks": 18
+        },
+        "test": {
+          "share": 0.03,
+          "seconds": 2,
+          "idle": 0.75,
+          "rebound": true,
+          "id": "stock-029",
+          "speed": -30,
+          "settle": 1.75
+        },
+        "roll": {
+          "pitch": 0.165167,
+          "endSpeed": -30.000113,
+          "wheelDrop": 0.026223,
+          "minStuds": 59.983917,
+          "frames": 120,
+          "vertical": 0.142584,
+          "maxDtMs": 20.833334,
+          "simSec": 2,
+          "longFrames": 0,
+          "accel": 15.906168,
+          "maxStuds": 60.025871,
+          "maxVertical": 1.514784,
+          "positionJitter": 0.001832,
+          "studs": -59.99585,
+          "maxRopeStretch": 0,
+          "sideDrift": 0.297205,
+          "wallSec": 1.999831,
+          "maxSide": 1.41,
+          "rider": 0.221972,
+          "lateral": 0.170122,
+          "coupledRopes": 0,
+          "deltaV": 0.265041,
+          "p95": 0.448281,
+          "wheelVertical": 0.120331,
+          "roll": 0.644937,
+          "wheelRise": 0.019784
+        },
+        "idle": {
+          "pitch": 0,
+          "endSpeed": 0,
+          "wheelDrop": 0,
+          "minStuds": 0,
+          "frames": 45,
+          "vertical": 0,
+          "maxDtMs": 16.666668,
+          "simSec": 0.75,
+          "longFrames": 0,
+          "accel": 0,
+          "maxStuds": 0,
+          "maxVertical": 0,
+          "positionJitter": 0,
+          "studs": 0,
+          "maxRopeStretch": 0,
+          "sideDrift": 0,
+          "wallSec": 0.750035,
+          "maxSide": 0,
+          "rider": 0,
+          "lateral": 0,
+          "coupledRopes": 0,
+          "deltaV": 0,
+          "p95": 0,
+          "wheelVertical": 0,
+          "roll": 0,
+          "wheelRise": 0
+        },
+        "rig": {
+          "mass": 1030456.8051757812,
+          "cars": 9,
+          "riders": 18,
+          "axles": 38,
+          "roots": 65,
+          "wheels": 76,
+          "links": 18
+        }
+      },
+      {
+        "cleaned": true,
+        "tune": {
+          "wheels": 76,
+          "moved": 0,
+          "massError": 0,
+          "trucks": 18
+        },
+        "test": {
+          "seconds": 2,
+          "idle": 0.75,
+          "id": "stock-029",
+          "speed": -30,
+          "settle": 1.75
+        },
+        "roll": {
+          "pitch": 1.556466,
+          "endSpeed": -30.000008,
+          "wheelDrop": 0.046267,
+          "minStuds": 59.982147,
+          "frames": 120,
+          "vertical": 1.171827,
+          "maxDtMs": 20.833334,
+          "simSec": 2,
+          "longFrames": 0,
+          "accel": 69.092068,
+          "maxStuds": 60.022369,
+          "maxVertical": 8.068016,
+          "positionJitter": 0.009632,
+          "studs": -60.022369,
+          "maxRopeStretch": 0,
+          "sideDrift": 0.397884,
+          "wallSec": 1.999053,
+          "maxSide": 3.977224,
+          "rider": 1.239787,
+          "lateral": 0.404839,
+          "coupledRopes": 0,
+          "deltaV": 1.157113,
+          "p95": 3.1569,
+          "wheelVertical": 0.760191,
+          "roll": 2.332749,
+          "wheelRise": 0.167464
+        },
+        "idle": {
+          "pitch": 0.105793,
+          "endSpeed": -0.004548,
+          "wheelDrop": 0.038316,
+          "minStuds": 0,
+          "frames": 45,
+          "vertical": 0.126734,
+          "maxDtMs": 20.833334,
+          "simSec": 0.75,
+          "longFrames": 0,
+          "accel": 7.042056,
+          "maxStuds": 0.002228,
+          "maxVertical": 1.601841,
+          "positionJitter": 0.000912,
+          "studs": -0.002228,
+          "maxRopeStretch": 0,
+          "sideDrift": 0.022837,
+          "wallSec": 0.748909,
+          "maxSide": 0.775753,
+          "rider": 0.14307,
+          "lateral": 0.06639,
+          "coupledRopes": 0,
+          "deltaV": 0.115249,
+          "p95": 0.126554,
+          "wheelVertical": 0.063658,
+          "roll": 0.322626,
+          "wheelRise": 0.054724
+        },
+        "rig": {
+          "mass": 1030456.8022766113,
+          "cars": 9,
+          "riders": 18,
+          "axles": 38,
+          "roots": 65,
+          "wheels": 76,
+          "links": 18
+        }
+      },
+      {
+        "cleaned": true,
+        "tune": {
+          "wheels": 48,
+          "moved": 13345.58560180664,
+          "massError": 0.000762939453125,
+          "trucks": 10
+        },
+        "test": {
+          "share": 0.03,
+          "seconds": 2,
+          "idle": 0.75,
+          "rebound": true,
+          "id": "stock-056",
+          "speed": -30,
+          "settle": 1.75
+        },
+        "roll": {
+          "pitch": 0.256999,
+          "endSpeed": -30.007925,
+          "wheelDrop": 0.012069,
+          "minStuds": 59.99295,
+          "frames": 120,
+          "vertical": 0.262264,
+          "maxDtMs": 20.833334,
+          "simSec": 2,
+          "longFrames": 0,
+          "accel": 28.715673,
+          "maxStuds": 60.003632,
+          "maxVertical": 1.494949,
+          "positionJitter": 0.002811,
+          "studs": -59.99295,
+          "maxRopeStretch": 0,
+          "sideDrift": 0.134909,
+          "wallSec": 2.000547,
+          "maxSide": 1.250552,
+          "rider": 0.342893,
+          "lateral": 0.220891,
+          "coupledRopes": 0,
+          "deltaV": 0.478405,
+          "p95": 0.756891,
+          "wheelVertical": 0.205451,
+          "roll": 1.79837,
+          "wheelRise": 0.021997
+        },
+        "idle": {
+          "pitch": 0,
+          "endSpeed": 0,
+          "wheelDrop": 0,
+          "minStuds": 0,
+          "frames": 45,
+          "vertical": 0,
+          "maxDtMs": 20.833334,
+          "simSec": 0.75,
+          "longFrames": 0,
+          "accel": 0,
+          "maxStuds": 0,
+          "maxVertical": 0,
+          "positionJitter": 0,
+          "studs": 0,
+          "maxRopeStretch": 0,
+          "sideDrift": 0,
+          "wallSec": 0.749341,
+          "maxSide": 0,
+          "rider": 0,
+          "lateral": 0,
+          "coupledRopes": 0,
+          "deltaV": 0,
+          "p95": 0,
+          "wheelVertical": 0,
+          "roll": 0,
+          "wheelRise": 0
+        },
+        "rig": {
+          "mass": 612615.3515625,
+          "cars": 5,
+          "riders": 6,
+          "axles": 24,
+          "roots": 39,
+          "wheels": 48,
+          "links": 10
+        }
+      },
+      {
+        "cleaned": true,
+        "tune": {
+          "wheels": 48,
+          "moved": 0,
+          "massError": 0,
+          "trucks": 10
+        },
+        "test": {
+          "seconds": 2,
+          "idle": 0.75,
+          "id": "stock-056",
+          "speed": -30,
+          "settle": 1.75
+        },
+        "roll": {
+          "pitch": 2.33992,
+          "endSpeed": -29.99494,
+          "wheelDrop": 0.052202,
+          "minStuds": 59.992126,
+          "frames": 120,
+          "vertical": 0.727906,
+          "maxDtMs": 20.833334,
+          "simSec": 2,
+          "longFrames": 0,
+          "accel": 39.65657,
+          "maxStuds": 60.011993,
+          "maxVertical": 3.009602,
+          "positionJitter": 0.006713,
+          "studs": -59.992126,
+          "maxRopeStretch": 0,
+          "sideDrift": 0.148163,
+          "wallSec": 1.99965,
+          "maxSide": 2.57119,
+          "rider": 0.802311,
+          "lateral": 0.337425,
+          "coupledRopes": 0,
+          "deltaV": 0.665616,
+          "p95": 1.930307,
+          "wheelVertical": 0.924038,
+          "roll": 2.928166,
+          "wheelRise": 0.113365
+        },
+        "idle": {
+          "pitch": 0,
+          "endSpeed": 0,
+          "wheelDrop": 0,
+          "minStuds": 0,
+          "frames": 45,
+          "vertical": 0,
+          "maxDtMs": 20.833334,
+          "simSec": 0.75,
+          "longFrames": 0,
+          "accel": 0,
+          "maxStuds": 0,
+          "maxVertical": 0,
+          "positionJitter": 0,
+          "studs": 0,
+          "maxRopeStretch": 0,
+          "sideDrift": 0,
+          "wallSec": 0.749706,
+          "maxSide": 0,
+          "rider": 0,
+          "lateral": 0,
+          "coupledRopes": 0,
+          "deltaV": 0,
+          "p95": 0,
+          "wheelVertical": 0,
+          "roll": 0,
+          "wheelRise": 0
+        },
+        "rig": {
+          "mass": 612615.3510742188,
+          "cars": 5,
+          "riders": 6,
+          "axles": 24,
+          "roots": 39,
+          "wheels": 48,
+          "links": 10
+        }
+      }
+    ],
+    "flower": [
+      {
+        "cleaned": true,
+        "tune": {
+          "wheels": 24,
+          "moved": 16858.5322265625,
+          "massError": 0.0087890625,
+          "trucks": 6
+        },
+        "test": {
+          "seconds": 2.5,
+          "idle": 0.5,
+          "id": "stock-028",
+          "settle": 1.5,
+          "lower": 0.1
+        },
+        "roll": {
+          "pitch": 4.933194,
+          "endSpeed": -19.995451,
+          "wheelDrop": 0.161586,
+          "minStuds": 49.94043,
+          "frames": 150,
+          "vertical": 1.673799,
+          "maxDtMs": 20.833334,
+          "simSec": 2.504167,
+          "longFrames": 0,
+          "accel": 52.320872,
+          "maxStuds": 49.960327,
+          "maxVertical": 2.982895,
+          "positionJitter": 0.020323,
+          "studs": -49.941406,
+          "maxRopeStretch": 0,
+          "sideDrift": 0.099335,
+          "wallSec": 2.499938,
+          "maxSide": 1.000947,
+          "rider": 1.688479,
+          "lateral": 0.222173,
+          "coupledRopes": 0,
+          "deltaV": 0.883947,
+          "p95": 1.841753,
+          "wheelVertical": 3.063503,
+          "roll": 1.718407,
+          "wheelRise": 0.077196
+        },
+        "idle": {
+          "pitch": 0,
+          "endSpeed": 0,
+          "wheelDrop": 0,
+          "minStuds": 0,
+          "frames": 31,
+          "vertical": 0,
+          "maxDtMs": 20.833334,
+          "simSec": 0.516667,
+          "longFrames": 0,
+          "accel": 0,
+          "maxStuds": 0,
+          "maxVertical": 0,
+          "positionJitter": 0,
+          "studs": 0,
+          "maxRopeStretch": 0,
+          "sideDrift": 0,
+          "wallSec": 0.517019,
+          "maxSide": 0,
+          "rider": 0,
+          "lateral": 0,
+          "coupledRopes": 0,
+          "deltaV": 0,
+          "p95": 0,
+          "wheelVertical": 0,
+          "roll": 0,
+          "wheelRise": 0
+        },
+        "rig": {
+          "mass": 277692.95947265625,
+          "cars": 3,
+          "riders": 3,
+          "axles": 6,
+          "roots": 9,
+          "wheels": 24,
+          "links": 6
+        }
+      },
+      {
+        "cleaned": true,
+        "tune": {
+          "wheels": 24,
+          "moved": 33717.05859375,
+          "massError": 0,
+          "trucks": 6
+        },
+        "test": {
+          "seconds": 2.5,
+          "idle": 0.5,
+          "id": "stock-028",
+          "settle": 1.5,
+          "lower": 0.2
+        },
+        "roll": {
+          "pitch": 0.134506,
+          "endSpeed": -20,
+          "wheelDrop": 0.116653,
+          "minStuds": 49.995361,
+          "frames": 145,
+          "vertical": 1.911847,
+          "maxDtMs": 66.66667,
+          "simSec": 2.504167,
+          "longFrames": 2,
+          "accel": 190.512244,
+          "maxStuds": 50.003418,
+          "maxVertical": 3.034898,
+          "positionJitter": 0.045619,
+          "studs": -49.995361,
+          "maxRopeStretch": 0,
+          "sideDrift": 0.070938,
+          "wallSec": 2.532809,
+          "maxSide": 0.580012,
+          "rider": 1.920174,
+          "lateral": 0.17863,
+          "coupledRopes": 0,
+          "deltaV": 3.178766,
+          "p95": 2.658165,
+          "wheelVertical": 1.916073,
+          "roll": 0.706458,
+          "wheelRise": 0.052437
+        },
+        "idle": {
+          "pitch": 0,
+          "endSpeed": 0,
+          "wheelDrop": 0,
+          "minStuds": 0,
+          "frames": 30,
+          "vertical": 0,
+          "maxDtMs": 20.833334,
+          "simSec": 0.504167,
+          "longFrames": 0,
+          "accel": 0,
+          "maxStuds": 0,
+          "maxVertical": 0,
+          "positionJitter": 0,
+          "studs": 0,
+          "maxRopeStretch": 0,
+          "sideDrift": 0,
+          "wallSec": 0.49974,
+          "maxSide": 0,
+          "rider": 0,
+          "lateral": 0,
+          "coupledRopes": 0,
+          "deltaV": 0,
+          "p95": 0,
+          "wheelVertical": 0,
+          "roll": 0,
+          "wheelRise": 0
+        },
+        "rig": {
+          "mass": 277692.9609375,
+          "cars": 3,
+          "riders": 3,
+          "axles": 6,
+          "roots": 9,
+          "wheels": 24,
+          "links": 6
+        }
+      },
+      {
+        "cleaned": true,
+        "tune": {
+          "wheels": 24,
+          "moved": 59004.85546875,
+          "massError": 0,
+          "trucks": 6
+        },
+        "test": {
+          "seconds": 2.5,
+          "idle": 0.5,
+          "id": "stock-028",
+          "settle": 1.5,
+          "lower": 0.35
+        },
+        "roll": {
+          "pitch": 0.261573,
+          "endSpeed": -19.999523,
+          "wheelDrop": 0.013387,
+          "minStuds": 49.986084,
+          "frames": 150,
+          "vertical": 0.793597,
+          "maxDtMs": 16.666668,
+          "simSec": 2.5,
+          "longFrames": 0,
+          "accel": 8.897574,
+          "maxStuds": 49.996826,
+          "maxVertical": 1.71766,
+          "positionJitter": 0.001449,
+          "studs": -49.996826,
+          "maxRopeStretch": 0,
+          "sideDrift": 0.089905,
+          "wallSec": 2.499808,
+          "maxSide": 0.907319,
+          "rider": 0.806664,
+          "lateral": 0.144606,
+          "coupledRopes": 0,
+          "deltaV": 0.148293,
+          "p95": 1.33846,
+          "wheelVertical": 0.804393,
+          "roll": 0.792639,
+          "wheelRise": 0.016163
+        },
+        "idle": {
+          "pitch": 0,
+          "endSpeed": 0,
+          "wheelDrop": 0,
+          "minStuds": 0,
+          "frames": 30,
+          "vertical": 0,
+          "maxDtMs": 16.666668,
+          "simSec": 0.5,
+          "longFrames": 0,
+          "accel": 0,
+          "maxStuds": 0,
+          "maxVertical": 0,
+          "positionJitter": 0,
+          "studs": 0,
+          "maxRopeStretch": 0,
+          "sideDrift": 0,
+          "wallSec": 0.49903,
+          "maxSide": 0,
+          "rider": 0,
+          "lateral": 0,
+          "coupledRopes": 0,
+          "deltaV": 0,
+          "p95": 0,
+          "wheelVertical": 0,
+          "roll": 0,
+          "wheelRise": 0
+        },
+        "rig": {
+          "mass": 277692.9609375,
+          "cars": 3,
+          "riders": 3,
+          "axles": 6,
+          "roots": 9,
+          "wheels": 24,
+          "links": 6
+        }
+      },
+      {
+        "cleaned": true,
+        "tune": {
+          "wheels": 40,
+          "moved": 69977.88757324219,
+          "massError": 0.0164794921875,
+          "trucks": 10
+        },
+        "test": {
+          "seconds": 2.5,
+          "idle": 0.5,
+          "id": "stock-019",
+          "settle": 1.5,
+          "lower": 0.2
+        },
+        "roll": {
+          "pitch": 0.287462,
+          "endSpeed": -20,
+          "wheelDrop": 0.010629,
+          "minStuds": 49.987793,
+          "frames": 150,
+          "vertical": 1.004147,
+          "maxDtMs": 16.666668,
+          "simSec": 2.5,
+          "longFrames": 0,
+          "accel": 10.150154,
+          "maxStuds": 50.001099,
+          "maxVertical": 2.05028,
+          "positionJitter": 0.001331,
+          "studs": -49.987793,
+          "maxRopeStretch": 0,
+          "sideDrift": 0.212418,
+          "wallSec": 2.499764,
+          "maxSide": 1.036944,
+          "rider": 1.011968,
+          "lateral": 0.125565,
+          "coupledRopes": 0,
+          "deltaV": 0.169169,
+          "p95": 1.39979,
+          "wheelVertical": 1.012656,
+          "roll": 0.818098,
+          "wheelRise": 0.022079
+        },
+        "idle": {
+          "pitch": 0,
+          "endSpeed": 0,
+          "wheelDrop": 0,
+          "minStuds": 0,
+          "frames": 30,
+          "vertical": 0,
+          "maxDtMs": 16.666668,
+          "simSec": 0.5,
+          "longFrames": 0,
+          "accel": 0,
+          "maxStuds": 0,
+          "maxVertical": 0,
+          "positionJitter": 0,
+          "studs": 0,
+          "maxRopeStretch": 0,
+          "sideDrift": 0,
+          "wallSec": 0.499248,
+          "maxSide": 0,
+          "rider": 0,
+          "lateral": 0,
+          "coupledRopes": 0,
+          "deltaV": 0,
+          "p95": 0,
+          "wheelVertical": 0,
+          "roll": 0,
+          "wheelRise": 0
+        },
+        "rig": {
+          "mass": 1205761.31640625,
+          "cars": 5,
+          "riders": 5,
+          "axles": 10,
+          "roots": 15,
+          "wheels": 40,
+          "links": 10
+        }
+      }
+    ],
+    "fval30": [
+      {
+        "cleaned": true,
+        "tune": {
+          "wheels": 40,
+          "moved": 69977.88757324219,
+          "massError": 0.0164794921875,
+          "trucks": 10
+        },
+        "test": {
+          "seconds": 2,
+          "idle": 0.75,
+          "id": "stock-019",
+          "settle": 1.75,
+          "speed": -30,
+          "lower": 0.2
+        },
+        "roll": {
+          "pitch": 0.201617,
+          "endSpeed": -30,
+          "wheelDrop": 0.003387,
+          "minStuds": 59.999512,
+          "frames": 120,
+          "vertical": 1.076837,
+          "maxDtMs": 20.833334,
+          "simSec": 2,
+          "longFrames": 0,
+          "accel": 9.29255,
+          "maxStuds": 60.000122,
+          "maxVertical": 1.43965,
+          "positionJitter": 0.000457,
+          "studs": -60,
+          "maxRopeStretch": 0,
+          "sideDrift": 0.035721,
+          "wallSec": 2.000208,
+          "maxSide": 0.091731,
+          "rider": 1.07708,
+          "lateral": 0.022897,
+          "coupledRopes": 0,
+          "deltaV": 0.154876,
+          "p95": 1.376319,
+          "wheelVertical": 1.080832,
+          "roll": 0.198352,
+          "wheelRise": 0.020052
+        },
+        "idle": {
+          "pitch": 0,
+          "endSpeed": 0,
+          "wheelDrop": 0,
+          "minStuds": 0,
+          "frames": 45,
+          "vertical": 0,
+          "maxDtMs": 16.666668,
+          "simSec": 0.75,
+          "longFrames": 0,
+          "accel": 0,
+          "maxStuds": 0,
+          "maxVertical": 0,
+          "positionJitter": 0,
+          "studs": 0,
+          "maxRopeStretch": 0,
+          "sideDrift": 0,
+          "wallSec": 0.74986,
+          "maxSide": 0,
+          "rider": 0,
+          "lateral": 0,
+          "coupledRopes": 0,
+          "deltaV": 0,
+          "p95": 0,
+          "wheelVertical": 0,
+          "roll": 0,
+          "wheelRise": 0
+        },
+        "rig": {
+          "mass": 1205761.31640625,
+          "cars": 5,
+          "riders": 5,
+          "axles": 10,
+          "roots": 15,
+          "wheels": 40,
+          "links": 10
+        }
+      },
+      {
+        "cleaned": true,
+        "tune": {
+          "wheels": 40,
+          "moved": 0,
+          "massError": 0,
+          "trucks": 10
+        },
+        "test": {
+          "seconds": 2,
+          "idle": 0.75,
+          "id": "stock-019",
+          "speed": -30,
+          "settle": 1.75
+        },
+        "roll": {
+          "pitch": 1.1362,
+          "endSpeed": -29.9988,
+          "wheelDrop": 0.028418,
+          "minStuds": 59.997925,
+          "frames": 120,
+          "vertical": 0.729314,
+          "maxDtMs": 20.833334,
+          "simSec": 2,
+          "longFrames": 0,
+          "accel": 14.548068,
+          "maxStuds": 60.000183,
+          "maxVertical": 2.008775,
+          "positionJitter": 0.001619,
+          "studs": -60,
+          "maxRopeStretch": 0,
+          "sideDrift": 0.301674,
+          "wallSec": 1.999291,
+          "maxSide": 1.357802,
+          "rider": 0.750844,
+          "lateral": 0.178514,
+          "coupledRopes": 0,
+          "deltaV": 0.239904,
+          "p95": 1.430996,
+          "wheelVertical": 0.893701,
+          "roll": 1.009425,
+          "wheelRise": 0.039901
+        },
+        "idle": {
+          "pitch": 0,
+          "endSpeed": 0,
+          "wheelDrop": 0,
+          "minStuds": 0,
+          "frames": 45,
+          "vertical": 0,
+          "maxDtMs": 16.666668,
+          "simSec": 0.75,
+          "longFrames": 0,
+          "accel": 0,
+          "maxStuds": 0,
+          "maxVertical": 0,
+          "positionJitter": 0,
+          "studs": 0,
+          "maxRopeStretch": 0,
+          "sideDrift": 0,
+          "wallSec": 0.749055,
+          "maxSide": 0,
+          "rider": 0,
+          "lateral": 0,
+          "coupledRopes": 0,
+          "deltaV": 0,
+          "p95": 0,
+          "wheelVertical": 0,
+          "roll": 0,
+          "wheelRise": 0
+        },
+        "rig": {
+          "mass": 1205761.26953125,
+          "cars": 5,
+          "riders": 5,
+          "axles": 10,
+          "roots": 15,
+          "wheels": 40,
+          "links": 10
+        }
+      },
+      {
+        "cleaned": true,
+        "tune": {
+          "wheels": 24,
+          "moved": 59004.85546875,
+          "massError": 0,
+          "trucks": 6
+        },
+        "test": {
+          "seconds": 2,
+          "idle": 0.75,
+          "id": "stock-028",
+          "settle": 1.75,
+          "speed": -30,
+          "lower": 0.35
+        },
+        "roll": {
+          "pitch": 0.071223,
+          "endSpeed": -30,
+          "wheelDrop": 0.018783,
+          "minStuds": 59.999268,
+          "frames": 120,
+          "vertical": 1.154971,
+          "maxDtMs": 16.666668,
+          "simSec": 2,
+          "longFrames": 0,
+          "accel": 7.876268,
+          "maxStuds": 60,
+          "maxVertical": 2.166758,
+          "positionJitter": 0.001536,
+          "studs": -59.999817,
+          "maxRopeStretch": 0,
+          "sideDrift": 0.066746,
+          "wallSec": 1.999809,
+          "maxSide": 0.515528,
+          "rider": 1.163914,
+          "lateral": 0.14401,
+          "coupledRopes": 0,
+          "deltaV": 0.131271,
+          "p95": 1.323381,
+          "wheelVertical": 1.159559,
+          "roll": 0.70397,
+          "wheelRise": 0.026446
+        },
+        "idle": {
+          "pitch": 0,
+          "endSpeed": 0,
+          "wheelDrop": 0,
+          "minStuds": 0,
+          "frames": 45,
+          "vertical": 0,
+          "maxDtMs": 16.666668,
+          "simSec": 0.75,
+          "longFrames": 0,
+          "accel": 0,
+          "maxStuds": 0,
+          "maxVertical": 0,
+          "positionJitter": 0,
+          "studs": 0,
+          "maxRopeStretch": 0,
+          "sideDrift": 0,
+          "wallSec": 0.75045,
+          "maxSide": 0,
+          "rider": 0,
+          "lateral": 0,
+          "coupledRopes": 0,
+          "deltaV": 0,
+          "p95": 0,
+          "wheelVertical": 0,
+          "roll": 0,
+          "wheelRise": 0
+        },
+        "rig": {
+          "mass": 277692.9609375,
+          "cars": 3,
+          "riders": 3,
+          "axles": 6,
+          "roots": 9,
+          "wheels": 24,
+          "links": 6
+        }
+      },
+      {
+        "cleaned": true,
+        "tune": {
+          "wheels": 24,
+          "moved": 0,
+          "massError": 0,
+          "trucks": 6
+        },
+        "test": {
+          "seconds": 2,
+          "idle": 0.75,
+          "id": "stock-028",
+          "speed": -30,
+          "settle": 1.75
+        },
+        "roll": {
+          "pitch": 3.763222,
+          "endSpeed": -29.991581,
+          "wheelDrop": 0.172224,
+          "minStuds": 59.811279,
+          "frames": 120,
+          "vertical": 2.02486,
+          "maxDtMs": 20.833334,
+          "simSec": 2.004167,
+          "longFrames": 0,
+          "accel": 143.750908,
+          "maxStuds": 59.967407,
+          "maxVertical": 5.899244,
+          "positionJitter": 0.061256,
+          "studs": -59.967407,
+          "maxRopeStretch": 0,
+          "sideDrift": 0.204643,
+          "wallSec": 2.000514,
+          "maxSide": 1.57993,
+          "rider": 2.056667,
+          "lateral": 0.360304,
+          "coupledRopes": 0,
+          "deltaV": 2.380938,
+          "p95": 3.026265,
+          "wheelVertical": 2.814676,
+          "roll": 2.307529,
+          "wheelRise": 0.292737
+        },
+        "idle": {
+          "pitch": 0.001271,
+          "endSpeed": 0,
+          "wheelDrop": 0.000983,
+          "minStuds": 0,
+          "frames": 45,
+          "vertical": 0.038403,
+          "maxDtMs": 20.833334,
+          "simSec": 0.75,
+          "longFrames": 0,
+          "accel": 0.545361,
+          "maxStuds": 0,
+          "maxVertical": 0.053173,
+          "positionJitter": 0.000107,
+          "studs": 0,
+          "maxRopeStretch": 0,
+          "sideDrift": 0.006596,
+          "wallSec": 0.749505,
+          "maxSide": 0.073052,
+          "rider": 0.051059,
+          "lateral": 0.033648,
+          "coupledRopes": 0,
+          "deltaV": 0.009077,
+          "p95": 0.086214,
+          "wheelVertical": 0.036533,
+          "roll": 0.129752,
+          "wheelRise": 0.002562
+        },
+        "rig": {
+          "mass": 277692.95068359375,
+          "cars": 3,
+          "riders": 3,
+          "axles": 6,
+          "roots": 9,
+          "wheels": 24,
+          "links": 6
+        }
+      }
+    ],
+    "smoke": [
+      {
+        "cleaned": true,
+        "tune": {
+          "wheels": 60,
+          "moved": 17488.915145874023,
+          "massError": 0.0030364990234375,
+          "trucks": 14
+        },
+        "test": {
+          "seconds": 0.4,
+          "idle": 0,
+          "id": "stock-026",
+          "release": true,
+          "settle": 0.5
+        },
+        "roll": {
+          "pitch": 0.024611,
+          "endSpeed": -19.999907,
+          "wheelDrop": 0.013047,
+          "minStuds": 7.998291,
+          "frames": 24,
+          "vertical": 0.053106,
+          "maxDtMs": 16.666668,
+          "simSec": 0.4,
+          "longFrames": 0,
+          "accel": 6.749449,
+          "maxStuds": 8.00116,
+          "maxVertical": 0.521203,
+          "positionJitter": 0.000842,
+          "studs": -7.998291,
+          "maxRopeStretch": 0,
+          "sideDrift": 0.007429,
+          "wallSec": 0.400426,
+          "maxSide": 0.454087,
+          "rider": 0.074518,
+          "lateral": 0.052275,
+          "coupledRopes": 0,
+          "deltaV": 0.112491,
+          "p95": 0.081692,
+          "wheelVertical": 0.064959,
+          "roll": 0.291503,
+          "wheelRise": 0.007563
+        },
+        "rig": {
+          "mass": 805834.9537353516,
+          "cars": 7,
+          "riders": 14,
+          "axles": 30,
+          "roots": 51,
+          "wheels": 60,
+          "links": 14
+        }
+      }
+    ]
+  }
+}

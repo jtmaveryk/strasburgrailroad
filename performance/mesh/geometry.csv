@@ -1,0 +1,178 @@
+ID,Scope,Name,Parts before,Parts after,Unions before,Unions after,At least 99% transparent,"Moving, structural or protected by a rig reference",Contains child objects,"Translucent, glass, neon or custom material",Named component outside the trim list,No usable source surface in the conversion cache,Remaining small pieces with readable surfaces,Collidable (overlaps),New mesh placements,Largest mesh faces
+brickman-1,World,Brickman 44ft Gondola (6.4 Untouched),49,46,28,22,10,0,2,0,10,0,0,14,3,2560
+brickman-2,World,Brickman 44ft Gondola (6.4 Untouched),49,46,28,22,10,0,2,0,10,0,0,14,3,2560
+brickman-3,World,Brickman 44ft Gondola (6.4 Untouched),49,46,28,22,10,0,2,0,10,0,0,14,3,2560
+brickman-4,World,Brickman 44ft Gondola (6.4 Untouched),49,46,28,22,10,0,2,0,10,0,0,14,3,2560
+brickman-5,World,Brickman 44ft Gondola (6.4 Untouched),49,46,28,22,10,0,2,0,10,0,0,14,3,2560
+caboose-01,World,PRR N5B (Needs Logos),16,10,16,8,4,0,0,1,0,0,3,8,2,4978
+caboose-02,World,UP N5B,16,10,16,8,4,0,0,1,0,0,3,8,2,4978
+caboose-03,World,PRR N5B (Needs Logos),16,10,16,8,4,0,0,1,0,0,3,8,2,4978
+caboose-04,World,DRGW N5B (Done),25,10,21,8,3,0,0,1,0,0,4,6,2,4978
+caboose-05,World,Santa Fe N5B,16,10,16,8,4,0,0,1,0,0,3,8,2,4978
+caboose-06,World,Santa Fe N5B,16,10,16,8,4,0,0,1,0,0,3,8,2,4978
+caboose-07,World,PRR N5B (Needs Logos),16,10,16,8,4,0,0,1,0,0,3,8,2,4978
+caboose-08,World,Southern N5B,16,10,16,8,4,0,0,1,0,0,3,8,2,4978
+caboose-09,World,Model,190,85,90,35,10,4,0,5,4,0,12,18,3,5828
+caboose-10,World,NP N5B (Needs Logos),18,12,18,10,6,0,0,1,0,0,3,10,2,5800
+caboose-11,World,Model,25,10,21,8,3,0,0,1,0,0,4,6,2,4986
+caboose-12,World,Southern N5B,16,10,16,8,4,0,0,1,0,0,3,8,2,4978
+caboose-13,World,UP N5B,16,10,16,8,4,0,0,1,0,0,3,8,2,4978
+caboose-14,World,Model,202,94,90,32,16,0,0,5,8,0,3,18,3,8544
+caboose-15,World,Alaska N5B,15,10,15,8,4,0,0,1,0,0,3,8,2,5290
+caboose-16,World,Bay Window Caboose,103,102,33,30,6,10,0,0,4,0,10,12,2,1566
+caboose-17,World,Model,100,94,31,23,3,0,1,0,1,0,18,17,2,4714
+caboose-18,World,Southern N5B,16,10,16,8,4,0,0,1,0,0,3,8,2,4978
+caboose-19,World,Model,16,10,16,8,4,0,0,1,0,0,3,8,2,4978
+caboose-20,World,Southern N5B,16,10,16,8,4,0,0,1,0,0,3,8,2,4978
+caboose-21,World,Model,16,10,16,8,4,0,0,1,0,0,3,8,2,4978
+caboose-22,World,UP N5B,13,8,13,6,3,0,0,1,0,0,2,6,2,5936
+caboose-23,World,Model,190,82,90,32,16,4,0,5,4,0,3,18,3,8544
+caboose-24,World,Model,101,100,33,30,7,9,0,0,4,0,10,12,2,2636
+caboose-25,World,UP N5B,16,10,16,8,4,0,0,1,0,0,3,8,2,4978
+caboose-26,World,UP N5B,16,10,16,8,4,0,0,1,0,0,3,8,2,4978
+cranky-car,World,CrankyCar,91,59,41,3,0,1,1,0,0,0,1,0,6,5260
+dead-sw9,World,Dead SW-9,230,110,134,45,38,0,0,0,0,1,6,40,6,11594
+detached-cab,World,Model,40,41,18,18,15,0,1,0,0,2,0,18,1,756
+hopper-1,World,lengthy hopper,556,151,26,14,6,0,2,0,2,0,4,8,4,8380
+hopper-2,World,lengthy hopper,556,151,26,14,6,0,2,0,2,0,4,8,4,8380
+hopper-3,World,lengthy hopper,556,151,26,14,6,0,2,0,2,0,4,8,4,8380
+hopper-4,World,lengthy hopper,556,151,26,14,6,0,2,0,2,0,4,8,4,8380
+hopper-5,World,lengthy hopper,556,151,26,14,6,0,2,0,2,0,4,8,4,8380
+museum-adler,Storage,Adler,168,131,84,49,15,30,1,0,0,0,3,19,5,15004
+museum-coach,Storage,Model,255,172,26,12,4,4,0,0,4,0,0,4,2,5292
+museum-los-10,Storage,LO&S #10 Self - Propelled Car,120,94,53,26,0,0,15,2,0,0,9,0,3,10118
+museum-luxury-of-paradise,Storage,Model,345,294,56,45,2,28,3,5,4,0,3,2,2,2646
+museum-parlor-88,Storage,Strasburg Parlor #88,83,70,32,19,1,4,3,3,8,0,0,0,3,6956
+museum-porta,Storage,Model,21,22,7,7,1,6,0,0,0,0,0,0,1,1064
+museum-prr-1223,Storage,PRR 1223,313,270,107,71,22,7,6,6,4,9,17,40,5,13854
+museum-prr-7002,Storage,PRR #7002,346,274,99,57,18,6,7,7,4,9,6,30,7,9588
+museum-prr-car-1,Storage,Model,70,66,13,9,0,6,0,0,1,0,2,0,1,11954
+museum-prr-car-2,Storage,Model,70,66,13,9,0,6,0,0,1,0,2,0,1,11954
+museum-speeders,Storage,Model,127,127,44,43,0,41,0,0,0,0,2,17,1,1064
+museum-src-33,Storage,Model,158,103,26,17,3,6,6,0,2,0,0,3,1,2206
+museum-srr-31,Storage,SRR #31,232,164,71,38,1,5,2,4,9,8,9,5,7,9430
+museum-srr-89,Storage,SRR #89,308,232,91,53,7,6,4,4,8,9,15,13,7,9894
+museum-srr-90,Storage,SRR #90,454,465,128,128,57,71,0,0,0,0,0,32,11,13194
+museum-steam-1,Storage,Model,439,338,115,63,21,8,5,6,11,7,5,38,11,7954
+museum-steam-2,Storage,Model,423,333,109,66,30,7,6,6,6,5,6,43,8,10946
+museum-strasburg-20,Storage,Strasburg Coach #20,76,69,23,15,1,4,1,1,8,0,0,0,3,4618
+museum-strasburg-62,Storage,Strasburg Coach #62,76,69,23,15,1,4,1,1,8,0,0,0,3,4618
+nw-hopper,World,N&W Heavy Coal Hopper,551,146,24,12,8,0,0,0,2,0,2,8,4,8452
+prr-3750,World,PRR #3750,86,73,23,13,0,0,3,8,0,2,0,0,1,1878
+prr-460,World,PRR #460,76,64,19,11,0,0,1,8,0,2,0,0,1,1562
+rutland-9194,World,"SRC Vintage Set ""Rutland 9194"" Boxcar",91,61,63,31,2,17,1,0,4,0,7,0,2,11366
+scrap-truck-1,World,Model,17,13,6,1,0,1,0,0,0,0,0,0,1,3972
+scrap-truck-2,World,Model,13,12,3,1,0,1,0,0,0,0,0,0,1,2104
+src-7312-tender,World,SRC 7312,117,72,52,24,10,2,3,0,4,0,5,10,1,7238
+stock-001,Catalog,N&W 475 (Excursion Livery W/ Whitewalls),942,548,331,170,36,12,28,2,45,12,35,51,13,14804
+stock-002,Catalog,AT&SF 576,1073,426,267,96,16,11,25,3,0,6,35,26,14,14030
+stock-003,Catalog,Black Livery 89,1094,463,246,100,26,10,20,3,0,6,35,39,14,13600
+stock-004,Catalog,BoxCar Freight Set,168,120,61,7,2,1,4,0,0,0,0,0,5,11338
+stock-005,Catalog,Cagney #3,187,115,73,24,1,5,2,7,0,0,9,1,5,11632
+stock-006,Catalog,"Coach No.59 ""Grasshopper Level""",387,207,312,125,5,9,44,41,0,8,18,12,24,15660
+stock-007,Catalog,"Coach No.62 ""Gobblers Knob""",387,203,312,121,5,9,43,41,0,8,15,12,24,15660
+stock-008,Catalog,"Coach No.65 ""Walnut Hollow""",703,406,533,258,135,9,34,66,0,0,14,195,32,12018
+stock-009,Catalog,"Coach No.70 ""Cherry Crest""",376,195,305,115,5,0,42,39,0,8,21,10,25,14266
+stock-010,Catalog,"Coach No.72 ""Mill Creek""",401,202,321,119,5,9,43,41,0,8,13,10,24,15660
+stock-011,Catalog,"Coach No.72 ""Mill Creek""",401,208,321,118,5,1,42,41,0,8,21,10,24,15660
+stock-012,Catalog,"Coach No.96 ""William McFarlan""",390,203,313,123,7,9,43,41,0,8,15,14,24,15660
+stock-013,Catalog,"Coach No.96 ""William McFarlan""",387,202,312,120,5,1,42,41,0,8,23,12,24,15660
+stock-014,Catalog,Coaches,213,189,81,51,12,3,0,0,0,0,36,21,3,6796
+stock-015,Catalog,"Combine No.60 ""Donald E.L. Hallock""",466,241,333,127,18,10,47,36,0,2,14,27,23,15070
+stock-016,Catalog,"Combine No.60 ""Donald E.L. Hallock""",466,256,333,127,18,10,46,37,0,2,14,27,23,15070
+stock-017,Catalog,Dummy Thomas,136,125,64,54,38,4,5,2,0,0,5,43,2,9812
+stock-018,Catalog,Empty FlatCar Freight Set Paradise,111,99,42,18,0,0,3,0,6,0,9,3,6,3870
+stock-019,Catalog,FlatCar Freight Set,232,208,94,42,3,3,17,0,15,0,4,16,14,4400
+stock-020,Catalog,FlatCar Freight Set Paradise,171,152,79,38,2,3,15,0,15,0,3,18,11,3870
+stock-021,Catalog,GMR V1 ,1123,438,264,93,29,11,17,3,0,6,27,35,16,14516
+stock-022,Catalog,GMR V2,1145,461,263,93,28,12,17,3,0,6,27,34,16,14516
+stock-023,Catalog,GMR V3 ,1147,470,261,96,35,11,16,3,0,6,25,33,16,14492
+stock-024,Catalog,GMR V4,1171,499,270,105,32,11,20,3,0,6,33,37,17,14212
+stock-025,Catalog,GMR V5,1171,499,270,105,32,11,20,3,0,6,33,37,17,14214
+stock-026,Catalog,Half Hourly Coaches,1480,1154,638,326,98,4,113,2,13,21,75,132,38,14920
+stock-027,Catalog,Hello Dolly,2916,435,294,134,32,8,5,1,70,0,18,35,14,14672
+stock-028,Catalog,Hopper Freight,336,234,123,30,6,6,0,0,18,0,0,18,9,15180
+stock-029,Catalog,Hourly Coaches,2038,1704,712,382,88,2,151,9,0,35,97,159,47,14920
+stock-030,Catalog,IV 475 (1999),933,565,328,173,41,12,26,3,42,12,37,53,14,13354
+stock-031,Catalog,Lady,113,95,57,35,1,3,1,29,0,0,1,0,3,11758
+stock-032,Catalog,Mixed Freight Set,947,543,199,175,77,0,62,0,10,0,26,122,9,9684
+stock-033,Catalog,Mixed Freight Set Paradise,697,693,318,300,140,0,112,0,12,0,36,223,8,9684
+stock-034,Catalog,"N&W ""382"" (2010)",925,550,327,167,32,12,28,3,42,13,37,52,14,14526
+stock-035,Catalog,"N&W ""382"" (2019)",923,557,330,175,41,12,29,3,41,13,36,56,15,13130
+stock-036,Catalog,N&W 475 (2017-2018),923,556,330,175,42,12,26,3,42,13,37,55,14,13130
+stock-037,Catalog,N&W 475 (2019),923,558,330,175,42,13,27,3,41,13,36,55,15,13130
+stock-038,Catalog,N&W 475 (2020-2021),925,557,329,173,41,12,27,3,41,13,36,55,14,15264
+stock-039,Catalog,N&W 475 Christmas Lights,1454,841,331,176,41,12,28,3,41,13,38,55,19,15264
+stock-040,Catalog,N&W 475 Snow,946,579,331,176,41,12,28,3,41,13,38,55,14,15264
+stock-041,Catalog,N&W Class J #611,5649,1356,585,129,16,17,17,1,60,7,11,10,51,13496
+stock-042,Catalog,N&W Class J #611 Snow,5660,1367,585,129,16,17,17,1,60,7,11,10,51,13496
+stock-043,Catalog,N&W M Class #475 repaired,920,545,320,162,31,12,26,3,42,12,36,43,13,15272
+stock-044,Catalog,"Open Car  #73 ""Pleasant  View""",616,373,346,252,219,9,14,0,0,0,10,221,12,12040
+stock-045,Catalog,"Open Car #99 ""Valley View""",584,341,346,252,219,9,14,0,0,0,10,221,12,12040
+stock-046,Catalog,"Open Car #99 ""Valley View""",587,340,347,254,219,9,14,0,0,0,12,223,12,12040
+stock-047,Catalog,PRR 1223,3344,810,364,146,35,9,14,1,68,0,19,35,16,14700
+stock-048,Catalog,PRR 1223 Penn Special,3384,828,363,146,35,9,14,1,68,0,19,35,16,14672
+stock-049,Catalog,PRR 3730 K4,2956,536,336,126,17,16,12,1,65,0,15,18,21,12832
+stock-050,Catalog,PRR 7002 1902,2396,405,285,110,24,11,12,1,50,1,11,28,15,15232
+stock-051,Catalog,PRR 7002 1939,2559,388,301,81,27,11,12,1,18,1,11,30,17,15232
+stock-052,Catalog,PRR 8063,2598,387,297,77,27,11,9,1,18,0,11,30,17,15232
+stock-053,Catalog,PRR 9331,228,81,152,6,1,2,0,1,0,1,1,2,8,14714
+stock-054,Catalog,PRR 94,1670,665,284,75,13,3,14,2,11,4,28,12,10,12050
+stock-055,Catalog,PRR Business Coach,523,490,168,158,111,0,28,0,0,2,17,124,4,11896
+stock-056,Catalog,Pennsylvania Coach Set,1877,1527,742,491,351,2,59,0,0,14,65,383,31,12112
+stock-057,Catalog,Percy,149,134,68,54,37,3,2,2,0,0,10,45,3,9936
+stock-058,Catalog,Powhatan Arrow,635,443,367,159,57,17,21,0,40,1,23,74,27,14166
+stock-059,Catalog,RDG 1887,506,443,150,89,18,7,13,5,0,13,33,17,8,13580
+stock-060,Catalog,SRC  90 13-23,1449,780,493,251,122,19,37,5,33,1,34,166,25,12004
+stock-061,Catalog,"SRC ""Cinder Catcher"" Lounge Car w/ regen ANTILAG",136,115,31,6,2,0,4,0,0,0,0,5,2,8538
+stock-062,Catalog,SRC 31 (2000),917,348,213,81,21,12,12,2,8,7,19,26,8,13150
+stock-063,Catalog,SRC 31 (60's),982,398,244,94,21,13,24,2,8,7,19,38,10,13226
+stock-064,Catalog,SRC 31 (80's),969,390,238,92,20,12,24,2,8,7,19,36,9,15172
+stock-065,Catalog,SRC 33,221,87,145,11,4,4,0,1,0,1,1,6,7,15208
+stock-066,Catalog,SRC 4,544,478,156,92,16,7,15,5,0,13,36,17,8,13580
+stock-067,Catalog,SRC 475 (1993-1995),933,564,328,172,40,12,26,3,42,12,37,52,14,13354
+stock-068,Catalog,SRC 475 (1996-1998/2000-2004),933,565,328,173,41,12,26,3,42,12,37,53,14,13354
+stock-069,Catalog,SRC 475 (2005-2012),925,556,330,175,42,12,26,3,42,13,37,55,14,13130
+stock-070,Catalog,SRC 475 (2013>2015-2016),923,556,330,175,42,12,27,3,41,13,37,55,14,13130
+stock-071,Catalog,SRC 475 (2014 1),923,554,330,174,41,12,26,3,42,13,37,55,14,13220
+stock-072,Catalog,SRC 475 (2014 2),923,550,330,169,41,12,26,3,36,13,38,55,15,13256
+stock-073,Catalog,SRC 7312,894,330,210,83,20,13,12,2,8,9,19,26,8,12678
+stock-074,Catalog,SRC 7312 Christmas Lights,1134,457,208,83,21,12,13,2,8,9,18,26,10,12218
+stock-075,Catalog,SRC 7312 Snow,901,338,210,84,21,12,13,2,8,9,19,26,8,12218
+stock-076,Catalog,SRC 8618,369,191,221,62,38,3,12,2,0,1,6,45,9,12218
+stock-077,Catalog,SRC 89,1078,434,272,97,15,10,27,3,0,6,36,26,15,14030
+stock-078,Catalog,SRC 89 Christmas Lights,1511,652,271,99,15,10,29,3,0,6,36,26,17,13614
+stock-079,Catalog,SRC 89 Snow,1120,456,271,99,15,10,29,3,0,6,36,26,15,13614
+stock-080,Catalog,SRC 90 1980s,1894,813,490,254,124,17,38,5,33,1,36,171,27,12066
+stock-081,Catalog,SRC 90 Christmas Lights,1852,988,493,251,123,18,39,3,33,1,34,166,27,12004
+stock-082,Catalog,SRC 90 Egg,1918,836,490,253,125,15,38,5,33,1,36,170,27,12076
+stock-083,Catalog,SRC 90 Present Day,1880,816,480,263,107,50,39,2,37,1,27,171,18,15084
+stock-084,Catalog,SRC 90 Snow,1461,792,493,251,123,18,39,3,33,1,34,166,25,12004
+stock-085,Catalog,SRC 911,1211,455,270,96,15,11,26,3,0,6,35,26,15,14066
+stock-086,Catalog,SRC Egg 89,1216,486,276,106,36,10,20,3,0,6,31,49,16,14410
+stock-087,Catalog,SRC GW 90,1889,821,476,249,118,16,38,5,33,1,38,166,27,10338
+stock-088,Catalog,SRC GW 90 2013,1452,784,493,252,114,18,41,5,33,1,40,167,25,12004
+stock-089,Catalog,"SRC Vintage Set ""Rutland 9194"" Boxcar",95,66,63,31,2,17,1,0,4,0,7,0,2,11366
+stock-090,Catalog,Santa Fe Coaches,1478,1225,580,402,307,6,24,0,0,10,55,316,23,12232
+stock-091,Catalog,SilverStar,1020,416,254,89,20,12,18,3,0,6,30,25,14,14154
+stock-092,Catalog,Slopeback 90,2123,1048,502,272,158,16,34,5,33,1,25,191,27,12304
+stock-093,Catalog,Strasburg Mavis,367,189,220,61,37,3,8,6,0,1,6,44,9,12218
+stock-094,Catalog,Strasburg Thomas,332,231,178,52,2,25,16,2,0,1,6,2,13,13450
+stock-095,Catalog,Strasburg Thomas,331,227,178,51,2,24,16,2,0,1,6,2,12,14536
+stock-096,Catalog,The bite of 475,954,604,321,161,32,13,25,3,38,12,38,44,14,13650
+stock-097,Catalog,USATC  89,1356,600,270,96,15,11,27,3,0,6,34,26,15,14868
+stock-098,Catalog,Vintage Freight,1570,1443,282,123,58,15,13,0,21,0,16,60,22,13184
+stock-099,Catalog,Yellow V1 89,1165,523,263,104,35,10,20,3,0,6,30,48,15,14218
+stock-100,Catalog,Yellow V2 89,1113,471,266,98,29,10,22,3,0,6,28,40,17,14298
+stock-101,Catalog,Yellow V3 89,1173,527,274,106,37,10,22,3,0,6,28,48,17,14218
+template-3,Storage,Model,253,260,93,93,41,52,0,0,0,0,0,20,7,7106
+template-aem7,Storage,AEM-7,177,107,148,74,9,1,37,20,0,4,3,26,6,12932
+template-amtrak,Storage,Amtrak Engine,169,48,132,28,0,2,0,21,0,1,4,0,6,10640
+unnamed-coach,World,Model,309,103,235,38,13,0,2,3,0,0,20,9,14,13798
+wagon-1,World,Prop Wagon,114,86,45,16,6,6,0,0,0,0,4,6,5,10052
+wagon-2,World,Prop Wagon,114,86,45,16,6,6,0,0,0,0,4,6,5,10052
+walnut-hollow,World,"Coach No.65 ""Walnut Hollow""",703,402,533,257,135,0,34,66,0,0,22,195,32,12018
+yard-locomotive,World,Locomotive,636,640,135,135,102,0,11,0,4,7,11,125,4,12106
+yard-tender,World,Tender,99,100,42,42,37,0,3,0,1,0,1,42,1,6902
+yard-truck-1,World,Model,57,23,40,5,0,0,1,0,0,0,4,0,1,12218
+yard-truck-2,World,Model,57,23,40,5,0,0,1,0,0,0,4,0,1,12218

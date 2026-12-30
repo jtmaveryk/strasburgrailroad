@@ -1,0 +1,4259 @@
+{
+  "total": {
+    "massless": 17208,
+    "FileMesh": 498,
+    "unionFlat": 19854,
+    "parts": 113403,
+    "Head": 22,
+    "WedgePart": 1367,
+    "trim": 47515,
+    "BlockMesh": 540,
+    "hit": 19966,
+    "texMesh": 47,
+    "unionDec": 1707,
+    "visible": 103591,
+    "recipes": 195,
+    "decor": 81528,
+    "Cylinder": 42753,
+    "Ball": 2210,
+    "Block": 25199,
+    "clean": 79298,
+    "CornerWedge": 12,
+    "Wedge": 1420,
+    "NegateOperation": 2,
+    "unionTris": 169864,
+    "CornerWedgePart": 16,
+    "CylinderMesh": 237,
+    "bare": 93692,
+    "MeshPart": 7809,
+    "Sphere": 850,
+    "Brick": 28,
+    "UnionOperation": 30215,
+    "plain": 96693,
+    "unionHit": 6327,
+    "VehicleSeat": 225,
+    "unanchored": 75
+  },
+  "patterns": [
+    [
+      "rbxassetid://321649430",
+      10332
+    ],
+    [
+      "rbxassetid://321324850",
+      1048
+    ],
+    [
+      "rbxassetid://319943116",
+      959
+    ],
+    [
+      "rbxassetid://714266702",
+      810
+    ],
+    [
+      "rbxassetid://2173477207",
+      514
+    ],
+    [
+      "rbxassetid://10371675",
+      445
+    ],
+    [
+      "rbxassetid://2103969695",
+      387
+    ],
+    [
+      "rbxassetid://299427211",
+      276
+    ],
+    [
+      "rbxassetid://250037586",
+      224
+    ],
+    [
+      "rbxassetid://319943200",
+      86
+    ],
+    [
+      "rbxassetid://873995983",
+      72
+    ],
+    [
+      "rbxassetid://319943163",
+      46
+    ],
+    [
+      "rbxassetid://2521843860",
+      38
+    ],
+    [
+      "",
+      34
+    ],
+    [
+      "rbxassetid://2273746004",
+      26
+    ],
+    [
+      "rbxassetid://321649225",
+      24
+    ],
+    [
+      "rbxassetid://321649167",
+      24
+    ],
+    [
+      "rbxassetid://25551747",
+      20
+    ],
+    [
+      "rbxassetid://6891878117",
+      15
+    ],
+    [
+      "rbxassetid://2012222739",
+      14
+    ],
+    [
+      "rbxassetid://321533803",
+      13
+    ],
+    [
+      "rbxassetid://410628415",
+      12
+    ],
+    [
+      "rbxassetid://321649339",
+      12
+    ],
+    [
+      "rbxassetid://321649380",
+      12
+    ],
+    [
+      "rbxassetid://230536642",
+      12
+    ],
+    [
+      "rbxassetid://410627839",
+      12
+    ],
+    [
+      "rbxassetid://2417866178",
+      10
+    ],
+    [
+      "rbxassetid://232876941",
+      9
+    ],
+    [
+      "rbxassetid://7150831393",
+      8
+    ],
+    [
+      "rbxassetid://477339555",
+      8
+    ],
+    [
+      "rbxassetid://1818566863",
+      8
+    ],
+    [
+      "rbxassetid://2296946282",
+      5
+    ],
+    [
+      "rbxassetid://2772752653",
+      4
+    ],
+    [
+      "rbxassetid://2834250006",
+      4
+    ],
+    [
+      "rbxassetid://5505855562",
+      4
+    ],
+    [
+      "rbxassetid://863665216",
+      1
+    ]
+  ],
+  "rows": [
+    {
+      "visible": 823,
+      "recipes": 2,
+      "unionTris": 45282,
+      "Cylinder": 383,
+      "FileMesh": 4,
+      "unanchored": 1,
+      "unionFlat": 227,
+      "hit": 157,
+      "Block": 129,
+      "decor": 618,
+      "parts": 942,
+      "Ball": 4,
+      "BlockMesh": 5,
+      "Wedge": 2,
+      "massless": 75,
+      "id": "stock-001",
+      "VehicleSeat": 5,
+      "trim": 368,
+      "bare": 691,
+      "MeshPart": 76,
+      "Sphere": 3,
+      "name": "N&W 475 (Excursion Livery W/ Whitewalls)",
+      "UnionOperation": 331,
+      "plain": 709,
+      "unionHit": 51,
+      "clean": 602,
+      "unionDec": 15
+    },
+    {
+      "visible": 962,
+      "recipes": 2,
+      "decor": 834,
+      "Cylinder": 455,
+      "FileMesh": 4,
+      "unanchored": 1,
+      "unionFlat": 136,
+      "WedgePart": 20,
+      "Block": 251,
+      "unionTris": 252,
+      "parts": 1073,
+      "hit": 108,
+      "VehicleSeat": 3,
+      "Ball": 2,
+      "MeshPart": 52,
+      "id": "stock-002",
+      "clean": 799,
+      "trim": 507,
+      "bare": 864,
+      "BlockMesh": 5,
+      "Sphere": 14,
+      "name": "AT&SF 576",
+      "UnionOperation": 267,
+      "plain": 899,
+      "unionHit": 26,
+      "massless": 66,
+      "unionDec": 16
+    },
+    {
+      "visible": 985,
+      "recipes": 2,
+      "unionTris": 8996,
+      "unanchored": 1,
+      "Cylinder": 481,
+      "Ball": 2,
+      "FileMesh": 2,
+      "unionFlat": 98,
+      "WedgePart": 20,
+      "Block": 257,
+      "clean": 792,
+      "parts": 1094,
+      "decor": 812,
+      "MeshPart": 63,
+      "CylinderMesh": 2,
+      "VehicleSeat": 3,
+      "id": "stock-003",
+      "BlockMesh": 4,
+      "trim": 516,
+      "bare": 898,
+      "hit": 150,
+      "Sphere": 14,
+      "name": "Black Livery 89",
+      "UnionOperation": 246,
+      "plain": 919,
+      "unionHit": 39,
+      "massless": 64,
+      "unionDec": 8
+    },
+    {
+      "visible": 105,
+      "recipes": 4,
+      "unionTris": 0,
+      "Cylinder": 34,
+      "FileMesh": 44,
+      "unionFlat": 49,
+      "Block": 27,
+      "parts": 168,
+      "id": "stock-004",
+      "trim": 6,
+      "bare": 95,
+      "decor": 95,
+      "MeshPart": 2,
+      "name": "BoxCar Freight Set",
+      "UnionOperation": 61,
+      "plain": 95,
+      "clean": 95,
+      "hit": 38,
+      "unionDec": 2
+    },
+    {
+      "visible": 142,
+      "massless": 1,
+      "decor": 115,
+      "Cylinder": 32,
+      "Ball": 24,
+      "unionFlat": 39,
+      "Block": 32,
+      "parts": 187,
+      "VehicleSeat": 2,
+      "hit": 33,
+      "id": "stock-005",
+      "Brick": 2,
+      "FileMesh": 1,
+      "bare": 116,
+      "MeshPart": 11,
+      "Sphere": 10,
+      "name": "Cagney #3",
+      "UnionOperation": 73,
+      "plain": 116,
+      "unionHit": 1,
+      "clean": 115,
+      "unionTris": 0
+    },
+    {
+      "visible": 371,
+      "massless": 301,
+      "unionTris": 0,
+      "Cylinder": 16,
+      "FileMesh": 2,
+      "unionFlat": 171,
+      "Block": 29,
+      "parts": 387,
+      "id": "stock-006",
+      "MeshPart": 28,
+      "bare": 323,
+      "clean": 310,
+      "decor": 329,
+      "name": "Coach No.59 \"Grasshopper Level\"",
+      "UnionOperation": 312,
+      "plain": 347,
+      "unionHit": 12,
+      "hit": 26,
+      "unionDec": 24
+    },
+    {
+      "visible": 371,
+      "massless": 301,
+      "unionTris": 0,
+      "Cylinder": 16,
+      "FileMesh": 2,
+      "unionFlat": 171,
+      "Block": 29,
+      "parts": 387,
+      "id": "stock-007",
+      "MeshPart": 28,
+      "bare": 324,
+      "clean": 311,
+      "decor": 330,
+      "name": "Coach No.62 \"Gobblers Knob\"",
+      "UnionOperation": 312,
+      "plain": 348,
+      "unionHit": 12,
+      "hit": 26,
+      "unionDec": 24
+    },
+    {
+      "visible": 682,
+      "MeshPart": 48,
+      "unionTris": 37952,
+      "Cylinder": 38,
+      "FileMesh": 2,
+      "unionFlat": 403,
+      "Block": 75,
+      "parts": 703,
+      "Wedge": 4,
+      "id": "stock-008",
+      "decor": 443,
+      "clean": 414,
+      "bare": 632,
+      "massless": 106,
+      "Sphere": 3,
+      "name": "Coach No.65 \"Walnut Hollow\"",
+      "UnionOperation": 533,
+      "plain": 665,
+      "unionHit": 195,
+      "hit": 231,
+      "unionDec": 34
+    },
+    {
+      "visible": 360,
+      "massless": 286,
+      "decor": 321,
+      "Cylinder": 16,
+      "FileMesh": 2,
+      "unionFlat": 168,
+      "Block": 29,
+      "parts": 376,
+      "id": "stock-009",
+      "UnionOperation": 305,
+      "bare": 313,
+      "MeshPart": 24,
+      "clean": 300,
+      "name": "Coach No.70 \"Cherry Crest\"",
+      "hit": 24,
+      "plain": 337,
+      "unionHit": 10,
+      "unionTris": 0,
+      "unionDec": 23
+    },
+    {
+      "visible": 385,
+      "massless": 302,
+      "unionTris": 0,
+      "Cylinder": 16,
+      "FileMesh": 2,
+      "unionFlat": 171,
+      "Block": 30,
+      "parts": 401,
+      "id": "stock-010",
+      "clean": 325,
+      "bare": 338,
+      "MeshPart": 32,
+      "decor": 346,
+      "name": "Coach No.72 \"Mill Creek\"",
+      "UnionOperation": 321,
+      "plain": 362,
+      "unionHit": 10,
+      "hit": 24,
+      "unionDec": 24
+    },
+    {
+      "visible": 385,
+      "massless": 302,
+      "decor": 346,
+      "Cylinder": 16,
+      "FileMesh": 2,
+      "unionFlat": 171,
+      "Block": 30,
+      "parts": 401,
+      "id": "stock-011",
+      "clean": 325,
+      "bare": 338,
+      "UnionOperation": 321,
+      "MeshPart": 32,
+      "name": "Coach No.72 \"Mill Creek\"",
+      "hit": 24,
+      "plain": 362,
+      "unionHit": 10,
+      "unionTris": 0,
+      "unionDec": 24
+    },
+    {
+      "visible": 374,
+      "massless": 300,
+      "unionTris": 0,
+      "Cylinder": 18,
+      "FileMesh": 2,
+      "unionFlat": 172,
+      "Block": 29,
+      "parts": 390,
+      "id": "stock-012",
+      "MeshPart": 28,
+      "bare": 327,
+      "clean": 310,
+      "decor": 329,
+      "name": "Coach No.96 \"William McFarlan\"",
+      "UnionOperation": 313,
+      "plain": 351,
+      "unionHit": 14,
+      "hit": 30,
+      "unionDec": 24
+    },
+    {
+      "visible": 371,
+      "massless": 301,
+      "decor": 330,
+      "Cylinder": 16,
+      "FileMesh": 2,
+      "unionFlat": 171,
+      "Block": 29,
+      "parts": 387,
+      "id": "stock-013",
+      "clean": 311,
+      "bare": 324,
+      "UnionOperation": 312,
+      "MeshPart": 28,
+      "name": "Coach No.96 \"William McFarlan\"",
+      "hit": 26,
+      "plain": 348,
+      "unionHit": 12,
+      "unionTris": 0,
+      "unionDec": 24
+    },
+    {
+      "visible": 144,
+      "MeshPart": 6,
+      "unionTris": 0,
+      "Cylinder": 48,
+      "Ball": 24,
+      "unionFlat": 78,
+      "Block": 48,
+      "parts": 213,
+      "id": "stock-014",
+      "clean": 66,
+      "bare": 129,
+      "massless": 6,
+      "FileMesh": 6,
+      "name": "Coaches",
+      "hit": 117,
+      "plain": 129,
+      "unionHit": 21,
+      "decor": 66,
+      "UnionOperation": 81
+    },
+    {
+      "visible": 446,
+      "MeshPart": 43,
+      "decor": 376,
+      "Cylinder": 18,
+      "FileMesh": 3,
+      "unionFlat": 196,
+      "Block": 65,
+      "parts": 466,
+      "Wedge": 4,
+      "id": "stock-015",
+      "texMesh": 1,
+      "hit": 53,
+      "bare": 389,
+      "clean": 352,
+      "massless": 245,
+      "name": "Combine No.60 \"Donald E.L. Hallock\"",
+      "UnionOperation": 333,
+      "plain": 421,
+      "unionHit": 27,
+      "unionTris": 24,
+      "unionDec": 27
+    },
+    {
+      "visible": 446,
+      "MeshPart": 43,
+      "decor": 377,
+      "Cylinder": 18,
+      "FileMesh": 3,
+      "unionFlat": 196,
+      "Block": 65,
+      "parts": 466,
+      "Wedge": 4,
+      "id": "stock-016",
+      "texMesh": 1,
+      "hit": 53,
+      "bare": 390,
+      "clean": 353,
+      "massless": 245,
+      "name": "Combine No.60 \"Donald E.L. Hallock\"",
+      "UnionOperation": 333,
+      "plain": 422,
+      "unionHit": 27,
+      "unionTris": 24,
+      "unionDec": 27
+    },
+    {
+      "visible": 109,
+      "VehicleSeat": 3,
+      "unionTris": 0,
+      "Cylinder": 29,
+      "Ball": 2,
+      "unionFlat": 38,
+      "Block": 26,
+      "BlockMesh": 1,
+      "parts": 136,
+      "massless": 2,
+      "MeshPart": 9,
+      "decor": 28,
+      "FileMesh": 2,
+      "id": "stock-017",
+      "texMesh": 2,
+      "trim": 6,
+      "bare": 91,
+      "hit": 72,
+      "clean": 28,
+      "name": "Dummy Thomas",
+      "UnionOperation": 64,
+      "plain": 91,
+      "unionHit": 43,
+      "recipes": 1,
+      "unionDec": 3
+    },
+    {
+      "visible": 63,
+      "recipes": 3,
+      "unionTris": 0,
+      "Cylinder": 42,
+      "FileMesh": 6,
+      "unionFlat": 39,
+      "Block": 15,
+      "parts": 111,
+      "id": "stock-018",
+      "bare": 39,
+      "decor": 36,
+      "MeshPart": 6,
+      "name": "Empty FlatCar Freight Set Paradise",
+      "UnionOperation": 42,
+      "plain": 42,
+      "unionHit": 3,
+      "clean": 36,
+      "hit": 54
+    },
+    {
+      "visible": 150,
+      "recipes": 5,
+      "decor": 74,
+      "Cylinder": 70,
+      "FileMesh": 10,
+      "unionFlat": 78,
+      "Block": 29,
+      "parts": 232,
+      "id": "stock-019",
+      "MeshPart": 29,
+      "bare": 78,
+      "hit": 120,
+      "clean": 71,
+      "name": "FlatCar Freight Set",
+      "UnionOperation": 94,
+      "plain": 113,
+      "unionHit": 16,
+      "unionTris": 0,
+      "unionDec": 13
+    },
+    {
+      "visible": 105,
+      "recipes": 4,
+      "decor": 54,
+      "Cylinder": 56,
+      "FileMesh": 8,
+      "unionFlat": 61,
+      "Block": 20,
+      "parts": 171,
+      "id": "stock-020",
+      "MeshPart": 8,
+      "bare": 61,
+      "hit": 86,
+      "clean": 52,
+      "name": "FlatCar Freight Set Paradise",
+      "UnionOperation": 79,
+      "plain": 75,
+      "unionHit": 18,
+      "unionTris": 0,
+      "unionDec": 12
+    },
+    {
+      "visible": 1023,
+      "recipes": 2,
+      "unionTris": 252,
+      "unanchored": 1,
+      "Cylinder": 489,
+      "Ball": 1,
+      "FileMesh": 2,
+      "unionFlat": 99,
+      "WedgePart": 22,
+      "Block": 254,
+      "clean": 848,
+      "parts": 1123,
+      "hit": 124,
+      "decor": 871,
+      "MeshPart": 66,
+      "CylinderMesh": 2,
+      "id": "stock-021",
+      "VehicleSeat": 3,
+      "trim": 543,
+      "bare": 933,
+      "BlockMesh": 5,
+      "Sphere": 15,
+      "name": "GMR V1 ",
+      "UnionOperation": 264,
+      "plain": 957,
+      "unionHit": 35,
+      "massless": 67,
+      "unionDec": 8
+    },
+    {
+      "visible": 1045,
+      "recipes": 2,
+      "unionTris": 252,
+      "unanchored": 1,
+      "Cylinder": 491,
+      "Ball": 1,
+      "FileMesh": 2,
+      "unionFlat": 99,
+      "WedgePart": 22,
+      "Block": 255,
+      "clean": 868,
+      "parts": 1145,
+      "hit": 126,
+      "decor": 891,
+      "MeshPart": 86,
+      "CylinderMesh": 2,
+      "id": "stock-022",
+      "VehicleSeat": 3,
+      "trim": 543,
+      "bare": 955,
+      "BlockMesh": 5,
+      "Sphere": 15,
+      "name": "GMR V2",
+      "UnionOperation": 263,
+      "plain": 979,
+      "unionHit": 34,
+      "massless": 67,
+      "unionDec": 8
+    },
+    {
+      "visible": 1039,
+      "recipes": 2,
+      "unionTris": 252,
+      "unanchored": 1,
+      "Cylinder": 525,
+      "Ball": 1,
+      "FileMesh": 2,
+      "unionFlat": 99,
+      "WedgePart": 22,
+      "Block": 245,
+      "clean": 840,
+      "parts": 1147,
+      "hit": 151,
+      "decor": 862,
+      "MeshPart": 66,
+      "CylinderMesh": 2,
+      "id": "stock-023",
+      "VehicleSeat": 3,
+      "trim": 541,
+      "bare": 950,
+      "BlockMesh": 5,
+      "Sphere": 15,
+      "name": "GMR V3 ",
+      "UnionOperation": 261,
+      "plain": 973,
+      "unionHit": 33,
+      "massless": 67,
+      "unionDec": 7
+    },
+    {
+      "visible": 1061,
+      "recipes": 2,
+      "unionTris": 252,
+      "unanchored": 1,
+      "Cylinder": 523,
+      "Ball": 2,
+      "FileMesh": 2,
+      "unionFlat": 113,
+      "WedgePart": 20,
+      "Block": 244,
+      "clean": 860,
+      "parts": 1171,
+      "hit": 157,
+      "MeshPart": 85,
+      "decor": 879,
+      "CylinderMesh": 2,
+      "id": "stock-024",
+      "VehicleSeat": 3,
+      "trim": 543,
+      "bare": 971,
+      "BlockMesh": 5,
+      "Sphere": 15,
+      "name": "GMR V4",
+      "UnionOperation": 270,
+      "plain": 991,
+      "unionHit": 37,
+      "massless": 66,
+      "unionDec": 7
+    },
+    {
+      "visible": 1061,
+      "recipes": 2,
+      "unionTris": 252,
+      "unanchored": 1,
+      "Cylinder": 523,
+      "Ball": 2,
+      "FileMesh": 2,
+      "unionFlat": 113,
+      "WedgePart": 20,
+      "Block": 244,
+      "clean": 860,
+      "parts": 1171,
+      "hit": 157,
+      "MeshPart": 85,
+      "decor": 879,
+      "CylinderMesh": 2,
+      "id": "stock-025",
+      "VehicleSeat": 3,
+      "trim": 543,
+      "bare": 971,
+      "BlockMesh": 5,
+      "Sphere": 15,
+      "name": "GMR V5",
+      "UnionOperation": 270,
+      "plain": 991,
+      "unionHit": 37,
+      "massless": 66,
+      "unionDec": 7
+    },
+    {
+      "visible": 1076,
+      "recipes": 7,
+      "decor": 773,
+      "Cylinder": 180,
+      "FileMesh": 14,
+      "unionFlat": 417,
+      "Block": 518,
+      "parts": 1480,
+      "Ball": 8,
+      "massless": 134,
+      "id": "stock-026",
+      "hit": 332,
+      "trim": 131,
+      "bare": 806,
+      "clean": 667,
+      "MeshPart": 122,
+      "name": "Half Hourly Coaches",
+      "UnionOperation": 638,
+      "plain": 970,
+      "unionHit": 132,
+      "unionTris": 0,
+      "unionDec": 115
+    },
+    {
+      "visible": 2860,
+      "unanchored": 1,
+      "recipes": 2,
+      "decor": 2726,
+      "CornerWedgePart": 4,
+      "Cylinder": 1452,
+      "FileMesh": 1,
+      "Ball": 1,
+      "unionFlat": 281,
+      "hit": 79,
+      "Block": 583,
+      "BlockMesh": 1,
+      "parts": 2916,
+      "massless": 80,
+      "VehicleSeat": 2,
+      "Wedge": 286,
+      "WedgePart": 228,
+      "id": "stock-027",
+      "MeshPart": 63,
+      "trim": 1842,
+      "bare": 2749,
+      "clean": 2705,
+      "Sphere": 1,
+      "name": "Hello Dolly",
+      "UnionOperation": 294,
+      "plain": 2776,
+      "unionHit": 35,
+      "unionTris": 1674,
+      "unionDec": 7
+    },
+    {
+      "visible": 252,
+      "recipes": 3,
+      "unionTris": 0,
+      "Cylinder": 48,
+      "FileMesh": 6,
+      "unionFlat": 120,
+      "Block": 81,
+      "parts": 336,
+      "id": "stock-028",
+      "hit": 81,
+      "massless": 126,
+      "bare": 243,
+      "clean": 201,
+      "unanchored": 3,
+      "name": "Hopper Freight",
+      "UnionOperation": 123,
+      "plain": 243,
+      "unionHit": 18,
+      "MeshPart": 78,
+      "decor": 201
+    },
+    {
+      "visible": 1456,
+      "recipes": 9,
+      "decor": 975,
+      "Cylinder": 221,
+      "FileMesh": 18,
+      "unionFlat": 441,
+      "Block": 785,
+      "parts": 2038,
+      "texMesh": 4,
+      "massless": 143,
+      "Ball": 24,
+      "id": "stock-029",
+      "clean": 877,
+      "trim": 85,
+      "bare": 1086,
+      "MeshPart": 278,
+      "hit": 447,
+      "name": "Hourly Coaches",
+      "UnionOperation": 712,
+      "plain": 1287,
+      "unionHit": 159,
+      "unionTris": 0,
+      "unionDec": 143
+    },
+    {
+      "visible": 796,
+      "recipes": 2,
+      "unionTris": 502,
+      "Cylinder": 366,
+      "FileMesh": 4,
+      "unanchored": 1,
+      "unionFlat": 209,
+      "decor": 593,
+      "Block": 141,
+      "Ball": 2,
+      "parts": 933,
+      "BlockMesh": 5,
+      "massless": 75,
+      "Wedge": 2,
+      "hit": 154,
+      "id": "stock-030",
+      "VehicleSeat": 5,
+      "trim": 353,
+      "bare": 664,
+      "MeshPart": 76,
+      "Sphere": 4,
+      "name": "IV 475 (1999)",
+      "UnionOperation": 328,
+      "plain": 679,
+      "unionHit": 53,
+      "clean": 578,
+      "unionDec": 14
+    },
+    {
+      "visible": 92,
+      "recipes": 1,
+      "decor": 68,
+      "Cylinder": 28,
+      "Ball": 4,
+      "unionFlat": 10,
+      "Block": 6,
+      "parts": 113,
+      "FileMesh": 2,
+      "VehicleSeat": 3,
+      "id": "stock-031",
+      "MeshPart": 9,
+      "trim": 34,
+      "bare": 68,
+      "BlockMesh": 1,
+      "Sphere": 3,
+      "name": "Lady",
+      "UnionOperation": 57,
+      "plain": 68,
+      "clean": 68,
+      "unionTris": 0,
+      "hit": 8
+    },
+    {
+      "visible": 862,
+      "recipes": 4,
+      "decor": 173,
+      "Cylinder": 63,
+      "FileMesh": 8,
+      "unionFlat": 118,
+      "Block": 179,
+      "parts": 947,
+      "Ball": 393,
+      "hit": 728,
+      "id": "stock-032",
+      "massless": 2,
+      "trim": 4,
+      "bare": 784,
+      "clean": 150,
+      "MeshPart": 105,
+      "name": "Mixed Freight Set",
+      "UnionOperation": 199,
+      "plain": 851,
+      "unionHit": 122,
+      "unionTris": 0,
+      "unionDec": 62
+    },
+    {
+      "visible": 591,
+      "recipes": 5,
+      "decor": 209,
+      "Cylinder": 72,
+      "FileMesh": 10,
+      "unionFlat": 170,
+      "Block": 167,
+      "parts": 697,
+      "id": "stock-033",
+      "massless": 3,
+      "hit": 429,
+      "bare": 461,
+      "clean": 171,
+      "MeshPart": 130,
+      "name": "Mixed Freight Set Paradise",
+      "UnionOperation": 318,
+      "plain": 578,
+      "unionHit": 223,
+      "unionTris": 0,
+      "unionDec": 112
+    },
+    {
+      "visible": 805,
+      "recipes": 2,
+      "unionTris": 188,
+      "Cylinder": 369,
+      "FileMesh": 4,
+      "unanchored": 1,
+      "unionFlat": 217,
+      "decor": 605,
+      "Block": 129,
+      "Ball": 2,
+      "parts": 925,
+      "massless": 75,
+      "BlockMesh": 7,
+      "Wedge": 2,
+      "hit": 149,
+      "id": "stock-034",
+      "VehicleSeat": 5,
+      "trim": 358,
+      "bare": 668,
+      "MeshPart": 76,
+      "Sphere": 4,
+      "name": "N&W \"382\" (2010)",
+      "UnionOperation": 327,
+      "plain": 689,
+      "unionHit": 52,
+      "clean": 588,
+      "unionDec": 16
+    },
+    {
+      "visible": 802,
+      "recipes": 2,
+      "unionTris": 0,
+      "Cylinder": 365,
+      "FileMesh": 4,
+      "unanchored": 1,
+      "unionFlat": 213,
+      "decor": 597,
+      "Block": 128,
+      "Ball": 2,
+      "parts": 923,
+      "BlockMesh": 7,
+      "massless": 75,
+      "Wedge": 2,
+      "hit": 151,
+      "id": "stock-035",
+      "VehicleSeat": 5,
+      "trim": 354,
+      "bare": 660,
+      "MeshPart": 76,
+      "Sphere": 4,
+      "name": "N&W \"382\" (2019)",
+      "UnionOperation": 330,
+      "plain": 681,
+      "unionHit": 56,
+      "clean": 580,
+      "unionDec": 16
+    },
+    {
+      "visible": 796,
+      "recipes": 2,
+      "unionTris": 0,
+      "Cylinder": 365,
+      "FileMesh": 4,
+      "unanchored": 1,
+      "unionFlat": 212,
+      "decor": 594,
+      "Block": 128,
+      "Ball": 2,
+      "parts": 923,
+      "BlockMesh": 7,
+      "massless": 75,
+      "Wedge": 2,
+      "hit": 150,
+      "id": "stock-036",
+      "VehicleSeat": 5,
+      "trim": 352,
+      "bare": 661,
+      "MeshPart": 76,
+      "Sphere": 4,
+      "name": "N&W 475 (2017-2018)",
+      "UnionOperation": 330,
+      "plain": 678,
+      "unionHit": 55,
+      "clean": 577,
+      "unionDec": 14
+    },
+    {
+      "visible": 797,
+      "recipes": 2,
+      "unionTris": 0,
+      "Cylinder": 365,
+      "FileMesh": 4,
+      "unanchored": 1,
+      "unionFlat": 212,
+      "decor": 594,
+      "Block": 128,
+      "Ball": 2,
+      "parts": 923,
+      "BlockMesh": 7,
+      "massless": 75,
+      "Wedge": 2,
+      "hit": 150,
+      "id": "stock-037",
+      "VehicleSeat": 5,
+      "trim": 354,
+      "bare": 660,
+      "MeshPart": 76,
+      "Sphere": 4,
+      "name": "N&W 475 (2019)",
+      "UnionOperation": 330,
+      "plain": 677,
+      "unionHit": 55,
+      "clean": 577,
+      "unionDec": 14
+    },
+    {
+      "visible": 796,
+      "recipes": 2,
+      "unionTris": 0,
+      "Cylinder": 365,
+      "FileMesh": 4,
+      "unanchored": 1,
+      "unionFlat": 212,
+      "decor": 598,
+      "Block": 131,
+      "Ball": 2,
+      "parts": 925,
+      "BlockMesh": 7,
+      "massless": 75,
+      "Wedge": 2,
+      "hit": 150,
+      "id": "stock-038",
+      "VehicleSeat": 5,
+      "trim": 353,
+      "bare": 664,
+      "MeshPart": 76,
+      "Sphere": 4,
+      "name": "N&W 475 (2020-2021)",
+      "UnionOperation": 329,
+      "plain": 681,
+      "unionHit": 55,
+      "clean": 581,
+      "unionDec": 14
+    },
+    {
+      "visible": 1325,
+      "recipes": 2,
+      "unionTris": 0,
+      "Cylinder": 365,
+      "Ball": 249,
+      "unanchored": 1,
+      "unionFlat": 212,
+      "decor": 876,
+      "Block": 393,
+      "BlockMesh": 7,
+      "parts": 1454,
+      "massless": 75,
+      "FileMesh": 5,
+      "Wedge": 2,
+      "hit": 397,
+      "id": "stock-039",
+      "VehicleSeat": 5,
+      "trim": 349,
+      "bare": 1178,
+      "MeshPart": 93,
+      "Sphere": 4,
+      "name": "N&W 475 Christmas Lights",
+      "UnionOperation": 331,
+      "plain": 1206,
+      "unionHit": 55,
+      "clean": 849,
+      "unionDec": 15
+    },
+    {
+      "visible": 817,
+      "recipes": 2,
+      "unionTris": 0,
+      "Cylinder": 365,
+      "FileMesh": 4,
+      "unanchored": 1,
+      "unionFlat": 212,
+      "decor": 615,
+      "Block": 133,
+      "Ball": 2,
+      "parts": 946,
+      "BlockMesh": 7,
+      "massless": 75,
+      "Wedge": 2,
+      "hit": 150,
+      "id": "stock-040",
+      "VehicleSeat": 5,
+      "trim": 349,
+      "bare": 670,
+      "MeshPart": 93,
+      "Sphere": 4,
+      "name": "N&W 475 Snow",
+      "UnionOperation": 331,
+      "plain": 698,
+      "unionHit": 55,
+      "clean": 588,
+      "unionDec": 15
+    },
+    {
+      "visible": 5461,
+      "unanchored": 1,
+      "CylinderMesh": 108,
+      "hit": 70,
+      "recipes": 2,
+      "unionTris": 3086,
+      "Brick": 13,
+      "Cylinder": 1935,
+      "Ball": 28,
+      "MeshPart": 442,
+      "unionFlat": 398,
+      "BlockMesh": 10,
+      "Block": 2061,
+      "VehicleSeat": 2,
+      "parts": 5649,
+      "WedgePart": 62,
+      "massless": 332,
+      "Wedge": 234,
+      "Head": 7,
+      "id": "stock-041",
+      "decor": 5348,
+      "trim": 3791,
+      "bare": 5148,
+      "FileMesh": 34,
+      "Sphere": 128,
+      "name": "N&W Class J #611",
+      "UnionOperation": 585,
+      "plain": 5371,
+      "unionHit": 10,
+      "clean": 5125,
+      "unionDec": 12
+    },
+    {
+      "visible": 5472,
+      "unanchored": 1,
+      "CylinderMesh": 108,
+      "hit": 70,
+      "recipes": 2,
+      "unionTris": 3100,
+      "Brick": 13,
+      "Cylinder": 1935,
+      "Ball": 28,
+      "MeshPart": 453,
+      "unionFlat": 398,
+      "BlockMesh": 10,
+      "Block": 2061,
+      "VehicleSeat": 2,
+      "parts": 5660,
+      "WedgePart": 62,
+      "massless": 332,
+      "Wedge": 234,
+      "Head": 7,
+      "id": "stock-042",
+      "decor": 5359,
+      "trim": 3791,
+      "bare": 5159,
+      "FileMesh": 34,
+      "Sphere": 128,
+      "name": "N&W Class J #611 Snow",
+      "UnionOperation": 585,
+      "plain": 5382,
+      "unionHit": 10,
+      "clean": 5136,
+      "unionDec": 12
+    },
+    {
+      "visible": 792,
+      "recipes": 2,
+      "unionTris": 0,
+      "Cylinder": 366,
+      "FileMesh": 4,
+      "unanchored": 1,
+      "unionFlat": 216,
+      "decor": 604,
+      "Block": 133,
+      "Ball": 2,
+      "parts": 920,
+      "massless": 75,
+      "BlockMesh": 7,
+      "Wedge": 2,
+      "hit": 138,
+      "id": "stock-043",
+      "MeshPart": 77,
+      "trim": 359,
+      "bare": 661,
+      "VehicleSeat": 5,
+      "Sphere": 4,
+      "name": "N&W M Class #475 repaired",
+      "UnionOperation": 320,
+      "plain": 677,
+      "unionHit": 43,
+      "clean": 588,
+      "unionDec": 13
+    },
+    {
+      "visible": 568,
+      "massless": 103,
+      "unionTris": 1318,
+      "Cylinder": 28,
+      "Ball": 10,
+      "unionFlat": 307,
+      "Block": 198,
+      "parts": 616,
+      "CornerWedge": 4,
+      "Wedge": 10,
+      "id": "stock-044",
+      "FileMesh": 2,
+      "clean": 307,
+      "bare": 552,
+      "MeshPart": 18,
+      "decor": 308,
+      "name": "Open Car  #73 \"Pleasant  View\"",
+      "UnionOperation": 346,
+      "plain": 555,
+      "unionHit": 221,
+      "hit": 255,
+      "unionDec": 3
+    },
+    {
+      "visible": 568,
+      "massless": 103,
+      "unionTris": 1318,
+      "Cylinder": 28,
+      "Ball": 10,
+      "unionFlat": 307,
+      "Block": 166,
+      "parts": 584,
+      "CornerWedge": 4,
+      "Wedge": 10,
+      "id": "stock-045",
+      "FileMesh": 2,
+      "clean": 307,
+      "bare": 552,
+      "MeshPart": 18,
+      "decor": 308,
+      "name": "Open Car #99 \"Valley View\"",
+      "UnionOperation": 346,
+      "plain": 555,
+      "unionHit": 221,
+      "hit": 255,
+      "unionDec": 3
+    },
+    {
+      "visible": 571,
+      "massless": 102,
+      "unionTris": 1318,
+      "Cylinder": 30,
+      "Ball": 10,
+      "unionFlat": 308,
+      "Block": 167,
+      "parts": 587,
+      "CornerWedge": 4,
+      "Wedge": 10,
+      "id": "stock-046",
+      "FileMesh": 1,
+      "clean": 303,
+      "bare": 555,
+      "MeshPart": 18,
+      "decor": 304,
+      "name": "Open Car #99 \"Valley View\"",
+      "UnionOperation": 347,
+      "plain": 558,
+      "unionHit": 223,
+      "hit": 262,
+      "unionDec": 3
+    },
+    {
+      "visible": 3269,
+      "recipes": 2,
+      "decor": 2835,
+      "unanchored": 1,
+      "Cylinder": 1487,
+      "FileMesh": 2,
+      "WedgePart": 228,
+      "unionFlat": 324,
+      "Ball": 1,
+      "Block": 832,
+      "VehicleSeat": 2,
+      "parts": 3344,
+      "clean": 2809,
+      "BlockMesh": 25,
+      "Wedge": 286,
+      "hit": 372,
+      "id": "stock-047",
+      "MeshPart": 116,
+      "trim": 1882,
+      "bare": 3152,
+      "massless": 80,
+      "Sphere": 1,
+      "name": "PRR 1223",
+      "UnionOperation": 364,
+      "plain": 3182,
+      "unionHit": 35,
+      "unionTris": 2818,
+      "unionDec": 9
+    },
+    {
+      "visible": 3275,
+      "unanchored": 1,
+      "recipes": 2,
+      "decor": 2838,
+      "WedgePart": 228,
+      "Cylinder": 1491,
+      "FileMesh": 2,
+      "Ball": 1,
+      "unionFlat": 323,
+      "VehicleSeat": 2,
+      "Block": 861,
+      "hit": 377,
+      "parts": 3384,
+      "BlockMesh": 25,
+      "clean": 2812,
+      "Wedge": 286,
+      "massless": 81,
+      "id": "stock-048",
+      "texMesh": 32,
+      "trim": 1904,
+      "bare": 3155,
+      "MeshPart": 124,
+      "Sphere": 1,
+      "name": "PRR 1223 Penn Special",
+      "UnionOperation": 363,
+      "plain": 3185,
+      "unionHit": 35,
+      "unionTris": 2568,
+      "unionDec": 9
+    },
+    {
+      "visible": 2865,
+      "recipes": 2,
+      "decor": 2718,
+      "unanchored": 1,
+      "Cylinder": 2082,
+      "FileMesh": 2,
+      "hit": 71,
+      "unionFlat": 328,
+      "massless": 2662,
+      "Block": 393,
+      "VehicleSeat": 2,
+      "parts": 2956,
+      "BlockMesh": 11,
+      "Ball": 1,
+      "Wedge": 8,
+      "WedgePart": 12,
+      "id": "stock-049",
+      "MeshPart": 106,
+      "trim": 2246,
+      "bare": 2730,
+      "clean": 2689,
+      "Sphere": 3,
+      "name": "PRR 3730 K4",
+      "UnionOperation": 336,
+      "plain": 2759,
+      "unionHit": 18,
+      "unionTris": 576,
+      "unionDec": 6
+    },
+    {
+      "visible": 2327,
+      "recipes": 2,
+      "decor": 2206,
+      "unanchored": 1,
+      "Cylinder": 1679,
+      "FileMesh": 2,
+      "CornerWedgePart": 4,
+      "unionFlat": 276,
+      "hit": 75,
+      "Block": 287,
+      "massless": 353,
+      "parts": 2396,
+      "Ball": 1,
+      "VehicleSeat": 2,
+      "WedgePart": 10,
+      "MeshPart": 109,
+      "id": "stock-050",
+      "BlockMesh": 14,
+      "trim": 1808,
+      "bare": 2248,
+      "clean": 2197,
+      "Sphere": 3,
+      "name": "PRR 7002 1902",
+      "UnionOperation": 285,
+      "plain": 2257,
+      "unionHit": 28,
+      "unionTris": 0,
+      "unionDec": 6
+    },
+    {
+      "visible": 2487,
+      "unanchored": 1,
+      "WedgePart": 12,
+      "recipes": 2,
+      "decor": 2370,
+      "CornerWedgePart": 4,
+      "Cylinder": 1706,
+      "FileMesh": 2,
+      "NegateOperation": 1,
+      "unionFlat": 290,
+      "hit": 81,
+      "Block": 394,
+      "massless": 356,
+      "parts": 2559,
+      "Ball": 1,
+      "VehicleSeat": 2,
+      "Wedge": 3,
+      "MeshPart": 111,
+      "id": "stock-051",
+      "BlockMesh": 18,
+      "trim": 1919,
+      "bare": 2418,
+      "clean": 2363,
+      "Sphere": 4,
+      "name": "PRR 7002 1939",
+      "UnionOperation": 301,
+      "plain": 2427,
+      "unionHit": 30,
+      "unionTris": 462,
+      "unionDec": 6
+    },
+    {
+      "visible": 2523,
+      "unanchored": 1,
+      "BlockMesh": 13,
+      "recipes": 2,
+      "decor": 2408,
+      "CornerWedgePart": 4,
+      "Cylinder": 1705,
+      "FileMesh": 2,
+      "NegateOperation": 1,
+      "unionFlat": 287,
+      "hit": 89,
+      "Block": 444,
+      "massless": 355,
+      "parts": 2598,
+      "Ball": 1,
+      "VehicleSeat": 2,
+      "Wedge": 3,
+      "WedgePart": 12,
+      "id": "stock-052",
+      "MeshPart": 110,
+      "trim": 1956,
+      "bare": 2456,
+      "clean": 2401,
+      "Sphere": 4,
+      "name": "PRR 8063",
+      "UnionOperation": 297,
+      "plain": 2465,
+      "unionHit": 30,
+      "unionTris": 0,
+      "unionDec": 6
+    },
+    {
+      "visible": 210,
+      "recipes": 1,
+      "unionTris": 3684,
+      "Cylinder": 22,
+      "FileMesh": 4,
+      "unionFlat": 150,
+      "Block": 24,
+      "parts": 228,
+      "clean": 187,
+      "decor": 194,
+      "id": "stock-053",
+      "massless": 174,
+      "trim": 55,
+      "bare": 197,
+      "VehicleSeat": 2,
+      "Sphere": 4,
+      "name": "PRR 9331",
+      "UnionOperation": 152,
+      "plain": 204,
+      "unionHit": 2,
+      "MeshPart": 20,
+      "hit": 14
+    },
+    {
+      "visible": 1588,
+      "MeshPart": 87,
+      "decor": 1214,
+      "unanchored": 1,
+      "Cylinder": 483,
+      "Ball": 2,
+      "unionTris": 0,
+      "unionFlat": 187,
+      "FileMesh": 2,
+      "Block": 774,
+      "clean": 1198,
+      "parts": 1670,
+      "VehicleSeat": 2,
+      "WedgePart": 12,
+      "Wedge": 4,
+      "BlockMesh": 4,
+      "id": "stock-054",
+      "massless": 114,
+      "trim": 784,
+      "bare": 1484,
+      "UnionOperation": 284,
+      "Sphere": 16,
+      "name": "PRR 94",
+      "hit": 317,
+      "plain": 1500,
+      "unionHit": 12,
+      "recipes": 2,
+      "unionDec": 7
+    },
+    {
+      "visible": 466,
+      "MeshPart": 63,
+      "unionTris": 266,
+      "Cylinder": 94,
+      "FileMesh": 3,
+      "unionFlat": 162,
+      "Block": 182,
+      "parts": 523,
+      "Ball": 3,
+      "massless": 1,
+      "id": "stock-055",
+      "WedgePart": 8,
+      "clean": 107,
+      "bare": 380,
+      "BlockMesh": 2,
+      "hit": 341,
+      "name": "PRR Business Coach",
+      "UnionOperation": 168,
+      "plain": 433,
+      "unionHit": 124,
+      "decor": 143,
+      "unionDec": 26
+    },
+    {
+      "visible": 1538,
+      "recipes": 5,
+      "decor": 652,
+      "Cylinder": 206,
+      "FileMesh": 11,
+      "unionFlat": 579,
+      "Block": 577,
+      "parts": 1877,
+      "Ball": 3,
+      "WedgePart": 8,
+      "MeshPart": 248,
+      "clean": 576,
+      "id": "stock-056",
+      "hit": 1038,
+      "trim": 34,
+      "bare": 1217,
+      "massless": 990,
+      "BlockMesh": 82,
+      "name": "Pennsylvania Coach Set",
+      "UnionOperation": 742,
+      "plain": 1351,
+      "unionHit": 383,
+      "unionTris": 6576,
+      "unionDec": 56
+    },
+    {
+      "visible": 118,
+      "recipes": 1,
+      "decor": 36,
+      "Cylinder": 37,
+      "Ball": 2,
+      "unionFlat": 40,
+      "Block": 27,
+      "parts": 149,
+      "BlockMesh": 1,
+      "massless": 2,
+      "FileMesh": 2,
+      "clean": 36,
+      "id": "stock-057",
+      "VehicleSeat": 3,
+      "trim": 18,
+      "bare": 98,
+      "texMesh": 2,
+      "MeshPart": 9,
+      "name": "Percy",
+      "UnionOperation": 68,
+      "plain": 98,
+      "unionHit": 45,
+      "hit": 69,
+      "unionTris": 0
+    },
+    {
+      "visible": 504,
+      "MeshPart": 8,
+      "unionTris": 2756,
+      "Cylinder": 48,
+      "FileMesh": 8,
+      "unionFlat": 340,
+      "Block": 156,
+      "parts": 635,
+      "hit": 160,
+      "bare": 440,
+      "massless": 308,
+      "Head": 8,
+      "WedgePart": 8,
+      "recipes": 4,
+      "trim": 6,
+      "BlockMesh": 32,
+      "clean": 348,
+      "decor": 364,
+      "name": "Powhatan Arrow",
+      "UnionOperation": 367,
+      "plain": 464,
+      "unionHit": 74,
+      "id": "stock-058",
+      "unionDec": 25
+    },
+    {
+      "visible": 429,
+      "recipes": 2,
+      "unionTris": 3252,
+      "Cylinder": 133,
+      "FileMesh": 2,
+      "unionFlat": 35,
+      "unanchored": 1,
+      "Block": 69,
+      "decor": 294,
+      "parts": 506,
+      "hit": 67,
+      "Ball": 1,
+      "MeshPart": 144,
+      "WedgePart": 4,
+      "id": "stock-059",
+      "VehicleSeat": 2,
+      "trim": 86,
+      "bare": 320,
+      "massless": 16,
+      "Sphere": 1,
+      "name": "RDG 1887",
+      "UnionOperation": 150,
+      "plain": 337,
+      "unionHit": 17,
+      "clean": 280,
+      "unionDec": 12
+    },
+    {
+      "visible": 1342,
+      "recipes": 2,
+      "decor": 895,
+      "Cylinder": 628,
+      "FileMesh": 4,
+      "unionFlat": 366,
+      "unanchored": 1,
+      "Block": 223,
+      "clean": 880,
+      "parts": 1449,
+      "WedgePart": 3,
+      "hit": 396,
+      "MeshPart": 74,
+      "VehicleSeat": 3,
+      "id": "stock-060",
+      "massless": 9,
+      "trim": 561,
+      "BlockMesh": 6,
+      "unionTris": 0,
+      "Sphere": 15,
+      "name": "SRC  90 13-23",
+      "UnionOperation": 493,
+      "plain": 1238,
+      "unionHit": 166,
+      "bare": 1204,
+      "unionDec": 26
+    },
+    {
+      "visible": 64,
+      "recipes": 1,
+      "decor": 58,
+      "Cylinder": 10,
+      "FileMesh": 14,
+      "unionFlat": 28,
+      "Block": 61,
+      "parts": 136,
+      "massless": 22,
+      "id": "stock-061",
+      "clean": 57,
+      "trim": 16,
+      "bare": 59,
+      "MeshPart": 20,
+      "unionTris": 0,
+      "name": "SRC \"Cinder Catcher\" Lounge Car w/ regen ANTILAG",
+      "hit": 15,
+      "plain": 62,
+      "unionHit": 5,
+      "UnionOperation": 31,
+      "unionDec": 3
+    },
+    {
+      "visible": 836,
+      "recipes": 2,
+      "unionTris": 0,
+      "Cylinder": 353,
+      "FileMesh": 4,
+      "unanchored": 1,
+      "unionFlat": 84,
+      "VehicleSeat": 3,
+      "Block": 246,
+      "massless": 678,
+      "parts": 917,
+      "Ball": 2,
+      "WedgePart": 11,
+      "BlockMesh": 7,
+      "MeshPart": 65,
+      "id": "stock-062",
+      "decor": 709,
+      "trim": 388,
+      "bare": 779,
+      "clean": 702,
+      "Sphere": 13,
+      "name": "SRC 31 (2000)",
+      "UnionOperation": 213,
+      "plain": 788,
+      "unionHit": 26,
+      "hit": 112,
+      "unionDec": 5
+    },
+    {
+      "visible": 902,
+      "recipes": 2,
+      "unionTris": 0,
+      "Cylinder": 356,
+      "FileMesh": 4,
+      "unanchored": 1,
+      "unionFlat": 105,
+      "VehicleSeat": 3,
+      "Block": 246,
+      "Ball": 2,
+      "parts": 982,
+      "massless": 678,
+      "WedgePart": 11,
+      "BlockMesh": 7,
+      "decor": 752,
+      "id": "stock-063",
+      "clean": 743,
+      "trim": 412,
+      "bare": 833,
+      "MeshPart": 96,
+      "Sphere": 13,
+      "name": "SRC 31 (60's)",
+      "UnionOperation": 244,
+      "plain": 850,
+      "unionHit": 38,
+      "hit": 131,
+      "unionDec": 13
+    },
+    {
+      "visible": 890,
+      "recipes": 2,
+      "unionTris": 0,
+      "Cylinder": 353,
+      "FileMesh": 4,
+      "unanchored": 1,
+      "unionFlat": 100,
+      "VehicleSeat": 3,
+      "Block": 245,
+      "massless": 668,
+      "parts": 969,
+      "Ball": 2,
+      "WedgePart": 11,
+      "BlockMesh": 7,
+      "MeshPart": 93,
+      "id": "stock-064",
+      "decor": 746,
+      "trim": 406,
+      "bare": 821,
+      "clean": 737,
+      "Sphere": 13,
+      "name": "SRC 31 (80's)",
+      "UnionOperation": 238,
+      "plain": 838,
+      "unionHit": 36,
+      "hit": 125,
+      "unionDec": 13
+    },
+    {
+      "visible": 203,
+      "recipes": 1,
+      "unionTris": 11112,
+      "Cylinder": 22,
+      "FileMesh": 4,
+      "unionFlat": 139,
+      "Block": 24,
+      "parts": 221,
+      "clean": 175,
+      "decor": 182,
+      "id": "stock-065",
+      "massless": 161,
+      "trim": 55,
+      "bare": 189,
+      "VehicleSeat": 2,
+      "Sphere": 4,
+      "name": "SRC 33",
+      "UnionOperation": 145,
+      "plain": 196,
+      "unionHit": 6,
+      "MeshPart": 20,
+      "hit": 18
+    },
+    {
+      "visible": 469,
+      "recipes": 2,
+      "unionTris": 3252,
+      "Cylinder": 133,
+      "FileMesh": 2,
+      "unionFlat": 33,
+      "unanchored": 1,
+      "Block": 65,
+      "decor": 336,
+      "parts": 544,
+      "hit": 63,
+      "Ball": 1,
+      "clean": 322,
+      "WedgePart": 4,
+      "id": "stock-066",
+      "VehicleSeat": 2,
+      "trim": 92,
+      "bare": 358,
+      "massless": 16,
+      "Sphere": 1,
+      "name": "SRC 4",
+      "UnionOperation": 156,
+      "plain": 377,
+      "unionHit": 17,
+      "MeshPart": 180,
+      "unionDec": 14
+    },
+    {
+      "visible": 796,
+      "recipes": 2,
+      "unionTris": 690,
+      "Cylinder": 366,
+      "FileMesh": 4,
+      "unanchored": 1,
+      "unionFlat": 209,
+      "decor": 594,
+      "Block": 141,
+      "Ball": 2,
+      "parts": 933,
+      "BlockMesh": 5,
+      "massless": 75,
+      "Wedge": 2,
+      "hit": 153,
+      "id": "stock-067",
+      "VehicleSeat": 5,
+      "trim": 354,
+      "bare": 664,
+      "MeshPart": 76,
+      "Sphere": 4,
+      "name": "SRC 475 (1993-1995)",
+      "UnionOperation": 328,
+      "plain": 679,
+      "unionHit": 52,
+      "clean": 579,
+      "unionDec": 14
+    },
+    {
+      "visible": 796,
+      "recipes": 2,
+      "unionTris": 502,
+      "Cylinder": 366,
+      "FileMesh": 4,
+      "unanchored": 1,
+      "unionFlat": 209,
+      "decor": 593,
+      "Block": 141,
+      "Ball": 2,
+      "parts": 933,
+      "BlockMesh": 5,
+      "massless": 75,
+      "Wedge": 2,
+      "hit": 154,
+      "id": "stock-068",
+      "VehicleSeat": 5,
+      "trim": 353,
+      "bare": 664,
+      "MeshPart": 76,
+      "Sphere": 4,
+      "name": "SRC 475 (1996-1998/2000-2004)",
+      "UnionOperation": 328,
+      "plain": 679,
+      "unionHit": 53,
+      "clean": 578,
+      "unionDec": 14
+    },
+    {
+      "visible": 798,
+      "recipes": 2,
+      "unionTris": 0,
+      "Cylinder": 365,
+      "FileMesh": 4,
+      "unanchored": 1,
+      "unionFlat": 212,
+      "decor": 596,
+      "Block": 130,
+      "Ball": 2,
+      "parts": 925,
+      "BlockMesh": 7,
+      "massless": 75,
+      "Wedge": 2,
+      "hit": 150,
+      "id": "stock-069",
+      "VehicleSeat": 5,
+      "trim": 352,
+      "bare": 663,
+      "MeshPart": 76,
+      "Sphere": 4,
+      "name": "SRC 475 (2005-2012)",
+      "UnionOperation": 330,
+      "plain": 680,
+      "unionHit": 55,
+      "clean": 579,
+      "unionDec": 14
+    },
+    {
+      "visible": 796,
+      "recipes": 2,
+      "unionTris": 0,
+      "Cylinder": 365,
+      "FileMesh": 4,
+      "unanchored": 1,
+      "unionFlat": 212,
+      "decor": 593,
+      "Block": 128,
+      "Ball": 2,
+      "parts": 923,
+      "BlockMesh": 7,
+      "massless": 75,
+      "Wedge": 2,
+      "hit": 150,
+      "id": "stock-070",
+      "VehicleSeat": 5,
+      "trim": 352,
+      "bare": 660,
+      "MeshPart": 76,
+      "Sphere": 4,
+      "name": "SRC 475 (2013>2015-2016)",
+      "UnionOperation": 330,
+      "plain": 677,
+      "unionHit": 55,
+      "clean": 576,
+      "unionDec": 14
+    },
+    {
+      "visible": 798,
+      "recipes": 2,
+      "unionTris": 0,
+      "Cylinder": 365,
+      "FileMesh": 4,
+      "unanchored": 1,
+      "unionFlat": 212,
+      "decor": 596,
+      "Block": 128,
+      "Ball": 2,
+      "parts": 923,
+      "BlockMesh": 7,
+      "massless": 75,
+      "Wedge": 2,
+      "hit": 150,
+      "id": "stock-071",
+      "VehicleSeat": 5,
+      "trim": 354,
+      "bare": 663,
+      "MeshPart": 76,
+      "Sphere": 4,
+      "name": "SRC 475 (2014 1)",
+      "UnionOperation": 330,
+      "plain": 680,
+      "unionHit": 55,
+      "clean": 579,
+      "unionDec": 14
+    },
+    {
+      "visible": 798,
+      "recipes": 2,
+      "unionTris": 0,
+      "Cylinder": 365,
+      "FileMesh": 4,
+      "unanchored": 1,
+      "unionFlat": 212,
+      "decor": 596,
+      "Block": 128,
+      "Ball": 2,
+      "parts": 923,
+      "BlockMesh": 7,
+      "massless": 75,
+      "Wedge": 2,
+      "hit": 150,
+      "id": "stock-072",
+      "VehicleSeat": 5,
+      "trim": 355,
+      "bare": 663,
+      "MeshPart": 76,
+      "Sphere": 4,
+      "name": "SRC 475 (2014 2)",
+      "UnionOperation": 330,
+      "plain": 680,
+      "unionHit": 55,
+      "clean": 579,
+      "unionDec": 14
+    },
+    {
+      "visible": 811,
+      "MeshPart": 44,
+      "decor": 687,
+      "Cylinder": 353,
+      "Ball": 2,
+      "unanchored": 1,
+      "unionFlat": 78,
+      "WedgePart": 11,
+      "Block": 247,
+      "unionTris": 0,
+      "parts": 894,
+      "clean": 680,
+      "massless": 682,
+      "BlockMesh": 7,
+      "FileMesh": 4,
+      "id": "stock-073",
+      "VehicleSeat": 3,
+      "trim": 383,
+      "bare": 754,
+      "UnionOperation": 210,
+      "Sphere": 13,
+      "name": "SRC 7312",
+      "hit": 109,
+      "plain": 763,
+      "unionHit": 26,
+      "recipes": 2,
+      "unionDec": 5
+    },
+    {
+      "visible": 1051,
+      "recipes": 2,
+      "unionTris": 0,
+      "Cylinder": 353,
+      "FileMesh": 5,
+      "unanchored": 1,
+      "unionFlat": 76,
+      "VehicleSeat": 3,
+      "Block": 367,
+      "massless": 680,
+      "parts": 1134,
+      "Ball": 116,
+      "WedgePart": 11,
+      "BlockMesh": 7,
+      "MeshPart": 51,
+      "id": "stock-074",
+      "clean": 804,
+      "trim": 379,
+      "bare": 991,
+      "decor": 814,
+      "Sphere": 13,
+      "name": "SRC 7312 Christmas Lights",
+      "UnionOperation": 208,
+      "plain": 1004,
+      "unionHit": 26,
+      "hit": 223,
+      "unionDec": 6
+    },
+    {
+      "visible": 818,
+      "recipes": 2,
+      "unionTris": 0,
+      "Cylinder": 353,
+      "FileMesh": 4,
+      "unanchored": 1,
+      "unionFlat": 78,
+      "VehicleSeat": 3,
+      "Block": 247,
+      "massless": 682,
+      "parts": 901,
+      "Ball": 2,
+      "WedgePart": 11,
+      "BlockMesh": 7,
+      "MeshPart": 51,
+      "id": "stock-075",
+      "decor": 695,
+      "trim": 381,
+      "bare": 758,
+      "clean": 685,
+      "Sphere": 13,
+      "name": "SRC 7312 Snow",
+      "UnionOperation": 210,
+      "plain": 771,
+      "unionHit": 26,
+      "hit": 109,
+      "unionDec": 6
+    },
+    {
+      "visible": 344,
+      "recipes": 1,
+      "decor": 256,
+      "Cylinder": 26,
+      "FileMesh": 2,
+      "unionFlat": 173,
+      "Block": 69,
+      "parts": 369,
+      "massless": 2,
+      "Ball": 6,
+      "clean": 248,
+      "WedgePart": 2,
+      "id": "stock-076",
+      "MeshPart": 41,
+      "trim": 112,
+      "bare": 325,
+      "VehicleSeat": 2,
+      "unionTris": 0,
+      "name": "SRC 8618",
+      "hit": 92,
+      "plain": 335,
+      "unionHit": 45,
+      "UnionOperation": 221,
+      "unionDec": 6
+    },
+    {
+      "visible": 969,
+      "recipes": 2,
+      "unionTris": 252,
+      "Cylinder": 455,
+      "FileMesh": 4,
+      "unanchored": 1,
+      "unionFlat": 116,
+      "WedgePart": 20,
+      "Block": 245,
+      "clean": 808,
+      "parts": 1078,
+      "hit": 108,
+      "VehicleSeat": 3,
+      "Ball": 2,
+      "MeshPart": 58,
+      "id": "stock-077",
+      "decor": 839,
+      "trim": 517,
+      "bare": 873,
+      "BlockMesh": 5,
+      "Sphere": 14,
+      "name": "SRC 89",
+      "UnionOperation": 272,
+      "plain": 904,
+      "unionHit": 26,
+      "massless": 66,
+      "unionDec": 16
+    },
+    {
+      "visible": 1402,
+      "recipes": 2,
+      "unionTris": 0,
+      "Cylinder": 456,
+      "FileMesh": 5,
+      "unanchored": 1,
+      "unionFlat": 115,
+      "WedgePart": 20,
+      "Block": 466,
+      "clean": 1042,
+      "parts": 1511,
+      "hit": 299,
+      "VehicleSeat": 3,
+      "Ball": 192,
+      "MeshPart": 79,
+      "id": "stock-078",
+      "decor": 1079,
+      "trim": 536,
+      "bare": 1296,
+      "BlockMesh": 5,
+      "Sphere": 14,
+      "name": "SRC 89 Christmas Lights",
+      "UnionOperation": 271,
+      "plain": 1334,
+      "unionHit": 26,
+      "massless": 66,
+      "unionDec": 19
+    },
+    {
+      "visible": 1011,
+      "recipes": 2,
+      "unionTris": 0,
+      "Cylinder": 456,
+      "FileMesh": 4,
+      "unanchored": 1,
+      "unionFlat": 115,
+      "WedgePart": 20,
+      "Block": 266,
+      "hit": 109,
+      "parts": 1120,
+      "clean": 841,
+      "VehicleSeat": 3,
+      "Ball": 2,
+      "MeshPart": 79,
+      "id": "stock-079",
+      "decor": 878,
+      "trim": 536,
+      "bare": 905,
+      "BlockMesh": 5,
+      "Sphere": 14,
+      "name": "SRC 89 Snow",
+      "UnionOperation": 271,
+      "plain": 943,
+      "unionHit": 26,
+      "massless": 66,
+      "unionDec": 19
+    },
+    {
+      "visible": 1799,
+      "recipes": 2,
+      "decor": 1319,
+      "Cylinder": 1071,
+      "FileMesh": 2,
+      "unionFlat": 374,
+      "Block": 221,
+      "unanchored": 1,
+      "parts": 1894,
+      "WedgePart": 3,
+      "VehicleSeat": 2,
+      "BlockMesh": 5,
+      "hit": 424,
+      "id": "stock-080",
+      "unionTris": 0,
+      "trim": 971,
+      "bare": 1661,
+      "MeshPart": 83,
+      "Sphere": 17,
+      "name": "SRC 90 1980s",
+      "UnionOperation": 490,
+      "plain": 1694,
+      "unionHit": 171,
+      "clean": 1305,
+      "unionDec": 25
+    },
+    {
+      "visible": 1745,
+      "recipes": 2,
+      "decor": 1104,
+      "Cylinder": 628,
+      "FileMesh": 5,
+      "unanchored": 1,
+      "unionFlat": 366,
+      "Ball": 190,
+      "Block": 423,
+      "clean": 1088,
+      "parts": 1852,
+      "WedgePart": 3,
+      "hit": 586,
+      "MeshPart": 86,
+      "VehicleSeat": 3,
+      "id": "stock-081",
+      "massless": 9,
+      "trim": 561,
+      "BlockMesh": 6,
+      "unionTris": 0,
+      "Sphere": 15,
+      "name": "SRC 90 Christmas Lights",
+      "UnionOperation": 493,
+      "plain": 1637,
+      "unionHit": 166,
+      "bare": 1591,
+      "unionDec": 30
+    },
+    {
+      "visible": 1816,
+      "recipes": 2,
+      "decor": 1319,
+      "Cylinder": 1071,
+      "FileMesh": 2,
+      "unionFlat": 377,
+      "unanchored": 1,
+      "Block": 243,
+      "WedgePart": 3,
+      "parts": 1918,
+      "VehicleSeat": 2,
+      "BlockMesh": 5,
+      "hit": 441,
+      "unionTris": 0,
+      "id": "stock-082",
+      "massless": 2,
+      "trim": 971,
+      "bare": 1678,
+      "MeshPart": 85,
+      "Sphere": 17,
+      "name": "SRC 90 Egg",
+      "UnionOperation": 490,
+      "plain": 1711,
+      "unionHit": 170,
+      "clean": 1305,
+      "unionDec": 25
+    },
+    {
+      "visible": 1783,
+      "recipes": 2,
+      "unionTris": 0,
+      "Cylinder": 1067,
+      "FileMesh": 2,
+      "unionFlat": 379,
+      "Block": 221,
+      "unanchored": 1,
+      "parts": 1880,
+      "WedgePart": 3,
+      "VehicleSeat": 2,
+      "BlockMesh": 5,
+      "hit": 425,
+      "id": "stock-083",
+      "clean": 1287,
+      "trim": 966,
+      "bare": 1623,
+      "MeshPart": 83,
+      "Sphere": 17,
+      "name": "SRC 90 Present Day",
+      "UnionOperation": 480,
+      "plain": 1656,
+      "unionHit": 171,
+      "decor": 1300,
+      "unionDec": 25
+    },
+    {
+      "visible": 1354,
+      "recipes": 2,
+      "decor": 903,
+      "Cylinder": 628,
+      "FileMesh": 4,
+      "unionFlat": 366,
+      "unanchored": 1,
+      "Block": 223,
+      "WedgePart": 3,
+      "parts": 1461,
+      "hit": 396,
+      "clean": 887,
+      "MeshPart": 86,
+      "VehicleSeat": 3,
+      "id": "stock-084",
+      "massless": 9,
+      "trim": 561,
+      "BlockMesh": 6,
+      "unionTris": 0,
+      "Sphere": 15,
+      "name": "SRC 90 Snow",
+      "UnionOperation": 493,
+      "plain": 1246,
+      "unionHit": 166,
+      "bare": 1200,
+      "unionDec": 30
+    },
+    {
+      "visible": 1103,
+      "recipes": 2,
+      "unionTris": 0,
+      "unanchored": 1,
+      "Cylinder": 543,
+      "FileMesh": 4,
+      "WedgePart": 20,
+      "unionFlat": 114,
+      "clean": 924,
+      "Block": 275,
+      "hit": 125,
+      "parts": 1211,
+      "CylinderMesh": 1,
+      "Ball": 2,
+      "MeshPart": 73,
+      "decor": 953,
+      "id": "stock-085",
+      "VehicleSeat": 3,
+      "trim": 632,
+      "bare": 1006,
+      "BlockMesh": 6,
+      "Sphere": 14,
+      "name": "SRC 911",
+      "UnionOperation": 270,
+      "plain": 1035,
+      "unionHit": 26,
+      "massless": 67,
+      "unionDec": 16
+    },
+    {
+      "visible": 1106,
+      "recipes": 2,
+      "unionTris": 8996,
+      "unanchored": 1,
+      "Cylinder": 473,
+      "Ball": 2,
+      "FileMesh": 2,
+      "unionFlat": 102,
+      "WedgePart": 20,
+      "Block": 337,
+      "clean": 908,
+      "parts": 1216,
+      "decor": 930,
+      "MeshPart": 82,
+      "CylinderMesh": 2,
+      "VehicleSeat": 3,
+      "id": "stock-086",
+      "BlockMesh": 4,
+      "trim": 588,
+      "bare": 1017,
+      "hit": 153,
+      "Sphere": 15,
+      "name": "SRC Egg 89",
+      "UnionOperation": 276,
+      "plain": 1040,
+      "unionHit": 49,
+      "massless": 66,
+      "unionDec": 8
+    },
+    {
+      "visible": 1787,
+      "VehicleSeat": 2,
+      "unionTris": 0,
+      "Cylinder": 1067,
+      "FileMesh": 2,
+      "unionFlat": 381,
+      "Block": 239,
+      "unanchored": 1,
+      "parts": 1889,
+      "WedgePart": 3,
+      "recipes": 2,
+      "bare": 1649,
+      "MeshPart": 78,
+      "id": "stock-087",
+      "clean": 1287,
+      "trim": 969,
+      "BlockMesh": 5,
+      "decor": 1301,
+      "Sphere": 17,
+      "name": "SRC GW 90",
+      "UnionOperation": 476,
+      "plain": 1682,
+      "unionHit": 166,
+      "hit": 430,
+      "unionDec": 25
+    },
+    {
+      "visible": 1352,
+      "recipes": 2,
+      "decor": 897,
+      "Cylinder": 627,
+      "FileMesh": 4,
+      "unionFlat": 373,
+      "unanchored": 1,
+      "Block": 227,
+      "WedgePart": 3,
+      "parts": 1452,
+      "hit": 400,
+      "clean": 881,
+      "MeshPart": 74,
+      "VehicleSeat": 3,
+      "id": "stock-088",
+      "massless": 9,
+      "trim": 561,
+      "BlockMesh": 6,
+      "unionTris": 0,
+      "Sphere": 15,
+      "name": "SRC GW 90 2013",
+      "UnionOperation": 493,
+      "plain": 1247,
+      "unionHit": 167,
+      "bare": 1204,
+      "unionDec": 30
+    },
+    {
+      "visible": 73,
+      "massless": 14,
+      "decor": 57,
+      "Cylinder": 13,
+      "FileMesh": 2,
+      "unionFlat": 56,
+      "Block": 15,
+      "parts": 95,
+      "id": "stock-089",
+      "bare": 55,
+      "MeshPart": 2,
+      "hit": 8,
+      "name": "SRC Vintage Set \"Rutland 9194\" Boxcar",
+      "UnionOperation": 63,
+      "plain": 57,
+      "clean": 55,
+      "unionTris": 0,
+      "unionDec": 2
+    },
+    {
+      "visible": 1283,
+      "recipes": 4,
+      "decor": 539,
+      "Cylinder": 179,
+      "FileMesh": 9,
+      "unionFlat": 467,
+      "Block": 440,
+      "MeshPart": 257,
+      "parts": 1478,
+      "Ball": 3,
+      "WedgePart": 8,
+      "hit": 854,
+      "clean": 502,
+      "id": "stock-090",
+      "BlockMesh": 2,
+      "trim": 31,
+      "bare": 1079,
+      "massless": 792,
+      "unanchored": 4,
+      "name": "Santa Fe Coaches",
+      "UnionOperation": 580,
+      "plain": 1132,
+      "unionHit": 316,
+      "unionTris": 6308,
+      "unionDec": 22
+    },
+    {
+      "visible": 904,
+      "recipes": 2,
+      "decor": 781,
+      "Cylinder": 444,
+      "FileMesh": 4,
+      "unanchored": 1,
+      "unionFlat": 165,
+      "WedgePart": 12,
+      "Block": 232,
+      "unionTris": 0,
+      "parts": 1020,
+      "hit": 103,
+      "Ball": 2,
+      "MeshPart": 49,
+      "clean": 754,
+      "id": "stock-091",
+      "VehicleSeat": 3,
+      "trim": 473,
+      "bare": 814,
+      "BlockMesh": 5,
+      "Sphere": 15,
+      "name": "SilverStar",
+      "UnionOperation": 254,
+      "plain": 841,
+      "unionHit": 25,
+      "massless": 66,
+      "unionDec": 9
+    },
+    {
+      "visible": 2022,
+      "VehicleSeat": 2,
+      "unionTris": 0,
+      "Cylinder": 1067,
+      "FileMesh": 2,
+      "unionFlat": 377,
+      "Block": 452,
+      "unanchored": 1,
+      "parts": 2123,
+      "WedgePart": 3,
+      "recipes": 2,
+      "bare": 1888,
+      "MeshPart": 73,
+      "id": "stock-092",
+      "clean": 1288,
+      "trim": 961,
+      "BlockMesh": 5,
+      "decor": 1302,
+      "Sphere": 17,
+      "name": "Slopeback 90",
+      "UnionOperation": 502,
+      "plain": 1921,
+      "unionHit": 191,
+      "hit": 666,
+      "unionDec": 25
+    },
+    {
+      "visible": 346,
+      "recipes": 1,
+      "decor": 256,
+      "Cylinder": 26,
+      "Ball": 8,
+      "unionFlat": 171,
+      "Block": 65,
+      "massless": 2,
+      "parts": 367,
+      "clean": 248,
+      "texMesh": 1,
+      "WedgePart": 2,
+      "FileMesh": 2,
+      "id": "stock-093",
+      "MeshPart": 42,
+      "trim": 112,
+      "bare": 328,
+      "VehicleSeat": 2,
+      "unionTris": 0,
+      "name": "Strasburg Mavis",
+      "hit": 92,
+      "plain": 339,
+      "unionHit": 44,
+      "UnionOperation": 220,
+      "unionDec": 6
+    },
+    {
+      "visible": 247,
+      "recipes": 1,
+      "unionTris": 0,
+      "Cylinder": 52,
+      "Ball": 2,
+      "unionFlat": 77,
+      "Block": 69,
+      "parts": 332,
+      "BlockMesh": 2,
+      "FileMesh": 2,
+      "massless": 2,
+      "MeshPart": 24,
+      "id": "stock-094",
+      "hit": 59,
+      "trim": 73,
+      "bare": 174,
+      "clean": 171,
+      "decor": 171,
+      "name": "Strasburg Thomas",
+      "UnionOperation": 178,
+      "texMesh": 2,
+      "unionHit": 2,
+      "plain": 174,
+      "VehicleSeat": 3
+    },
+    {
+      "visible": 246,
+      "VehicleSeat": 3,
+      "unionTris": 0,
+      "Cylinder": 52,
+      "Ball": 2,
+      "unionFlat": 77,
+      "Block": 68,
+      "parts": 331,
+      "BlockMesh": 2,
+      "FileMesh": 2,
+      "id": "stock-095",
+      "massless": 2,
+      "MeshPart": 24,
+      "bare": 173,
+      "clean": 170,
+      "decor": 170,
+      "name": "Strasburg Thomas",
+      "UnionOperation": 178,
+      "texMesh": 2,
+      "unionHit": 2,
+      "plain": 173,
+      "hit": 59
+    },
+    {
+      "visible": 823,
+      "recipes": 2,
+      "unionTris": 0,
+      "unanchored": 1,
+      "Cylinder": 356,
+      "FileMesh": 4,
+      "WedgePart": 16,
+      "unionFlat": 215,
+      "decor": 578,
+      "Block": 162,
+      "BlockMesh": 7,
+      "parts": 954,
+      "Ball": 1,
+      "massless": 74,
+      "Wedge": 2,
+      "hit": 194,
+      "id": "stock-096",
+      "MeshPart": 76,
+      "trim": 335,
+      "bare": 639,
+      "VehicleSeat": 5,
+      "Sphere": 4,
+      "name": "The bite of 475",
+      "UnionOperation": 321,
+      "plain": 654,
+      "unionHit": 44,
+      "clean": 563,
+      "unionDec": 11
+    },
+    {
+      "visible": 1250,
+      "recipes": 2,
+      "unionTris": 0,
+      "Cylinder": 541,
+      "FileMesh": 4,
+      "unanchored": 1,
+      "unionFlat": 113,
+      "WedgePart": 20,
+      "Block": 366,
+      "clean": 989,
+      "parts": 1356,
+      "hit": 202,
+      "Ball": 2,
+      "MeshPart": 130,
+      "decor": 1020,
+      "id": "stock-097",
+      "VehicleSeat": 3,
+      "trim": 627,
+      "bare": 1149,
+      "BlockMesh": 6,
+      "Sphere": 14,
+      "name": "USATC  89",
+      "UnionOperation": 270,
+      "plain": 1180,
+      "unionHit": 26,
+      "massless": 66,
+      "unionDec": 16
+    },
+    {
+      "visible": 1372,
+      "recipes": 7,
+      "unionTris": 0,
+      "Cylinder": 113,
+      "FileMesh": 14,
+      "unionFlat": 251,
+      "Block": 299,
+      "parts": 1570,
+      "massless": 47,
+      "Ball": 786,
+      "WedgePart": 12,
+      "clean": 271,
+      "id": "stock-098",
+      "decor": 281,
+      "trim": 6,
+      "bare": 1303,
+      "MeshPart": 64,
+      "unanchored": 7,
+      "name": "Vintage Freight",
+      "UnionOperation": 282,
+      "plain": 1314,
+      "unionHit": 60,
+      "hit": 1159,
+      "unionDec": 11
+    },
+    {
+      "visible": 1056,
+      "recipes": 2,
+      "unionTris": 8996,
+      "unanchored": 1,
+      "Cylinder": 461,
+      "Ball": 2,
+      "FileMesh": 2,
+      "unionFlat": 98,
+      "WedgePart": 20,
+      "Block": 313,
+      "clean": 816,
+      "parts": 1165,
+      "decor": 836,
+      "CylinderMesh": 2,
+      "VehicleSeat": 3,
+      "MeshPart": 81,
+      "id": "stock-099",
+      "BlockMesh": 4,
+      "trim": 516,
+      "bare": 969,
+      "hit": 197,
+      "Sphere": 14,
+      "name": "Yellow V1 89",
+      "UnionOperation": 263,
+      "plain": 990,
+      "unionHit": 48,
+      "massless": 64,
+      "unionDec": 8
+    },
+    {
+      "visible": 1004,
+      "recipes": 2,
+      "unionTris": 252,
+      "unanchored": 1,
+      "Cylinder": 461,
+      "Ball": 2,
+      "FileMesh": 2,
+      "unionFlat": 108,
+      "WedgePart": 19,
+      "Block": 261,
+      "clean": 816,
+      "parts": 1113,
+      "decor": 836,
+      "CylinderMesh": 2,
+      "VehicleSeat": 3,
+      "MeshPart": 79,
+      "id": "stock-100",
+      "BlockMesh": 4,
+      "trim": 515,
+      "bare": 913,
+      "hit": 139,
+      "Sphere": 14,
+      "name": "Yellow V2 89",
+      "UnionOperation": 266,
+      "plain": 934,
+      "unionHit": 40,
+      "massless": 64,
+      "unionDec": 8
+    },
+    {
+      "visible": 1064,
+      "recipes": 2,
+      "unionTris": 252,
+      "unanchored": 1,
+      "Cylinder": 461,
+      "Ball": 2,
+      "FileMesh": 2,
+      "unionFlat": 108,
+      "WedgePart": 19,
+      "Block": 313,
+      "clean": 820,
+      "parts": 1173,
+      "decor": 840,
+      "CylinderMesh": 2,
+      "VehicleSeat": 3,
+      "MeshPart": 79,
+      "id": "stock-101",
+      "BlockMesh": 4,
+      "trim": 519,
+      "bare": 973,
+      "hit": 195,
+      "Sphere": 14,
+      "name": "Yellow V3 89",
+      "UnionOperation": 274,
+      "plain": 994,
+      "unionHit": 48,
+      "massless": 64,
+      "unionDec": 8
+    }
+  ],
+  "unions": [
+    [
+      "0",
+      30018
+    ],
+    [
+      "2372",
+      16
+    ],
+    [
+      "252",
+      13
+    ],
+    [
+      "134",
+      13
+    ],
+    [
+      "40",
+      12
+    ],
+    [
+      "306",
+      6
+    ],
+    [
+      "4372",
+      6
+    ],
+    [
+      "294",
+      6
+    ],
+    [
+      "260",
+      5
+    ],
+    [
+      "298",
+      5
+    ],
+    [
+      "184",
+      4
+    ],
+    [
+      "44",
+      4
+    ],
+    [
+      "384",
+      4
+    ],
+    [
+      "970",
+      4
+    ],
+    [
+      "872",
+      4
+    ],
+    [
+      "692",
+      4
+    ],
+    [
+      "132",
+      3
+    ],
+    [
+      "328",
+      3
+    ],
+    [
+      "188",
+      3
+    ],
+    [
+      "332",
+      3
+    ],
+    [
+      "264",
+      3
+    ],
+    [
+      "502",
+      3
+    ],
+    [
+      "356",
+      3
+    ],
+    [
+      "24",
+      2
+    ],
+    [
+      "310",
+      2
+    ],
+    [
+      "1392",
+      2
+    ],
+    [
+      "364",
+      2
+    ],
+    [
+      "1390",
+      2
+    ],
+    [
+      "600",
+      2
+    ],
+    [
+      "32",
+      2
+    ],
+    [
+      "1368",
+      2
+    ],
+    [
+      "162",
+      2
+    ],
+    [
+      "1952",
+      2
+    ],
+    [
+      "1356",
+      2
+    ],
+    [
+      "382",
+      2
+    ],
+    [
+      "204",
+      2
+    ],
+    [
+      "754",
+      2
+    ],
+    [
+      "480",
+      2
+    ],
+    [
+      "144",
+      2
+    ],
+    [
+      "696",
+      2
+    ],
+    [
+      "236",
+      1
+    ],
+    [
+      "304",
+      1
+    ],
+    [
+      "2168",
+      1
+    ],
+    [
+      "140",
+      1
+    ],
+    [
+      "218",
+      1
+    ],
+    [
+      "368",
+      1
+    ],
+    [
+      "202",
+      1
+    ],
+    [
+      "8958",
+      1
+    ],
+    [
+      "242",
+      1
+    ],
+    [
+      "11264",
+      1
+    ],
+    [
+      "152",
+      1
+    ],
+    [
+      "262",
+      1
+    ],
+    [
+      "56",
+      1
+    ],
+    [
+      "7428",
+      1
+    ],
+    [
+      "280",
+      1
+    ],
+    [
+      "340",
+      1
+    ],
+    [
+      "462",
+      1
+    ],
+    [
+      "1364",
+      1
+    ],
+    [
+      "292",
+      1
+    ],
+    [
+      "246",
+      1
+    ],
+    [
+      "336",
+      1
+    ],
+    [
+      "576",
+      1
+    ],
+    [
+      "228",
+      1
+    ],
+    [
+      "388",
+      1
+    ],
+    [
+      "456",
+      1
+    ],
+    [
+      "220",
+      1
+    ],
+    [
+      "226",
+      1
+    ],
+    [
+      "2080",
+      1
+    ],
+    [
+      "278",
+      1
+    ],
+    [
+      "1212",
+      1
+    ],
+    [
+      "8956",
+      1
+    ],
+    [
+      "174",
+      1
+    ],
+    [
+      "450",
+      1
+    ],
+    [
+      "396",
+      1
+    ],
+    [
+      "296",
+      1
+    ],
+    [
+      "428",
+      1
+    ]
+  ],
+  "meshes": [
+    [
+      "rbxassetid://3203025581",
+      1151
+    ],
+    [
+      "rbxassetid://991124063",
+      576
+    ],
+    [
+      "rbxassetid://5002937900",
+      563
+    ],
+    [
+      "rbxassetid://1052928114",
+      382
+    ],
+    [
+      "rbxassetid://5535716690",
+      322
+    ],
+    [
+      "rbxassetid://3253933538",
+      321
+    ],
+    [
+      "rbxassetid://1241602063",
+      305
+    ],
+    [
+      "rbxassetid://4758068060",
+      272
+    ],
+    [
+      "rbxassetid://1241601677",
+      182
+    ],
+    [
+      "rbxassetid://514528087",
+      170
+    ],
+    [
+      "rbxassetid://3541433320",
+      125
+    ],
+    [
+      "rbxassetid://1274085500",
+      123
+    ],
+    [
+      "rbxassetid://2856089522",
+      98
+    ],
+    [
+      "rbxassetid://488573770",
+      89
+    ],
+    [
+      "rbxassetid://514528545",
+      87
+    ],
+    [
+      "rbxassetid://3087501070",
+      86
+    ],
+    [
+      "rbxassetid://3255273618",
+      84
+    ],
+    [
+      "rbxassetid://514531662",
+      80
+    ],
+    [
+      "rbxassetid://514542296",
+      78
+    ],
+    [
+      "rbxassetid://514529877",
+      75
+    ],
+    [
+      "rbxassetid://514531303",
+      74
+    ],
+    [
+      "rbxassetid://3255268343",
+      72
+    ],
+    [
+      "rbxassetid://7951667350",
+      69
+    ],
+    [
+      "rbxassetid://482894923",
+      67
+    ],
+    [
+      "rbxassetid://922976120",
+      61
+    ],
+    [
+      "rbxassetid://3255273463",
+      61
+    ],
+    [
+      "rbxassetid://514529389",
+      58
+    ],
+    [
+      "rbxassetid://548881795",
+      56
+    ],
+    [
+      "rbxassetid://1132560264",
+      52
+    ],
+    [
+      "rbxassetid://4743972117",
+      52
+    ],
+    [
+      "rbxassetid://443028639",
+      49
+    ],
+    [
+      "rbxassetid://443071952",
+      49
+    ],
+    [
+      "rbxassetid://874352268",
+      47
+    ],
+    [
+      "rbxassetid://3255274105",
+      44
+    ],
+    [
+      "rbxassetid://3255274385",
+      43
+    ],
+    [
+      "rbxassetid://443071849",
+      43
+    ],
+    [
+      "rbxassetid://3227279743",
+      36
+    ],
+    [
+      "rbxassetid://120647846",
+      34
+    ],
+    [
+      "rbxassetid://6497668103",
+      34
+    ],
+    [
+      "rbxassetid://3255172130",
+      33
+    ],
+    [
+      "rbxassetid://3255157719",
+      30
+    ],
+    [
+      "rbxassetid://3255273871",
+      28
+    ],
+    [
+      "rbxassetid://3255273537",
+      26
+    ],
+    [
+      "rbxassetid://3255268429",
+      26
+    ],
+    [
+      "rbxassetid://3255153334",
+      24
+    ],
+    [
+      "rbxassetid://2474549191",
+      24
+    ],
+    [
+      "rbxassetid://3255274326",
+      24
+    ],
+    [
+      "rbxassetid://514528119",
+      23
+    ],
+    [
+      "rbxassetid://4580753051",
+      23
+    ],
+    [
+      "rbxassetid://538546691",
+      22
+    ],
+    [
+      "rbxassetid://514529782",
+      22
+    ],
+    [
+      "rbxassetid://3255173032",
+      22
+    ],
+    [
+      "rbxassetid://514531391",
+      21
+    ],
+    [
+      "rbxassetid://514529158",
+      21
+    ],
+    [
+      "rbxassetid://3255274190",
+      20
+    ],
+    [
+      "rbxassetid://6923684593",
+      20
+    ],
+    [
+      "rbxassetid://514530245",
+      20
+    ],
+    [
+      "rbxassetid://3255154741",
+      20
+    ],
+    [
+      "rbxassetid://514530162",
+      20
+    ],
+    [
+      "rbxassetid://5896632799",
+      20
+    ],
+    [
+      "rbxassetid://3255273815",
+      19
+    ],
+    [
+      "rbxassetid://622973432",
+      19
+    ],
+    [
+      "rbxassetid://3658050444",
+      18
+    ],
+    [
+      "rbxassetid://514528170",
+      18
+    ],
+    [
+      "rbxassetid://2300363679",
+      18
+    ],
+    [
+      "rbxassetid://748577798",
+      18
+    ],
+    [
+      "rbxassetid://5784067999",
+      18
+    ],
+    [
+      "rbxassetid://514530015",
+      17
+    ],
+    [
+      "rbxassetid://3255273397",
+      17
+    ],
+    [
+      "rbxassetid://2571905819",
+      17
+    ],
+    [
+      "rbxassetid://469901158",
+      16
+    ],
+    [
+      "rbxassetid://3255153234",
+      16
+    ],
+    [
+      "rbxassetid://2992557669",
+      16
+    ],
+    [
+      "rbxassetid://3255274031",
+      16
+    ],
+    [
+      "rbxassetid://3255273960",
+      16
+    ],
+    [
+      "rbxassetid://3255153714",
+      14
+    ],
+    [
+      "rbxassetid://3255153651",
+      14
+    ],
+    [
+      "rbxassetid://3273044806",
+      14
+    ],
+    [
+      "rbxassetid://3255154364",
+      14
+    ],
+    [
+      "rbxassetid://2194377415",
+      13
+    ],
+    [
+      "rbxassetid://3255268592",
+      12
+    ],
+    [
+      "rbxassetid://443070675",
+      12
+    ],
+    [
+      "rbxassetid://3273042144",
+      12
+    ],
+    [
+      "rbxassetid://3255153422",
+      12
+    ],
+    [
+      "rbxassetid://3658065267",
+      12
+    ],
+    [
+      "rbxassetid://7109795453",
+      12
+    ],
+    [
+      "rbxassetid://1669119686",
+      12
+    ],
+    [
+      "rbxassetid://3255268515",
+      12
+    ],
+    [
+      "rbxassetid://3255172468",
+      11
+    ],
+    [
+      "rbxassetid://3255171742",
+      11
+    ],
+    [
+      "rbxassetid://3255175560",
+      11
+    ],
+    [
+      "rbxassetid://2752815355",
+      11
+    ],
+    [
+      "rbxassetid://3255171318",
+      11
+    ],
+    [
+      "rbxassetid://3255171537",
+      11
+    ],
+    [
+      "rbxassetid://430255820",
+      11
+    ],
+    [
+      "rbxassetid://3255172267",
+      11
+    ],
+    [
+      "rbxassetid://3255171972",
+      11
+    ],
+    [
+      "rbxassetid://562322933",
+      10
+    ],
+    [
+      "rbxassetid://3255156028",
+      10
+    ],
+    [
+      "rbxassetid://514528390",
+      10
+    ],
+    [
+      "rbxassetid://3613438244",
+      10
+    ],
+    [
+      "rbxassetid://514529939",
+      10
+    ],
+    [
+      "rbxassetid://6369931602",
+      9
+    ],
+    [
+      "rbxassetid://3255273740",
+      9
+    ],
+    [
+      "rbxassetid://951508351",
+      8
+    ],
+    [
+      "rbxassetid://5915208161",
+      8
+    ],
+    [
+      "rbxassetid://6043635641",
+      8
+    ],
+    [
+      "rbxassetid://3292267285",
+      8
+    ],
+    [
+      "rbxassetid://3255154505",
+      8
+    ],
+    [
+      "rbxassetid://3255273234",
+      8
+    ],
+    [
+      "rbxassetid://3255270599",
+      8
+    ],
+    [
+      "rbxassetid://6347409460",
+      8
+    ],
+    [
+      "rbxassetid://4459900371",
+      8
+    ],
+    [
+      "rbxassetid://6330205777",
+      8
+    ],
+    [
+      "rbxassetid://4949687306",
+      8
+    ],
+    [
+      "rbxassetid://3255273087",
+      8
+    ],
+    [
+      "rbxassetid://3255173927",
+      7
+    ],
+    [
+      "rbxassetid://3255274974",
+      7
+    ],
+    [
+      "rbxassetid://6902430837",
+      7
+    ],
+    [
+      "rbxassetid://3255270523",
+      7
+    ],
+    [
+      "rbxassetid://3255274524",
+      7
+    ],
+    [
+      "rbxassetid://3273048026",
+      6
+    ],
+    [
+      "rbxassetid://3658051060",
+      6
+    ],
+    [
+      "rbxassetid://3658049105",
+      6
+    ],
+    [
+      "rbxassetid://3273041979",
+      6
+    ],
+    [
+      "rbxassetid://3273043012",
+      6
+    ],
+    [
+      "rbxassetid://2174881848",
+      6
+    ],
+    [
+      "rbxassetid://3273043450",
+      6
+    ],
+    [
+      "rbxassetid://3255153878",
+      6
+    ],
+    [
+      "rbxassetid://3658049706",
+      6
+    ],
+    [
+      "rbxassetid://3273041886",
+      6
+    ],
+    [
+      "rbxassetid://3255155887",
+      6
+    ],
+    [
+      "rbxassetid://3658050837",
+      6
+    ],
+    [
+      "rbxassetid://10990164919",
+      6
+    ],
+    [
+      "rbxassetid://955404463",
+      6
+    ],
+    [
+      "rbxassetid://431179083",
+      6
+    ],
+    [
+      "rbxassetid://3658050320",
+      6
+    ],
+    [
+      "rbxassetid://687938566",
+      6
+    ],
+    [
+      "rbxassetid://687938307",
+      6
+    ],
+    [
+      "rbxassetid://3658049927",
+      6
+    ],
+    [
+      "rbxassetid://3658050543",
+      6
+    ],
+    [
+      "rbxassetid://3273043551",
+      6
+    ],
+    [
+      "rbxassetid://514531220",
+      6
+    ],
+    [
+      "rbxassetid://748577863",
+      6
+    ],
+    [
+      "rbxassetid://2871420504",
+      6
+    ],
+    [
+      "rbxassetid://3658051156",
+      6
+    ],
+    [
+      "rbxassetid://3255275198",
+      5
+    ],
+    [
+      "rbxassetid://490512659",
+      5
+    ],
+    [
+      "rbxassetid://431446104",
+      5
+    ],
+    [
+      "rbxassetid://690402893",
+      5
+    ],
+    [
+      "rbxassetid://3265177304",
+      4
+    ],
+    [
+      "rbxassetid://524497312",
+      4
+    ],
+    [
+      "rbxassetid://4962971349",
+      4
+    ],
+    [
+      "rbxassetid://7132769403",
+      4
+    ],
+    [
+      "rbxassetid://4914309175",
+      4
+    ],
+    [
+      "rbxassetid://3273047469",
+      4
+    ],
+    [
+      "rbxassetid://8595524960",
+      4
+    ],
+    [
+      "rbxassetid://3292266854",
+      4
+    ],
+    [
+      "rbxassetid://1669120004",
+      4
+    ],
+    [
+      "rbxassetid://748577148",
+      4
+    ],
+    [
+      "rbxassetid://3292267166",
+      4
+    ],
+    [
+      "rbxassetid://7292711273",
+      4
+    ],
+    [
+      "rbxassetid://3265177634",
+      4
+    ],
+    [
+      "rbxassetid://3255154085",
+      4
+    ],
+    [
+      "rbxassetid://3255154576",
+      4
+    ],
+    [
+      "rbxassetid://10326677364",
+      4
+    ],
+    [
+      "rbxassetid://3255329169",
+      4
+    ],
+    [
+      "rbxassetid://3265177028",
+      4
+    ],
+    [
+      "rbxassetid://3255155673",
+      4
+    ],
+    [
+      "rbxassetid://4971379959",
+      4
+    ],
+    [
+      "rbxassetid://3255275935",
+      4
+    ],
+    [
+      "rbxassetid://3255153786",
+      4
+    ],
+    [
+      "rbxassetid://3255273311",
+      4
+    ],
+    [
+      "rbxassetid://3255268668",
+      4
+    ],
+    [
+      "rbxassetid://8595526066",
+      4
+    ],
+    [
+      "rbxassetid://1513534707",
+      3
+    ],
+    [
+      "rbxassetid://16875379745",
+      3
+    ],
+    [
+      "rbxassetid://16875378108",
+      3
+    ],
+    [
+      "rbxassetid://5537070020",
+      2
+    ],
+    [
+      "rbxassetid://440821546",
+      2
+    ],
+    [
+      "rbxassetid://440821646",
+      2
+    ],
+    [
+      "rbxassetid://440825077",
+      2
+    ],
+    [
+      "rbxassetid://8595524380",
+      2
+    ],
+    [
+      "rbxassetid://440824941",
+      2
+    ],
+    [
+      "rbxassetid://5680416804",
+      2
+    ],
+    [
+      "rbxassetid://7266561793",
+      2
+    ],
+    [
+      "rbxassetid://440823940",
+      2
+    ],
+    [
+      "rbxassetid://440825340",
+      2
+    ],
+    [
+      "rbxassetid://4714769287",
+      2
+    ],
+    [
+      "rbxassetid://8595523339",
+      2
+    ],
+    [
+      "rbxassetid://8595524276",
+      2
+    ],
+    [
+      "rbxassetid://3255155582",
+      2
+    ],
+    [
+      "rbxassetid://3255153571",
+      2
+    ],
+    [
+      "rbxassetid://8595525194",
+      2
+    ],
+    [
+      "rbxassetid://3255153019",
+      2
+    ],
+    [
+      "rbxassetid://7266580778",
+      2
+    ],
+    [
+      "rbxassetid://8595525039",
+      2
+    ],
+    [
+      "rbxassetid://3255154669",
+      2
+    ],
+    [
+      "rbxassetid://3255155826",
+      2
+    ],
+    [
+      "rbxassetid://8595523818",
+      2
+    ],
+    [
+      "rbxassetid://7225701994",
+      2
+    ],
+    [
+      "rbxassetid://3255157655",
+      2
+    ],
+    [
+      "rbxassetid://3255174150",
+      2
+    ],
+    [
+      "rbxassetid://440824067",
+      2
+    ],
+    [
+      "rbxassetid://440823132",
+      2
+    ],
+    [
+      "rbxassetid://7215165756",
+      2
+    ],
+    [
+      "http://www.roblox.com/asset/?id=56855681",
+      2
+    ],
+    [
+      "rbxassetid://8595522676",
+      2
+    ],
+    [
+      "rbxassetid://8595525749",
+      2
+    ],
+    [
+      "rbxassetid://6123743241",
+      2
+    ],
+    [
+      "rbxassetid://1714283583",
+      2
+    ],
+    [
+      "rbxassetid://8595523972",
+      2
+    ],
+    [
+      "rbxassetid://3255153166",
+      2
+    ],
+    [
+      "rbxassetid://8595523561",
+      2
+    ],
+    [
+      "rbxassetid://440824314",
+      2
+    ],
+    [
+      "rbxassetid://3273044608",
+      2
+    ],
+    [
+      "rbxassetid://3255152939",
+      2
+    ],
+    [
+      "rbxassetid://8595525384",
+      2
+    ],
+    [
+      "rbxassetid://3255173595",
+      2
+    ],
+    [
+      "rbxassetid://440823734",
+      2
+    ],
+    [
+      "rbxassetid://8595524790",
+      2
+    ],
+    [
+      "rbxassetid://3255173725",
+      2
+    ],
+    [
+      "rbxassetid://3255274265",
+      2
+    ],
+    [
+      "rbxassetid://440823493",
+      2
+    ],
+    [
+      "rbxassetid://8595525530",
+      2
+    ],
+    [
+      "rbxassetid://11126911810",
+      2
+    ],
+    [
+      "rbxassetid://3255155952",
+      2
+    ],
+    [
+      "rbxassetid://3255153098",
+      2
+    ],
+    [
+      "rbxassetid://440821766",
+      2
+    ],
+    [
+      "rbxassetid://440822311",
+      2
+    ],
+    [
+      "rbxassetid://440823602",
+      2
+    ],
+    [
+      "rbxassetid://8185152062",
+      2
+    ],
+    [
+      "rbxassetid://8595525929",
+      2
+    ],
+    [
+      "rbxassetid://8595524875",
+      2
+    ],
+    [
+      "rbxassetid://8595524182",
+      2
+    ],
+    [
+      "rbxassetid://8595524654",
+      2
+    ],
+    [
+      "rbxassetid://440825848",
+      2
+    ],
+    [
+      "rbxassetid://8595524515",
+      2
+    ],
+    [
+      "rbxassetid://3273046371",
+      2
+    ],
+    [
+      "rbxassetid://440826132",
+      2
+    ],
+    [
+      "rbxassetid://3388452186",
+      2
+    ],
+    [
+      "rbxassetid://474343521",
+      2
+    ],
+    [
+      "rbxassetid://3255154279",
+      2
+    ],
+    [
+      "rbxassetid://3255154181",
+      2
+    ],
+    [
+      "rbxassetid://6733806535",
+      1
+    ],
+    [
+      "rbxassetid://16041434590",
+      1
+    ],
+    [
+      "rbxassetid://18413573015",
+      1
+    ],
+    [
+      "rbxassetid://1758046499",
+      1
+    ],
+    [
+      "rbxassetid://16041434451",
+      1
+    ],
+    [
+      "rbxassetid://16041434335",
+      1
+    ],
+    [
+      "rbxassetid://16041434681",
+      1
+    ],
+    [
+      "rbxassetid://6733786376",
+      1
+    ],
+    [
+      "rbxassetid://18413573040",
+      1
+    ],
+    [
+      "rbxassetid://17121218649",
+      1
+    ],
+    [
+      "rbxassetid://2032944021",
+      1
+    ],
+    [
+      "rbxassetid://16041434690",
+      1
+    ],
+    [
+      "rbxassetid://6733802061",
+      1
+    ],
+    [
+      "rbxassetid://6770986296",
+      1
+    ],
+    [
+      "rbxassetid://16041434494",
+      1
+    ],
+    [
+      "rbxassetid://17121216495",
+      1
+    ],
+    [
+      "rbxassetid://128784750532815",
+      1
+    ]
+  ]
+}

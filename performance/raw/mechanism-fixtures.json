@@ -1,0 +1,41 @@
+{
+  "note": "Isolated Studio tests with simulated ownership, NPC riders and captured click handlers. No live purchase took place.",
+  "ticket": {
+    "calls": 2,
+    "passed": true,
+    "checks": 10,
+    "tickets": 2,
+    "moves": 2
+  },
+  "retire": {
+    "cleaned": true,
+    "sweeps": 16,
+    "checks": {
+      "boardFirst": true,
+      "reboardingReset": true,
+      "incomingRope": true,
+      "exitFirst": true,
+      "standingAtDeadline": true,
+      "oneAtDeadline": true,
+      "exitSecond": true,
+      "ownerRemained": true,
+      "occupiedAtFirstDeadline": true,
+      "boardSecond": true,
+      "moving": true,
+      "emptyRegistry": true,
+      "secondNextSweep": true,
+      "independentExpiry": true,
+      "rotating": true,
+      "standingReset": true,
+      "neverBoarded": true,
+      "beforeFirstExpiry": true
+    },
+    "maxDeleted": 1,
+    "passed": true,
+    "virtualSeconds": 3900
+  },
+  "clicks": {
+    "passed": true,
+    "checks": 13
+  }
+}

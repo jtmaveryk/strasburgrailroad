@@ -1,0 +1,1733 @@
+{
+  "model": "ServerStorage.RailroadStock.765",
+  "frame": [
+    1296,
+    764
+  ],
+  "fov": 70,
+  "studOffset": [
+    675,
+    550,
+    23.34495
+  ],
+  "rotationCenter": [
+    0,
+    550,
+    0
+  ],
+  "notes": "Both sides of a pair share the camera and model pivot. The viewer clips the bottom edge by default. Full frame and the JPG files preserve the complete Studio capture.",
+  "states": {
+    "normal": "Stationary on straight track, Edit appearance",
+    "lit": "Both cab lamps on",
+    "flame": "Lit cab, firedoors open, heat 89, fuel 74, draft 77, effort 9, t=77.184",
+    "crew": "Lit cab with posed R6 and R15 fit models in available seats",
+    "turn": "Relative tender pose 734 studs down the test route",
+    "lamps": "Headlight on, Mars swing at phase 0.856 with near-axis glare",
+    "oblique": "Headlight on, Mars swing at phase 0.856 seen off axis",
+    "half": "Only center lid raised, 50% reserve",
+    "single": "Only center lid raised, full reserve",
+    "tank": "All three filler lids raised to 103 degrees at full reserve"
+  },
+  "views": {
+    "hero": {
+      "title": "Smokebox and pilot",
+      "group": "Overview",
+      "rotation": -1.91,
+      "lookAt": [
+        -16.304076,
+        564.9,
+        46.2079766
+      ],
+      "eye": [
+        -33.8374452,
+        567.25,
+        54.1251079
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "frontleft": {
+      "title": "Fireman’s front quarter",
+      "group": "Overview",
+      "rotation": 2.88,
+      "lookAt": [
+        -49.7479346,
+        564.3,
+        -13.3188965
+      ],
+      "eye": [
+        -65.4357284,
+        567.1,
+        -4.21639
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "sleeper": {
+      "title": "From the pilot",
+      "group": "Overview",
+      "rotation": -1.91,
+      "lookAt": [
+        -13.4425443,
+        557,
+        38.0980052
+      ],
+      "eye": [
+        -48.6049769,
+        560.8,
+        50.7172339
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "threeql": {
+      "title": "Fireman’s three-quarter view",
+      "group": "Overview",
+      "rotation": 2.88,
+      "lookAt": [
+        -37.7697911,
+        557.4,
+        -10.1120166
+      ],
+      "eye": [
+        -69.4519468,
+        563.8,
+        11.9447513
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "profile": {
+      "title": "Engineer’s side",
+      "group": "Overview",
+      "rotation": -1.91,
+      "lookAt": [
+        2.9447158,
+        559.3,
+        -8.3457264
+      ],
+      "eye": [
+        -60.2376196,
+        563.1,
+        -30.6390549
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "fireman": {
+      "title": "Fireman’s side",
+      "group": "Overview",
+      "rotation": 2.88,
+      "lookAt": [
+        8.5489169,
+        559.3,
+        2.2887812
+      ],
+      "eye": [
+        -8.7785795,
+        563.1,
+        67.0093952
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "engine": {
+      "title": "From the right",
+      "group": "Overview",
+      "rotation": -1.91,
+      "lookAt": [
+        -9.6493511,
+        560.6,
+        27.347578
+      ],
+      "eye": [
+        -61.3466741,
+        566.6,
+        35.617209
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "horizon": {
+      "title": "From the left",
+      "group": "Overview",
+      "rotation": 2.88,
+      "lookAt": [
+        -42.4064918,
+        563.09,
+        -11.3533895
+      ],
+      "eye": [
+        -78.2297078,
+        566.82,
+        7.224051
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "jacket": {
+      "title": "Boiler jacket",
+      "group": "Overview",
+      "rotation": 2.88,
+      "lookAt": [
+        -27.5007733,
+        565.75,
+        -4.7746696
+      ],
+      "eye": [
+        -22.3745053,
+        569.75,
+        22.4782454
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "whistle": {
+      "title": "Whistle and dome",
+      "group": "Overview",
+      "rotation": 2.88,
+      "lookAt": [
+        -29.7552374,
+        570,
+        -4.8606426
+      ],
+      "eye": [
+        -33.0023795,
+        572.7,
+        2.241193
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "cabroof": {
+      "title": "Rear boiler and cab roof",
+      "group": "Overview",
+      "rotation": 2.88,
+      "lookAt": [
+        4.4435048,
+        571,
+        1.189649
+      ],
+      "eye": [
+        0.2404439,
+        578.4,
+        -8.6314649
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "smokedoor": {
+      "title": "Graphite door",
+      "group": "Smokebox",
+      "rotation": -1.91,
+      "lookAt": [
+        -17.9211742,
+        565.81,
+        50.7910535
+      ],
+      "eye": [
+        -23.6813998,
+        567.41,
+        60.8050138
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "barrel": {
+      "title": "Engineer’s barrel",
+      "group": "Smokebox",
+      "rotation": -1.91,
+      "lookAt": [
+        -19.233117,
+        565.7,
+        43.6898982
+      ],
+      "eye": [
+        -27.6368719,
+        567.26,
+        43.1636805
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "barrell": {
+      "title": "Fireman’s barrel",
+      "group": "Smokebox",
+      "rotation": 2.88,
+      "lookAt": [
+        -46.9116449,
+        565.7,
+        -8.8327555
+      ],
+      "eye": [
+        -51.2282141,
+        567.26,
+        -1.6031476
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "box": {
+      "title": "Engineer’s box",
+      "group": "Smokebox",
+      "rotation": -1.91,
+      "lookAt": [
+        -21.8399785,
+        564.18,
+        46.269486
+      ],
+      "eye": [
+        -25.9070096,
+        565.2,
+        46.6159807
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "scoop": {
+      "title": "Fireman’s box",
+      "group": "Smokebox",
+      "rotation": 2.88,
+      "lookAt": [
+        -50.5038153,
+        564.05,
+        -7.8275629
+      ],
+      "eye": [
+        -54.0640562,
+        566.68,
+        -5.2402893
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "top": {
+      "title": "Above the smokebox",
+      "group": "Smokebox",
+      "rotation": 2.88,
+      "lookAt": [
+        -46.367007,
+        567,
+        -12.4137288
+      ],
+      "eye": [
+        -55.2358412,
+        581.9,
+        -7.1275412
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "stack": {
+      "title": "Stack and seam",
+      "group": "Smokebox",
+      "rotation": -1.91,
+      "lookAt": [
+        -16.304076,
+        570.99,
+        46.2079766
+      ],
+      "eye": [
+        -25.0626426,
+        574.94,
+        47.8894972
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "head": {
+      "title": "Lamp assembly",
+      "group": "Lamps & bell",
+      "rotation": -1.91,
+      "lookAt": [
+        -18.2572378,
+        566.14,
+        51.7435036
+      ],
+      "eye": [
+        -23.3665324,
+        566.55,
+        58.5301603
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "lamps": {
+      "title": "Headlight and Mars light",
+      "group": "Lamps & bell",
+      "rotation": -1.91,
+      "lookAt": [
+        -18.6332298,
+        566.4,
+        52.8091162
+      ],
+      "eye": [
+        -21.4030037,
+        567.05,
+        57.2930042
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "litfront": {
+      "title": "Illuminated lamps",
+      "group": "Lamps & bell",
+      "rotation": -1.91,
+      "lookAt": [
+        -18.3114738,
+        566.996,
+        51.8972159
+      ],
+      "eye": [
+        -20.2249595,
+        568.569,
+        59.4721501
+      ],
+      "before": "lamps",
+      "after": "lamps"
+    },
+    "litangle": {
+      "title": "Lamps from the side",
+      "group": "Lamps & bell",
+      "rotation": -1.91,
+      "lookAt": [
+        -18.741369,
+        566.674,
+        53.1155976
+      ],
+      "eye": [
+        -22.9104312,
+        567.863,
+        56.3358921
+      ],
+      "before": "oblique",
+      "after": "oblique"
+    },
+    "leads": {
+      "title": "Light wiring",
+      "group": "Lamps & bell",
+      "rotation": -1.91,
+      "lookAt": [
+        -19.8615396,
+        568,
+        50.5199777
+      ],
+      "eye": [
+        -24.9144134,
+        569.9,
+        55.5238229
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "flag": {
+      "title": "Right flag bracket",
+      "group": "Lamps & bell",
+      "rotation": -1.91,
+      "lookAt": [
+        -22.3556396,
+        569.75,
+        48.6325547
+      ],
+      "eye": [
+        -26.4604555,
+        570.5,
+        48.2446297
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "flagl": {
+      "title": "Left flag bracket",
+      "group": "Lamps & bell",
+      "rotation": 2.88,
+      "lookAt": [
+        -52.7539322,
+        569.75,
+        -9.0511127
+      ],
+      "eye": [
+        -54.7543889,
+        570.5,
+        -5.4458148
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "lash": {
+      "title": "Engineer’s marker",
+      "group": "Lamps & bell",
+      "rotation": -1.91,
+      "lookAt": [
+        -21.5146481,
+        569.29,
+        49.3746688
+      ],
+      "eye": [
+        -22.9006468,
+        569.79,
+        51.58971
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "lashl": {
+      "title": "Fireman’s marker",
+      "group": "Lamps & bell",
+      "rotation": 2.88,
+      "lookAt": [
+        -52.8906794,
+        569.29,
+        -10.1643513
+      ],
+      "eye": [
+        -55.5013396,
+        569.79,
+        -10.2732225
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "bell": {
+      "title": "Bell mouth",
+      "group": "Lamps & bell",
+      "rotation": -1.91,
+      "lookAt": [
+        -18.1341254,
+        569.5,
+        51.3945863
+      ],
+      "eye": [
+        -20.9643438,
+        570.8,
+        56.0798359
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "pilot": {
+      "title": "Pilot beam",
+      "group": "Pilot",
+      "rotation": -1.91,
+      "lookAt": [
+        -19.0691142,
+        559.4,
+        54.0444723
+      ],
+      "eye": [
+        -23.0343548,
+        563.4,
+        63.7798134
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "pump": {
+      "title": "Above the pilot",
+      "group": "Pilot",
+      "rotation": -1.91,
+      "lookAt": [
+        -22.7652165,
+        560.36,
+        52.5282507
+      ],
+      "eye": [
+        -26.1164317,
+        562.8,
+        55.7147467
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "hand": {
+      "title": "Compressor covers",
+      "group": "Pilot",
+      "rotation": -1.91,
+      "lookAt": [
+        -19.1191048,
+        561,
+        53.2845374
+      ],
+      "eye": [
+        -25.24611,
+        564.05,
+        55.6824966
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "diag": {
+      "title": "Grab mounting angle",
+      "group": "Pilot",
+      "rotation": 2.88,
+      "lookAt": [
+        -52.9800227,
+        561.6,
+        -12.9626575
+      ],
+      "eye": [
+        -55.284423,
+        563.08,
+        -8.4811563
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "bracepair": {
+      "title": "Lower smokebox",
+      "group": "Pilot",
+      "rotation": -1.91,
+      "lookAt": [
+        -18.1397819,
+        561.772,
+        51.4106176
+      ],
+      "eye": [
+        -20.3396936,
+        563.872,
+        55.4815916
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "pilotreach": {
+      "title": "Opposite compressor",
+      "group": "Pilot",
+      "rotation": 2.88,
+      "lookAt": [
+        -55.3483495,
+        560.49,
+        -13.2033409
+      ],
+      "eye": [
+        -61.2625597,
+        563.28,
+        -9.0930346
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "ladder": {
+      "title": "Engineer’s ladder",
+      "group": "Pilot",
+      "rotation": -1.91,
+      "lookAt": [
+        -24.0223528,
+        559.15,
+        50.4410256
+      ],
+      "eye": [
+        -27.5857108,
+        561.8,
+        57.0838774
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "ladderl": {
+      "title": "Fireman’s ladder",
+      "group": "Pilot",
+      "rotation": 2.88,
+      "lookAt": [
+        -55.1575568,
+        559.23,
+        -8.7732847
+      ],
+      "eye": [
+        -62.7062162,
+        561.44,
+        -8.3408006
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "ladderside": {
+      "title": "Ladder in profile",
+      "group": "Pilot",
+      "rotation": -1.91,
+      "lookAt": [
+        -23.9557735,
+        559.55,
+        50.6129768
+      ],
+      "eye": [
+        -31.7182747,
+        559.66,
+        50.3130197
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "spacer": {
+      "title": "Right ladder rail",
+      "group": "Pilot",
+      "rotation": -1.91,
+      "lookAt": [
+        -23.6374344,
+        559.76,
+        49.9511911
+      ],
+      "eye": [
+        -30.5436356,
+        559.96,
+        47.8855471
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "spacerl": {
+      "title": "Left ladder rail",
+      "group": "Pilot",
+      "rotation": 2.88,
+      "lookAt": [
+        -54.5662545,
+        559.76,
+        -8.7392029
+      ],
+      "eye": [
+        -56.7664066,
+        559.96,
+        -1.8746687
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "grate": {
+      "title": "Pilot sweep",
+      "group": "Pilot",
+      "rotation": -1.91,
+      "lookAt": [
+        -19.5116534,
+        553.25,
+        55.2986888
+      ],
+      "eye": [
+        -22.7838271,
+        555.5,
+        61.567092
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "shoe": {
+      "title": "Shorter footboards",
+      "group": "Pilot",
+      "rotation": -1.91,
+      "lookAt": [
+        -23.9904623,
+        552.61,
+        53.5062961
+      ],
+      "eye": [
+        -28.2977596,
+        554.01,
+        52.940885
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "shoel": {
+      "title": "Left footboard",
+      "group": "Pilot",
+      "rotation": 2.88,
+      "lookAt": [
+        -57.6983763,
+        552.61,
+        -10.4576945
+      ],
+      "eye": [
+        -59.6668899,
+        554.01,
+        -6.5850398
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "pilotside": {
+      "title": "Pilot truck",
+      "group": "Running gear",
+      "rotation": -1.91,
+      "lookAt": [
+        -18.2453047,
+        556,
+        48.7043002
+      ],
+      "eye": [
+        -33.2393216,
+        557.8,
+        43.4137939
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "rod": {
+      "title": "Engineer’s motion",
+      "group": "Running gear",
+      "rotation": -1.91,
+      "lookAt": [
+        -8.5346847,
+        556.05,
+        24.1884612
+      ],
+      "eye": [
+        -30.2241431,
+        556.85,
+        16.5355276
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "motion": {
+      "title": "Fireman’s motion",
+      "group": "Running gear",
+      "rotation": 2.88,
+      "lookAt": [
+        -24.7773694,
+        556.05,
+        -6.6335863
+      ],
+      "eye": [
+        -30.7256144,
+        556.85,
+        15.5839379
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "skirt": {
+      "title": "Right firebox",
+      "group": "Running gear",
+      "rotation": -1.91,
+      "lookAt": [
+        -1.8448888,
+        560.4,
+        -5.740983
+      ],
+      "eye": [
+        -16.8389057,
+        560.9,
+        -11.0314893
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "skirtl": {
+      "title": "Left firebox",
+      "group": "Running gear",
+      "rotation": 2.88,
+      "lookAt": [
+        3.6927401,
+        560.4,
+        4.7671974
+      ],
+      "eye": [
+        -0.4193076,
+        560.9,
+        20.1262684
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "reartruck": {
+      "title": "Trailing truck",
+      "group": "Running gear",
+      "rotation": -1.91,
+      "lookAt": [
+        -3.3281642,
+        555.74,
+        0.4163212
+      ],
+      "eye": [
+        -16.9103304,
+        556.14,
+        -3.3156032
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "pan": {
+      "title": "Right ashpan",
+      "group": "Running gear",
+      "rotation": -1.91,
+      "lookAt": [
+        -2.2187761,
+        557.12,
+        0.2775474
+      ],
+      "eye": [
+        -16.3640751,
+        557.12,
+        -4.7134962
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "panl": {
+      "title": "Left ashpan",
+      "group": "Running gear",
+      "rotation": 2.88,
+      "lookAt": [
+        -1.483218,
+        557.12,
+        1.6733393
+      ],
+      "eye": [
+        -5.3625083,
+        557.12,
+        16.163029
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "brick": {
+      "title": "Boiler to cab",
+      "group": "Running gear",
+      "rotation": -1.91,
+      "lookAt": [
+        -3.3786358,
+        561.7,
+        -5.7519406
+      ],
+      "eye": [
+        -8.5568869,
+        562.4,
+        -7.1548715
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "brickl": {
+      "title": "Fireman’s corner",
+      "group": "Running gear",
+      "rotation": 2.88,
+      "lookAt": [
+        2.8347524,
+        561.7,
+        6.0385577
+      ],
+      "eye": [
+        1.0647471,
+        562.4,
+        11.1030993
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "cabunder": {
+      "title": "Right cab sill",
+      "group": "Running gear",
+      "rotation": -1.91,
+      "lookAt": [
+        -0.4447173,
+        558,
+        -10.7611443
+      ],
+      "eye": [
+        -7.9223295,
+        559,
+        -13.6116382
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "cabunderl": {
+      "title": "Left cab sill",
+      "group": "Running gear",
+      "rotation": 2.88,
+      "lookAt": [
+        8.6253157,
+        558,
+        6.4501107
+      ],
+      "eye": [
+        6.7495568,
+        559,
+        14.2296691
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "enginecab": {
+      "title": "Engineer’s side of the cab",
+      "group": "Cab exterior",
+      "rotation": -1.91,
+      "lookAt": [
+        -0.719993,
+        565.1,
+        -12.385282
+      ],
+      "eye": [
+        -13.284394,
+        566.8,
+        -17.3487313
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "firecab": {
+      "title": "Fireman’s side of the cab",
+      "group": "Cab exterior",
+      "rotation": 2.88,
+      "lookAt": [
+        9.8094305,
+        565.1,
+        7.5953061
+      ],
+      "eye": [
+        6.8010589,
+        566.8,
+        20.7653365
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "sheetwork": {
+      "title": "Right cab sheet",
+      "group": "Cab exterior",
+      "rotation": -1.91,
+      "lookAt": [
+        -1.8618716,
+        564.5,
+        -15.8209935
+      ],
+      "eye": [
+        -4.3427102,
+        564.88,
+        -18.2869699
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "sheetworkl": {
+      "title": "Left cab sheet",
+      "group": "Cab exterior",
+      "rotation": 2.88,
+      "lookAt": [
+        11.9979963,
+        564.5,
+        10.4794315
+      ],
+      "eye": [
+        12.6297282,
+        564.88,
+        13.9198551
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "sideglass": {
+      "title": "Black outer frames",
+      "group": "Cab exterior",
+      "rotation": -1.91,
+      "lookAt": [
+        -3.0496919,
+        566.46,
+        -11.9135796
+      ],
+      "eye": [
+        -8.7226323,
+        566.64,
+        -12.1549243
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "sideglassl": {
+      "title": "Left outer frames",
+      "group": "Cab exterior",
+      "rotation": 2.88,
+      "lookAt": [
+        8.1033522,
+        566.46,
+        9.2503883
+      ],
+      "eye": [
+        5.0955235,
+        566.64,
+        14.0663478
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "firewall": {
+      "title": "Right forward window",
+      "group": "Cab exterior",
+      "rotation": -1.91,
+      "lookAt": [
+        -4.0477082,
+        566.3,
+        -6.9211891
+      ],
+      "eye": [
+        -5.6117289,
+        566.8,
+        -4.291771
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "firewalll": {
+      "title": "Left forward window",
+      "group": "Cab exterior",
+      "rotation": 2.88,
+      "lookAt": [
+        3.4210224,
+        566.3,
+        7.2514416
+      ],
+      "eye": [
+        0.3679129,
+        566.8,
+        7.0551712
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "boxside": {
+      "title": "Open air scoop",
+      "group": "Cab exterior",
+      "rotation": -1.91,
+      "lookAt": [
+        -4.1984257,
+        561.743,
+        -10.1004953
+      ],
+      "eye": [
+        -6.2701498,
+        562.263,
+        -9.1878292
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "boxsidel": {
+      "title": "Closed air scoop",
+      "group": "Cab exterior",
+      "rotation": 2.88,
+      "lookAt": [
+        5.9583862,
+        561.743,
+        9.1730266
+      ],
+      "eye": [
+        4.0343964,
+        562.263,
+        10.3660325
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "passage": {
+      "title": "From the tender",
+      "group": "Cab interior",
+      "rotation": -1.91,
+      "lookAt": [
+        4.4952667,
+        564.42,
+        -12.7401993
+      ],
+      "eye": [
+        5.8288909,
+        565.5,
+        -17.5717566
+      ],
+      "before": "lit",
+      "after": "lit"
+    },
+    "fireplace": {
+      "title": "Backhead",
+      "group": "Cab interior",
+      "rotation": -1.91,
+      "lookAt": [
+        2.5055039,
+        565.42,
+        -7.1009401
+      ],
+      "eye": [
+        4.8457435,
+        566.01,
+        -13.7936061
+      ],
+      "before": "lit",
+      "after": "lit"
+    },
+    "firingview": {
+      "title": "Working firebox",
+      "group": "Cab interior",
+      "rotation": -1.91,
+      "lookAt": [
+        2.3657547,
+        565.47,
+        -6.7048717
+      ],
+      "eye": [
+        4.0133189,
+        566.06,
+        -11.7649935
+      ],
+      "before": "flame",
+      "after": "flame"
+    },
+    "firingpan": {
+      "title": "Firedoor casting",
+      "group": "Cab interior",
+      "rotation": -1.91,
+      "lookAt": [
+        2.3591,
+        563.983,
+        -6.6860113
+      ],
+      "eye": [
+        3.8630678,
+        564.313,
+        -10.9484614
+      ],
+      "before": "flame",
+      "after": "flame"
+    },
+    "crew": {
+      "title": "Engineer’s seating",
+      "group": "Cab interior",
+      "rotation": -1.91,
+      "lookAt": [
+        -0.9430225,
+        563.72,
+        -12.835124
+      ],
+      "eye": [
+        4.6110168,
+        565.57,
+        -11.6707476
+      ],
+      "before": "lit",
+      "after": "lit"
+    },
+    "crewl": {
+      "title": "Fireman’s seating",
+      "group": "Cab interior",
+      "rotation": 2.88,
+      "lookAt": [
+        10.0544202,
+        563.72,
+        8.0335754
+      ],
+      "eye": [
+        12.2336386,
+        565.57,
+        2.7939063
+      ],
+      "before": "lit",
+      "after": "lit"
+    },
+    "seatlight": {
+      "title": "Left pair from the aisle",
+      "group": "Cab interior",
+      "rotation": 2.88,
+      "lookAt": [
+        10.322462,
+        564.21,
+        7.9604069
+      ],
+      "eye": [
+        12.3365483,
+        565.69,
+        2.9508604
+      ],
+      "before": "lit",
+      "after": "lit"
+    },
+    "paired": {
+      "title": "Engineer’s seat fit",
+      "group": "Cab interior",
+      "rotation": -1.91,
+      "lookAt": [
+        -0.6722741,
+        564.61,
+        -12.2199856
+      ],
+      "eye": [
+        5.4849565,
+        566.01,
+        -10.3157482
+      ],
+      "before": "crew",
+      "after": "crew"
+    },
+    "pairedl": {
+      "title": "Fireman’s seat fit",
+      "group": "Cab interior",
+      "rotation": 2.88,
+      "lookAt": [
+        9.7000553,
+        564.61,
+        7.4625014
+      ],
+      "eye": [
+        11.6099567,
+        566.01,
+        1.3070253
+      ],
+      "before": "crew",
+      "after": "crew"
+    },
+    "mock": {
+      "title": "Aisle with crew",
+      "group": "Cab interior",
+      "rotation": -1.91,
+      "lookAt": [
+        3.5336589,
+        565.1,
+        -10.0148717
+      ],
+      "eye": [
+        5.7796286,
+        566.87,
+        -16.3802562
+      ],
+      "before": "crew",
+      "after": "crew"
+    },
+    "windows": {
+      "title": "Right inside frame",
+      "group": "Cab interior",
+      "rotation": -1.91,
+      "lookAt": [
+        -2.9628789,
+        566.186,
+        -11.8861297
+      ],
+      "eye": [
+        1.2960998,
+        566.613,
+        -10.7449909
+      ],
+      "before": "lit",
+      "after": "lit"
+    },
+    "windowsl": {
+      "title": "Left inside frame",
+      "group": "Cab interior",
+      "rotation": 2.88,
+      "lookAt": [
+        8.1297845,
+        566.186,
+        9.16326
+      ],
+      "eye": [
+        9.5960741,
+        566.613,
+        5.0050041
+      ],
+      "before": "lit",
+      "after": "lit"
+    },
+    "platform": {
+      "title": "Fireman’s controls",
+      "group": "Cab interior",
+      "rotation": -1.91,
+      "lookAt": [
+        7.222283,
+        565.38,
+        -6.5119352
+      ],
+      "eye": [
+        5.6575953,
+        566.54,
+        -11.3820637
+      ],
+      "before": "lit",
+      "after": "lit"
+    },
+    "gaugepair": {
+      "title": "Fireman’s gauges",
+      "group": "Cab interior",
+      "rotation": -1.91,
+      "lookAt": [
+        7.3638278,
+        566.182,
+        -7.3007869
+      ],
+      "eye": [
+        7.9463281,
+        566.312,
+        -9.687991
+      ],
+      "before": "lit",
+      "after": "lit"
+    },
+    "foot": {
+      "title": "Pipe and cushion clearance",
+      "group": "Cab interior",
+      "rotation": -1.91,
+      "lookAt": [
+        8.210518,
+        563.34,
+        -7.9723268
+      ],
+      "eye": [
+        5.4711847,
+        564.34,
+        -10.4870939
+      ],
+      "before": "lit",
+      "after": "lit"
+    },
+    "desk": {
+      "title": "Engineer’s controls",
+      "group": "Cab interior",
+      "rotation": -1.91,
+      "lookAt": [
+        -1.7450206,
+        565.62,
+        -9.2337726
+      ],
+      "eye": [
+        2.661897,
+        566.63,
+        -12.4549758
+      ],
+      "before": "lit",
+      "after": "lit"
+    },
+    "arms": {
+      "title": "Overhead controls",
+      "group": "Cab interior",
+      "rotation": -1.91,
+      "lookAt": [
+        -0.8408569,
+        568.48,
+        -11.0780093
+      ],
+      "eye": [
+        3.4713594,
+        567.7,
+        -11.3379925
+      ],
+      "before": "lit",
+      "after": "lit"
+    },
+    "boardsl": {
+      "title": "Raised seat deck",
+      "group": "Cab interior",
+      "rotation": 2.88,
+      "lookAt": [
+        11.211588,
+        561.958,
+        8.2895498
+      ],
+      "eye": [
+        12.5061604,
+        564.996,
+        6.3928233
+      ],
+      "before": "lit",
+      "after": "lit"
+    },
+    "slip": {
+      "title": "Rear doorway",
+      "group": "Cab interior",
+      "rotation": -1.91,
+      "lookAt": [
+        4.9244964,
+        562.12,
+        -13.956695
+      ],
+      "eye": [
+        6.1855668,
+        565.75,
+        -17.5307405
+      ],
+      "before": "lit",
+      "after": "lit"
+    },
+    "rearq": {
+      "title": "From the tender",
+      "group": "Tender",
+      "rotation": -1.91,
+      "lookAt": [
+        19.2022087,
+        558.62,
+        -54.4216802
+      ],
+      "eye": [
+        1.685116,
+        562.5,
+        -88.0249697
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "tenderq": {
+      "title": "Tank from the left",
+      "group": "Tender",
+      "rotation": 2.88,
+      "lookAt": [
+        50.2309242,
+        559.74,
+        13.4482062
+      ],
+      "eye": [
+        67.0628807,
+        567.84,
+        58.8457308
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "tenderlamp": {
+      "title": "Backup lamp",
+      "group": "Tender",
+      "rotation": -1.91,
+      "lookAt": [
+        25.6107088,
+        565.444,
+        -72.5842441
+      ],
+      "eye": [
+        25.2813401,
+        565.9,
+        -78.6833654
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "apron": {
+      "title": "Cab to tender",
+      "group": "Tender",
+      "rotation": -1.91,
+      "lookAt": [
+        0.9081429,
+        563.3,
+        -17.6007181
+      ],
+      "eye": [
+        -5.1654413,
+        564.97,
+        -19.531644
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "coupling": {
+      "title": "Fireman’s safety chain",
+      "group": "Tender",
+      "rotation": 2.88,
+      "lookAt": [
+        15.1644372,
+        563.76,
+        10.716396
+      ],
+      "eye": [
+        14.337009,
+        564.23,
+        13.6522882
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "turnl": {
+      "title": "Chain on a bend",
+      "group": "Tender",
+      "rotation": 2.88,
+      "lookAt": [
+        15.5455028,
+        563.46,
+        10.994405
+      ],
+      "eye": [
+        14.2132921,
+        564.32,
+        17.5944062
+      ],
+      "before": "turn",
+      "after": "turn"
+    },
+    "lashup": {
+      "title": "Walking plate",
+      "group": "Tender",
+      "rotation": -1.91,
+      "lookAt": [
+        5.6265699,
+        560.953,
+        -15.946467
+      ],
+      "eye": [
+        4.4025406,
+        568.466,
+        -15.6360589
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "panel": {
+      "title": "Right tank skin",
+      "group": "Tender",
+      "rotation": -1.91,
+      "lookAt": [
+        0.567103,
+        564.74,
+        -22.705039
+      ],
+      "eye": [
+        -0.7075587,
+        565.41,
+        -28.4993239
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "panell": {
+      "title": "Left tank skin",
+      "group": "Tender",
+      "rotation": 2.88,
+      "lookAt": [
+        19.0496453,
+        564.74,
+        12.3673527
+      ],
+      "eye": [
+        23.1087025,
+        565.41,
+        16.6943095
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "decktender": {
+      "title": "Bunker and cab",
+      "group": "Tender",
+      "rotation": -1.91,
+      "lookAt": [
+        1.1407376,
+        566.3,
+        -21.8663833
+      ],
+      "eye": [
+        -6.6957834,
+        569.3,
+        -31.1530317
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "bunker": {
+      "title": "Coal bunker",
+      "group": "Tender",
+      "rotation": -1.91,
+      "lookAt": [
+        11.7455895,
+        569.95,
+        -33.2886036
+      ],
+      "eye": [
+        -0.4536168,
+        581.35,
+        -35.9811427
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "heap": {
+      "title": "Coal surface",
+      "group": "Tender",
+      "rotation": -1.91,
+      "lookAt": [
+        12.2446938,
+        570.57,
+        -34.7031335
+      ],
+      "eye": [
+        10.569093,
+        577.37,
+        -39.2709406
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "hatches": {
+      "title": "Closed fillers",
+      "group": "Tender",
+      "rotation": -1.91,
+      "lookAt": [
+        21.0788412,
+        567.26,
+        -59.7403126
+      ],
+      "eye": [
+        18.6183102,
+        576.66,
+        -64.6380966
+      ],
+      "before": "normal",
+      "after": "normal"
+    },
+    "single": {
+      "title": "Center filler",
+      "group": "Tender",
+      "rotation": -1.91,
+      "lookAt": [
+        21.0805048,
+        567.43,
+        -59.7450277
+      ],
+      "eye": [
+        14.8003609,
+        574.65,
+        -57.8146672
+      ],
+      "before": "normal",
+      "after": "single"
+    },
+    "deckopen": {
+      "title": "Filler row open",
+      "group": "Tender",
+      "rotation": -1.91,
+      "lookAt": [
+        21.0788412,
+        567.26,
+        -59.7403126
+      ],
+      "eye": [
+        18.6183102,
+        576.66,
+        -64.6380966
+      ],
+      "before": "normal",
+      "after": "tank"
+    },
+    "reservoir": {
+      "title": "Tank interior",
+      "group": "Tender",
+      "rotation": -1.91,
+      "lookAt": [
+        21.0505506,
+        567.223,
+        -59.7502947
+      ],
+      "eye": [
+        19.1994897,
+        571.465,
+        -60.0460627
+      ],
+      "before": "normal",
+      "after": "tank"
+    },
+    "half": {
+      "title": "Half a tank",
+      "group": "Tender",
+      "rotation": -1.91,
+      "lookAt": [
+        21.0805048,
+        566.934,
+        -59.7450277
+      ],
+      "eye": [
+        20.8037017,
+        572.502,
+        -59.8320911
+      ],
+      "before": "normal",
+      "after": "half"
+    }
+  }
+}

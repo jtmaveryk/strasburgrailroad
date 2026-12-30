@@ -1,0 +1,70 @@
+id,name,h,b,input_events,commands,client_samples,server_samples,client_playing,client_advancing,server_playing,sounds
+stock-001,N&W 475 (Excursion Livery W/ Whitewalls),Whistle,Switch,4,4,119,139,2,2,2,rbxassetid://5614547874 rbxassetid://5768808377
+stock-002,AT&SF 576,Whistle,Switch,4,4,118,137,2,2,2,rbxassetid://5753465565 rbxassetid://609907656
+stock-003,Black Livery 89,Whistle,Switch,4,4,118,139,2,2,2,rbxassetid://609907656 rbxassetid://6158788348
+stock-017,Dummy Thomas,Whistle,Unavailable,4,2,121,142,1,1,1,rbxassetid://5656031987
+stock-021,GMR V1,Whistle,Switch,4,4,120,145,2,2,2,rbxassetid://10347371920 rbxassetid://10397453663
+stock-022,GMR V2,Whistle,Switch,4,4,118,139,2,2,2,rbxassetid://10347371920 rbxassetid://10397453663
+stock-023,GMR V3,Whistle,Switch,4,4,119,139,2,2,2,rbxassetid://10347371920 rbxassetid://10397453663
+stock-024,GMR V4,Whistle,Switch,4,4,119,138,2,2,2,rbxassetid://10347371920 rbxassetid://609907656
+stock-025,GMR V5,Whistle,Switch,4,4,118,139,2,2,2,rbxassetid://10347371920 rbxassetid://609907656
+stock-027,Hello Dolly,Whistle,Bell,4,4,120,140,3,3,3,rbxassetid://10473425863 rbxassetid://600920493 rbxassetid://600920493
+stock-030,IV 475 (1999),Whistle,Switch,4,4,118,144,2,2,2,rbxassetid://6169121503 rbxassetid://6399857353
+stock-031,Lady,Whistle,Unavailable,4,2,121,144,1,1,1,rbxassetid://756687000
+stock-034,"N&W ""382"" (2010)",Whistle,Switch,4,4,118,138,2,2,2,rbxassetid://6186597741 rbxassetid://8260404234
+stock-035,"N&W ""382"" (2019)",Whistle,Switch,4,4,120,142,2,2,2,rbxassetid://5768808377 rbxassetid://6873638769
+stock-036,N&W 475 (2017-2018),Whistle,Switch,4,4,120,141,2,2,2,rbxassetid://6169121503 rbxassetid://6873638769
+stock-037,N&W 475 (2019),Whistle,Switch,4,4,121,142,2,2,2,rbxassetid://5768808377 rbxassetid://6873638769
+stock-038,N&W 475 (2020-2021),Whistle,Switch,4,4,121,142,2,2,2,rbxassetid://5614547874 rbxassetid://5768808377
+stock-039,N&W 475 Christmas Lights,Whistle,Switch,4,4,119,139,2,2,2,rbxassetid://5614547874 rbxassetid://5768808377
+stock-040,N&W 475 Snow,Whistle,Switch,4,4,119,139,2,2,2,rbxassetid://5614547874 rbxassetid://5768808377
+stock-041,N&W Class J #611,Whistle,Bell,4,4,113,132,3,3,3,rbxassetid://7924528507 rbxassetid://7924530736 rbxassetid://7924530736
+stock-042,N&W Class J #611 Snow,Whistle,Bell,4,4,115,133,3,3,3,rbxassetid://7924528507 rbxassetid://7924530736 rbxassetid://7924530736
+stock-043,N&W M Class #475 repaired,Whistle,Switch,4,4,119,139,2,2,2,rbxassetid://5614547874 rbxassetid://6169121503
+stock-047,PRR 1223,Whistle,Bell,4,4,120,147,3,3,3,rbxassetid://10473425863 rbxassetid://600920493 rbxassetid://600920493
+stock-048,PRR 1223 Penn Special,Whistle,Bell,4,4,117,136,3,3,3,rbxassetid://10473425863 rbxassetid://600920493 rbxassetid://600920493
+stock-049,PRR 3730 K4,Whistle,Switch,4,4,118,137,2,2,2,rbxassetid://2420177429 rbxassetid://835766850
+stock-050,PRR 7002 1902,Whistle,Switch,4,4,121,142,2,2,2,rbxassetid://10473425863 rbxassetid://2420177429
+stock-051,PRR 7002 1939,Whistle,Switch,4,4,434,455,2,2,2,rbxassetid://10473425863 rbxassetid://2420177429
+stock-052,PRR 8063,Whistle,Switch,4,4,117,137,2,2,2,rbxassetid://10473425863 rbxassetid://2420177429
+stock-053,PRR 9331,Horn,Bell,4,4,122,143,3,3,3,rbxassetid://2699907223 rbxassetid://2699907223 rbxassetid://7272826509
+stock-054,PRR 94,Whistle,Switch,4,4,123,376,2,2,2,rbxassetid://10473439349 rbxassetid://10473443537
+stock-057,Percy,Whistle,Unavailable,4,2,122,357,1,1,1,rbxassetid://5656031987
+stock-059,RDG 1887,Whistle,Switch,4,4,117,136,2,2,2,rbxassetid://600920493 rbxassetid://8643192872
+stock-060,SRC  90 13-23,Whistle,Switch,4,4,115,137,2,2,2,rbxassetid://6370153586 rbxassetid://6391405059
+stock-062,SRC 31 (2000),Whistle,Switch,4,4,121,452,2,2,2,rbxassetid://10332067327 rbxassetid://6093190887
+stock-063,SRC 31 (60's),Whistle,Switch,4,4,123,144,2,2,2,rbxassetid://10332067327 rbxassetid://6093190887
+stock-064,SRC 31 (80's),Whistle,Switch,4,4,120,140,2,2,2,rbxassetid://10332067327 rbxassetid://6093190887
+stock-065,SRC 33,Horn,Bell,4,4,164,401,3,3,3,rbxassetid://2699907223 rbxassetid://2699907223 rbxassetid://7272826509
+stock-066,SRC 4,Whistle,Switch,4,4,273,292,2,2,2,rbxassetid://600920493 rbxassetid://8643192872
+stock-067,SRC 475 (1993-1995),Whistle,Switch,4,4,117,137,2,2,2,rbxassetid://6169121503 rbxassetid://6170672536
+stock-068,SRC 475 (1996-1998/2000-2004),Whistle,Switch,4,4,119,140,2,2,2,rbxassetid://6169121503 rbxassetid://6399857353
+stock-069,SRC 475 (2005-2012),Whistle,Switch,4,4,119,139,2,2,2,rbxassetid://6169121503 rbxassetid://8260404234
+stock-070,SRC 475 (2013>2015-2016),Whistle,Switch,4,4,122,141,2,2,2,rbxassetid://5614547874 rbxassetid://5768808377
+stock-071,SRC 475 (2014 1),Whistle,Switch,4,4,119,140,2,2,2,rbxassetid://5594798314 rbxassetid://6873638769
+stock-072,SRC 475 (2014 2),Whistle,Switch,4,4,118,138,2,2,2,rbxassetid://6909356441 rbxassetid://7168228414
+stock-073,SRC 7312,Whistle,Switch,4,4,119,139,2,2,2,rbxassetid://10332067327 rbxassetid://6093190887
+stock-074,SRC 7312 Christmas Lights,Whistle,Switch,4,4,119,144,2,2,2,rbxassetid://10332067327 rbxassetid://6093190887
+stock-075,SRC 7312 Snow,Whistle,Switch,4,4,119,140,2,2,2,rbxassetid://10332067327 rbxassetid://6093190887
+stock-076,SRC 8618,Horn,Bell,4,4,443,466,3,3,3,rbxassetid://2699907223 rbxassetid://2699907223 rbxassetid://7272826509
+stock-077,SRC 89,Whistle,Switch,4,4,119,139,2,2,2,rbxassetid://5753465565 rbxassetid://609907656
+stock-078,SRC 89 Christmas Lights,Whistle,Switch,4,4,117,137,2,2,2,rbxassetid://5753465565 rbxassetid://609907656
+stock-079,SRC 89 Snow,Whistle,Switch,4,4,118,138,2,2,2,rbxassetid://5753465565 rbxassetid://609907656
+stock-080,SRC 90 1980s,Whistle,Switch,4,4,114,133,2,2,2,rbxassetid://6391405059 rbxassetid://6436711573
+stock-081,SRC 90 Christmas Lights,Whistle,Switch,4,4,119,139,2,2,2,rbxassetid://6370153586 rbxassetid://6391405059
+stock-082,SRC 90 Egg,Whistle,Switch,4,4,115,135,2,2,2,rbxassetid://6391405059 rbxassetid://6436711573
+stock-083,SRC 90 Present Day,Whistle,Switch,4,4,116,135,2,2,2,rbxassetid://6391405059 rbxassetid://6436711573
+stock-084,SRC 90 Snow,Whistle,Switch,4,4,113,132,2,2,2,rbxassetid://6370153586 rbxassetid://6391405059
+stock-085,SRC 911,Whistle,Switch,4,4,118,138,2,2,2,rbxassetid://609907656 rbxassetid://6158788348
+stock-086,SRC Egg 89,Whistle,Switch,4,4,118,138,2,2,2,rbxassetid://609907656 rbxassetid://6158788348
+stock-087,SRC GW 90,Whistle,Switch,4,4,117,136,2,2,2,rbxassetid://6370153586 rbxassetid://6391405059
+stock-088,SRC GW 90 2013,Whistle,Switch,4,4,115,136,2,2,2,rbxassetid://6370153586 rbxassetid://6391405059
+stock-091,SilverStar,Whistle,Switch,4,4,119,140,2,2,2,rbxassetid://5753465565 rbxassetid://609907656
+stock-092,Slopeback 90,Whistle,Switch,4,4,119,140,2,2,2,rbxassetid://6391405059 rbxassetid://6436711573
+stock-093,Strasburg Mavis,Horn,Bell,4,4,122,143,3,3,3,rbxassetid://2699907223 rbxassetid://2699907223 rbxassetid://7272826509
+stock-094,Strasburg Thomas,Whistle,Unavailable,4,2,121,143,1,1,1,rbxassetid://5656031987
+stock-096,The bite of 475,Whistle,Switch,4,4,118,137,2,2,2,rbxassetid://5614547874 rbxassetid://6169121503
+stock-097,USATC  89,Whistle,Switch,4,4,118,138,2,2,2,rbxassetid://5753465565 rbxassetid://609907656
+stock-099,Yellow V1 89,Whistle,Switch,4,4,120,140,2,2,2,rbxassetid://609907656 rbxassetid://6158788348
+stock-100,Yellow V2 89,Whistle,Switch,4,4,118,138,2,2,2,rbxassetid://609907656 rbxassetid://6158788348
+stock-101,Yellow V3 89,Whistle,Switch,4,4,117,138,2,2,2,rbxassetid://609907656 rbxassetid://6158788348

@@ -1,0 +1,43 @@
+id,train,category,hidden,calls,calls_hidden,calls_removed,triangles,triangles_hidden,triangles_removed,repeat_calls,repeat_triangles
+stock-029,Hourly Coaches,Decals and textures,1395,1042,167,875,395877,335883,59994,1043,395877
+stock-029,Hourly Coaches,Seats,102,1042,1043,-1,395877,395877,0,1043,395877
+stock-029,Hourly Coaches,Glass and translucent parts,60,1042,1035,7,395877,389273,6604,1043,395877
+stock-029,Hourly Coaches,Other visible unions,285,1042,1144,-102,395877,153247,242630,1043,395877
+stock-029,Hourly Coaches,Other older mesh objects,229,1042,1093,-51,395877,370273,25604,1043,395877
+stock-029,Hourly Coaches,Other parts,269,1042,1244,-202,395877,375875,20002,1043,395877
+stock-029,Hourly Coaches,New mesh sections,47,1042,1015,27,395877,354836,41041,1043,395877
+stock-026,Half Hourly Coaches,Decals and textures,1014,774,124,650,323099,265467,57632,775,323099
+stock-026,Half Hourly Coaches,Seats,46,774,773,1,323099,323099,0,775,323099
+stock-026,Half Hourly Coaches,Glass and translucent parts,31,774,766,8,323099,321043,2056,775,323099
+stock-026,Half Hourly Coaches,Other visible unions,226,774,925,-151,323099,121623,201476,775,323099
+stock-026,Half Hourly Coaches,Other older mesh objects,112,774,829,-55,323099,303297,19802,775,323099
+stock-026,Half Hourly Coaches,Other parts,166,774,832,-58,323099,316175,6924,775,323099
+stock-026,Half Hourly Coaches,New mesh sections,38,774,755,19,323099,287890,35209,775,323099
+stock-056,Pennsylvania Coach Set,Decals and textures,898,478,84,394,260109,238307,21802,478,260109
+stock-056,Pennsylvania Coach Set,Glass and translucent parts,17,478,474,4,260109,259905,204,478,260109
+stock-056,Pennsylvania Coach Set,Other visible unions,140,478,549,-71,260109,107107,153002,478,260109
+stock-056,Pennsylvania Coach Set,Other older mesh objects,249,478,523,-45,260109,234908,25201,478,260109
+stock-056,Pennsylvania Coach Set,Other parts,375,478,769,-291,260109,245741,14368,478,260109
+stock-056,Pennsylvania Coach Set,New mesh sections,31,478,458,20,260109,214301,45808,478,260109
+stock-042,N&W Class J #611 Snow,Decals and textures,1375,297,187,110,404378,372388,31990,297,404378
+stock-042,N&W Class J #611 Snow,Surface GUIs,9,297,297,0,404378,404378,0,297,404378
+stock-042,N&W Class J #611 Snow,Seats,3,297,295,2,404378,404342,36,297,404378
+stock-042,N&W Class J #611 Snow,Glass and translucent parts,18,297,291,6,404378,377352,27026,297,404378
+stock-042,N&W Class J #611 Snow,Other visible unions,112,297,257,40,404378,228130,176248,297,404378
+stock-042,N&W Class J #611 Snow,Other older mesh objects,635,297,294,3,404378,345455,58923,297,404378
+stock-042,N&W Class J #611 Snow,Other parts,311,297,1458,-1161,404378,379776,24602,297,404378
+stock-042,N&W Class J #611 Snow,New mesh sections,51,297,266,31,404378,325490,78888,297,404378
+stock-041,N&W Class J #611,Decals and textures,1375,295,185,110,378915,346925,31990,295,378915
+stock-041,N&W Class J #611,Surface GUIs,9,295,295,0,378915,378915,0,295,378915
+stock-041,N&W Class J #611,Seats,3,295,293,2,378915,378879,36,295,378915
+stock-041,N&W Class J #611,Glass and translucent parts,7,295,291,4,378915,377353,1562,295,378915
+stock-041,N&W Class J #611,Other visible unions,112,295,255,40,378915,202667,176248,295,378915
+stock-041,N&W Class J #611,Other older mesh objects,635,295,294,1,378915,319992,58923,295,378915
+stock-041,N&W Class J #611,Other parts,311,295,1450,-1155,378915,354313,24602,295,378915
+stock-041,N&W Class J #611,New mesh sections,51,295,264,31,378915,300026,78889,295,378915
+stock-090,Santa Fe Coaches,Decals and textures,418,299,79,220,226332,207298,19034,299,226332
+stock-090,Santa Fe Coaches,Glass and translucent parts,17,299,296,3,226332,226128,204,299,226332
+stock-090,Santa Fe Coaches,Other visible unions,95,299,307,-8,226332,97018,129314,299,226332
+stock-090,Santa Fe Coaches,Other older mesh objects,258,299,329,-30,226332,202333,23999,299,226332
+stock-090,Santa Fe Coaches,Other parts,312,299,352,-53,226332,213680,12652,299,226332
+stock-090,Santa Fe Coaches,New mesh sections,23,299,281,18,226332,185203,41129,299,226332

@@ -1,0 +1,937 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>No. 765  ·  Rail Drive comparison</title>
+<style>
+:root{color-scheme:dark;--ink:#f8f2e6;--paper:#111516;--panel:#1b2020;--accent:#e9be76;--faint:#b1bbb7;--line:#353d3c;--split:50%;--scale:1;--focus:50% 50%;font:15px/1.45 system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper)}
+button,select,a{color:inherit;font:inherit}
+button,select{cursor:pointer;background:transparent;border:1px solid var(--line);border-radius:6px;min-height:38px;padding:6px 13px;white-space:nowrap;font-size:14px}
+select{background:var(--panel);min-width:0;text-overflow:ellipsis}
+button:hover,a:hover,select:hover{border-color:var(--accent);color:var(--accent)}
+button[aria-pressed=true]{background:var(--accent);color:#161818;border-color:var(--accent)}
+button:disabled{opacity:.48;cursor:default}
+a{color:var(--accent);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{max-width:1608px;margin:0 auto;padding:0 clamp(12px,3vw,45px) 26px}
+header,.id,.tools,.caption,.titlebar,.toggle,.actions,footer,.zoom{display:flex;align-items:center}
+header,.tools,.titlebar,footer,.caption{justify-content:space-between;gap:12px}
+header{padding:21px 0 19px;border-bottom:1px solid var(--line);margin-bottom:18px}
+.id{gap:18px}
+svg{display:block}
+.plate{width:82px;color:var(--accent)}
+h1,h2,p{margin:0}
+h1,h2{font:normal clamp(25px,2.3vw,35px)/1.15 Georgia,serif;letter-spacing:-.018em}
+h2{font-size:clamp(22px,1.6vw,29px)}
+.minor{color:var(--accent);font-weight:650;letter-spacing:.16em;font-size:10px;text-transform:uppercase}
+.note{color:var(--faint);font-size:13px}
+.actions,.zoom,.toggle{gap:6px}
+#count{font:13px ui-monospace,Consolas,monospace;color:var(--faint);letter-spacing:.07em;min-width:76px;text-align:center}
+.square{display:grid;place-items:center;width:40px;padding:0}
+#layout{display:grid;grid-template-columns:minmax(0,1fr) clamp(247px,21vw,322px);gap:24px}
+#viewer{min-width:0;align-self:start}
+#stage{position:relative;isolation:isolate;overflow:hidden;background:#252b2b;aspect-ratio:1296 / 707;border-radius:6px;cursor:ew-resize;touch-action:pan-y;user-select:none}
+#stage.raw{aspect-ratio:1296 / 764}
+#stage:focus-within{outline:2px solid var(--accent);outline-offset:3px}
+#frame,#left{position:absolute;inset:0;pointer-events:none}
+#frame img{display:block;position:absolute;left:0;top:0;width:100%;height:auto;transform:scale(var(--scale));transform-origin:var(--focus);pointer-events:none}
+#left{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+#divider{width:100%;height:100%;position:absolute;inset:0;margin:0;opacity:0;pointer-events:none;cursor:inherit;touch-action:pan-y}
+#bar{position:absolute;top:0;bottom:0;left:var(--split);transform:translateX(-50%);width:2px;background:#fffcf3;box-shadow:0 0 6px #000b;pointer-events:none}
+#bar span{background:#172020e6;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:40px;height:40px;display:grid;place-items:center;border:2px solid var(--ink);border-radius:50%;box-shadow:0 1px 8px #0008}
+.tag{position:absolute;top:12px;background:#101516db;color:#fff9eb;font-size:11px;font-weight:650;letter-spacing:.1em;text-transform:uppercase;padding:5px 9px;border-radius:4px;pointer-events:none}
+#oldTag{left:12px}
+#newTag{right:12px}
+#frame.waiting{opacity:.59}
+#message{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);color:#fff7e3;background:#101616f2;padding:9px 18px;border-radius:5px;pointer-events:none}
+[hidden]{display:none!important}
+.tools{padding:13px 0;flex-wrap:wrap}
+#help{font-size:12px;color:var(--faint)}
+.caption{gap:16px;align-items:flex-start;padding:15px 0 11px;border-top:1px solid var(--line)}
+.caption p{max-width:70ch;margin:6px 0 0;color:#cbd1cd}
+.titlebar{padding-bottom:13px;min-height:50px}
+.titlebar h2{overflow-wrap:anywhere}
+#section{font-size:11px;text-align:right;flex-shrink:0}
+#sidebar{min-width:0;display:flex;flex-direction:column;border-left:1px solid var(--line);padding-left:22px;height:clamp(440px,calc(100dvh - 138px),990px);position:sticky;top:14px}
+#filter{width:100%;margin:0 0 12px}
+#list{overflow:auto;scrollbar-width:thin;scrollbar-color:#59605d transparent;min-height:0;padding-right:4px;overscroll-behavior:contain}
+#list h3{margin:17px 6px 7px;font:600 11px/1.3 system-ui,sans-serif;letter-spacing:.13em;color:var(--faint);text-transform:uppercase}
+#list h3:first-child{margin-top:6px}
+.snap{width:100%;display:grid;grid-template-columns:70px minmax(0,1fr);gap:10px;align-items:center;padding:7px 6px;min-height:56px;text-align:left;white-space:normal;line-height:1.3;border-color:transparent;font-size:13px}
+.snap:hover{background:#202726}
+.snap[aria-current=true]{background:#292921;color:var(--accent);border-color:#6e5e40}
+.snap img{width:70px;height:42px;object-fit:cover;border-radius:3px;background:var(--panel)}
+.snap:focus-visible{outline-offset:-2px}
+#pick{display:none}
+.files{display:flex;gap:12px;flex-shrink:0;padding-top:5px;font-size:13px}
+footer{padding-top:15px;flex-wrap:wrap}
+#stage.enlarged,#stage.enlarged #divider{touch-action:none}
+#info{margin-top:10px;padding:11px 0;border-block:1px solid var(--line)}
+#info summary{width:fit-content;color:var(--accent);font-size:14px;cursor:pointer}
+#info summary:hover{text-decoration:underline;text-underline-offset:3px}
+#info h3{margin:0 0 7px;font:normal 20px Georgia,serif;color:var(--ink)}
+#info p{color:#d1d7d4;font-size:14px;line-height:1.55}
+#info div{display:grid;gap:21px;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));padding:17px 0 8px}
+#info a{text-decoration-color:#e9be7675}
+#info a:hover{text-decoration-color:var(--accent)}
+#viewer:fullscreen{background:var(--paper);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px 16px}
+#viewer:fullscreen #stage{width:min(100%,calc((100dvh - 124px) * 1.83))}
+#viewer:fullscreen #stage.raw{width:min(100%,calc((100dvh - 124px) * 1.69))}
+#viewer:fullscreen .titlebar,#viewer:fullscreen .tools{width:min(100%,1540px)}
+#viewer:fullscreen .caption{display:none}
+@media(max-width:1030px){
+ #layout{grid-template-columns:minmax(0,1fr) 230px;gap:16px}
+ #sidebar{padding-left:14px}
+ #help{display:none}
+ .caption{display:block}
+ .files{margin-top:6px}
+ .note{font-size:12px}
+ .id{gap:12px}
+}
+@media(max-width:850px){
+ main{max-width:740px}
+ header{padding:15px 0;margin-bottom:12px}
+ #layout{display:flex;flex-direction:column;gap:10px}
+ #viewer{width:100%}
+ #sidebar{position:static;border:0;padding:0;height:auto}
+ #filter,#pick{display:block;flex:1;margin:0}
+ #pick{flex:1.7}
+ #selectors{display:flex;gap:8px;margin-bottom:10px}
+ #list{display:flex;gap:6px;overflow:auto;padding:2px 0 8px}
+ #list h3{display:none}
+ .snap{display:block;width:126px;flex:0 0 126px;padding:5px 6px;font-size:12px}
+ .snap img{display:block;width:112px;height:65px;margin-bottom:5px}
+ .plate{width:58px}
+ .tag{top:7px;padding:3px 7px;font-size:10px}
+ #oldTag{left:7px}#newTag{right:7px}
+ .caption p{font-size:14px}
+ .tools{gap:6px}
+ .files{padding-top:0}
+ .titlebar{min-height:0;padding-bottom:9px}
+}
+@media(max-width:540px){
+ header{gap:5px}
+ .plate{display:none}
+ h1{font-size:22px}
+ h2{font-size:20px}
+ .minor{font-size:9px}
+ #count{font-size:11px;min-width:56px;letter-spacing:0}
+ .actions{gap:2px}
+ .square{width:35px}
+ .toggle button,.zoom button{font-size:12px;padding:5px 9px;min-height:36px}
+ .toggle,.zoom{gap:3px}
+ .zoom .square{width:33px;padding:0}
+ .tools{padding:9px 0}
+ #section{font-size:9px}
+ #bar span{width:31px;height:31px}
+ footer{font-size:12px}
+ .caption{padding:9px 0 0}
+}
+@media(max-width:500px){
+ #selectors{display:grid;grid-template-columns:minmax(0,1fr);gap:6px}
+ #pick,#filter{width:100%;min-height:38px}
+}
+@media(max-width:359px){
+ .tools{display:grid;grid-template-columns:minmax(0,1fr)}
+ .toggle button,.zoom button:not(.square){flex:1}
+ .zoom .square{width:48px}
+ #viewer:fullscreen #stage{width:min(100%,calc((100dvh - 176px) * 1.83))}
+ #viewer:fullscreen #stage.raw{width:min(100%,calc((100dvh - 176px) * 1.69))}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <div class="id">
+  <svg class="plate" aria-hidden="true" viewBox="0 0 98 50"><path d="M9 2H89L96 10V40L89 48H9L2 40V10Z" stroke="currentColor" stroke-width="2" fill="none"/><text x="49" y="36" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="36" fill="currentColor">765</text></svg>
+  <div><div class="minor">Nickel Plate Road &nbsp; / &nbsp; Rail Drive</div><h1>No. 765 in detail</h1></div>
+ </div>
+ <nav class="actions" aria-label="View navigation">
+  <button class="square" id="prev" title="Previous view" aria-label="Previous view"><svg width="20" height="20" viewBox="0 0 20 20"><path d="m13 4-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></button>
+  <span id="count"></span>
+  <button class="square" id="next" title="Next view" aria-label="Next view"><svg width="20" height="20" viewBox="0 0 20 20"><path d="m7 4 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></button>
+ </nav>
+</header>
+<div id="layout">
+ <section id="viewer" aria-labelledby="subject">
+  <div class="titlebar"><h2 id="subject" aria-live="polite"></h2><span class="minor" id="section"></span></div>
+  <div id="stage">
+   <div id="frame"></div>
+   <span class="tag" id="oldTag">Before</span><span class="tag" id="newTag">After</span>
+   <div id="bar"><span><svg width="24" height="22" viewBox="0 0 24 22"><path d="M8 6 3 11l5 5m8-10 5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" fill="none"/></svg></span></div>
+   <input aria-label="Before image width" id="divider" type="range" min="0" max="100" step=".1" value="50">
+   <div id="message" role="status" hidden></div>
+  </div>
+  <div class="tools">
+   <div class="toggle" role="group" aria-label="Image mode">
+    <button id="original">Before</button><button id="split">Compare</button><button id="revised">After</button>
+   </div>
+   <span id="help">Drag to compare</span>
+   <div class="zoom" role="group" aria-label="Image size">
+    <button id="zoom" title="Zoom in around a point on the photo">1×</button>
+    <button id="raw" aria-pressed="false" title="Include the bottom edge of the Studio capture">Full frame</button>
+    <button id="full" class="square" aria-label="Full screen" title="Full screen"><svg width="18" height="18" viewBox="0 0 20 20"><path d="M2 7V2H7M13 2H18V7M18 13V18H13M7 18H2V13" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></button>
+   </div>
+  </div>
+  <div class="caption"><div><div class="minor">What changed</div><p id="detail"></p></div>
+   <div class="files"><a id="getOld">Before JPG</a><a id="getNew">After JPG</a></div></div>
+ </section>
+ <aside id="sidebar" aria-label="Camera views">
+  <div id="selectors"><select id="filter" aria-label="Filter by part of the train"></select><select id="pick" aria-label="Select a view"></select></div>
+  <nav id="list" aria-label="Available images"></nav>
+ </aside>
+</div>
+<details id="info">
+ <summary>Model notes and controls</summary>
+ <div>
+  <section><h3>Inside the cab</h3>
+   <p>The <a href="#fireplace">backhead</a> moved forward 2.695 studs. The working cushions narrowed from 2.72 to 2.06 studs. Each <a href="#crewl">rear cushion</a> seats one passenger. The crew views use posed R6 and R15 rigs to show the fit.</p>
+  </section>
+  <section><h3>On the tender</h3>
+   <p>From the deck, click or tap any <a href="#single">filler lid</a> within 13 studs. It swings open 103°. The <a href="#half">water level</a> follows the tender reserve. The same crew access rule applies as for the sliding windows. Opening a lid does not refill the tank.</p>
+  </section>
+  <section><h3>In the driver’s seat</h3>
+   <p>Hold <b>H</b> for the whistle. Press <b>L</b> for the headlight and <b>M</b> for the <a href="#litfront">Mars light</a>. Use <b>C</b> for cab view and click the dot on the overhead lamp to switch it. Use the lever or <b>F</b> for the <a href="#firingview">firedoors</a>.</p>
+  </section>
+  <section><h3>About these views</h3>
+   <p>Both images use the same camera and light direction. The first shows the Rail Drive engine before this set of changes. The firing, lamp and curve views use matching poses. <b>Full frame</b> shows the Studio overlay included in the original JPGs.</p>
+  </section>
+ </div>
+</details>
+<footer class="note">
+ <span>Matched Roblox Studio captures · 1296 × 764 · December 2026</span>
+ <span>Use [ and ] to change views. Focus the divider and use the arrow keys to move it.</span>
+</footer>
+</main>
+<script>
+const groups=[
+ [
+  "Overview",
+  [
+   [
+    "hero",
+    "Smokebox and pilot",
+    "Compare the graphite front, lamp glass and compressor covers from the engineer’s side."
+   ],
+   [
+    "frontleft",
+    "Fireman’s front quarter",
+    "The side of the barrel now meets a door with the same worn finish. Follow the lamp conduit down the edge of the door."
+   ],
+   [
+    "sleeper",
+    "From the pilot",
+    "The whole engine and tender from beside the track. Compare the steps and the graphite finish across the door and barrel."
+   ],
+   [
+    "threeql",
+    "Fireman’s three-quarter view",
+    "Follow the white stripe along the running boards to the cab. The outside faces of the windows are now black."
+   ],
+   [
+    "profile",
+    "Engineer’s side",
+    "The complete engine and tender, from coupler to coupler. The white tire trim belongs to the four drivers."
+   ],
+   [
+    "fireman",
+    "Fireman’s side",
+    "Compare the full silhouette and the join between cab and tender on the other side."
+   ],
+   [
+    "engine",
+    "From the right",
+    "The new details sit within the original running boards and cab outline."
+   ],
+   [
+    "horizon",
+    "From the left",
+    "Look along the boiler from the pilot to the top of the tender."
+   ],
+   [
+    "jacket",
+    "Boiler jacket",
+    "The round jacket reflects the sky. Fine paint wear and rain marks break up the old highlight below the dome."
+   ],
+   [
+    "whistle",
+    "Whistle and dome",
+    "The black jacket now picks up soot at the crown and mineral streaks below the bands. The whistle retains its working linkage."
+   ],
+   [
+    "cabroof",
+    "Rear boiler and cab roof",
+    "Look down on the low boxes ahead of the cab roof and the feed pipe from the engineer’s side. The new jacket stops at the front of the cab."
+   ]
+  ]
+ ],
+ [
+  "Smokebox",
+  [
+   [
+    "smokedoor",
+    "Graphite door",
+    "The face, door, outer flange and fasteners share the barrel’s sooty gray finish. A dark ring traces the rolled edge."
+   ],
+   [
+    "barrel",
+    "Engineer’s barrel",
+    "The metal now shows streaking under the handrail and two rows of raised rivets. The existing three builder and equipment plates remain in place."
+   ],
+   [
+    "barrell",
+    "Fireman’s barrel",
+    "See the finish wrap around the opposite side, with a red valve wheel and a deeper sheet-metal box."
+   ],
+   [
+    "box",
+    "Engineer’s box",
+    "The new box extends to the front seam. Its folded rim sits outboard of the vertical pipe, which rises through the open top."
+   ],
+   [
+    "scoop",
+    "Fireman’s box",
+    "The narrow filler has become an open box with a floor, returns, top lip and fasteners."
+   ],
+   [
+    "top",
+    "Above the smokebox",
+    "The soot and rivet rows continue across the crown, with the boiler jacket kept separate."
+   ],
+   [
+    "stack",
+    "Stack and seam",
+    "Inspect the transition from the graphite barrel to the jacket and the bases of the stack and number boards."
+   ]
+  ]
+ ],
+ [
+  "Lamps & bell",
+  [
+   [
+    "head",
+    "Lamp assembly",
+    "The lamp carriers retain their spacing. A cable now runs down to the two housings."
+   ],
+   [
+    "lamps",
+    "Headlight and Mars light",
+    "Two recessed beams share the lower window. A dished reflector sits behind the upper glass on the existing Mars motor."
+   ],
+   [
+    "litfront",
+    "Illuminated lamps",
+    "The Mars reflector sweeps across the line of sight. This pair uses the same phase of the oscillation and both lights are on."
+   ],
+   [
+    "litangle",
+    "Lamps from the side",
+    "Compare the lit beams behind the glazing. The Mars light is turned away from the viewer at the same point of its cycle."
+   ],
+   [
+    "leads",
+    "Light wiring",
+    "Separate cables feed the two lamp bodies. The upper oscillating light has a plain shell without side number boxes."
+   ],
+   [
+    "flag",
+    "Right flag bracket",
+    "The staff and its socket move aft together. The cloth clears the class lamp."
+   ],
+   [
+    "flagl",
+    "Left flag bracket",
+    "The matching flag sits farther back along the curve of the smokebox."
+   ],
+   [
+    "lash",
+    "Engineer’s marker",
+    "The striped auxiliary disc and its feed are gone. A conduit now reaches the class light from above."
+   ],
+   [
+    "lashl",
+    "Fireman’s marker",
+    "Check the second class lamp and the new cable path next to the angled number board."
+   ],
+   [
+    "bell",
+    "Bell mouth",
+    "The shell has a shaded bronze exterior, a brighter lip and an oxidized throat. The clapper and yoke remain separate."
+   ]
+  ]
+ ],
+ [
+  "Pilot",
+  [
+   [
+    "pilot",
+    "Pilot beam",
+    "Follow the black grab across the compressor shields and the two ladders up to the running boards."
+   ],
+   [
+    "pump",
+    "Above the pilot",
+    "The black cross grab leans over the two covers. The openings show the tops of the pumps without the diagonal braces."
+   ],
+   [
+    "hand",
+    "Compressor covers",
+    "The tall lengthwise grabs are gone. The shorter grips at the lower edges remain."
+   ],
+   [
+    "diag",
+    "Grab mounting angle",
+    "Both posts lean forward, following the slope of the covers. The rail, collars and bases are finished in black."
+   ],
+   [
+    "bracepair",
+    "Lower smokebox",
+    "Two flat braces no longer enter the front of the smokebox. The round pipes behind them are intact."
+   ],
+   [
+    "pilotreach",
+    "Opposite compressor",
+    "The fireman’s side shows the shorter grip, new inclined mounts and darker fittings."
+   ],
+   [
+    "ladder",
+    "Engineer’s ladder",
+    "Two intermediate steps now divide the climb from the pilot platform to the running board."
+   ],
+   [
+    "ladderl",
+    "Fireman’s ladder",
+    "Both treads carry the same pattern, backstop and four fixings as the opposite side."
+   ],
+   [
+    "ladderside",
+    "Ladder in profile",
+    "The two treads follow the inclined stringers. The inset inner edges clear the pump lines."
+   ],
+   [
+    "spacer",
+    "Right ladder rail",
+    "The handrail turns just below the running board and follows the ladder rake to a low return."
+   ],
+   [
+    "spacerl",
+    "Left ladder rail",
+    "The lower bend returns to the stringer. Two treads fit between the deck and the running board."
+   ],
+   [
+    "grate",
+    "Pilot sweep",
+    "Look at the center of the pilot bars beneath the coupler. Both halves sweep forward to a shallow point."
+   ],
+   [
+    "shoe",
+    "Shorter footboards",
+    "The walking plates on both corners are about a third shorter. The white edge follows the new leading edge."
+   ],
+   [
+    "shoel",
+    "Left footboard",
+    "The painted edge, walking surface and gussets meet at the shorter projection."
+   ]
+  ]
+ ],
+ [
+  "Running gear",
+  [
+   [
+    "pilotside",
+    "Pilot truck",
+    "See the two-step ladder above the leading wheel and the shorter plate in front. The pilot tire keeps its dark finish."
+   ],
+   [
+    "rod",
+    "Engineer’s motion",
+    "The rods and links have a duller steel finish. The four driving tires keep their white edges."
+   ],
+   [
+    "motion",
+    "Fireman’s motion",
+    "Compare the steelwork below the new jacket. The pilot and trailing wheel tires stay dark."
+   ],
+   [
+    "skirt",
+    "Right firebox",
+    "The sloping firebox has a weathered staybolt field. The open frame gives a view over the trailing truck."
+   ],
+   [
+    "skirtl",
+    "Left firebox",
+    "The lower edge follows the mud ring. Check the open space above the covered journal boxes."
+   ],
+   [
+    "reartruck",
+    "Trailing truck",
+    "The narrowed frame reveals the space above the truck. Both journal covers and the unequal wheel sizes remain."
+   ],
+   [
+    "pan",
+    "Right ashpan",
+    "Shorter frame members and narrower webs clear the view under the ashpan."
+   ],
+   [
+    "panl",
+    "Left ashpan",
+    "The low pipe and its hangers remain visible against the underside of the sloping firebox."
+   ],
+   [
+    "brick",
+    "Boiler to cab",
+    "The tall rectangular filler at the front of the cab is gone. The delivery pipe passes the corner post."
+   ],
+   [
+    "brickl",
+    "Fireman’s corner",
+    "The opposite firebox sheet meets the forward cab wall without the heavy transverse block."
+   ],
+   [
+    "cabunder",
+    "Right cab sill",
+    "Shallow conduit runs, clips, the small guarded lens and the rear pipe block fit up below the cab."
+   ],
+   [
+    "cabunderl",
+    "Left cab sill",
+    "Under the seat deck, two short stays carry the twin casting. Smaller lines run behind the sill."
+   ]
+  ]
+ ],
+ [
+  "Cab exterior",
+  [
+   [
+    "enginecab",
+    "Engineer’s side of the cab",
+    "Compare the outward window faces, new air scoop, shallow sill and cab-to-tender chain."
+   ],
+   [
+    "firecab",
+    "Fireman’s side of the cab",
+    "The outside faces are now black around the sliding sash. The new sill opens the area around the twin fittings below the floor."
+   ],
+   [
+    "sheetwork",
+    "Right cab sheet",
+    "The diagonal grip below the rear corner of the window is gone. The rivet spacing is uninterrupted."
+   ],
+   [
+    "sheetworkl",
+    "Left cab sheet",
+    "The matching diagonal grip is gone on the fireman’s side."
+   ],
+   [
+    "sideglass",
+    "Black outer frames",
+    "Both sliding and fixed window frames show black paint outside. The bright interior wood is confined to the inward faces."
+   ],
+   [
+    "sideglassl",
+    "Left outer frames",
+    "The outside edge and returns of the window bars are dark all the way around."
+   ],
+   [
+    "firewall",
+    "Right forward window",
+    "A divided, glazed lookout closes the gap beside the boiler. A metal jamb shields the edge of the wood lining."
+   ],
+   [
+    "firewalll",
+    "Left forward window",
+    "Glazing, hinge barrels and a slender metal return cover the exposed panel ends."
+   ],
+   [
+    "boxside",
+    "Open air scoop",
+    "A small dark opening, recessed shelf and hinged flap sit below the cab number on this side."
+   ],
+   [
+    "boxsidel",
+    "Closed air scoop",
+    "The opposite flap sits down against its shallow metal frame, with a visible hinge and fasteners."
+   ]
+  ]
+ ],
+ [
+  "Cab interior",
+  [
+   [
+    "passage",
+    "From the tender",
+    "Wider steel returns line up with the inner edges of the seat backs. Look down the central aisle to the backhead."
+   ],
+   [
+    "fireplace",
+    "Backhead",
+    "The backhead, throttle, gauges, firedoors and pedals move forward together by 2.695 studs, clearing both front seats."
+   ],
+   [
+    "firingview",
+    "Working firebox",
+    "Both views use the same open-door pose and firing state. The firebed, flames and cinders sit behind the relocated doors."
+   ],
+   [
+    "firingpan",
+    "Firedoor casting",
+    "The moving door halves, grate and lever move forward together. The surround stays fixed to the backhead."
+   ],
+   [
+    "crew",
+    "Engineer’s seating",
+    "The front cushion has a backrest. The new rear cushion sits on a lower locker without an upright."
+   ],
+   [
+    "crewl",
+    "Fireman’s seating",
+    "A narrower front seat and a backless rear cushion leave the gauge pipe in the forward footwell."
+   ],
+   [
+    "seatlight",
+    "Left pair from the aisle",
+    "The backless rear pad leaves a clearer view through the opening. The other seat keeps its upholstered back."
+   ],
+   [
+    "paired",
+    "Engineer’s seat fit",
+    "Standard Roblox rigs posed for scale. The front R15 operator has room behind the brakes and the rear R6 passenger has a separate seat."
+   ],
+   [
+    "pairedl",
+    "Fireman’s seat fit",
+    "The R6 fireman sits forward of an R15 passenger. The models show the spacing between occupied seat positions."
+   ],
+   [
+    "mock",
+    "Aisle with crew",
+    "The reference rigs occupy the two working seats before the revision and all four seats afterward. These are posed fit checks."
+   ],
+   [
+    "windows",
+    "Right inside frame",
+    "The interior face of the window keeps the original warm wood. Compare with the exterior frame."
+   ],
+   [
+    "windowsl",
+    "Left inside frame",
+    "The sliding sash keeps its brown interior, handle and travel."
+   ],
+   [
+    "platform",
+    "Fireman’s controls",
+    "The small pressure dial and cast handwheels move forward with the pipework, away from the cushions."
+   ],
+   [
+    "gaugepair",
+    "Fireman’s gauges",
+    "Both gauges and their handwheels sit farther forward. The red cast rims and hubs sit on the original valve stems."
+   ],
+   [
+    "foot",
+    "Pipe and cushion clearance",
+    "The pressure line that ran through the fireman’s cushion now reaches the footwell ahead of the seat."
+   ],
+   [
+    "desk",
+    "Engineer’s controls",
+    "The brake stand, shelf, throttle and control pivots share the new backhead position."
+   ],
+   [
+    "arms",
+    "Overhead controls",
+    "See how the overhead lever and fixed lighting sit relative to the front seat."
+   ],
+   [
+    "boardsl",
+    "Raised seat deck",
+    "Dark, narrow boards replace the alternating blocks. The grain runs with the cab and stops at the steel returns."
+   ],
+   [
+    "slip",
+    "Rear doorway",
+    "The two backless seats clear the wider jambs. The inside edges of the platforms have a steel nosing."
+   ]
+  ]
+ ],
+ [
+  "Tender",
+  [
+   [
+    "rearq",
+    "From the tender",
+    "The full train viewed along the tank from the rear. Look for the satin finish and the flush tank shoulder."
+   ],
+   [
+    "tenderq",
+    "Tank from the left",
+    "The fireman’s side of the tender and cab from above. The patch plate near the coal space is gone."
+   ],
+   [
+    "tenderlamp",
+    "Backup lamp",
+    "The new finish continues across the rear sheet and its rivets. The reverse lamp keeps its lens, bracket and position above the capacity lettering."
+   ],
+   [
+    "apron",
+    "Cab to tender",
+    "Each side now has one hanging run of interlocking links in place of two repeating chain sections."
+   ],
+   [
+    "coupling",
+    "Fireman’s safety chain",
+    "The links change orientation along one continuous sag across the gap."
+   ],
+   [
+    "turnl",
+    "Chain on a bend",
+    "The tender is posed at the same rail curve in both views. The links follow the changing angle between the engine and tender."
+   ],
+   [
+    "lashup",
+    "Walking plate",
+    "The apron has a dark steel finish with scuffed tread and inset hinge positions."
+   ],
+   [
+    "panel",
+    "Right tank skin",
+    "The projecting rectangular sheet is gone. Its corner rivet pattern sits close to the tank skin."
+   ],
+   [
+    "panell",
+    "Left tank skin",
+    "The matching plate is removed on this side as well. The angled view shows how little the rivets stand proud."
+   ],
+   [
+    "decktender",
+    "Bunker and cab",
+    "A sightline along the tank shows the flush side, bunker rail and cab return."
+   ],
+   [
+    "bunker",
+    "Coal bunker",
+    "The load keeps its original outline at the rim and breaks up into smaller pieces across the crest."
+   ],
+   [
+    "heap",
+    "Coal surface",
+    "Individual fractured chunks sit on a rough, uneven bed. Compare the old grid in the highlights."
+   ],
+   [
+    "hatches",
+    "Closed fillers",
+    "All three lids retain their original profile and handles when closed. Each can now be lifted on its own hinges."
+   ],
+   [
+    "single",
+    "Center filler",
+    "Only the middle cover is up. The two outside handles and covers stay on their seats."
+   ],
+   [
+    "deckopen",
+    "Filler row open",
+    "The original deck is closed. The revised deck shows the three lids raised around their hinge pins."
+   ],
+   [
+    "reservoir",
+    "Tank interior",
+    "A rolled lip surrounds each opening. The water surface sits inside the tank below the baffles and follows the tender reserve."
+   ],
+   [
+    "half",
+    "Half a tank",
+    "The center lid is open at half reserve. The surface drops 4.74 studs below full and exposes the inner walls and stays."
+   ]
+  ]
+ ]
+];
+const data=null;
+const $=id=>document.getElementById(id);
+const photos=groups.flatMap(([category,rows])=>rows.map(([id,title,text])=>({category,id,title,text})));
+const stages=$("stage"), frame=$("frame"), divider=$("divider"), list=$("list"), select=$("pick");
+const ref=(id,when)=>data?data[id+'-'+when]:id+'-'+when+'.jpg';
+const press=(id,yes)=>$(id).setAttribute("aria-pressed",String(yes));
+const format=n=>String(n).padStart(2,'0');
+let visible=photos, pos=0, generation=0, scale=1, lastSplit=50, focus=[.5,.5];
+function split(value){
+  value=Math.max(0,Math.min(100,Math.round(value*10)/10));
+  if(value!==0&&value!==100)lastSplit=value;
+  divider.value=value;
+  divider.setAttribute("aria-valuetext",value+"% before, "+(100-value).toFixed(1)+"% after");
+  stages.style.setProperty("--split",value+"%");
+  $("oldTag").hidden=value<18;
+  $("newTag").hidden=value>82;
+  $("bar").hidden=value===0||value===100;
+  press("original",value===100);press("revised",value===0);press("split",value>0&&value<100);
+}
+function magnify(zoom,x=.5,y=.5){
+  scale=zoom;
+  stages.classList.toggle("enlarged",zoom>1);
+  $("zoom").textContent=zoom+"×";
+  $("zoom").setAttribute("aria-label","Zoom, now "+zoom+" times");
+  stages.style.setProperty("--scale",zoom);
+  focusAt(x,y);
+  $("help").textContent=zoom>1?"Shift-drag to pan · Drag to compare":"Drag to compare · Double-click to zoom";
+}
+function focusAt(x,y){
+  focus=[x,y].map(v=>Math.max(0,Math.min(1,v)));
+  stages.style.setProperty("--focus",focus[0]*100+"% "+focus[1]*100+"%");
+}
+function loadImage(id,when,alt){
+  const img=new Image();
+  img.alt=alt+" · "+when;
+  img.draggable=false;
+  img.src=ref(id,when);
+  return img.decode().then(()=>img);
+}
+function scrollToEntry(active){
+  const a=active.getBoundingClientRect(), b=list.getBoundingClientRect();
+  if(a.top<b.top||a.bottom>b.bottom) list.scrollTop+=a.top-b.top-(b.height-a.height)/2;
+  if(a.left<b.left||a.right>b.right) list.scrollLeft+=a.left-b.left-(b.width-a.width)/2;
+}
+async function change(index){
+  const token=++generation;
+  pos=(index+visible.length)%visible.length;
+  const {category,id,title,text}=visible[pos];
+  $("count").textContent=format(pos+1)+" / "+format(visible.length);
+  $("subject").textContent=title;
+  $("section").textContent=category;
+  $("detail").textContent=text;
+  select.value=id;
+  const active=$("view-"+id);
+  for(const el of list.querySelectorAll("button"))el.setAttribute("aria-current",String(el===active));
+  scrollToEntry(active);
+  if(location.hash!==("#"+id))history.replaceState(null,"","#"+id);
+  frame.classList.add("waiting");
+  $("message").hidden=true;
+  frame.setAttribute("aria-busy","true");
+  divider.disabled=true;
+  magnify(1);
+  for(const [key,label] of [["getOld","before"],["getNew","after"]]){
+    const link=$(key);
+    link.href=ref(id,label);
+    if(!data && location.protocol==="file:"){
+      link.removeAttribute("download");
+      link.target="_blank";
+      link.rel="noopener";
+      link.title="Open the original "+label+" JPG in a new tab";
+      link.setAttribute("aria-label",link.title);
+    }else{
+      link.download="765-"+id+"-"+label+".jpg";
+      link.title="Save the original "+label+" JPG";
+      link.setAttribute("aria-label",link.title);
+    }
+  }
+  try{
+    const [before,after]=await Promise.all([loadImage(id,"before",title),loadImage(id,"after",title)]);
+    if(token!==generation)return;
+    if(before.naturalWidth!==after.naturalWidth||before.naturalHeight!==after.naturalHeight)throw new Error();
+    const left=document.createElement("div");
+    left.id="left";left.append(before);frame.replaceChildren(after,left);
+    divider.disabled=false;
+  }catch(err){
+    if(token!==generation)return;
+    frame.replaceChildren();
+    $("message").textContent="Couldn’t load this pair. Check both JPG files.";
+    $("message").hidden=false;
+  }finally{
+    if(token===generation){
+      frame.classList.remove("waiting");
+      frame.setAttribute("aria-busy","false");
+    }
+  }
+}
+function populate(category="",startId=""){
+  visible=photos.filter(p=>!category||p.category===category);
+  list.replaceChildren();select.replaceChildren();
+  let previous="";
+  visible.forEach(({id,category,title},i)=>{
+    if(previous!==category){
+      const h=document.createElement("h3");h.textContent=category;list.append(h);previous=category;
+    }
+    const button=document.createElement("button");
+    button.className="snap";button.id="view-"+id;
+    const thumb=new Image();thumb.alt="";thumb.loading="lazy";thumb.decoding="async";thumb.src=ref(id,"after");
+    button.append(thumb,document.createTextNode(title));
+    button.onclick=()=>change(i);
+    list.append(button);
+    select.add(new Option(title,id));
+  });
+  change(Math.max(0,visible.findIndex(v=>v.id===startId)));
+}
+$("filter").add(new Option("All views · "+photos.length,""));
+for(const [label,rows] of groups)$("filter").add(new Option(label+" · "+rows.length,label));
+$("filter").onchange=e=>populate(e.target.value,visible[pos]?.id);
+select.onchange=()=>change(select.selectedIndex);
+$("original").onclick=()=>split(100);
+$("revised").onclick=()=>split(0);
+$("split").onclick=()=>split(lastSplit);
+$("prev").onclick=()=>change(pos-1);
+$("next").onclick=()=>change(pos+1);
+divider.oninput=()=>split(divider.valueAsNumber);
+$("zoom").onclick=()=>magnify(scale===1?2:scale===2?3:1);
+$("raw").onclick=()=>press("raw",stages.classList.toggle("raw"));
+$("full").hidden=!document.fullscreenEnabled;
+$("full").onclick=()=>document.fullscreenElement?document.exitFullscreen():$("viewer").requestFullscreen();
+document.onfullscreenchange=()=>$("full").setAttribute("aria-label",document.fullscreenElement?"Exit full screen":"Full screen");
+const point=e=>{
+  const r=stages.getBoundingClientRect();
+  return [(e.clientX-r.left)/r.width,(e.clientY-r.top)/(r.width*764/1296)];
+};
+let drag=null,lastTap=0;
+stages.onpointerdown=e=>{
+  if(divider.disabled||!e.isPrimary||e.button!==0)return;
+  e.preventDefault();
+  divider.focus({preventScroll:true});
+  stages.setPointerCapture(e.pointerId);
+  const [x,y]=point(e);
+  const pan=scale>1&&(e.shiftKey||(e.pointerType==="touch"&&Math.abs(divider.valueAsNumber-x*100)>12));
+  drag={id:e.pointerId,pan,x,y,focus,time:performance.now(),value:divider.valueAsNumber};
+  if(!pan)split(x*100);
+};
+stages.onpointermove=e=>{
+  if(drag?.id!==e.pointerId)return;
+  const [x,y]=point(e);
+  if(drag.pan&&scale>1)focusAt(drag.focus[0]-(x-drag.x)/(scale-1),drag.focus[1]-(y-drag.y)/(scale-1));else split(x*100);
+};
+stages.onpointerup=e=>{
+  if(drag?.id!==e.pointerId)return;
+  const [x,y]=point(e);
+  if(performance.now()-drag.time<270&&Math.abs(drag.x-x)<.018&&Math.abs(drag.y-y)<.018){
+    if(lastTap&&drag.time-lastTap.time<345&&Math.abs(x-lastTap.x)<.035&&Math.abs(y-lastTap.y)<.035){
+      split(lastTap.value);
+      magnify(scale===1?2:1,x,y);
+      lastTap=0;
+    }else lastTap=drag;
+  }else lastTap=0;
+  drag=null;
+};
+stages.onlostpointercapture=()=>drag=null;
+window.addEventListener("keydown",e=>{
+  if(e.ctrlKey||e.altKey||e.metaKey||e.target.tagName==="SELECT")return;
+  if(e.key==="["||e.key==="]"){e.preventDefault();change(pos+(e.key==="["?-1:1));return}
+  if((e.key==="ArrowLeft"||e.key==="ArrowRight")&&e.target===divider){
+    e.preventDefault();split(divider.valueAsNumber+(e.key==="ArrowRight"?1:-1)*(e.shiftKey?10:1));
+  }
+});
+$("info").addEventListener("click",event=>{
+  const go=event.target.closest("a[href^='#']");
+  if(!go)return;
+  event.preventDefault();
+  $("filter").value="";
+  populate("",go.hash.slice(1));
+  $("viewer").scrollIntoView({block:"start"});
+});
+window.addEventListener("hashchange",()=>{
+  const id=location.hash.slice(1);
+  if(photos.some(p=>p.id===id)){$("filter").value="";populate("",id)}
+});
+split(50);populate("",location.hash.slice(1));
+</script>
+</body>
+</html>

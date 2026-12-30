@@ -1,0 +1,6677 @@
+{
+  "stock-001": {
+    "before": {
+      "spin": 0,
+      "worst": 48.217643052339554,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 983,
+      "mass": 985028.1818219423,
+      "scripts": 30,
+      "collision": 156,
+      "parts": 942,
+      "errors": {
+        "Whistle2 is not a valid member of Model \"Workspace.N&W 475 (Excursion Livery W/ Whitewalls).ex. N&W M Class.GUI Drive\"": 1,
+        "Workspace.N&W 475 (Excursion Livery W/ Whitewalls).ex. N&W M Class.GUI Drive.Drive.Script:65: attempt to index nil with 'PlayerGui'": 7
+      },
+      "create": 31.594299998687347,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -682.4744873046875,
+          4.825228691101074,
+          -48.11940383911133
+        ],
+        "Drive": [
+          18,
+          300000000,
+          -683.7723388671875,
+          11.498340606689453,
+          -43.495750427246094
+        ]
+      },
+      "hinges": 45,
+      "seats": 7,
+      "low": 0.6172614097595215,
+      "moving": 0,
+      "name": "N&W 475 (Excursion Livery W/ Whitewalls)",
+      "high": 0.6254982948303223,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    },
+    "name": "N&W 475 (Excursion Livery W/ Whitewalls)",
+    "after": {
+      "spin": 0,
+      "worst": 20.927172154188156,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 921,
+      "mass": 985028.181699872,
+      "scripts": 5,
+      "collision": 156,
+      "parts": 942,
+      "create": 435.51709999883315,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -682.4855346679688,
+          4.825187683105469,
+          -47.98740005493164
+        ],
+        "Drive": [
+          18,
+          300000000,
+          -683.7559204101562,
+          11.497474670410156,
+          -43.35493469238281
+        ]
+      },
+      "hinges": 45,
+      "seats": 7,
+      "low": 0.6203694343566895,
+      "moving": 0,
+      "name": "N&W 475 (Excursion Livery W/ Whitewalls)",
+      "high": 0.62557053565979,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    }
+  },
+  "stock-002": {
+    "before": {
+      "spin": 0,
+      "worst": 35.97872331738472,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1134,
+      "mass": 829105.2165644616,
+      "scripts": 24,
+      "collision": 107,
+      "parts": 1093,
+      "create": 21.794100000988692,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          70,
+          200000000,
+          -688.37744140625,
+          11.555864334106445,
+          -43.946842193603516
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -685.9215087890625,
+          5.184466361999512,
+          -48.33182907104492
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.5997819900512695,
+      "moving": 0,
+      "name": "AT&SF 576",
+      "high": 0.8536744117736816,
+      "broken": 2,
+      "roots": 27,
+      "loose": 0,
+      "motors": 3
+    },
+    "name": "AT&SF 576",
+    "after": {
+      "spin": 0,
+      "worst": 24.03816021978855,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1062,
+      "mass": 829105.2790644616,
+      "scripts": 4,
+      "collision": 107,
+      "parts": 1073,
+      "create": 452.81790000080946,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          70,
+          200000000,
+          -688.3433227539062,
+          11.553698539733887,
+          -43.94594192504883
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -685.8869018554688,
+          5.182380676269531,
+          -48.33076477050781
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.6013185977935791,
+      "moving": 0,
+      "name": "AT&SF 576",
+      "high": 0.8538012504577637,
+      "broken": 2,
+      "roots": 27,
+      "loose": 0,
+      "motors": 3
+    }
+  },
+  "stock-003": {
+    "before": {
+      "spin": 0,
+      "worst": 41.830696165561676,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1158,
+      "mass": 689263.6211216897,
+      "scripts": 24,
+      "collision": 151,
+      "parts": 1113,
+      "errors": {
+        "Flag is not a valid member of Model \"Workspace.Black Livery 89.ex. GTW E12.Model\"": 2,
+        "Workspace.Black Livery 89.ex. GTW E12.GUI Drive.GOING.Script:2: attempt to index nil with 'Destroy'": 13
+      },
+      "create": 27.699000002030516,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          70,
+          200000000,
+          -682.9254760742188,
+          11.5675048828125,
+          -18.017173767089844
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -680.4677734375,
+          5.189338684082031,
+          -23.24345588684082
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.6085760593414307,
+      "moving": 0,
+      "name": "Black Livery 89",
+      "high": 0.8699369430541992,
+      "broken": 2,
+      "roots": 28,
+      "loose": 0,
+      "motors": 3
+    },
+    "name": "Black Livery 89",
+    "after": {
+      "spin": 0,
+      "worst": 30.988778918981552,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1088,
+      "mass": 689263.6836216897,
+      "scripts": 4,
+      "collision": 150,
+      "parts": 1093,
+      "create": 453.66400000057183,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          70,
+          200000000,
+          -682.902587890625,
+          11.560428619384766,
+          -18.011474609375
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -680.444580078125,
+          5.184433460235596,
+          -23.24025535583496
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.6103019714355469,
+      "moving": 0,
+      "name": "Black Livery 89",
+      "high": 0.8662638664245605,
+      "broken": 2,
+      "roots": 28,
+      "loose": 0,
+      "motors": 3
+    }
+  },
+  "stock-004": {
+    "before": {
+      "spin": 0.00011918236123165116,
+      "worst": 18.549147993326187,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 168,
+      "mass": 231588.38403320312,
+      "scripts": 28,
+      "collision": 38,
+      "parts": 168,
+      "create": 5.284300001221709,
+      "over32": 0,
+      "axles": 0,
+      "drives": [],
+      "hinges": 0,
+      "seats": 0,
+      "low": 0.7767009735107422,
+      "moving": 0.0010790404630824924,
+      "name": "BoxCar Freight Set",
+      "high": 0.7788000106811523,
+      "broken": 0,
+      "roots": 4,
+      "loose": 0,
+      "motors": 0
+    },
+    "name": "BoxCar Freight Set",
+    "after": {
+      "spin": 0,
+      "worst": 18.083322793245316,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 164,
+      "mass": 231588.38403320312,
+      "scripts": 0,
+      "collision": 38,
+      "parts": 168,
+      "create": 17.100499997468432,
+      "over32": 0,
+      "axles": 0,
+      "drives": [],
+      "hinges": 0,
+      "seats": 0,
+      "low": 0.7767000198364258,
+      "moving": 0,
+      "name": "BoxCar Freight Set",
+      "high": 0.7788043022155762,
+      "broken": 0,
+      "roots": 4,
+      "loose": 0,
+      "motors": 0
+    }
+  },
+  "stock-017": {
+    "before": {
+      "spin": 0,
+      "worst": 21.011844277381897,
+      "wheels": 2,
+      "anchored": 0,
+      "welds": 154,
+      "mass": 81818.79755395651,
+      "scripts": 26,
+      "collision": 72,
+      "parts": 136,
+      "create": 8.608199997979682,
+      "over32": 0,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          50,
+          300000000,
+          -719.4954223632812,
+          10.110381126403809,
+          -20.961151123046875
+        ],
+        "GOING": [
+          0,
+          300000000,
+          -716.1972045898438,
+          9.618510246276855,
+          -23.5103816986084
+        ]
+      },
+      "hinges": 13,
+      "seats": 4,
+      "low": 0.9404568672180176,
+      "moving": 0,
+      "name": "Dummy Thomas",
+      "high": 0.9409465789794922,
+      "broken": 0,
+      "roots": 10,
+      "loose": 0,
+      "motors": 3
+    },
+    "name": "Dummy Thomas",
+    "after": {
+      "spin": 0,
+      "worst": 18.271243199706078,
+      "wheels": 2,
+      "anchored": 0,
+      "welds": 138,
+      "mass": 81818.79755395651,
+      "scripts": 9,
+      "collision": 72,
+      "parts": 136,
+      "create": 17.38860000114073,
+      "over32": 0,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          50,
+          300000000,
+          -719.495361328125,
+          10.110383987426758,
+          -20.961145401000977
+        ],
+        "GOING": [
+          0,
+          300000000,
+          -716.1971435546875,
+          9.618515014648438,
+          -23.510374069213867
+        ]
+      },
+      "hinges": 13,
+      "seats": 4,
+      "low": 0.9404642581939697,
+      "moving": 0,
+      "name": "Dummy Thomas",
+      "high": 0.9409394264221191,
+      "broken": 0,
+      "roots": 10,
+      "loose": 0,
+      "motors": 3
+    }
+  },
+  "stock-018": {
+    "before": {
+      "spin": 0,
+      "worst": 24.215327575802803,
+      "wheels": 12,
+      "anchored": 0,
+      "welds": 111,
+      "mass": 385442.40234375,
+      "scripts": 21,
+      "collision": 54,
+      "parts": 111,
+      "create": 4.5339999996940605,
+      "over32": 0,
+      "axles": 36,
+      "drives": [],
+      "hinges": 6,
+      "seats": 0,
+      "low": 10.328076362609863,
+      "moving": 0,
+      "name": "Empty FlatCar Freight Set Paradise",
+      "high": 11.51336669921875,
+      "broken": 0,
+      "roots": 9,
+      "loose": 0,
+      "motors": 0
+    },
+    "name": "Empty FlatCar Freight Set Paradise",
+    "after": {
+      "spin": 0,
+      "worst": 18.373187631368637,
+      "wheels": 12,
+      "anchored": 0,
+      "welds": 102,
+      "mass": 385442.40234375,
+      "scripts": 0,
+      "collision": 54,
+      "parts": 111,
+      "create": 17.28210000146646,
+      "over32": 0,
+      "axles": 36,
+      "drives": [],
+      "hinges": 6,
+      "seats": 0,
+      "low": 10.328065872192383,
+      "moving": 0,
+      "name": "Empty FlatCar Freight Set Paradise",
+      "high": 11.513373374938965,
+      "broken": 0,
+      "roots": 9,
+      "loose": 0,
+      "motors": 0
+    }
+  },
+  "stock-019": {
+    "before": {
+      "spin": 0,
+      "worst": 18.046079203486443,
+      "wheels": 20,
+      "anchored": 0,
+      "welds": 232,
+      "mass": 1205761.26953125,
+      "scripts": 35,
+      "collision": 120,
+      "parts": 232,
+      "create": 7.441599998855963,
+      "over32": 0,
+      "axles": 60,
+      "drives": [],
+      "hinges": 10,
+      "seats": 0,
+      "low": 0.6901297569274902,
+      "moving": 0,
+      "name": "FlatCar Freight Set",
+      "high": 0.6963715553283691,
+      "broken": 0,
+      "roots": 15,
+      "loose": 0,
+      "motors": 0
+    },
+    "name": "FlatCar Freight Set",
+    "after": {
+      "spin": 0,
+      "worst": 18.432246521115303,
+      "wheels": 20,
+      "anchored": 0,
+      "welds": 217,
+      "mass": 1205761.26953125,
+      "scripts": 0,
+      "collision": 120,
+      "parts": 232,
+      "create": 17.07449999958044,
+      "over32": 0,
+      "axles": 60,
+      "drives": [],
+      "hinges": 10,
+      "seats": 0,
+      "low": 0.690129280090332,
+      "moving": 0,
+      "name": "FlatCar Freight Set",
+      "high": 0.6963677406311035,
+      "broken": 0,
+      "roots": 15,
+      "loose": 0,
+      "motors": 0
+    }
+  },
+  "stock-020": {
+    "before": {
+      "spin": 0.0004494920140132308,
+      "worst": 18.110141158103943,
+      "wheels": 16,
+      "anchored": 0,
+      "welds": 171,
+      "mass": 1005413.78125,
+      "scripts": 28,
+      "collision": 86,
+      "parts": 171,
+      "create": 5.934299999353243,
+      "over32": 0,
+      "axles": 48,
+      "drives": [],
+      "hinges": 8,
+      "seats": 0,
+      "low": 5.426712989807129,
+      "moving": 0.011327226646244526,
+      "name": "FlatCar Freight Set Paradise",
+      "high": 6.184179782867432,
+      "broken": 0,
+      "roots": 12,
+      "loose": 0,
+      "motors": 0
+    },
+    "name": "FlatCar Freight Set Paradise",
+    "after": {
+      "spin": 0,
+      "worst": 18.08125153183937,
+      "wheels": 16,
+      "anchored": 0,
+      "welds": 159,
+      "mass": 1005413.78125,
+      "scripts": 0,
+      "collision": 86,
+      "parts": 171,
+      "create": 17.320499999186723,
+      "over32": 0,
+      "axles": 48,
+      "drives": [],
+      "hinges": 8,
+      "seats": 0,
+      "low": 5.424036502838135,
+      "moving": 0,
+      "name": "FlatCar Freight Set Paradise",
+      "high": 6.184184551239014,
+      "broken": 0,
+      "roots": 12,
+      "loose": 0,
+      "motors": 0
+    }
+  },
+  "stock-021": {
+    "before": {
+      "spin": 0,
+      "worst": 40.07384553551674,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1190,
+      "mass": 691238.4085688144,
+      "scripts": 25,
+      "collision": 124,
+      "parts": 1143,
+      "errors": {
+        "Flag is not a valid member of Model \"Workspace.GMR V1 .ex. GTW E12.Model\"": 2,
+        "Workspace.GMR V1 .ex. GTW E12.GUI Drive.GOING.Script:2: attempt to index nil with 'Destroy'": 13
+      },
+      "create": 25.638600000092993,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          70,
+          200000000,
+          -682.9158325195312,
+          11.550039291381836,
+          -18.08331871032715
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -680.4676513671875,
+          5.187150478363037,
+          -23.332672119140625
+        ]
+      },
+      "hinges": 30,
+      "seats": 4,
+      "low": 0.6099615097045898,
+      "moving": 0,
+      "name": "GMR V1 ",
+      "high": 0.8601486682891846,
+      "broken": 2,
+      "roots": 25,
+      "loose": 0,
+      "motors": 3
+    },
+    "name": "GMR V1 ",
+    "after": {
+      "spin": 0,
+      "worst": 24.65600334107876,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1120,
+      "mass": 691238.5023188144,
+      "scripts": 4,
+      "collision": 124,
+      "parts": 1123,
+      "create": 452.84370000081253,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          70,
+          200000000,
+          -682.8549194335938,
+          11.549878120422363,
+          -18.095584869384766
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -680.4055786132812,
+          5.185434818267822,
+          -23.34250259399414
+        ]
+      },
+      "hinges": 30,
+      "seats": 4,
+      "low": 0.6142282485961914,
+      "moving": 0,
+      "name": "GMR V1 ",
+      "high": 0.861011266708374,
+      "broken": 2,
+      "roots": 25,
+      "loose": 0,
+      "motors": 3
+    }
+  },
+  "stock-022": {
+    "before": {
+      "spin": 0,
+      "worst": 42.97811537981033,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1212,
+      "mass": 691458.9398188144,
+      "scripts": 25,
+      "collision": 126,
+      "parts": 1165,
+      "errors": {
+        "Flag is not a valid member of Model \"Workspace.GMR V2.ex. GTW E12.Model\"": 2,
+        "Workspace.GMR V2.ex. GTW E12.GUI Drive.GOING.Script:2: attempt to index nil with 'Destroy'": 13
+      },
+      "create": 27.068799998232862,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          70,
+          200000000,
+          -682.9158935546875,
+          11.550065994262695,
+          -18.08330726623535
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -680.4678344726562,
+          5.187173843383789,
+          -23.332700729370117
+        ]
+      },
+      "hinges": 30,
+      "seats": 4,
+      "low": 0.6099390983581543,
+      "moving": 0,
+      "name": "GMR V2",
+      "high": 0.8601353168487549,
+      "broken": 2,
+      "roots": 25,
+      "loose": 0,
+      "motors": 3
+    },
+    "name": "GMR V2",
+    "after": {
+      "spin": 0,
+      "worst": 37.00948879122734,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1142,
+      "mass": 691459.0648188144,
+      "scripts": 4,
+      "collision": 126,
+      "parts": 1145,
+      "create": 486.331699998118,
+      "over32": 2,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          70,
+          200000000,
+          -682.8549194335938,
+          11.549848556518555,
+          -18.09571075439453
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -680.4056396484375,
+          5.185473442077637,
+          -23.34271812438965
+        ]
+      },
+      "hinges": 30,
+      "seats": 4,
+      "low": 0.6142280101776123,
+      "moving": 0,
+      "name": "GMR V2",
+      "high": 0.8609504699707031,
+      "broken": 2,
+      "roots": 25,
+      "loose": 0,
+      "motors": 3
+    }
+  },
+  "stock-023": {
+    "before": {
+      "spin": 0,
+      "worst": 42.99118369817734,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1214,
+      "mass": 690534.5335688144,
+      "scripts": 25,
+      "collision": 151,
+      "parts": 1167,
+      "errors": {
+        "Workspace.GMR V3 .ex. GTW E12.GUI Drive.GOING.Script:2: attempt to index nil with 'Destroy'": 13,
+        "Flag is not a valid member of Model \"Workspace.GMR V3 .ex. GTW E12.Model\"": 2
+      },
+      "create": 27.79260000170325,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          70,
+          200000000,
+          -682.914306640625,
+          11.551280975341797,
+          -18.118261337280273
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -680.4679565429688,
+          5.187796592712402,
+          -23.367727279663086
+        ]
+      },
+      "hinges": 30,
+      "seats": 4,
+      "low": 0.6099176406860352,
+      "moving": 0,
+      "name": "GMR V3 ",
+      "high": 0.857703447341919,
+      "broken": 2,
+      "roots": 25,
+      "loose": 0,
+      "motors": 3
+    },
+    "name": "GMR V3 ",
+    "after": {
+      "spin": 0,
+      "worst": 25.97327157855034,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1144,
+      "mass": 690534.5335688144,
+      "scripts": 4,
+      "collision": 151,
+      "parts": 1147,
+      "create": 486.70839999977034,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          70,
+          200000000,
+          -682.853515625,
+          11.550676345825195,
+          -18.132625579833984
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -680.4059448242188,
+          5.184875011444092,
+          -23.37871742248535
+        ]
+      },
+      "hinges": 30,
+      "seats": 4,
+      "low": 0.6142439842224121,
+      "moving": 0,
+      "name": "GMR V3 ",
+      "high": 0.8553104400634766,
+      "broken": 2,
+      "roots": 25,
+      "loose": 0,
+      "motors": 3
+    }
+  },
+  "stock-024": {
+    "before": {
+      "spin": 0,
+      "worst": 39.987001568078995,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1241,
+      "mass": 690605.2053339928,
+      "scripts": 24,
+      "collision": 157,
+      "parts": 1191,
+      "errors": {
+        "Workspace.GMR V4.ex. GTW E12.GUI Drive.GOING.Script:2: attempt to index nil with 'Destroy'": 13,
+        "Flag is not a valid member of Model \"Workspace.GMR V4.ex. GTW E12.Model\"": 2
+      },
+      "create": 25.983399998949608,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          70,
+          200000000,
+          -682.916015625,
+          11.548868179321289,
+          -18.08667755126953
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -680.4675903320312,
+          5.186702251434326,
+          -23.33673667907715
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.6099884510040283,
+      "moving": 0,
+      "name": "GMR V4",
+      "high": 0.9667372703552246,
+      "broken": 2,
+      "roots": 27,
+      "loose": 0,
+      "motors": 3
+    },
+    "name": "GMR V4",
+    "after": {
+      "spin": 0,
+      "worst": 24.99077469110489,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1169,
+      "mass": 690605.1740839928,
+      "scripts": 4,
+      "collision": 157,
+      "parts": 1171,
+      "create": 469.96029999718303,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          70,
+          200000000,
+          -682.8563842773438,
+          11.549781799316406,
+          -18.10044288635254
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -680.4067993164062,
+          5.1848602294921875,
+          -23.346630096435547
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.6141533851623535,
+      "moving": 0,
+      "name": "GMR V4",
+      "high": 0.9648115634918213,
+      "broken": 2,
+      "roots": 27,
+      "loose": 0,
+      "motors": 3
+    }
+  },
+  "stock-025": {
+    "before": {
+      "spin": 0,
+      "worst": 36.39131039381027,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1241,
+      "mass": 690605.0803339928,
+      "scripts": 24,
+      "collision": 157,
+      "parts": 1191,
+      "errors": {
+        "Flag is not a valid member of Model \"Workspace.GMR V5.ex. GTW E12.Model\"": 2
+      },
+      "create": 27.041299999837065,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          70,
+          200000000,
+          -682.916015625,
+          11.548884391784668,
+          -18.086685180664062
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -680.4675903320312,
+          5.186691761016846,
+          -23.336742401123047
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.6099812984466553,
+      "moving": 0,
+      "name": "GMR V5",
+      "high": 0.9667441844940186,
+      "broken": 2,
+      "roots": 27,
+      "loose": 0,
+      "motors": 3
+    },
+    "name": "GMR V5",
+    "after": {
+      "spin": 0,
+      "worst": 23.920560255646706,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1169,
+      "mass": 690605.0490839928,
+      "scripts": 4,
+      "collision": 157,
+      "parts": 1171,
+      "create": 472.05659999963245,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          70,
+          200000000,
+          -682.8565673828125,
+          11.549810409545898,
+          -18.10045051574707
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -680.406982421875,
+          5.184854030609131,
+          -23.34663200378418
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.6141152381896973,
+      "moving": 0,
+      "name": "GMR V5",
+      "high": 0.9648189544677734,
+      "broken": 2,
+      "roots": 27,
+      "loose": 0,
+      "motors": 3
+    }
+  },
+  "stock-026": {
+    "before": {
+      "spin": 0.26449182629585266,
+      "worst": 129.05775010585785,
+      "wheels": 90,
+      "anchored": 0,
+      "welds": 1513,
+      "mass": 805834.9557800293,
+      "scripts": 97,
+      "collision": 332,
+      "parts": 1480,
+      "errors": {
+        "Workspace.Half Hourly Coaches.Model.Model.VehicleSeat2 By NWSpacek:71: attempt to index nil with 'Changed'": 14
+      },
+      "create": 92.15330000006361,
+      "over32": 3,
+      "axles": 0,
+      "drives": [],
+      "hinges": 50,
+      "seats": 213,
+      "low": 0.2662813663482666,
+      "moving": 5.882819175720215,
+      "name": "Half Hourly Coaches",
+      "high": 3.3486106395721436,
+      "broken": 5,
+      "roots": 51,
+      "loose": 0,
+      "motors": 0
+    },
+    "name": "Half Hourly Coaches",
+    "after": {
+      "spin": 0.2600112557411194,
+      "worst": 41.42071679234505,
+      "wheels": 90,
+      "anchored": 0,
+      "welds": 1429,
+      "mass": 805834.9596862793,
+      "scripts": 10,
+      "collision": 332,
+      "parts": 1480,
+      "create": 519.036400000914,
+      "over32": 2,
+      "axles": 0,
+      "drives": [],
+      "hinges": 50,
+      "seats": 213,
+      "low": 0.3065626621246338,
+      "moving": 4.738603591918945,
+      "name": "Half Hourly Coaches",
+      "high": 3.350277900695801,
+      "broken": 5,
+      "roots": 51,
+      "loose": 0,
+      "motors": 0
+    }
+  },
+  "stock-027": {
+    "before": {
+      "spin": 0,
+      "worst": 64.141184091568,
+      "wheels": 8,
+      "anchored": 0,
+      "welds": 3073,
+      "mass": 270912.91384112835,
+      "scripts": 24,
+      "collision": 89,
+      "parts": 3061,
+      "create": 40.54030000042985,
+      "over32": 4,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          45,
+          1500000026624,
+          -708.9579467773438,
+          11.467575073242188,
+          -43.501983642578125
+        ],
+        "GOING": [
+          0,
+          1500000026624,
+          -701.3666381835938,
+          6.913297653198242,
+          -48.56418991088867
+        ]
+      },
+      "hinges": 23,
+      "seats": 3,
+      "low": 0.5759530067443848,
+      "moving": 0,
+      "name": "Hello Dolly",
+      "high": 0.6198991537094116,
+      "broken": 0,
+      "roots": 30,
+      "loose": 0,
+      "motors": 2
+    },
+    "name": "Hello Dolly",
+    "after": {
+      "spin": 0.0018933429382741451,
+      "worst": 43.954722583293915,
+      "wheels": 8,
+      "anchored": 0,
+      "welds": 2890,
+      "mass": 270912.5582460165,
+      "scripts": 9,
+      "collision": 78,
+      "parts": 2916,
+      "create": 655.4472999996506,
+      "over32": 2,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          45,
+          1500000026624,
+          -709.0452880859375,
+          11.466880798339844,
+          -43.47019577026367
+        ],
+        "GOING": [
+          0,
+          1500000026624,
+          -701.4639892578125,
+          6.9143829345703125,
+          -48.548954010009766
+        ]
+      },
+      "hinges": 23,
+      "seats": 3,
+      "low": 0.5754046440124512,
+      "moving": 0.03458983451128006,
+      "name": "Hello Dolly",
+      "high": 0.622124195098877,
+      "broken": 0,
+      "roots": 30,
+      "loose": 0,
+      "motors": 2
+    }
+  },
+  "stock-028": {
+    "before": {
+      "spin": 0.012125495821237564,
+      "worst": 25.981774553656578,
+      "wheels": 12,
+      "anchored": 0,
+      "welds": 339,
+      "mass": 277692.95068359375,
+      "scripts": 18,
+      "collision": 81,
+      "parts": 336,
+      "create": 8.196399998269044,
+      "over32": 0,
+      "axles": 24,
+      "drives": [],
+      "hinges": 6,
+      "seats": 0,
+      "low": 0.7865201234817505,
+      "moving": 0.11643531918525696,
+      "name": "Hopper Freight",
+      "high": 0.7904160022735596,
+      "broken": 0,
+      "roots": 9,
+      "loose": 0,
+      "motors": 0
+    },
+    "name": "Hopper Freight",
+    "after": {
+      "spin": 0,
+      "worst": 19.556457176804543,
+      "wheels": 12,
+      "anchored": 0,
+      "welds": 327,
+      "mass": 277692.95068359375,
+      "scripts": 0,
+      "collision": 81,
+      "parts": 336,
+      "create": 33.201300000655465,
+      "over32": 0,
+      "axles": 24,
+      "drives": [],
+      "hinges": 6,
+      "seats": 0,
+      "low": 0.7903273105621338,
+      "moving": 0,
+      "name": "Hopper Freight",
+      "high": 0.7936185598373413,
+      "broken": 0,
+      "roots": 9,
+      "loose": 0,
+      "motors": 0
+    }
+  },
+  "stock-029": {
+    "before": {
+      "spin": 0.13456721603870392,
+      "worst": 87.27172762155533,
+      "wheels": 111,
+      "anchored": 0,
+      "welds": 2063,
+      "mass": 1030456.8159484863,
+      "scripts": 126,
+      "collision": 447,
+      "parts": 2038,
+      "errors": {
+        "Workspace.Hourly Coaches.squarian.Model.Truck.VehicleSeat2 By NWSpacek:71: attempt to index nil with 'Changed'": 18
+      },
+      "create": 60.829400001239264,
+      "over32": 3,
+      "axles": 0,
+      "drives": [],
+      "hinges": 65,
+      "seats": 299,
+      "low": 0.4224121570587158,
+      "moving": 3.2664029598236084,
+      "name": "Hourly Coaches",
+      "high": 3.3104567527770996,
+      "broken": 8,
+      "roots": 65,
+      "loose": 0,
+      "motors": 0
+    },
+    "name": "Hourly Coaches",
+    "after": {
+      "spin": 0.27985242009162903,
+      "worst": 106.29819333553314,
+      "wheels": 111,
+      "anchored": 0,
+      "welds": 1973,
+      "mass": 1030456.8139953613,
+      "scripts": 16,
+      "collision": 447,
+      "parts": 2038,
+      "create": 704.9712000007275,
+      "over32": 3,
+      "axles": 0,
+      "drives": [],
+      "hinges": 65,
+      "seats": 299,
+      "low": 0.3769659996032715,
+      "moving": 5.177779197692871,
+      "name": "Hourly Coaches",
+      "high": 3.307579517364502,
+      "broken": 8,
+      "roots": 65,
+      "loose": 0,
+      "motors": 0
+    }
+  },
+  "stock-030": {
+    "before": {
+      "spin": 0,
+      "worst": 38.92211616039276,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 969,
+      "mass": 951317.5872174501,
+      "scripts": 30,
+      "collision": 153,
+      "parts": 933,
+      "errors": {
+        "Whistle2 is not a valid member of Model \"Workspace.IV 475 (1999).ex. N&W M Class.GUI Drive\"": 1,
+        "Workspace.IV 475 (1999).ex. N&W M Class.GUI Drive.Drive.Script:65: attempt to index nil with 'PlayerGui'": 7
+      },
+      "create": 25.799999999435386,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -647.7821044921875,
+          4.826533317565918,
+          -48.004783630371094
+        ],
+        "Drive": [
+          18,
+          300000000,
+          -648.9859008789062,
+          11.498054504394531,
+          -43.353492736816406
+        ]
+      },
+      "hinges": 45,
+      "seats": 7,
+      "low": 0.583305835723877,
+      "moving": 0,
+      "name": "IV 475 (1999)",
+      "high": 0.6256825923919678,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    },
+    "name": "IV 475 (1999)",
+    "after": {
+      "spin": 0.014824350364506245,
+      "worst": 26.00075490772724,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 913,
+      "mass": 951317.5870953798,
+      "scripts": 5,
+      "collision": 153,
+      "parts": 933,
+      "create": 453.3712000011292,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -647.6968994140625,
+          4.82612419128418,
+          -47.943748474121094
+        ],
+        "Drive": [
+          18,
+          300000000,
+          -648.9520263671875,
+          11.49626350402832,
+          -43.30406188964844
+        ]
+      },
+      "hinges": 45,
+      "seats": 7,
+      "low": 0.622316837310791,
+      "moving": 0.11178259551525116,
+      "name": "IV 475 (1999)",
+      "high": 0.6258251667022705,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    }
+  },
+  "stock-031": {
+    "before": {
+      "spin": 0,
+      "worst": 19.98673938214779,
+      "wheels": 0,
+      "anchored": 0,
+      "welds": 125,
+      "mass": 150342.50885746162,
+      "scripts": 22,
+      "collision": 8,
+      "parts": 113,
+      "errors": {
+        "Workspace.Lady.Lady (SmokeBox Door).GUI Drive.GOING.Script:2: attempt to index nil with 'Destroy'": 5
+      },
+      "create": 8.011199999600649,
+      "over32": 0,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          50,
+          300000000,
+          -708.92919921875,
+          8.983814239501953,
+          -20.511333465576172
+        ],
+        "GOING": [
+          0,
+          300000000,
+          -707.5488891601562,
+          11.942520141601562,
+          -23.18017578125
+        ]
+      },
+      "hinges": 10,
+      "seats": 4,
+      "moving": 0,
+      "name": "Lady",
+      "broken": 0,
+      "roots": 9,
+      "loose": 0,
+      "motors": 2
+    },
+    "name": "Lady",
+    "after": {
+      "spin": 0,
+      "worst": 20.02554014325142,
+      "wheels": 0,
+      "anchored": 0,
+      "welds": 109,
+      "mass": 150342.50885746162,
+      "scripts": 4,
+      "collision": 8,
+      "parts": 113,
+      "create": 17.004899997118628,
+      "over32": 0,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          50,
+          300000000,
+          -708.9312133789062,
+          8.981270790100098,
+          -20.510698318481445
+        ],
+        "GOING": [
+          0,
+          300000000,
+          -707.5517578125,
+          11.941325187683105,
+          -23.178483963012695
+        ]
+      },
+      "hinges": 10,
+      "seats": 4,
+      "moving": 0,
+      "name": "Lady",
+      "broken": 0,
+      "roots": 9,
+      "loose": 0,
+      "motors": 2
+    }
+  },
+  "stock-032": {
+    "before": {
+      "spin": 0,
+      "worst": 27.98742800951004,
+      "wheels": 16,
+      "anchored": 0,
+      "welds": 947,
+      "mass": 62214.257080078125,
+      "scripts": 34,
+      "collision": 732,
+      "parts": 947,
+      "create": 16.579999999521533,
+      "over32": 0,
+      "axles": 56,
+      "drives": [],
+      "hinges": 0,
+      "seats": 0,
+      "low": 0.7191629409790039,
+      "moving": 0,
+      "name": "Mixed Freight Set",
+      "high": 0.7235996723175049,
+      "broken": 0,
+      "roots": 28,
+      "loose": 0,
+      "motors": 0
+    },
+    "name": "Mixed Freight Set",
+    "after": {
+      "spin": 0,
+      "worst": 21.011382341384888,
+      "wheels": 16,
+      "anchored": 0,
+      "welds": 919,
+      "mass": 62214.259033203125,
+      "scripts": 2,
+      "collision": 732,
+      "parts": 947,
+      "create": 452.037900002324,
+      "over32": 0,
+      "axles": 56,
+      "drives": [],
+      "hinges": 0,
+      "seats": 0,
+      "low": 0.7191702127456665,
+      "moving": 0,
+      "name": "Mixed Freight Set",
+      "high": 0.7236783504486084,
+      "broken": 0,
+      "roots": 28,
+      "loose": 0,
+      "motors": 0
+    }
+  },
+  "stock-033": {
+    "before": {
+      "spin": 0.007055989932268858,
+      "worst": 31.911935657262802,
+      "wheels": 20,
+      "anchored": 0,
+      "welds": 697,
+      "mass": 82646.12286376953,
+      "scripts": 43,
+      "collision": 435,
+      "parts": 697,
+      "create": 21.45580000069458,
+      "over32": 0,
+      "axles": 70,
+      "drives": [],
+      "hinges": 0,
+      "seats": 0,
+      "low": 6.473750591278076,
+      "moving": 0.05589577928185463,
+      "name": "Mixed Freight Set Paradise",
+      "high": 6.50083065032959,
+      "broken": 0,
+      "roots": 35,
+      "loose": 0,
+      "motors": 0
+    },
+    "name": "Mixed Freight Set Paradise",
+    "after": {
+      "spin": 0,
+      "worst": 19.037924706935883,
+      "wheels": 20,
+      "anchored": 0,
+      "welds": 662,
+      "mass": 82646.12677001953,
+      "scripts": 3,
+      "collision": 435,
+      "parts": 697,
+      "create": 418.39640000034706,
+      "over32": 0,
+      "axles": 70,
+      "drives": [],
+      "hinges": 0,
+      "seats": 0,
+      "low": 6.473233222961426,
+      "moving": 0,
+      "name": "Mixed Freight Set Paradise",
+      "high": 6.501243591308594,
+      "broken": 0,
+      "roots": 35,
+      "loose": 0,
+      "motors": 0
+    }
+  },
+  "stock-034": {
+    "before": {
+      "spin": 0,
+      "worst": 89.72828090190887,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 962,
+      "mass": 987151.0090924501,
+      "scripts": 30,
+      "collision": 148,
+      "parts": 925,
+      "errors": {
+        "Workspace.N&W \"382\" (2010).ex. N&W M Class.GUI Drive.Drive.Script:65: attempt to index nil with 'PlayerGui'": 9,
+        "Whistle2 is not a valid member of Model \"Workspace.N&W \"382\" (2010).ex. N&W M Class.GUI Drive\"": 1
+      },
+      "create": 29.286399996635737,
+      "over32": 3,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -667.0073852539062,
+          4.804513931274414,
+          -48.468685150146484
+        ],
+        "Drive": [
+          18,
+          300000000,
+          -668.2935180664062,
+          11.477775573730469,
+          -43.842098236083984
+        ]
+      },
+      "hinges": 45,
+      "seats": 7,
+      "low": 0.5964009761810303,
+      "moving": 0,
+      "name": "N&W \"382\" (2010)",
+      "high": 0.6138172149658203,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    },
+    "name": "N&W \"382\" (2010)",
+    "after": {
+      "spin": 0,
+      "worst": 23.010188713669777,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 906,
+      "mass": 987151.0245953798,
+      "scripts": 5,
+      "collision": 148,
+      "parts": 925,
+      "create": 436.0443000005034,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -667.0288696289062,
+          4.805340766906738,
+          -48.47606658935547
+        ],
+        "Drive": [
+          18,
+          300000000,
+          -668.3174438476562,
+          11.479864120483398,
+          -43.85198211669922
+        ]
+      },
+      "hinges": 45,
+      "seats": 7,
+      "low": 0.5998430252075195,
+      "moving": 0,
+      "name": "N&W \"382\" (2010)",
+      "high": 0.6143691539764404,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    }
+  },
+  "stock-035": {
+    "before": {
+      "spin": 0,
+      "worst": 32.819148153066635,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 958,
+      "mass": 979364.2278424501,
+      "scripts": 30,
+      "collision": 150,
+      "parts": 923,
+      "errors": {
+        "Whistle2 is not a valid member of Model \"Workspace.N&W \"382\" (2019).ex. N&W M Class.GUI Drive\"": 1
+      },
+      "create": 22.306599999865284,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -667.037109375,
+          4.805132865905762,
+          -48.468692779541016
+        ],
+        "Drive": [
+          18,
+          300000000,
+          -668.3229370117188,
+          11.478248596191406,
+          -43.8416748046875
+        ]
+      },
+      "hinges": 45,
+      "seats": 7,
+      "low": 0.5968687534332275,
+      "moving": 0,
+      "name": "N&W \"382\" (2019)",
+      "high": 0.6219406127929688,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    },
+    "name": "N&W \"382\" (2019)",
+    "after": {
+      "spin": 0,
+      "worst": 25.897255167365074,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 902,
+      "mass": 979364.2277203798,
+      "scripts": 5,
+      "collision": 150,
+      "parts": 923,
+      "create": 452.7347000002919,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -667.0572509765625,
+          4.805683135986328,
+          -48.47012710571289
+        ],
+        "Drive": [
+          18,
+          300000000,
+          -668.3445434570312,
+          11.479899406433105,
+          -43.84510803222656
+        ]
+      },
+      "hinges": 45,
+      "seats": 7,
+      "low": 0.6014199256896973,
+      "moving": 0,
+      "name": "N&W \"382\" (2019)",
+      "high": 0.6238179206848145,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    }
+  },
+  "stock-036": {
+    "before": {
+      "spin": 0,
+      "worst": 41.695207357406616,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 959,
+      "mass": 974382.7590924501,
+      "scripts": 30,
+      "collision": 149,
+      "parts": 923,
+      "errors": {
+        "Whistle2 is not a valid member of Model \"Workspace.N&W 475 (2017-2018).ex. N&W M Class.GUI Drive\"": 1,
+        "Workspace.N&W 475 (2017-2018).ex. N&W M Class.GUI Drive.Drive.Script:65: attempt to index nil with 'PlayerGui'": 7
+      },
+      "create": 27.235100002144463,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -667.0372314453125,
+          4.806365966796875,
+          -48.46952819824219
+        ],
+        "Drive": [
+          18,
+          300000000,
+          -668.3228759765625,
+          11.480127334594727,
+          -43.84344482421875
+        ]
+      },
+      "hinges": 45,
+      "seats": 7,
+      "low": 0.5980865955352783,
+      "moving": 0,
+      "name": "N&W 475 (2017-2018)",
+      "high": 0.622161865234375,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    },
+    "name": "N&W 475 (2017-2018)",
+    "after": {
+      "spin": 0,
+      "worst": 26.08468569815159,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 903,
+      "mass": 974382.6964703798,
+      "scripts": 5,
+      "collision": 149,
+      "parts": 923,
+      "create": 435.5202000006102,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -667.0575561523438,
+          4.805925369262695,
+          -48.47047424316406
+        ],
+        "Drive": [
+          18,
+          300000000,
+          -668.3447265625,
+          11.48001480102539,
+          -43.845279693603516
+        ]
+      },
+      "hinges": 45,
+      "seats": 7,
+      "low": 0.6013014316558838,
+      "moving": 0,
+      "name": "N&W 475 (2017-2018)",
+      "high": 0.6240241527557373,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    }
+  },
+  "stock-037": {
+    "before": {
+      "spin": 0,
+      "worst": 34.89940986037254,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 959,
+      "mass": 979535.2278424501,
+      "scripts": 30,
+      "collision": 149,
+      "parts": 923,
+      "errors": {
+        "Whistle2 is not a valid member of Model \"Workspace.N&W 475 (2019).ex. N&W M Class.GUI Drive\"": 1
+      },
+      "create": 22.642699997959426,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -667.0370483398438,
+          4.806114196777344,
+          -48.4691047668457
+        ],
+        "Drive": [
+          18,
+          300000000,
+          -668.3228759765625,
+          11.479942321777344,
+          -43.84315490722656
+        ]
+      },
+      "hinges": 45,
+      "seats": 7,
+      "low": 0.5980925559997559,
+      "moving": 0,
+      "name": "N&W 475 (2019)",
+      "high": 0.6219930648803711,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    },
+    "name": "N&W 475 (2019)",
+    "after": {
+      "spin": 0,
+      "worst": 25.121649727225304,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 903,
+      "mass": 979535.1652203798,
+      "scripts": 5,
+      "collision": 149,
+      "parts": 923,
+      "create": 451.8841999997676,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -667.0572509765625,
+          4.805699348449707,
+          -48.47010803222656
+        ],
+        "Drive": [
+          18,
+          300000000,
+          -668.3445434570312,
+          11.47988510131836,
+          -43.8450927734375
+        ]
+      },
+      "hinges": 45,
+      "seats": 7,
+      "low": 0.6014091968536377,
+      "moving": 0,
+      "name": "N&W 475 (2019)",
+      "high": 0.623795747756958,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    }
+  },
+  "stock-038": {
+    "before": {
+      "spin": 0,
+      "worst": 39.99131917953491,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 961,
+      "mass": 979751.9153424501,
+      "scripts": 30,
+      "collision": 149,
+      "parts": 925,
+      "errors": {
+        "Whistle2 is not a valid member of Model \"Workspace.N&W 475 (2020-2021).ex. N&W M Class.GUI Drive\"": 1,
+        "Workspace.N&W 475 (2020-2021).ex. N&W M Class.GUI Drive.Drive.Script:65: attempt to index nil with 'PlayerGui'": 7
+      },
+      "create": 25.33209999819519,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -688.1534423828125,
+          4.840334892272949,
+          -48.27622604370117
+        ],
+        "Drive": [
+          18,
+          300000000,
+          -689.4335327148438,
+          11.519593238830566,
+          -43.656471252441406
+        ]
+      },
+      "hinges": 45,
+      "seats": 7,
+      "low": 0.5813226699829102,
+      "moving": 0,
+      "name": "N&W 475 (2020-2021)",
+      "high": 0.6342835426330566,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    },
+    "name": "N&W 475 (2020-2021)",
+    "after": {
+      "spin": 0,
+      "worst": 22.018039599061012,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 905,
+      "mass": 979751.9152203798,
+      "scripts": 5,
+      "collision": 149,
+      "parts": 925,
+      "create": 436.65129999862984,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -688.1514892578125,
+          4.830570220947266,
+          -48.200809478759766
+        ],
+        "Drive": [
+          18,
+          300000000,
+          -689.4298706054688,
+          11.504940032958984,
+          -43.57353591918945
+        ]
+      },
+      "hinges": 45,
+      "seats": 7,
+      "low": 0.5851132869720459,
+      "moving": 0,
+      "name": "N&W 475 (2020-2021)",
+      "high": 0.6278939247131348,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    }
+  },
+  "stock-039": {
+    "before": {
+      "spin": 0,
+      "worst": 46.93606495857239,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1410,
+      "mass": 979887.3840924501,
+      "scripts": 277,
+      "collision": 396,
+      "parts": 1374,
+      "errors": {
+        "Whistle2 is not a valid member of Model \"Workspace.N&W 475 Christmas Lights.ex. N&W M Class.GUI Drive\"": 1
+      },
+      "create": 39.09220000059577,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -679.7572021484375,
+          4.803156852722168,
+          -48.32950210571289
+        ],
+        "Drive": [
+          18,
+          300000000,
+          -681.04345703125,
+          11.477736473083496,
+          -43.704734802246094
+        ]
+      },
+      "hinges": 45,
+      "seats": 7,
+      "low": 0.5973038673400879,
+      "moving": 0,
+      "name": "N&W 475 Christmas Lights",
+      "high": 0.6267077922821045,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    },
+    "name": "N&W 475 Christmas Lights",
+    "after": {
+      "spin": 0,
+      "worst": 30.11561930179596,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1354,
+      "mass": 979887.3839703798,
+      "scripts": 5,
+      "collision": 396,
+      "parts": 1374,
+      "create": 503.3947000010812,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -679.7808837890625,
+          4.804250717163086,
+          -48.33229446411133
+        ],
+        "Drive": [
+          18,
+          300000000,
+          -681.0685424804688,
+          11.478885650634766,
+          -43.70799255371094
+        ]
+      },
+      "hinges": 45,
+      "seats": 7,
+      "low": 0.6011831760406494,
+      "moving": 0,
+      "name": "N&W 475 Christmas Lights",
+      "high": 0.6265008449554443,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    }
+  },
+  "stock-040": {
+    "before": {
+      "spin": 0,
+      "worst": 37.90697455406189,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 982,
+      "mass": 979879.5715924501,
+      "scripts": 30,
+      "collision": 149,
+      "parts": 946,
+      "errors": {
+        "Workspace.N&W 475 Snow.ex. N&W M Class.GUI Drive.Drive.Script:65: attempt to index nil with 'PlayerGui'": 7,
+        "Whistle2 is not a valid member of Model \"Workspace.N&W 475 Snow.ex. N&W M Class.GUI Drive\"": 1
+      },
+      "create": 25.408800000150222,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -679.7572631835938,
+          4.803155899047852,
+          -48.32949447631836
+        ],
+        "Drive": [
+          18,
+          300000000,
+          -681.0435180664062,
+          11.477736473083496,
+          -43.70473098754883
+        ]
+      },
+      "hinges": 45,
+      "seats": 7,
+      "low": 0.597313404083252,
+      "moving": 0,
+      "name": "N&W 475 Snow",
+      "high": 0.6267061233520508,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    },
+    "name": "N&W 475 Snow",
+    "after": {
+      "spin": 0,
+      "worst": 23.89233559370041,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 926,
+      "mass": 979879.5714703798,
+      "scripts": 5,
+      "collision": 149,
+      "parts": 946,
+      "create": 452.3536000015156,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -679.7808837890625,
+          4.804234504699707,
+          -48.3322639465332
+        ],
+        "Drive": [
+          18,
+          300000000,
+          -681.0685424804688,
+          11.478862762451172,
+          -43.70795440673828
+        ]
+      },
+      "hinges": 45,
+      "seats": 7,
+      "low": 0.6011826992034912,
+      "moving": 0,
+      "name": "N&W 475 Snow",
+      "high": 0.6265153884887695,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    }
+  },
+  "stock-041": {
+    "before": {
+      "spin": 0.06502507627010345,
+      "worst": 114.48000371456146,
+      "wheels": 16,
+      "anchored": 3,
+      "welds": 6102,
+      "mass": 586386.4045349248,
+      "scripts": 40,
+      "collision": 72,
+      "parts": 5921,
+      "errors": {
+        "Workspace.N&W Class J #611.Model.Engine.GUI Drive.Drive.Script:65: attempt to index nil with 'PlayerGui'": 4,
+        "Workspace.N&W Class J #611.Model.Engine.Hit.Script:3: attempt to index nil with 'Enabled'": 4
+      },
+      "create": 97.56059999926947,
+      "over32": 8,
+      "axles": 0,
+      "drives": {
+        "GOING": [
+          0,
+          5000000000,
+          -662.8441772460938,
+          6.584208965301514,
+          -48.60737228393555
+        ],
+        "Drive": [
+          9,
+          5000000000,
+          -687.153564453125,
+          12.946860313415527,
+          -43.00460433959961
+        ]
+      },
+      "hinges": 43,
+      "seats": 5,
+      "low": 0.756023645401001,
+      "moving": 0.46987396478652954,
+      "name": "N&W Class J #611",
+      "high": 0.9459805488586426,
+      "broken": 1,
+      "roots": 35,
+      "loose": 0,
+      "motors": 4
+    },
+    "name": "N&W Class J #611",
+    "after": {
+      "spin": 0,
+      "worst": 110.17419397830963,
+      "wheels": 16,
+      "anchored": 3,
+      "welds": 5616,
+      "mass": 586386.404440511,
+      "scripts": 17,
+      "collision": 72,
+      "parts": 5649,
+      "create": 1111.989499997435,
+      "over32": 6,
+      "axles": 0,
+      "drives": {
+        "GOING": [
+          0,
+          5000000000,
+          -662.85107421875,
+          6.5515289306640625,
+          -48.607666015625
+        ],
+        "Drive": [
+          9,
+          5000000000,
+          -687.1544189453125,
+          12.91797924041748,
+          -42.98310089111328
+        ]
+      },
+      "hinges": 43,
+      "seats": 5,
+      "low": 0.8051734566688538,
+      "moving": 0,
+      "name": "N&W Class J #611",
+      "high": 0.9373390674591064,
+      "broken": 1,
+      "roots": 35,
+      "loose": 0,
+      "motors": 4
+    }
+  },
+  "stock-042": {
+    "before": {
+      "spin": 0.03169139102101326,
+      "worst": 154.34619784355164,
+      "wheels": 16,
+      "anchored": 3,
+      "welds": 6113,
+      "mass": 586940.6389099248,
+      "scripts": 40,
+      "collision": 72,
+      "parts": 5932,
+      "errors": {
+        "Workspace.N&W Class J #611 Snow.Model.Engine.GUI Drive.Drive.Script:65: attempt to index nil with 'PlayerGui'": 4,
+        "Workspace.N&W Class J #611 Snow.Model.Engine.Hit.Script:3: attempt to index nil with 'Enabled'": 4
+      },
+      "create": 102.6086000019859,
+      "over32": 8,
+      "axles": 0,
+      "drives": {
+        "GOING": [
+          0,
+          5000000000,
+          -662.83740234375,
+          6.583139896392822,
+          -48.631866455078125
+        ],
+        "Drive": [
+          9,
+          5000000000,
+          -687.1515502929688,
+          12.942787170410156,
+          -43.04627227783203
+        ]
+      },
+      "hinges": 43,
+      "seats": 5,
+      "low": 0.8267393112182617,
+      "moving": 0.41876062750816345,
+      "name": "N&W Class J #611 Snow",
+      "high": 0.9442105293273926,
+      "broken": 1,
+      "roots": 35,
+      "loose": 0,
+      "motors": 4
+    },
+    "name": "N&W Class J #611 Snow",
+    "after": {
+      "spin": 0,
+      "worst": 202.12477445602417,
+      "wheels": 16,
+      "anchored": 3,
+      "welds": 5627,
+      "mass": 586940.654440511,
+      "scripts": 17,
+      "collision": 72,
+      "parts": 5660,
+      "create": 1075.762599997688,
+      "over32": 7,
+      "axles": 0,
+      "drives": {
+        "GOING": [
+          0,
+          5000000000,
+          -662.85107421875,
+          6.5515522956848145,
+          -48.6076545715332
+        ],
+        "Drive": [
+          9,
+          5000000000,
+          -687.1544189453125,
+          12.918006896972656,
+          -42.983089447021484
+        ]
+      },
+      "hinges": 43,
+      "seats": 5,
+      "low": 0.8051955699920654,
+      "moving": 0,
+      "name": "N&W Class J #611 Snow",
+      "high": 0.937371015548706,
+      "broken": 1,
+      "roots": 35,
+      "loose": 0,
+      "motors": 4
+    }
+  },
+  "stock-043": {
+    "before": {
+      "spin": 0,
+      "worst": 34.946903586387634,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 957,
+      "mass": 511074.68877995014,
+      "scripts": 30,
+      "collision": 137,
+      "parts": 920,
+      "errors": {
+        "Whistle2 is not a valid member of Model \"Workspace.N&W M Class #475 repaired.ex. N&W M Class.GUI Drive\"": 1
+      },
+      "create": 21.75879999776953,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -665.9179077148438,
+          4.824772834777832,
+          -47.97840118408203
+        ],
+        "Drive": [
+          28.5,
+          300000000,
+          -667.2059326171875,
+          11.496225357055664,
+          -43.349971771240234
+        ]
+      },
+      "hinges": 45,
+      "seats": 7,
+      "low": 0.6126811504364014,
+      "moving": 0,
+      "name": "N&W M Class #475 repaired",
+      "high": 0.6285257339477539,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    },
+    "name": "N&W M Class #475 repaired",
+    "after": {
+      "spin": 0,
+      "worst": 20.953569561243057,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 901,
+      "mass": 511074.68475162983,
+      "scripts": 5,
+      "collision": 137,
+      "parts": 920,
+      "create": 452.8500000014901,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -665.9444580078125,
+          4.826865196228027,
+          -47.9677848815918
+        ],
+        "Drive": [
+          28.5,
+          300000000,
+          -667.2280883789062,
+          11.498420715332031,
+          -43.33827209472656
+        ]
+      },
+      "hinges": 45,
+      "seats": 7,
+      "low": 0.6148629188537598,
+      "moving": 0,
+      "name": "N&W M Class #475 repaired",
+      "high": 0.627579927444458,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    }
+  },
+  "stock-047": {
+    "before": {
+      "spin": 0.001636966597288847,
+      "worst": 78.47408950328827,
+      "wheels": 8,
+      "anchored": 0,
+      "welds": 3598,
+      "mass": 413662.04482257366,
+      "scripts": 21,
+      "collision": 382,
+      "parts": 3583,
+      "create": 50.47750000085216,
+      "over32": 4,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          70,
+          1500000026624,
+          -709.2542114257812,
+          11.455227851867676,
+          -43.468101501464844
+        ],
+        "GOING": [
+          0,
+          1500000026624,
+          -701.6864624023438,
+          6.906608581542969,
+          -48.5704460144043
+        ]
+      },
+      "hinges": 23,
+      "seats": 3,
+      "low": 0.575101375579834,
+      "moving": 0.018243277445435524,
+      "name": "PRR 1223",
+      "high": 0.617619514465332,
+      "broken": 0,
+      "roots": 30,
+      "loose": 0,
+      "motors": 2
+    },
+    "name": "PRR 1223",
+    "after": {
+      "spin": 0,
+      "worst": 54.03510108590126,
+      "wheels": 8,
+      "anchored": 0,
+      "welds": 3319,
+      "mass": 413660.1853212118,
+      "scripts": 4,
+      "collision": 371,
+      "parts": 3344,
+      "create": 839.8796999972546,
+      "over32": 3,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          70,
+          1500000026624,
+          -709.043701171875,
+          11.456594467163086,
+          -43.48296356201172
+        ],
+        "GOING": [
+          0,
+          1500000026624,
+          -701.4716186523438,
+          6.908238410949707,
+          -48.579078674316406
+        ]
+      },
+      "hinges": 23,
+      "seats": 3,
+      "low": 0.5750317573547363,
+      "moving": 0,
+      "name": "PRR 1223",
+      "high": 0.6158332824707031,
+      "broken": 0,
+      "roots": 30,
+      "loose": 0,
+      "motors": 2
+    }
+  },
+  "stock-048": {
+    "before": {
+      "spin": 0,
+      "worst": 78.09299230575562,
+      "wheels": 8,
+      "anchored": 0,
+      "welds": 3624,
+      "mass": 414704.81044757366,
+      "scripts": 24,
+      "collision": 387,
+      "parts": 3605,
+      "create": 49.719499998900574,
+      "over32": 8,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          70,
+          1500000026624,
+          -709.2454833984375,
+          11.452330589294434,
+          -43.52570343017578
+        ],
+        "GOING": [
+          0,
+          1500000026624,
+          -701.6591186523438,
+          6.9047746658325195,
+          -48.60134506225586
+        ]
+      },
+      "hinges": 23,
+      "seats": 3,
+      "low": 0.5743699073791504,
+      "moving": 0,
+      "name": "PRR 1223 Penn Special",
+      "high": 0.6191787719726562,
+      "broken": 0,
+      "roots": 30,
+      "loose": 0,
+      "motors": 2
+    },
+    "name": "PRR 1223 Penn Special",
+    "after": {
+      "spin": 0,
+      "worst": 48.14169555902481,
+      "wheels": 8,
+      "anchored": 0,
+      "welds": 3359,
+      "mass": 414702.8728212118,
+      "scripts": 5,
+      "collision": 376,
+      "parts": 3384,
+      "create": 823.1520000008459,
+      "over32": 3,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          70,
+          1500000026624,
+          -709.08349609375,
+          11.454160690307617,
+          -43.58074188232422
+        ],
+        "GOING": [
+          0,
+          1500000026624,
+          -701.4786376953125,
+          6.90669059753418,
+          -48.628639221191406
+        ]
+      },
+      "hinges": 23,
+      "seats": 3,
+      "low": 0.5758404731750488,
+      "moving": 0,
+      "name": "PRR 1223 Penn Special",
+      "high": 0.6185543537139893,
+      "broken": 0,
+      "roots": 30,
+      "loose": 0,
+      "motors": 2
+    }
+  },
+  "stock-049": {
+    "before": {
+      "spin": 0,
+      "worst": 62.06187605857849,
+      "wheels": 9,
+      "anchored": 0,
+      "welds": 3024,
+      "mass": 352275.9498158395,
+      "scripts": 23,
+      "collision": 70,
+      "parts": 3002,
+      "errors": {
+        "Horn1 is not a valid member of VehicleSeat \"Workspace.PRR 3730 K4.K4 Base.GUI Drive.Drive\"": 1
+      },
+      "create": 48.835699999472126,
+      "over32": 6,
+      "axles": 3,
+      "drives": {
+        "GOING": [
+          0,
+          200000,
+          -656.1701049804688,
+          6.0994086265563965,
+          -23.239816665649414
+        ],
+        "Drive": [
+          45,
+          200000,
+          -699.344970703125,
+          11.934415817260742,
+          -19.252689361572266
+        ]
+      },
+      "hinges": 25,
+      "seats": 3,
+      "low": 0.6067820191383362,
+      "moving": 0,
+      "name": "PRR 3730 K4",
+      "high": 0.9181098937988281,
+      "broken": 1,
+      "roots": 33,
+      "loose": 0,
+      "motors": 0
+    },
+    "name": "PRR 3730 K4",
+    "after": {
+      "spin": 0,
+      "worst": 58.96808207035065,
+      "wheels": 9,
+      "anchored": 0,
+      "welds": 2936,
+      "mass": 362675.9498167932,
+      "scripts": 4,
+      "collision": 70,
+      "parts": 2956,
+      "create": 672.8426000008767,
+      "over32": 3,
+      "axles": 3,
+      "drives": {
+        "GOING": [
+          0,
+          200000,
+          -656.1773071289062,
+          6.105607509613037,
+          -23.242359161376953
+        ],
+        "Drive": [
+          45,
+          200000,
+          -699.35400390625,
+          11.92329216003418,
+          -19.250097274780273
+        ]
+      },
+      "hinges": 25,
+      "seats": 3,
+      "low": 0.5988721251487732,
+      "moving": 0,
+      "name": "PRR 3730 K4",
+      "high": 0.9232487678527832,
+      "broken": 1,
+      "roots": 33,
+      "loose": 0,
+      "motors": 0
+    }
+  },
+  "stock-050": {
+    "before": {
+      "spin": 35.2532844543457,
+      "worst": 60.258898884058,
+      "wheels": 9,
+      "anchored": 0,
+      "welds": 2421,
+      "mass": 572919.1328123808,
+      "scripts": 25,
+      "collision": 99,
+      "parts": 2396,
+      "errors": {
+        "Flag is not a valid member of Model \"Workspace.PRR 7002 1902.7002.Locomotive\"": 1
+      },
+      "create": 37.90200000003097,
+      "over32": 1,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          24,
+          1500000026624,
+          -666.3387451171875,
+          10.900045394897461,
+          -33.563594818115234
+        ],
+        "GOING": [
+          0,
+          1500000026624,
+          -650.1581420898438,
+          10.69885540008545,
+          -43.09172439575195
+        ]
+      },
+      "hinges": 13,
+      "seats": 4,
+      "low": 2.292966365814209,
+      "moving": 108.2698745727539,
+      "name": "PRR 7002 1902",
+      "high": 9.026337623596191,
+      "broken": 0,
+      "roots": 20,
+      "loose": 0,
+      "motors": 2
+    },
+    "name": "PRR 7002 1902",
+    "after": {
+      "spin": 0,
+      "worst": 46.526309102773666,
+      "wheels": 9,
+      "anchored": 0,
+      "welds": 2385,
+      "mass": 572919.1639403105,
+      "scripts": 4,
+      "collision": 74,
+      "parts": 2396,
+      "create": 604.5840000006137,
+      "over32": 2,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          24,
+          1500000026624,
+          -677.3453979492188,
+          12.354656219482422,
+          -43.16260528564453
+        ],
+        "GOING": [
+          0,
+          1500000026624,
+          -659.7506103515625,
+          8.27496337890625,
+          -48.3027458190918
+        ]
+      },
+      "hinges": 13,
+      "seats": 4,
+      "low": 0.6069144606590271,
+      "moving": 0,
+      "name": "PRR 7002 1902",
+      "high": 0.7318305969238281,
+      "broken": 0,
+      "roots": 20,
+      "loose": 0,
+      "motors": 2
+    }
+  },
+  "stock-051": {
+    "before": {
+      "spin": 0,
+      "worst": 282.2462320327759,
+      "wheels": 9,
+      "anchored": 0,
+      "welds": 2624,
+      "mass": 529765.3212889433,
+      "scripts": 25,
+      "collision": 105,
+      "parts": 2600,
+      "errors": {
+        "Flag is not a valid member of Model \"Workspace.PRR 7002 1939.7002.Locomotive\"": 1
+      },
+      "create": 38.277699997706804,
+      "over32": 4,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          24,
+          1500000026624,
+          -692.6782836914062,
+          12.341817855834961,
+          -43.197174072265625
+        ],
+        "GOING": [
+          0,
+          1500000026624,
+          -675.1114501953125,
+          8.277631759643555,
+          -48.30132293701172
+        ]
+      },
+      "hinges": 13,
+      "seats": 4,
+      "low": 0.6007788777351379,
+      "moving": 0,
+      "name": "PRR 7002 1939",
+      "high": 0.7418828010559082,
+      "broken": 0,
+      "roots": 20,
+      "loose": 0,
+      "motors": 2
+    },
+    "name": "PRR 7002 1939",
+    "after": {
+      "spin": 0,
+      "worst": 42.818062007427216,
+      "wheels": 9,
+      "anchored": 0,
+      "welds": 2548,
+      "mass": 529765.118041873,
+      "scripts": 4,
+      "collision": 80,
+      "parts": 2559,
+      "create": 622.0068000002357,
+      "over32": 1,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          24,
+          1500000026624,
+          -692.6763305664062,
+          12.341852188110352,
+          -43.19694519042969
+        ],
+        "GOING": [
+          0,
+          1500000026624,
+          -675.1095581054688,
+          8.277599334716797,
+          -48.30134963989258
+        ]
+      },
+      "hinges": 13,
+      "seats": 4,
+      "low": 0.6086163520812988,
+      "moving": 0,
+      "name": "PRR 7002 1939",
+      "high": 0.7418632507324219,
+      "broken": 0,
+      "roots": 20,
+      "loose": 0,
+      "motors": 2
+    }
+  },
+  "stock-052": {
+    "before": {
+      "spin": 0,
+      "worst": 62.55923956632614,
+      "wheels": 9,
+      "anchored": 0,
+      "welds": 2626,
+      "mass": 529750.9228514433,
+      "scripts": 24,
+      "collision": 113,
+      "parts": 2598,
+      "errors": {
+        "Flag is not a valid member of Model \"Workspace.PRR 8063.7002.Locomotive\"": 1
+      },
+      "create": 41.40969999934896,
+      "over32": 2,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          24,
+          1500000026624,
+          -688.1756591796875,
+          12.342275619506836,
+          -43.16762924194336
+        ],
+        "GOING": [
+          0,
+          1500000026624,
+          -670.6098022460938,
+          8.276857376098633,
+          -48.27459716796875
+        ]
+      },
+      "hinges": 13,
+      "seats": 3,
+      "low": 0.6115835905075073,
+      "moving": 0,
+      "name": "PRR 8063",
+      "high": 0.7424755096435547,
+      "broken": 0,
+      "roots": 20,
+      "loose": 0,
+      "motors": 2
+    },
+    "name": "PRR 8063",
+    "after": {
+      "spin": 0,
+      "worst": 44.15607824921608,
+      "wheels": 9,
+      "anchored": 0,
+      "welds": 2588,
+      "mass": 529750.914916873,
+      "scripts": 4,
+      "collision": 88,
+      "parts": 2598,
+      "create": 588.4427999990294,
+      "over32": 3,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          24,
+          1500000026624,
+          -688.1736450195312,
+          12.342891693115234,
+          -43.1685676574707
+        ],
+        "GOING": [
+          0,
+          1500000026624,
+          -670.6078491210938,
+          8.276603698730469,
+          -48.27504348754883
+        ]
+      },
+      "hinges": 13,
+      "seats": 3,
+      "low": 0.6135329604148865,
+      "moving": 0,
+      "name": "PRR 8063",
+      "high": 0.7429819107055664,
+      "broken": 0,
+      "roots": 20,
+      "loose": 0,
+      "motors": 2
+    }
+  },
+  "stock-053": {
+    "before": {
+      "spin": 0,
+      "worst": 21.033557131886482,
+      "wheels": 4,
+      "anchored": 0,
+      "welds": 232,
+      "mass": 322323.396484375,
+      "scripts": 11,
+      "collision": 14,
+      "parts": 228,
+      "errors": {
+        "Workspace.PRR 9331.Body.GUI Drive.GOING.Script:2: attempt to index nil with 'Destroy'": 2
+      },
+      "create": 9.417999997822335,
+      "over32": 0,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          41.327362060546875,
+          1654338224128,
+          -712.843505859375,
+          11.920284271240234,
+          -18.75946807861328
+        ],
+        "GOING": [
+          0,
+          1654338224128,
+          -708.899169921875,
+          14.188283920288086,
+          -23.52301788330078
+        ]
+      },
+      "hinges": 6,
+      "seats": 4,
+      "low": 0.6251916885375977,
+      "moving": 0,
+      "name": "PRR 9331",
+      "high": 0.8320746421813965,
+      "broken": 0,
+      "roots": 7,
+      "loose": 0,
+      "motors": 4
+    },
+    "name": "PRR 9331",
+    "after": {
+      "spin": 0,
+      "worst": 24.813473224639893,
+      "wheels": 4,
+      "anchored": 0,
+      "welds": 222,
+      "mass": 322323.396484375,
+      "scripts": 0,
+      "collision": 14,
+      "parts": 228,
+      "create": 18.12649999919813,
+      "over32": 0,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          41.327362060546875,
+          1654338224128,
+          -712.865234375,
+          11.926359176635742,
+          -18.759485244750977
+        ],
+        "GOING": [
+          0,
+          1654338224128,
+          -708.9188232421875,
+          14.189681053161621,
+          -23.52353858947754
+        ]
+      },
+      "hinges": 6,
+      "seats": 4,
+      "low": 0.6264536380767822,
+      "moving": 0,
+      "name": "PRR 9331",
+      "high": 0.83333420753479,
+      "broken": 0,
+      "roots": 7,
+      "loose": 0,
+      "motors": 4
+    }
+  },
+  "stock-054": {
+    "before": {
+      "spin": 0,
+      "worst": 41.04403406381607,
+      "wheels": 7,
+      "anchored": 0,
+      "welds": 1697,
+      "mass": 973568.8675081134,
+      "scripts": 25,
+      "collision": 317,
+      "parts": 1670,
+      "create": 31.885299998975825,
+      "over32": 2,
+      "axles": 8,
+      "drives": {
+        "Drive": [
+          22.5,
+          1500000000,
+          -654.1783447265625,
+          10.546870231628418,
+          -18.69269371032715
+        ],
+        "GOING": [
+          0,
+          1500000000,
+          -648.9509887695312,
+          4.547961711883545,
+          -23.361370086669922
+        ]
+      },
+      "hinges": 29,
+      "seats": 4,
+      "low": 0.6889173984527588,
+      "moving": 0,
+      "name": "PRR 94",
+      "high": 0.8983564376831055,
+      "broken": 6,
+      "roots": 28,
+      "loose": 0,
+      "motors": 2
+    },
+    "name": "PRR 94",
+    "after": {
+      "spin": 0,
+      "worst": 39.5556278526783,
+      "wheels": 7,
+      "anchored": 0,
+      "welds": 1651,
+      "mass": 973568.8675081134,
+      "scripts": 3,
+      "collision": 317,
+      "parts": 1670,
+      "create": 536.376999996719,
+      "over32": 1,
+      "axles": 8,
+      "drives": {
+        "Drive": [
+          22.5,
+          1500000000,
+          -654.050537109375,
+          10.55361270904541,
+          -18.69281005859375
+        ],
+        "GOING": [
+          0,
+          1500000000,
+          -648.8143310546875,
+          4.557022571563721,
+          -23.354537963867188
+        ]
+      },
+      "hinges": 29,
+      "seats": 4,
+      "low": 0.6974513530731201,
+      "moving": 0,
+      "name": "PRR 94",
+      "high": 0.9092156887054443,
+      "broken": 6,
+      "roots": 28,
+      "loose": 0,
+      "motors": 2
+    }
+  },
+  "stock-056": {
+    "before": {
+      "spin": 1.2624809741973877,
+      "worst": 66.11886620521545,
+      "wheels": 65,
+      "anchored": 0,
+      "welds": 1882,
+      "mass": 612615.3549804688,
+      "scripts": 65,
+      "collision": 1038,
+      "parts": 1877,
+      "errors": {
+        "Workspace.Pennsylvania Coach Set.PRR Business Coach 1102.Model.VehicleSeat2 By NWSpacek:71: attempt to index nil with 'Changed'": 10
+      },
+      "create": 44.168500000523636,
+      "over32": 1,
+      "axles": 0,
+      "drives": [],
+      "hinges": 45,
+      "seats": 15,
+      "low": 0.5714778900146484,
+      "moving": 1.5239379405975342,
+      "name": "Pennsylvania Coach Set",
+      "high": 3.3534467220306396,
+      "broken": 10,
+      "roots": 39,
+      "loose": 0,
+      "motors": 0
+    },
+    "name": "Pennsylvania Coach Set",
+    "after": {
+      "spin": 1.2611202001571655,
+      "worst": 62.29274719953537,
+      "wheels": 65,
+      "anchored": 0,
+      "welds": 1842,
+      "mass": 612615.3588867188,
+      "scripts": 10,
+      "collision": 1038,
+      "parts": 1877,
+      "create": 555.7302000015625,
+      "over32": 2,
+      "axles": 0,
+      "drives": [],
+      "hinges": 45,
+      "seats": 15,
+      "low": 0.5776350498199463,
+      "moving": 2.1810648441314697,
+      "name": "Pennsylvania Coach Set",
+      "high": 3.3544232845306396,
+      "broken": 10,
+      "roots": 39,
+      "loose": 0,
+      "motors": 0
+    }
+  },
+  "stock-057": {
+    "before": {
+      "spin": 0,
+      "worst": 22.94987626373768,
+      "wheels": 2,
+      "anchored": 0,
+      "welds": 168,
+      "mass": 42476.46231138706,
+      "scripts": 26,
+      "collision": 69,
+      "parts": 149,
+      "errors": {
+        "Workspace.Percy.Model.Percy.Strasburg Dummy Percy.GUI Drive.GOING.Script:2: attempt to index nil with 'Destroy'": 5
+      },
+      "create": 10.032300000602845,
+      "over32": 0,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          50,
+          300000000,
+          -721.9324951171875,
+          8.82803726196289,
+          -19.75090789794922
+        ],
+        "GOING": [
+          0,
+          300000000,
+          -718.7754516601562,
+          11.185704231262207,
+          -23.585546493530273
+        ]
+      },
+      "hinges": 16,
+      "seats": 4,
+      "low": 0.9318454265594482,
+      "moving": 0,
+      "name": "Percy",
+      "high": 0.9327428340911865,
+      "broken": 2,
+      "roots": 13,
+      "loose": 0,
+      "motors": 2
+    },
+    "name": "Percy",
+    "after": {
+      "spin": 0,
+      "worst": 18.064476549625397,
+      "wheels": 2,
+      "anchored": 0,
+      "welds": 148,
+      "mass": 42476.46231138706,
+      "scripts": 9,
+      "collision": 69,
+      "parts": 149,
+      "create": 17.982299999857787,
+      "over32": 0,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          50,
+          300000000,
+          -721.9324951171875,
+          8.828039169311523,
+          -19.75088882446289
+        ],
+        "GOING": [
+          0,
+          300000000,
+          -718.7754516601562,
+          11.185707092285156,
+          -23.585529327392578
+        ]
+      },
+      "hinges": 16,
+      "seats": 4,
+      "low": 0.9318418502807617,
+      "moving": 0,
+      "name": "Percy",
+      "high": 0.9327459335327148,
+      "broken": 2,
+      "roots": 13,
+      "loose": 0,
+      "motors": 2
+    }
+  },
+  "stock-058": {
+    "before": {
+      "spin": 0.45840010046958923,
+      "worst": 29.006583616137505,
+      "wheels": 16,
+      "anchored": 0,
+      "welds": 721,
+      "mass": 89163.2490234375,
+      "scripts": 46,
+      "collision": 160,
+      "parts": 635,
+      "errors": {
+        "Coupler is not a valid member of Model \"Workspace.Powhatan Arrow.End Carriage.Truck.Coupler\"": 2,
+        "Coupler is not a valid member of Model \"Workspace.Powhatan Arrow.End Baggage.Truck.Coupler\"": 2,
+        "Coupler is not a valid member of Model \"Workspace.Powhatan Arrow.Intermediate Carriage.Truck.Coupler\"": 2,
+        "Coupler is not a valid member of Model \"Workspace.Powhatan Arrow.Texas Chief.Truck.Coupler\"": 2
+      },
+      "create": 17.002100001263898,
+      "over32": 0,
+      "axles": 0,
+      "drives": [],
+      "hinges": 8,
+      "seats": 10,
+      "low": 0.523369550704956,
+      "moving": 4.176077365875244,
+      "name": "Powhatan Arrow",
+      "high": 0.5856678485870361,
+      "broken": 0,
+      "roots": 12,
+      "loose": 0,
+      "motors": 0
+    },
+    "name": "Powhatan Arrow",
+    "after": {
+      "spin": 0.3014373183250427,
+      "worst": 30.0032626837492,
+      "wheels": 16,
+      "anchored": 0,
+      "welds": 690,
+      "mass": 89163.24951171875,
+      "scripts": 0,
+      "collision": 160,
+      "parts": 635,
+      "create": 68.43260000096052,
+      "over32": 0,
+      "axles": 0,
+      "drives": [],
+      "hinges": 8,
+      "seats": 10,
+      "low": 0.5220351219177246,
+      "moving": 8.592702865600586,
+      "name": "Powhatan Arrow",
+      "high": 0.6061496734619141,
+      "broken": 0,
+      "roots": 12,
+      "loose": 0,
+      "motors": 0
+    }
+  },
+  "stock-059": {
+    "before": {
+      "spin": 0,
+      "worst": 27.973288670182228,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 540,
+      "mass": 132141.37622499466,
+      "scripts": 25,
+      "collision": 67,
+      "parts": 506,
+      "errors": {
+        "Workspace.RDG 1887.Model.SRC 4 Engine.GUI Drive.GOING.Script:2: attempt to index nil with 'Destroy'": 4
+      },
+      "create": 17.496100001153536,
+      "over32": 0,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          70,
+          8000000000,
+          -650.1362915039062,
+          9.121623992919922,
+          -19.20073890686035
+        ],
+        "GOING": [
+          0,
+          8000000000,
+          -647.6949462890625,
+          2.7497496604919434,
+          -23.593027114868164
+        ]
+      },
+      "hinges": 47,
+      "seats": 4,
+      "low": 0.8302605152130127,
+      "moving": 0,
+      "name": "RDG 1887",
+      "high": 0.8434009552001953,
+      "broken": 9,
+      "roots": 33,
+      "loose": 0,
+      "motors": 2
+    },
+    "name": "RDG 1887",
+    "after": {
+      "spin": 0,
+      "worst": 29.085608199238777,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 491,
+      "mass": 132141.37231874466,
+      "scripts": 8,
+      "collision": 67,
+      "parts": 506,
+      "create": 37.45189999972354,
+      "over32": 0,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          70,
+          8000000000,
+          -650.1358642578125,
+          9.121346473693848,
+          -19.20008087158203
+        ],
+        "GOING": [
+          0,
+          8000000000,
+          -647.6943359375,
+          2.749638557434082,
+          -23.592533111572266
+        ]
+      },
+      "hinges": 47,
+      "seats": 4,
+      "low": 0.8303072452545166,
+      "moving": 0,
+      "name": "RDG 1887",
+      "high": 0.8430829048156738,
+      "broken": 9,
+      "roots": 33,
+      "loose": 0,
+      "motors": 2
+    }
+  },
+  "stock-060": {
+    "before": {
+      "spin": 0.1373474895954132,
+      "worst": 42.061109095811844,
+      "wheels": 3,
+      "anchored": 0,
+      "welds": 1477,
+      "mass": 1174773.9964023344,
+      "scripts": 28,
+      "collision": 527,
+      "parts": 1449,
+      "errors": {
+        "CL is not a valid member of UnionOperation \"Workspace.SRC  90 13-23.GWoC 90.ex. GW 90.AnimatedBell Kit (Manual).Bell.Clanger.Union\"": 1,
+        "Workspace.SRC  90 13-23.GWoC 90.ex. GW 90.GUI Drive.GOING.Script:2: attempt to index nil with 'Destroy'": 7
+      },
+      "create": 35.10460000325111,
+      "over32": 2,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          18,
+          255000000,
+          -693.933349609375,
+          11.687847137451172,
+          -18.15226173400879
+        ],
+        "GOING": [
+          0,
+          255000000,
+          -678.7249145507812,
+          7.42552375793457,
+          -23.317546844482422
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.5068550109863281,
+      "moving": 0.019268527626991272,
+      "name": "SRC  90 13-23",
+      "high": 0.6862859725952148,
+      "broken": 0,
+      "roots": 38,
+      "loose": 0,
+      "motors": 5
+    },
+    "name": "SRC  90 13-23",
+    "after": {
+      "spin": 4.1133599281311035,
+      "worst": 36.93573176860809,
+      "wheels": 3,
+      "anchored": 0,
+      "welds": 1421,
+      "mass": 1174773.9651530497,
+      "scripts": 3,
+      "collision": 395,
+      "parts": 1449,
+      "create": 487.14119999931427,
+      "over32": 1,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          18,
+          255000000,
+          -693.8666381835938,
+          11.679210662841797,
+          -18.04942512512207
+        ],
+        "GOING": [
+          0,
+          255000000,
+          -678.6739501953125,
+          7.4258317947387695,
+          -23.26814079284668
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.5221951007843018,
+      "moving": 0.12116613984107971,
+      "name": "SRC  90 13-23",
+      "high": 0.6868634223937988,
+      "broken": 0,
+      "roots": 38,
+      "loose": 0,
+      "motors": 5
+    }
+  },
+  "stock-061": {
+    "before": {
+      "spin": 0.000003165554971928941,
+      "worst": 18.99638958275318,
+      "wheels": 2,
+      "anchored": 0,
+      "welds": 136,
+      "mass": 11746.5888671875,
+      "scripts": 9,
+      "collision": 15,
+      "parts": 136,
+      "create": 4.007600000477396,
+      "over32": 0,
+      "axles": 0,
+      "drives": [],
+      "hinges": 0,
+      "seats": 40,
+      "low": 0.7591861486434937,
+      "moving": 0.0006612591678276658,
+      "name": "SRC \"Cinder Catcher\" Lounge Car w/ regen ANTILAG",
+      "high": 0.7591979503631592,
+      "broken": 0,
+      "roots": 1,
+      "loose": 0,
+      "motors": 0
+    },
+    "name": "SRC \"Cinder Catcher\" Lounge Car w/ regen ANTILAG",
+    "after": {
+      "spin": 0.000026223708118777722,
+      "worst": 21.08597755432129,
+      "wheels": 2,
+      "anchored": 0,
+      "welds": 135,
+      "mass": 11746.5888671875,
+      "scripts": 2,
+      "collision": 15,
+      "parts": 136,
+      "create": 16.596099998423597,
+      "over32": 0,
+      "axles": 0,
+      "drives": [],
+      "hinges": 0,
+      "seats": 40,
+      "low": 0.7602887153625488,
+      "moving": 0.0005795434699393809,
+      "name": "SRC \"Cinder Catcher\" Lounge Car w/ regen ANTILAG",
+      "high": 0.7602953910827637,
+      "broken": 0,
+      "roots": 1,
+      "loose": 0,
+      "motors": 0
+    }
+  },
+  "stock-062": {
+    "before": {
+      "spin": 0,
+      "worst": 30.024990439414978,
+      "wheels": 5,
+      "anchored": 0,
+      "welds": 951,
+      "mass": 314582.045027107,
+      "scripts": 28,
+      "collision": 112,
+      "parts": 917,
+      "errors": {
+        "Workspace.SRC 31 (2000).SRC 7312.Locomotive.GUI Drive.GOING.Script:2: attempt to index nil with 'Destroy'": 4
+      },
+      "create": 19.451099997240817,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          25,
+          170000000,
+          -723.552490234375,
+          11.618144035339355,
+          -43.60459518432617
+        ],
+        "GOING": [
+          0,
+          170000000,
+          -718.47705078125,
+          4.687429904937744,
+          -48.204437255859375
+        ]
+      },
+      "hinges": 23,
+      "seats": 6,
+      "low": 0.6227681636810303,
+      "moving": 0,
+      "name": "SRC 31 (2000)",
+      "high": 0.6637821197509766,
+      "broken": 6,
+      "roots": 19,
+      "loose": 0,
+      "motors": 3
+    },
+    "name": "SRC 31 (2000)",
+    "after": {
+      "spin": 0,
+      "worst": 19.955860450863838,
+      "wheels": 5,
+      "anchored": 0,
+      "welds": 909,
+      "mass": 314582.045027107,
+      "scripts": 3,
+      "collision": 112,
+      "parts": 917,
+      "create": 435.56940000053146,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          25,
+          170000000,
+          -723.6071166992188,
+          11.601018905639648,
+          -43.62865447998047
+        ],
+        "GOING": [
+          0,
+          170000000,
+          -718.5196533203125,
+          4.677056789398193,
+          -48.22534942626953
+        ]
+      },
+      "hinges": 23,
+      "seats": 6,
+      "low": 0.622725248336792,
+      "moving": 0,
+      "name": "SRC 31 (2000)",
+      "high": 0.6672587394714355,
+      "broken": 6,
+      "roots": 19,
+      "loose": 0,
+      "motors": 3
+    }
+  },
+  "stock-063": {
+    "before": {
+      "spin": 0,
+      "worst": 30.839910730719566,
+      "wheels": 5,
+      "anchored": 0,
+      "welds": 1016,
+      "mass": 307917.8760817945,
+      "scripts": 28,
+      "collision": 131,
+      "parts": 982,
+      "create": 20.53169999999227,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          25,
+          170000000,
+          -723.5335693359375,
+          11.731327056884766,
+          -43.65359878540039
+        ],
+        "GOING": [
+          0,
+          170000000,
+          -718.4733276367188,
+          4.733254909515381,
+          -48.1673469543457
+        ]
+      },
+      "hinges": 23,
+      "seats": 6,
+      "low": 0.6239230632781982,
+      "moving": 0,
+      "name": "SRC 31 (60's)",
+      "high": 0.7303886413574219,
+      "broken": 6,
+      "roots": 19,
+      "loose": 0,
+      "motors": 3
+    },
+    "name": "SRC 31 (60's)",
+    "after": {
+      "spin": 0,
+      "worst": 22.969409823417664,
+      "wheels": 5,
+      "anchored": 0,
+      "welds": 974,
+      "mass": 307917.8838942945,
+      "scripts": 3,
+      "collision": 131,
+      "parts": 982,
+      "create": 467.5171999988379,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          25,
+          170000000,
+          -723.55126953125,
+          11.716914176940918,
+          -43.65026092529297
+        ],
+        "GOING": [
+          0,
+          170000000,
+          -718.4927368164062,
+          4.725503921508789,
+          -48.17628479003906
+        ]
+      },
+      "hinges": 23,
+      "seats": 6,
+      "low": 0.6197986602783203,
+      "moving": 0,
+      "name": "SRC 31 (60's)",
+      "high": 0.7265415191650391,
+      "broken": 6,
+      "roots": 19,
+      "loose": 0,
+      "motors": 3
+    }
+  },
+  "stock-064": {
+    "before": {
+      "spin": 0,
+      "worst": 72.01732695102692,
+      "wheels": 5,
+      "anchored": 0,
+      "welds": 1003,
+      "mass": 314736.8838942945,
+      "scripts": 28,
+      "collision": 125,
+      "parts": 969,
+      "errors": {
+        "Workspace.SRC 31 (80's).SRC 7312.Locomotive.GUI Drive.GOING.Script:2: attempt to index nil with 'Destroy'": 4
+      },
+      "create": 19.920599999750266,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          25,
+          170000000,
+          -723.53515625,
+          11.733413696289062,
+          -43.65718460083008
+        ],
+        "GOING": [
+          0,
+          170000000,
+          -718.4736938476562,
+          4.734183311462402,
+          -48.167842864990234
+        ]
+      },
+      "hinges": 23,
+      "seats": 6,
+      "low": 0.6236419677734375,
+      "moving": 0,
+      "name": "SRC 31 (80's)",
+      "high": 0.7313921451568604,
+      "broken": 6,
+      "roots": 19,
+      "loose": 0,
+      "motors": 3
+    },
+    "name": "SRC 31 (80's)",
+    "after": {
+      "spin": 0,
+      "worst": 20.98175138235092,
+      "wheels": 5,
+      "anchored": 0,
+      "welds": 961,
+      "mass": 314736.8838942945,
+      "scripts": 3,
+      "collision": 125,
+      "parts": 969,
+      "create": 435.3779000011855,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          25,
+          170000000,
+          -723.5514526367188,
+          11.729352951049805,
+          -43.652427673339844
+        ],
+        "GOING": [
+          0,
+          170000000,
+          -718.489990234375,
+          4.730863094329834,
+          -48.16424560546875
+        ]
+      },
+      "hinges": 23,
+      "seats": 6,
+      "low": 0.621389627456665,
+      "moving": 0,
+      "name": "SRC 31 (80's)",
+      "high": 0.7349932193756104,
+      "broken": 6,
+      "roots": 19,
+      "loose": 0,
+      "motors": 3
+    }
+  },
+  "stock-065": {
+    "before": {
+      "spin": 0,
+      "worst": 19.988659769296646,
+      "wheels": 4,
+      "anchored": 0,
+      "welds": 226,
+      "mass": 343235.916015625,
+      "scripts": 11,
+      "collision": 18,
+      "parts": 221,
+      "create": 9.574799998517847,
+      "over32": 0,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          41.327362060546875,
+          1654338224128,
+          -713.8563842773438,
+          11.937715530395508,
+          -18.687618255615234
+        ],
+        "GOING": [
+          0,
+          1654338224128,
+          -709.904541015625,
+          14.166587829589844,
+          -23.463478088378906
+        ]
+      },
+      "hinges": 6,
+      "seats": 4,
+      "low": 0.6048011779785156,
+      "moving": 0,
+      "name": "SRC 33",
+      "high": 0.8121507167816162,
+      "broken": 0,
+      "roots": 7,
+      "loose": 0,
+      "motors": 4
+    },
+    "name": "SRC 33",
+    "after": {
+      "spin": 0,
+      "worst": 18.492210656404495,
+      "wheels": 4,
+      "anchored": 0,
+      "welds": 216,
+      "mass": 343235.931640625,
+      "scripts": 0,
+      "collision": 18,
+      "parts": 221,
+      "create": 18.158999999286607,
+      "over32": 0,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          41.327362060546875,
+          1654338224128,
+          -713.8560180664062,
+          11.93756103515625,
+          -18.687393188476562
+        ],
+        "GOING": [
+          0,
+          1654338224128,
+          -709.904052734375,
+          14.166377067565918,
+          -23.46316146850586
+        ]
+      },
+      "hinges": 6,
+      "seats": 4,
+      "low": 0.6041936874389648,
+      "moving": 0,
+      "name": "SRC 33",
+      "high": 0.8118429183959961,
+      "broken": 0,
+      "roots": 7,
+      "loose": 0,
+      "motors": 4
+    }
+  },
+  "stock-066": {
+    "before": {
+      "spin": 0,
+      "worst": 27.97289565205574,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 578,
+      "mass": 161601.0634444952,
+      "scripts": 25,
+      "collision": 63,
+      "parts": 544,
+      "errors": {
+        "Workspace.SRC 4.Model.SRC 4 Engine.GUI Drive.GOING.Script:2: attempt to index nil with 'Destroy'": 4
+      },
+      "create": 18.26009999786038,
+      "over32": 0,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          70,
+          80000000,
+          -650.1431274414062,
+          9.115097045898438,
+          -19.201631546020508
+        ],
+        "GOING": [
+          0,
+          80000000,
+          -647.693603515625,
+          2.746041774749756,
+          -23.5936279296875
+        ]
+      },
+      "hinges": 47,
+      "seats": 4,
+      "low": 0.8304533958435059,
+      "moving": 0,
+      "name": "SRC 4",
+      "high": 0.8355379104614258,
+      "broken": 9,
+      "roots": 32,
+      "loose": 0,
+      "motors": 2
+    },
+    "name": "SRC 4",
+    "after": {
+      "spin": 0,
+      "worst": 29.974019154906273,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 530,
+      "mass": 161601.0634444952,
+      "scripts": 8,
+      "collision": 63,
+      "parts": 544,
+      "create": 51.56859999988228,
+      "over32": 0,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          70,
+          80000000,
+          -650.1435546875,
+          9.115110397338867,
+          -19.201366424560547
+        ],
+        "GOING": [
+          0,
+          80000000,
+          -647.6940307617188,
+          2.745980739593506,
+          -23.593233108520508
+        ]
+      },
+      "hinges": 47,
+      "seats": 4,
+      "low": 0.8303959369659424,
+      "moving": 0,
+      "name": "SRC 4",
+      "high": 0.8355839252471924,
+      "broken": 9,
+      "roots": 32,
+      "loose": 0,
+      "motors": 2
+    }
+  },
+  "stock-067": {
+    "before": {
+      "spin": 0,
+      "worst": 37.195004522800446,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 969,
+      "mass": 951017.0403424501,
+      "scripts": 30,
+      "collision": 152,
+      "parts": 933,
+      "errors": {
+        "Workspace.SRC 475 (1993-1995).ex. N&W M Class.GUI Drive.Drive.Script:65: attempt to index nil with 'PlayerGui'": 7,
+        "Whistle2 is not a valid member of Model \"Workspace.SRC 475 (1993-1995).ex. N&W M Class.GUI Drive\"": 1
+      },
+      "create": 24.212399999669287,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -667.0368041992188,
+          4.807031631469727,
+          -48.47067642211914
+        ],
+        "Drive": [
+          18,
+          300000000,
+          -668.3228759765625,
+          11.481257438659668,
+          -43.84525680541992
+        ]
+      },
+      "hinges": 45,
+      "seats": 7,
+      "low": 0.5978817939758301,
+      "moving": 0,
+      "name": "SRC 475 (1993-1995)",
+      "high": 0.6235997676849365,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    },
+    "name": "SRC 475 (1993-1995)",
+    "after": {
+      "spin": 0,
+      "worst": 21.153610199689865,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 913,
+      "mass": 951017.0402203798,
+      "scripts": 5,
+      "collision": 152,
+      "parts": 933,
+      "create": 435.94279999888386,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -667.0578002929688,
+          4.803592681884766,
+          -48.4704475402832
+        ],
+        "Drive": [
+          18,
+          300000000,
+          -668.3457641601562,
+          11.478270530700684,
+          -43.84621047973633
+        ]
+      },
+      "hinges": 45,
+      "seats": 7,
+      "low": 0.6006174087524414,
+      "moving": 0,
+      "name": "SRC 475 (1993-1995)",
+      "high": 0.6250448226928711,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    }
+  },
+  "stock-068": {
+    "before": {
+      "spin": 0,
+      "worst": 35.934265702962875,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 969,
+      "mass": 951017.0403424501,
+      "scripts": 30,
+      "collision": 153,
+      "parts": 933,
+      "errors": {
+        "Whistle2 is not a valid member of Model \"Workspace.SRC 475 (1996-1998/2000-2004).ex. N&W M Class.GUI Drive\"": 1
+      },
+      "create": 22.705499999574386,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -667.0376586914062,
+          4.80583381652832,
+          -48.467567443847656
+        ],
+        "Drive": [
+          18,
+          300000000,
+          -668.323486328125,
+          11.480228424072266,
+          -43.84236145019531
+        ]
+      },
+      "hinges": 45,
+      "seats": 7,
+      "low": 0.5978677272796631,
+      "moving": 0,
+      "name": "SRC 475 (1996-1998/2000-2004)",
+      "high": 0.6233437061309814,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    },
+    "name": "SRC 475 (1996-1998/2000-2004)",
+    "after": {
+      "spin": 0,
+      "worst": 23.00397865474224,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 913,
+      "mass": 951017.0402203798,
+      "scripts": 5,
+      "collision": 153,
+      "parts": 933,
+      "create": 436.0286000010092,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -667.0579223632812,
+          4.806636810302734,
+          -48.47297286987305
+        ],
+        "Drive": [
+          18,
+          300000000,
+          -668.345947265625,
+          11.481917381286621,
+          -43.84965133666992
+        ]
+      },
+      "hinges": 45,
+      "seats": 7,
+      "low": 0.6006913185119629,
+      "moving": 0,
+      "name": "SRC 475 (1996-1998/2000-2004)",
+      "high": 0.6249754428863525,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    }
+  },
+  "stock-069": {
+    "before": {
+      "spin": 0,
+      "worst": 36.979131400585175,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 961,
+      "mass": 960310.8684674501,
+      "scripts": 30,
+      "collision": 149,
+      "parts": 925,
+      "errors": {
+        "Whistle2 is not a valid member of Model \"Workspace.SRC 475 (2005-2012).ex. N&W M Class.GUI Drive\"": 1,
+        "Workspace.SRC 475 (2005-2012).ex. N&W M Class.GUI Drive.Drive.Script:65: attempt to index nil with 'PlayerGui'": 7
+      },
+      "create": 22.97819999876083,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -667.0369873046875,
+          4.806374549865723,
+          -48.46950912475586
+        ],
+        "Drive": [
+          18,
+          300000000,
+          -668.32275390625,
+          11.480157852172852,
+          -43.84347152709961
+        ]
+      },
+      "hinges": 45,
+      "seats": 7,
+      "low": 0.5980925559997559,
+      "moving": 0,
+      "name": "SRC 475 (2005-2012)",
+      "high": 0.6242194175720215,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    },
+    "name": "SRC 475 (2005-2012)",
+    "after": {
+      "spin": 0,
+      "worst": 82.87064731121063,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 905,
+      "mass": 960310.8683453798,
+      "scripts": 5,
+      "collision": 149,
+      "parts": 925,
+      "create": 435.94840000150725,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -667.0573120117188,
+          4.805990219116211,
+          -48.47044372558594
+        ],
+        "Drive": [
+          18,
+          300000000,
+          -668.3445434570312,
+          11.480104446411133,
+          -43.84528350830078
+        ]
+      },
+      "hinges": 45,
+      "seats": 7,
+      "low": 0.6012609004974365,
+      "moving": 0,
+      "name": "SRC 475 (2005-2012)",
+      "high": 0.6244223117828369,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    }
+  },
+  "stock-070": {
+    "before": {
+      "spin": 0,
+      "worst": 33.031053841114044,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 959,
+      "mass": 959791.2434674501,
+      "scripts": 30,
+      "collision": 149,
+      "parts": 923,
+      "errors": {
+        "Workspace.SRC 475 (2013>2015-2016).ex. N&W M Class.GUI Drive.Drive.Script:65: attempt to index nil with 'PlayerGui'": 7,
+        "Whistle2 is not a valid member of Model \"Workspace.SRC 475 (2013>2015-2016).ex. N&W M Class.GUI Drive\"": 1
+      },
+      "create": 25.926099999196595,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -667.0375366210938,
+          4.80605411529541,
+          -48.46909713745117
+        ],
+        "Drive": [
+          18,
+          300000000,
+          -668.3233032226562,
+          11.479715347290039,
+          -43.84299850463867
+        ]
+      },
+      "hinges": 45,
+      "seats": 7,
+      "low": 0.5981628894805908,
+      "moving": 0,
+      "name": "SRC 475 (2013>2015-2016)",
+      "high": 0.6228289604187012,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    },
+    "name": "SRC 475 (2013>2015-2016)",
+    "after": {
+      "spin": 0,
+      "worst": 21.981431171298027,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 903,
+      "mass": 959791.1808453798,
+      "scripts": 5,
+      "collision": 149,
+      "parts": 923,
+      "create": 453.3149999988382,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -667.057373046875,
+          4.805913925170898,
+          -48.47035217285156
+        ],
+        "Drive": [
+          18,
+          300000000,
+          -668.3446044921875,
+          11.48001766204834,
+          -43.84530258178711
+        ]
+      },
+      "hinges": 45,
+      "seats": 7,
+      "low": 0.6012957096099854,
+      "moving": 0,
+      "name": "SRC 475 (2013>2015-2016)",
+      "high": 0.6246168613433838,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    }
+  },
+  "stock-071": {
+    "before": {
+      "spin": 0,
+      "worst": 38.99075835943222,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 959,
+      "mass": 959796.8059674501,
+      "scripts": 30,
+      "collision": 149,
+      "parts": 923,
+      "errors": {
+        "Whistle2 is not a valid member of Model \"Workspace.SRC 475 (2014 1).ex. N&W M Class.GUI Drive\"": 1,
+        "Workspace.SRC 475 (2014 1).ex. N&W M Class.GUI Drive.Drive.Script:65: attempt to index nil with 'PlayerGui'": 7
+      },
+      "create": 24.813500000163913,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -667.0374755859375,
+          4.806224822998047,
+          -48.469398498535156
+        ],
+        "Drive": [
+          18,
+          300000000,
+          -668.3233032226562,
+          11.479974746704102,
+          -43.843345642089844
+        ]
+      },
+      "hinges": 45,
+      "seats": 7,
+      "low": 0.5981748104095459,
+      "moving": 0,
+      "name": "SRC 475 (2014 1)",
+      "high": 0.6227927207946777,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    },
+    "name": "SRC 475 (2014 1)",
+    "after": {
+      "spin": 0,
+      "worst": 58.32938104867935,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 903,
+      "mass": 959796.8058453798,
+      "scripts": 5,
+      "collision": 149,
+      "parts": 923,
+      "create": 443.56300000072224,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -667.0575561523438,
+          4.805903434753418,
+          -48.47035217285156
+        ],
+        "Drive": [
+          18,
+          300000000,
+          -668.3448486328125,
+          11.479990005493164,
+          -43.845184326171875
+        ]
+      },
+      "hinges": 45,
+      "seats": 7,
+      "low": 0.6013035774230957,
+      "moving": 0,
+      "name": "SRC 475 (2014 1)",
+      "high": 0.6245832443237305,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    }
+  },
+  "stock-072": {
+    "before": {
+      "spin": 0,
+      "worst": 37.02453151345253,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 958,
+      "mass": 959784.6184674501,
+      "scripts": 30,
+      "collision": 149,
+      "parts": 923,
+      "errors": {
+        "Whistle2 is not a valid member of Model \"Workspace.SRC 475 (2014 2).ex. N&W M Class.GUI Drive\"": 1,
+        "Workspace.SRC 475 (2014 2).ex. N&W M Class.GUI Drive.Drive.Script:65: attempt to index nil with 'PlayerGui'": 6
+      },
+      "create": 23.84600000004866,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -667.0376586914062,
+          4.806241989135742,
+          -48.46946716308594
+        ],
+        "Drive": [
+          18,
+          300000000,
+          -668.323486328125,
+          11.479991912841797,
+          -43.843414306640625
+        ]
+      },
+      "hinges": 45,
+      "seats": 7,
+      "low": 0.598181962966919,
+      "moving": 0,
+      "name": "SRC 475 (2014 2)",
+      "high": 0.622828483581543,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    },
+    "name": "SRC 475 (2014 2)",
+    "after": {
+      "spin": 0,
+      "worst": 25.000324472784996,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 902,
+      "mass": 959784.5558453798,
+      "scripts": 5,
+      "collision": 149,
+      "parts": 923,
+      "create": 435.86169999980484,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -667.0574951171875,
+          4.8059234619140625,
+          -48.47042465209961
+        ],
+        "Drive": [
+          18,
+          300000000,
+          -668.3447875976562,
+          11.480009078979492,
+          -43.845252990722656
+        ]
+      },
+      "hinges": 45,
+      "seats": 7,
+      "low": 0.6013195514678955,
+      "moving": 0,
+      "name": "SRC 475 (2014 2)",
+      "high": 0.6245851516723633,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    }
+  },
+  "stock-073": {
+    "before": {
+      "spin": 0,
+      "worst": 33.04227441549301,
+      "wheels": 5,
+      "anchored": 0,
+      "welds": 928,
+      "mass": 335370.466902107,
+      "scripts": 28,
+      "collision": 109,
+      "parts": 894,
+      "create": 20.426399998541456,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          25,
+          170000000,
+          -723.6298217773438,
+          11.59618091583252,
+          -43.633235931396484
+        ],
+        "GOING": [
+          0,
+          170000000,
+          -718.5654907226562,
+          4.675168514251709,
+          -48.25999450683594
+        ]
+      },
+      "hinges": 23,
+      "seats": 6,
+      "low": 0.6230931282043457,
+      "moving": 0,
+      "name": "SRC 7312",
+      "high": 0.668245792388916,
+      "broken": 6,
+      "roots": 19,
+      "loose": 0,
+      "motors": 3
+    },
+    "name": "SRC 7312",
+    "after": {
+      "spin": 0,
+      "worst": 21.999120712280273,
+      "wheels": 5,
+      "anchored": 0,
+      "welds": 886,
+      "mass": 335370.482527107,
+      "scripts": 3,
+      "collision": 109,
+      "parts": 894,
+      "create": 435.76000000030035,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          25,
+          170000000,
+          -723.547607421875,
+          11.605249404907227,
+          -43.597660064697266
+        ],
+        "GOING": [
+          0,
+          170000000,
+          -718.4928588867188,
+          4.679403305053711,
+          -48.22767639160156
+        ]
+      },
+      "hinges": 23,
+      "seats": 6,
+      "low": 0.5980315208435059,
+      "moving": 0,
+      "name": "SRC 7312",
+      "high": 0.6615419387817383,
+      "broken": 6,
+      "roots": 19,
+      "loose": 0,
+      "motors": 3
+    }
+  },
+  "stock-074": {
+    "before": {
+      "spin": 0,
+      "worst": 41.92843288183212,
+      "wheels": 5,
+      "anchored": 0,
+      "welds": 1168,
+      "mass": 332491.466902107,
+      "scripts": 142,
+      "collision": 223,
+      "parts": 1134,
+      "errors": {
+        "Workspace.SRC 7312 Christmas Lights.SRC 7312.Locomotive.GUI Drive.GOING.Script:2: attempt to index nil with 'Destroy'": 4
+      },
+      "create": 27.944199999183184,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          25,
+          170000000,
+          -705.67041015625,
+          11.622895240783691,
+          -43.52128601074219
+        ],
+        "GOING": [
+          0,
+          170000000,
+          -700.5970458984375,
+          4.690493106842041,
+          -48.12065505981445
+        ]
+      },
+      "hinges": 23,
+      "seats": 6,
+      "low": 0.621135950088501,
+      "moving": 0,
+      "name": "SRC 7312 Christmas Lights",
+      "high": 0.664872407913208,
+      "broken": 6,
+      "roots": 19,
+      "loose": 0,
+      "motors": 3
+    },
+    "name": "SRC 7312 Christmas Lights",
+    "after": {
+      "spin": 0,
+      "worst": 20.979609340429306,
+      "wheels": 5,
+      "anchored": 0,
+      "welds": 1126,
+      "mass": 332491.154402107,
+      "scripts": 3,
+      "collision": 223,
+      "parts": 1134,
+      "create": 451.77939999848604,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          25,
+          170000000,
+          -705.703857421875,
+          11.604473114013672,
+          -43.530799865722656
+        ],
+        "GOING": [
+          0,
+          170000000,
+          -700.6244506835938,
+          4.679966926574707,
+          -48.13536834716797
+        ]
+      },
+      "hinges": 23,
+      "seats": 6,
+      "low": 0.6222891807556152,
+      "moving": 0,
+      "name": "SRC 7312 Christmas Lights",
+      "high": 0.6690652370452881,
+      "broken": 6,
+      "roots": 19,
+      "loose": 0,
+      "motors": 3
+    }
+  },
+  "stock-075": {
+    "before": {
+      "spin": 0,
+      "worst": 25.538895279169083,
+      "wheels": 5,
+      "anchored": 0,
+      "welds": 935,
+      "mass": 332485.904402107,
+      "scripts": 28,
+      "collision": 109,
+      "parts": 901,
+      "create": 18.503400002373382,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          25,
+          170000000,
+          -705.6702880859375,
+          11.622852325439453,
+          -43.521400451660156
+        ],
+        "GOING": [
+          0,
+          170000000,
+          -700.596923828125,
+          4.690379619598389,
+          -48.12065124511719
+        ]
+      },
+      "hinges": 23,
+      "seats": 6,
+      "low": 0.6211156845092773,
+      "moving": 0,
+      "name": "SRC 7312 Snow",
+      "high": 0.6648449897766113,
+      "broken": 6,
+      "roots": 19,
+      "loose": 0,
+      "motors": 3
+    },
+    "name": "SRC 7312 Snow",
+    "after": {
+      "spin": 0,
+      "worst": 18.98193173110485,
+      "wheels": 5,
+      "anchored": 0,
+      "welds": 893,
+      "mass": 332485.904402107,
+      "scripts": 3,
+      "collision": 109,
+      "parts": 901,
+      "create": 451.92840000163415,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          25,
+          170000000,
+          -705.703857421875,
+          11.604512214660645,
+          -43.53083801269531
+        ],
+        "GOING": [
+          0,
+          170000000,
+          -700.6244506835938,
+          4.679929256439209,
+          -48.13529968261719
+        ]
+      },
+      "hinges": 23,
+      "seats": 6,
+      "low": 0.6222679615020752,
+      "moving": 0,
+      "name": "SRC 7312 Snow",
+      "high": 0.6691915988922119,
+      "broken": 6,
+      "roots": 19,
+      "loose": 0,
+      "motors": 3
+    }
+  },
+  "stock-076": {
+    "before": {
+      "spin": 0,
+      "worst": 22.05374650657177,
+      "wheels": 4,
+      "anchored": 0,
+      "welds": 374,
+      "mass": 287417.48046875,
+      "scripts": 12,
+      "collision": 92,
+      "parts": 369,
+      "errors": {
+        "Workspace.SRC 8618.Body.GUI Drive.GOING.Script:2: attempt to index nil with 'Destroy'": 2
+      },
+      "create": 10.96470000265981,
+      "over32": 0,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          40,
+          1500000026624,
+          -715.2207641601562,
+          12.42623519897461,
+          -18.659452438354492
+        ],
+        "GOING": [
+          0,
+          1500000026624,
+          -711.393798828125,
+          14.642522811889648,
+          -23.25202178955078
+        ]
+      },
+      "hinges": 6,
+      "seats": 4,
+      "low": 0.7081184387207031,
+      "moving": 0,
+      "name": "SRC 8618",
+      "high": 0.7245242595672607,
+      "broken": 0,
+      "roots": 7,
+      "loose": 0,
+      "motors": 4
+    },
+    "name": "SRC 8618",
+    "after": {
+      "spin": 0,
+      "worst": 19.93267983198166,
+      "wheels": 4,
+      "anchored": 0,
+      "welds": 364,
+      "mass": 287417.48046875,
+      "scripts": 1,
+      "collision": 92,
+      "parts": 369,
+      "create": 34.4712999976764,
+      "over32": 0,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          40,
+          1500000026624,
+          -715.2262573242188,
+          12.43250846862793,
+          -18.661827087402344
+        ],
+        "GOING": [
+          0,
+          1500000026624,
+          -711.4004516601562,
+          14.647796630859375,
+          -23.25583267211914
+        ]
+      },
+      "hinges": 6,
+      "seats": 4,
+      "low": 0.714752197265625,
+      "moving": 0,
+      "name": "SRC 8618",
+      "high": 0.7294614315032959,
+      "broken": 0,
+      "roots": 7,
+      "loose": 0,
+      "motors": 4
+    }
+  },
+  "stock-077": {
+    "before": {
+      "spin": 0,
+      "worst": 34.962691366672516,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1139,
+      "mass": 717761.1853144616,
+      "scripts": 24,
+      "collision": 107,
+      "parts": 1098,
+      "create": 23.259000001417007,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          70,
+          200000000,
+          -701.3744506835938,
+          11.564657211303711,
+          -18.88166046142578
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -698.9180908203125,
+          5.18795108795166,
+          -23.2587947845459
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.6102709770202637,
+      "moving": 0,
+      "name": "SRC 89",
+      "high": 0.8576090335845947,
+      "broken": 2,
+      "roots": 27,
+      "loose": 0,
+      "motors": 3
+    },
+    "name": "SRC 89",
+    "after": {
+      "spin": 0,
+      "worst": 23.9799115806818,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1067,
+      "mass": 717761.3728144616,
+      "scripts": 4,
+      "collision": 107,
+      "parts": 1078,
+      "create": 470.57309999945574,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          70,
+          200000000,
+          -701.33837890625,
+          11.55923843383789,
+          -18.874778747558594
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -698.8819580078125,
+          5.184675693511963,
+          -23.254993438720703
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.6129693984985352,
+      "moving": 0,
+      "name": "SRC 89",
+      "high": 0.8560271263122559,
+      "broken": 2,
+      "roots": 27,
+      "loose": 0,
+      "motors": 3
+    }
+  },
+  "stock-078": {
+    "before": {
+      "spin": 0,
+      "worst": 49.935098737478256,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1552,
+      "mass": 717838.2790644616,
+      "scripts": 214,
+      "collision": 299,
+      "parts": 1511,
+      "errors": {
+        "Workspace.SRC 89 Christmas Lights.Model.Model.ex. GTW E12.GUI Drive.GOING.Script:2: attempt to index nil with 'Destroy'": 6
+      },
+      "create": 35.09850000045844,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          70,
+          200000000,
+          -684.1604614257812,
+          11.580249786376953,
+          -43.77598190307617
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -681.7061767578125,
+          5.21299409866333,
+          -48.167938232421875
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.6236042976379395,
+      "moving": 0,
+      "name": "SRC 89 Christmas Lights",
+      "high": 0.872835636138916,
+      "broken": 2,
+      "roots": 27,
+      "loose": 0,
+      "motors": 3
+    },
+    "name": "SRC 89 Christmas Lights",
+    "after": {
+      "spin": 0,
+      "worst": 41.91910848021507,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1500,
+      "mass": 717838.3103144616,
+      "scripts": 4,
+      "collision": 298,
+      "parts": 1511,
+      "create": 520.9647999981826,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          70,
+          200000000,
+          -684.148681640625,
+          11.588168144226074,
+          -43.78022003173828
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -681.6937255859375,
+          5.220294952392578,
+          -48.17089080810547
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.6218562126159668,
+      "moving": 0,
+      "name": "SRC 89 Christmas Lights",
+      "high": 0.8743579387664795,
+      "broken": 2,
+      "roots": 27,
+      "loose": 0,
+      "motors": 3
+    }
+  },
+  "stock-079": {
+    "before": {
+      "spin": 0,
+      "worst": 38.05346414446831,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1161,
+      "mass": 717830.5603144616,
+      "scripts": 24,
+      "collision": 109,
+      "parts": 1120,
+      "errors": {
+        "Workspace.SRC 89 Snow.Model.Model.ex. GTW E12.GUI Drive.GOING.Script:2: attempt to index nil with 'Destroy'": 6
+      },
+      "create": 25.84769999884884,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          70,
+          200000000,
+          -684.160400390625,
+          11.580282211303711,
+          -43.77597427368164
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -681.7061157226562,
+          5.21303129196167,
+          -48.16793441772461
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.6235606670379639,
+      "moving": 0,
+      "name": "SRC 89 Snow",
+      "high": 0.8728339672088623,
+      "broken": 2,
+      "roots": 27,
+      "loose": 0,
+      "motors": 3
+    },
+    "name": "SRC 89 Snow",
+    "after": {
+      "spin": 0,
+      "worst": 26.082081720232964,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1109,
+      "mass": 717830.5290644616,
+      "scripts": 4,
+      "collision": 108,
+      "parts": 1120,
+      "create": 469.7581000000355,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          70,
+          200000000,
+          -684.1869506835938,
+          11.581405639648438,
+          -43.77214050292969
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -681.7308349609375,
+          5.217433452606201,
+          -48.16781234741211
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.6190197467803955,
+      "moving": 0,
+      "name": "SRC 89 Snow",
+      "high": 0.8716940879821777,
+      "broken": 2,
+      "roots": 27,
+      "loose": 0,
+      "motors": 3
+    }
+  },
+  "stock-080": {
+    "before": {
+      "spin": 0.12579351663589478,
+      "worst": 45.50499469041824,
+      "wheels": 3,
+      "anchored": 0,
+      "welds": 1914,
+      "mass": 1298132.8215512633,
+      "scripts": 26,
+      "collision": 909,
+      "parts": 1894,
+      "errors": {
+        "Workspace.SRC 90 1980s.90 with ultra coal.Locomotive.GUI Drive.GOING.Script:2: attempt to index nil with 'Destroy'": 6,
+        "CL is not a valid member of UnionOperation \"Workspace.SRC 90 1980s.90 with ultra coal.Locomotive.AnimatedBell Kit (Manual).Bell.Clanger.Union\"": 1
+      },
+      "create": 37.582600001769606,
+      "over32": 4,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          18,
+          255000000,
+          -693.9214477539062,
+          11.682082176208496,
+          -18.064279556274414
+        ],
+        "GOING": [
+          0,
+          255000000,
+          -678.7249755859375,
+          7.423131465911865,
+          -23.266735076904297
+        ]
+      },
+      "hinges": 32,
+      "seats": 3,
+      "low": 0.5094790458679199,
+      "moving": 0.010280756279826164,
+      "name": "SRC 90 1980s",
+      "high": 0.688591480255127,
+      "broken": 0,
+      "roots": 38,
+      "loose": 0,
+      "motors": 5
+    },
+    "name": "SRC 90 1980s",
+    "after": {
+      "spin": 3.3038928508758545,
+      "worst": 178.33901941776276,
+      "wheels": 3,
+      "anchored": 0,
+      "welds": 1862,
+      "mass": 1298132.6672543883,
+      "scripts": 3,
+      "collision": 423,
+      "parts": 1894,
+      "create": 604.885299999296,
+      "over32": 9,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          18,
+          255000000,
+          -693.8702392578125,
+          11.686187744140625,
+          -18.080970764160156
+        ],
+        "GOING": [
+          0,
+          255000000,
+          -678.67236328125,
+          7.4247002601623535,
+          -23.27728271484375
+        ]
+      },
+      "hinges": 32,
+      "seats": 3,
+      "low": 0.5092077255249023,
+      "moving": 0.09019666165113449,
+      "name": "SRC 90 1980s",
+      "high": 0.6863832473754883,
+      "broken": 0,
+      "roots": 38,
+      "loose": 0,
+      "motors": 5
+    }
+  },
+  "stock-081": {
+    "before": {
+      "spin": 4.730218887329102,
+      "worst": 58.61751362681389,
+      "wheels": 3,
+      "anchored": 0,
+      "welds": 1880,
+      "mass": 1175176.7151523344,
+      "scripts": 218,
+      "collision": 717,
+      "parts": 1852,
+      "errors": {
+        "CL is not a valid member of UnionOperation \"Workspace.SRC 90 Christmas Lights.GWoC 90.ex. GW 90.AnimatedBell Kit (Manual).Bell.Clanger.Union\"": 1
+      },
+      "create": 40.93229999853065,
+      "over32": 3,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          18,
+          255000000,
+          -689.180419921875,
+          11.68021011352539,
+          -43.20695877075195
+        ],
+        "GOING": [
+          0,
+          255000000,
+          -674.00439453125,
+          7.425924301147461,
+          -48.4728889465332
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.5211842060089111,
+      "moving": 0.1275075525045395,
+      "name": "SRC 90 Christmas Lights",
+      "high": 0.6848530769348145,
+      "broken": 0,
+      "roots": 38,
+      "loose": 0,
+      "motors": 5
+    },
+    "name": "SRC 90 Christmas Lights",
+    "after": {
+      "spin": 0,
+      "worst": 150.075763463974,
+      "wheels": 3,
+      "anchored": 0,
+      "welds": 1824,
+      "mass": 1175179.0901530497,
+      "scripts": 3,
+      "collision": 585,
+      "parts": 1852,
+      "create": 588.217499996972,
+      "over32": 7,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          18,
+          255000000,
+          -689.0986328125,
+          11.679668426513672,
+          -43.1776237487793
+        ],
+        "GOING": [
+          0,
+          255000000,
+          -673.9185180664062,
+          7.426566123962402,
+          -48.43270492553711
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.5237090587615967,
+      "moving": 0,
+      "name": "SRC 90 Christmas Lights",
+      "high": 0.6868948936462402,
+      "broken": 0,
+      "roots": 38,
+      "loose": 0,
+      "motors": 5
+    }
+  },
+  "stock-082": {
+    "before": {
+      "spin": 3.5583877563476562,
+      "worst": 101.91987454891205,
+      "wheels": 3,
+      "anchored": 0,
+      "welds": 1938,
+      "mass": 1419882.2903012633,
+      "scripts": 26,
+      "collision": 926,
+      "parts": 1918,
+      "errors": {
+        "Workspace.SRC 90 Egg.Foam Lord 90.Locomotive.GUI Drive.GOING.Script:2: attempt to index nil with 'Destroy'": 6,
+        "CL is not a valid member of UnionOperation \"Workspace.SRC 90 Egg.Foam Lord 90.Locomotive.AnimatedBell Kit (Manual).Bell.Clanger.Union\"": 1
+      },
+      "create": 36.54719999758527,
+      "over32": 4,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          25,
+          255000000,
+          -693.9091186523438,
+          11.687840461730957,
+          -18.02963638305664
+        ],
+        "GOING": [
+          0,
+          255000000,
+          -678.72509765625,
+          7.4233784675598145,
+          -23.264633178710938
+        ]
+      },
+      "hinges": 32,
+      "seats": 3,
+      "low": 0.5007212162017822,
+      "moving": 0.058267831802368164,
+      "name": "SRC 90 Egg",
+      "high": 0.6873171329498291,
+      "broken": 0,
+      "roots": 38,
+      "loose": 0,
+      "motors": 5
+    },
+    "name": "SRC 90 Egg",
+    "after": {
+      "spin": 1.3583201169967651,
+      "worst": 54.0199801325798,
+      "wheels": 3,
+      "anchored": 0,
+      "welds": 1886,
+      "mass": 1419882.2922543883,
+      "scripts": 5,
+      "collision": 440,
+      "parts": 1918,
+      "create": 555.3843999987294,
+      "over32": 2,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          25,
+          255000000,
+          -693.83447265625,
+          11.682541847229004,
+          -18.080280303955078
+        ],
+        "GOING": [
+          0,
+          255000000,
+          -678.63427734375,
+          7.425220489501953,
+          -23.273834228515625
+        ]
+      },
+      "hinges": 32,
+      "seats": 3,
+      "low": 0.5172441005706787,
+      "moving": 0.03722940385341644,
+      "name": "SRC 90 Egg",
+      "high": 0.6889774799346924,
+      "broken": 0,
+      "roots": 38,
+      "loose": 0,
+      "motors": 5
+    }
+  },
+  "stock-083": {
+    "before": {
+      "spin": 9.434603691101074,
+      "worst": 60.64581125974655,
+      "wheels": 3,
+      "anchored": 0,
+      "welds": 1969,
+      "mass": 1295545.3724812865,
+      "scripts": 26,
+      "collision": 910,
+      "parts": 1880,
+      "errors": {
+        "CL is not a valid member of UnionOperation \"Workspace.SRC 90 Present Day.Model.Locomotive.AnimatedBell Kit (Manual).Bell.Clanger.Union\"": 1
+      },
+      "create": 38.32390000025043,
+      "over32": 3,
+      "axles": 0,
+      "drives": {
+        "GOING": [
+          0,
+          255000000,
+          -674.9688110351562,
+          7.424742698669434,
+          -23.181324005126953
+        ],
+        "Drive": [
+          18,
+          255000000,
+          -690.1701049804688,
+          11.683345794677734,
+          -17.99265480041504
+        ]
+      },
+      "hinges": 32,
+      "seats": 3,
+      "low": 0.51072096824646,
+      "moving": 0.2582995295524597,
+      "name": "SRC 90 Present Day",
+      "high": 0.6882195472717285,
+      "broken": 0,
+      "roots": 38,
+      "loose": 0,
+      "motors": 5
+    },
+    "name": "SRC 90 Present Day",
+    "after": {
+      "spin": 0,
+      "worst": 296.360045671463,
+      "wheels": 3,
+      "anchored": 0,
+      "welds": 1916,
+      "mass": 1295545.3119344115,
+      "scripts": 3,
+      "collision": 424,
+      "parts": 1880,
+      "create": 555.3156999994826,
+      "over32": 3,
+      "axles": 0,
+      "drives": {
+        "GOING": [
+          0,
+          255000000,
+          -674.864990234375,
+          7.426753997802734,
+          -23.185199737548828
+        ],
+        "Drive": [
+          18,
+          255000000,
+          -690.0650024414062,
+          11.68264102935791,
+          -17.990562438964844
+        ]
+      },
+      "hinges": 32,
+      "seats": 3,
+      "low": 0.5184357166290283,
+      "moving": 0,
+      "name": "SRC 90 Present Day",
+      "high": 0.6894924640655518,
+      "broken": 0,
+      "roots": 38,
+      "loose": 0,
+      "motors": 5
+    }
+  },
+  "stock-084": {
+    "before": {
+      "spin": 2.201784133911133,
+      "worst": 53.07499319314957,
+      "wheels": 3,
+      "anchored": 0,
+      "welds": 1489,
+      "mass": 1175170.5276523344,
+      "scripts": 28,
+      "collision": 527,
+      "parts": 1461,
+      "errors": {
+        "CL is not a valid member of UnionOperation \"Workspace.SRC 90 Snow.GWoC 90.ex. GW 90.AnimatedBell Kit (Manual).Bell.Clanger.Union\"": 1
+      },
+      "create": 34.08069999932195,
+      "over32": 3,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          18,
+          255000000,
+          -689.1483154296875,
+          11.682928085327148,
+          -43.18092346191406
+        ],
+        "GOING": [
+          0,
+          255000000,
+          -673.9542846679688,
+          7.425008773803711,
+          -48.3917121887207
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.5134637355804443,
+      "moving": 0.06311417371034622,
+      "name": "SRC 90 Snow",
+      "high": 0.6869032382965088,
+      "broken": 0,
+      "roots": 38,
+      "loose": 0,
+      "motors": 5
+    },
+    "name": "SRC 90 Snow",
+    "after": {
+      "spin": 2.2789196968078613,
+      "worst": 50.98755657672882,
+      "wheels": 3,
+      "anchored": 0,
+      "welds": 1433,
+      "mass": 1175170.4964030497,
+      "scripts": 3,
+      "collision": 395,
+      "parts": 1461,
+      "create": 505.14920000205166,
+      "over32": 2,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          18,
+          255000000,
+          -689.1066284179688,
+          11.690643310546875,
+          -43.318603515625
+        ],
+        "GOING": [
+          0,
+          255000000,
+          -673.9015502929688,
+          7.4304046630859375,
+          -48.49520492553711
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.5163142681121826,
+      "moving": 0.06835231930017471,
+      "name": "SRC 90 Snow",
+      "high": 0.6880393028259277,
+      "broken": 0,
+      "roots": 38,
+      "loose": 0,
+      "motors": 5
+    }
+  },
+  "stock-085": {
+    "before": {
+      "spin": 0,
+      "worst": 39.10534083843231,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1252,
+      "mass": 718075.9494746178,
+      "scripts": 24,
+      "collision": 132,
+      "parts": 1211,
+      "errors": {
+        "Workspace.SRC 911.ex. GTW E12.GUI Drive.GOING.Script:2: attempt to index nil with 'Destroy'": 4
+      },
+      "create": 25.570599998900434,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          70,
+          200000000,
+          -701.623779296875,
+          11.558713912963867,
+          -18.961271286010742
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -699.168212890625,
+          5.188379287719727,
+          -23.348140716552734
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.6098871231079102,
+      "moving": 0,
+      "name": "SRC 911",
+      "high": 0.8569047451019287,
+      "broken": 2,
+      "roots": 27,
+      "loose": 0,
+      "motors": 3
+    },
+    "name": "SRC 911",
+    "after": {
+      "spin": 0,
+      "worst": 26.955261826515198,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1202,
+      "mass": 718075.9494746178,
+      "scripts": 4,
+      "collision": 124,
+      "parts": 1211,
+      "create": 469.6308000020508,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          70,
+          200000000,
+          -701.5825805664062,
+          11.556997299194336,
+          -18.961442947387695
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -699.1268310546875,
+          5.186126708984375,
+          -23.34743881225586
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.6128940582275391,
+      "moving": 0,
+      "name": "SRC 911",
+      "high": 0.8580713272094727,
+      "broken": 2,
+      "roots": 27,
+      "loose": 0,
+      "motors": 3
+    }
+  },
+  "stock-086": {
+    "before": {
+      "spin": 0,
+      "worst": 37.074703723192215,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1280,
+      "mass": 688748.4195511788,
+      "scripts": 24,
+      "collision": 153,
+      "parts": 1235,
+      "errors": {
+        "Flag is not a valid member of Model \"Workspace.SRC Egg 89.ex. GTW E12.Model\"": 2
+      },
+      "create": 29.28500000052736,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          70,
+          200000000,
+          -682.9161376953125,
+          11.54872989654541,
+          -18.086048126220703
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -680.4676513671875,
+          5.187932968139648,
+          -23.337697982788086
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.6088874340057373,
+      "moving": 0,
+      "name": "SRC Egg 89",
+      "high": 0.8465197086334229,
+      "broken": 2,
+      "roots": 28,
+      "loose": 0,
+      "motors": 3
+    },
+    "name": "SRC Egg 89",
+    "after": {
+      "spin": 0,
+      "worst": 26.401203125715256,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1210,
+      "mass": 688748.4508011788,
+      "scripts": 4,
+      "collision": 153,
+      "parts": 1215,
+      "create": 470.1386000015191,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          70,
+          200000000,
+          -682.8397827148438,
+          11.547477722167969,
+          -18.09433937072754
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -680.3888549804688,
+          5.186126232147217,
+          -23.34419059753418
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.6134757995605469,
+      "moving": 0,
+      "name": "SRC Egg 89",
+      "high": 0.8473808765411377,
+      "broken": 2,
+      "roots": 28,
+      "loose": 0,
+      "motors": 3
+    }
+  },
+  "stock-087": {
+    "before": {
+      "spin": 4.496143341064453,
+      "worst": 52.4943508207798,
+      "wheels": 3,
+      "anchored": 0,
+      "welds": 1910,
+      "mass": 1362318.0930356383,
+      "scripts": 26,
+      "collision": 915,
+      "parts": 1889,
+      "errors": {
+        "CL is not a valid member of UnionOperation \"Workspace.SRC GW 90.Model.Locomotive.AnimatedBell Kit (Manual).Bell.Clanger.Union\"": 1,
+        "Workspace.SRC GW 90.Model.Locomotive.GUI Drive.GOING.Script:2: attempt to index nil with 'Destroy'": 6
+      },
+      "create": 34.91719999874476,
+      "over32": 3,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          25,
+          255000000,
+          -678.707763671875,
+          11.681891441345215,
+          -18.054889678955078
+        ],
+        "GOING": [
+          0,
+          255000000,
+          -663.507568359375,
+          7.426252365112305,
+          -23.251083374023438
+        ]
+      },
+      "hinges": 32,
+      "seats": 3,
+      "low": 0.519538164138794,
+      "moving": 0.1239289939403534,
+      "name": "SRC GW 90",
+      "high": 0.6881418228149414,
+      "broken": 0,
+      "roots": 38,
+      "loose": 0,
+      "motors": 5
+    },
+    "name": "SRC GW 90",
+    "after": {
+      "spin": 4.0955729484558105,
+      "worst": 48.000846058130264,
+      "wheels": 3,
+      "anchored": 0,
+      "welds": 1857,
+      "mass": 1362318.0949887633,
+      "scripts": 5,
+      "collision": 429,
+      "parts": 1889,
+      "create": 556.8430999992415,
+      "over32": 2,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          25,
+          255000000,
+          -678.5469360351562,
+          11.67768383026123,
+          -18.016115188598633
+        ],
+        "GOING": [
+          0,
+          255000000,
+          -663.34375,
+          7.426210403442383,
+          -23.206872940063477
+        ]
+      },
+      "hinges": 32,
+      "seats": 3,
+      "low": 0.5248677730560303,
+      "moving": 0.11068282276391983,
+      "name": "SRC GW 90",
+      "high": 0.6889684200286865,
+      "broken": 0,
+      "roots": 38,
+      "loose": 0,
+      "motors": 5
+    }
+  },
+  "stock-088": {
+    "before": {
+      "spin": 0,
+      "worst": 51.834121346473694,
+      "wheels": 3,
+      "anchored": 0,
+      "welds": 1480,
+      "mass": 1183301.6214023344,
+      "scripts": 28,
+      "collision": 531,
+      "parts": 1452,
+      "errors": {
+        "CL is not a valid member of UnionOperation \"Workspace.SRC GW 90 2013.GWoC 90 w/ regen.GWoC 90 w/ delete.GWoC 90.ex. GW 90.AnimatedBell Kit (Manual).Bell.Clanger.Union\"": 1,
+        "Workspace.SRC GW 90 2013.GWoC 90 w/ regen.GWoC 90 w/ delete.GWoC 90.ex. GW 90.GUI Drive.GOING.Script:2: attempt to index nil with 'Destroy'": 6
+      },
+      "create": 33.20800000074087,
+      "over32": 2,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          18,
+          255000000,
+          -693.9349365234375,
+          11.676536560058594,
+          -18.122310638427734
+        ],
+        "GOING": [
+          0,
+          255000000,
+          -678.7238159179688,
+          7.423007965087891,
+          -23.28812026977539
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.5166082382202148,
+      "moving": 0,
+      "name": "SRC GW 90 2013",
+      "high": 0.6869981288909912,
+      "broken": 0,
+      "roots": 38,
+      "loose": 0,
+      "motors": 5
+    },
+    "name": "SRC GW 90 2013",
+    "after": {
+      "spin": 6.367903232574463,
+      "worst": 46.87173664569855,
+      "wheels": 3,
+      "anchored": 0,
+      "welds": 1424,
+      "mass": 1183301.6214030497,
+      "scripts": 3,
+      "collision": 399,
+      "parts": 1452,
+      "create": 504.2183000005025,
+      "over32": 1,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          18,
+          255000000,
+          -693.89599609375,
+          11.703483581542969,
+          -18.125146865844727
+        ],
+        "GOING": [
+          0,
+          255000000,
+          -678.68994140625,
+          7.4280290603637695,
+          -23.287649154663086
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.4920341968536377,
+      "moving": 0.18651370704174042,
+      "name": "SRC GW 90 2013",
+      "high": 0.686082124710083,
+      "broken": 0,
+      "roots": 38,
+      "loose": 0,
+      "motors": 5
+    }
+  },
+  "stock-090": {
+    "before": {
+      "spin": 0.025302689522504807,
+      "worst": 41.09065234661102,
+      "wheels": 53,
+      "anchored": 0,
+      "welds": 1482,
+      "mass": 354564.37145996094,
+      "scripts": 40,
+      "collision": 854,
+      "parts": 1478,
+      "create": 32.313799998519244,
+      "over32": 1,
+      "axles": 16,
+      "drives": [],
+      "hinges": 41,
+      "seats": 15,
+      "low": 0.5797204971313477,
+      "moving": 3.736172914505005,
+      "name": "Santa Fe Coaches",
+      "high": 3.389275312423706,
+      "broken": 8,
+      "roots": 32,
+      "loose": 0,
+      "motors": 0
+    },
+    "name": "Santa Fe Coaches",
+    "after": {
+      "spin": 0.045062389224767685,
+      "worst": 27.952343225479126,
+      "wheels": 53,
+      "anchored": 0,
+      "welds": 1449,
+      "mass": 354564.38122558594,
+      "scripts": 8,
+      "collision": 854,
+      "parts": 1478,
+      "create": 486.7216999991797,
+      "over32": 0,
+      "axles": 16,
+      "drives": [],
+      "hinges": 41,
+      "seats": 15,
+      "low": 0.5712378621101379,
+      "moving": 0.9639637470245361,
+      "name": "Santa Fe Coaches",
+      "high": 3.393604278564453,
+      "broken": 8,
+      "roots": 32,
+      "loose": 0,
+      "motors": 0
+    }
+  },
+  "stock-091": {
+    "before": {
+      "spin": 0.13578875362873077,
+      "worst": 36.08344867825508,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1048,
+      "mass": 967694.2790644616,
+      "scripts": 20,
+      "collision": 99,
+      "parts": 1015,
+      "create": 23.77139999953215,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          100,
+          200000000,
+          -685.7571411132812,
+          11.555810928344727,
+          -43.96638870239258
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -683.3014526367188,
+          5.192398548126221,
+          -48.36299133300781
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.5991475582122803,
+      "moving": 0.18062008917331696,
+      "name": "SilverStar",
+      "high": 0.847792387008667,
+      "broken": 2,
+      "roots": 27,
+      "loose": 0,
+      "motors": 3
+    },
+    "name": "SilverStar",
+    "after": {
+      "spin": 0,
+      "worst": 34.09659489989281,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1004,
+      "mass": 967694.0290644616,
+      "scripts": 4,
+      "collision": 99,
+      "parts": 1015,
+      "create": 453.20510000237846,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          100,
+          200000000,
+          -685.7174072265625,
+          11.557485580444336,
+          -43.973899841308594
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -683.2620239257812,
+          5.1904425621032715,
+          -48.365413665771484
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.5979738235473633,
+      "moving": 0,
+      "name": "SilverStar",
+      "high": 0.8502488136291504,
+      "broken": 2,
+      "roots": 27,
+      "loose": 0,
+      "motors": 3
+    }
+  },
+  "stock-092": {
+    "before": {
+      "spin": 1.3457540273666382,
+      "worst": 135.47857105731964,
+      "wheels": 3,
+      "anchored": 0,
+      "welds": 2143,
+      "mass": 1456338.3215512633,
+      "scripts": 26,
+      "collision": 1151,
+      "parts": 2123,
+      "errors": {
+        "Workspace.Slopeback 90.Locomotive.GUI Drive.GOING.Script:2: attempt to index nil with 'Destroy'": 6,
+        "CL is not a valid member of UnionOperation \"Workspace.Slopeback 90.Locomotive.AnimatedBell Kit (Manual).Bell.Clanger.Union\"": 1
+      },
+      "create": 103.10949999984587,
+      "over32": 12,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          19.5,
+          255000000,
+          -695.4396362304688,
+          11.683990478515625,
+          -43.122962951660156
+        ],
+        "GOING": [
+          0,
+          255000000,
+          -680.2467041015625,
+          7.422875881195068,
+          -48.33515930175781
+        ]
+      },
+      "hinges": 32,
+      "seats": 3,
+      "low": 0.5063207149505615,
+      "moving": 0.03536073490977287,
+      "name": "Slopeback 90",
+      "high": 0.6442649364471436,
+      "broken": 0,
+      "roots": 38,
+      "loose": 0,
+      "motors": 5
+    },
+    "name": "Slopeback 90",
+    "after": {
+      "spin": 1.613075852394104,
+      "worst": 40.04155844449997,
+      "wheels": 3,
+      "anchored": 0,
+      "welds": 2091,
+      "mass": 1456339.6985043883,
+      "scripts": 5,
+      "collision": 665,
+      "parts": 2123,
+      "create": 589.7011999986717,
+      "over32": 1,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          19.5,
+          255000000,
+          -694.8299560546875,
+          11.698681831359863,
+          -43.14936447143555
+        ],
+        "GOING": [
+          0,
+          255000000,
+          -679.6342163085938,
+          7.430106163024902,
+          -48.347198486328125
+        ]
+      },
+      "hinges": 32,
+      "seats": 3,
+      "low": 0.5026125907897949,
+      "moving": 0.037771742790937424,
+      "name": "Slopeback 90",
+      "high": 0.6434752941131592,
+      "broken": 0,
+      "roots": 38,
+      "loose": 0,
+      "motors": 5
+    }
+  },
+  "stock-093": {
+    "before": {
+      "spin": 0,
+      "worst": 22.02277071774006,
+      "wheels": 4,
+      "anchored": 0,
+      "welds": 372,
+      "mass": 289570.13671875,
+      "scripts": 12,
+      "collision": 92,
+      "parts": 367,
+      "errors": {
+        "Workspace.Strasburg Mavis.Body.GUI Drive.GOING.Script:2: attempt to index nil with 'Destroy'": 2
+      },
+      "create": 11.451700000179699,
+      "over32": 0,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          40,
+          1500000026624,
+          -708.2882080078125,
+          12.443197250366211,
+          -18.612184524536133
+        ],
+        "GOING": [
+          0,
+          1500000026624,
+          -704.4616088867188,
+          14.658844947814941,
+          -23.20554542541504
+        ]
+      },
+      "hinges": 6,
+      "seats": 4,
+      "low": 0.7074501514434814,
+      "moving": 0,
+      "name": "Strasburg Mavis",
+      "high": 0.7240259647369385,
+      "broken": 0,
+      "roots": 7,
+      "loose": 0,
+      "motors": 4
+    },
+    "name": "Strasburg Mavis",
+    "after": {
+      "spin": 0,
+      "worst": 33.68894383311272,
+      "wheels": 4,
+      "anchored": 0,
+      "welds": 362,
+      "mass": 289570.16796875,
+      "scripts": 1,
+      "collision": 92,
+      "parts": 367,
+      "create": 34.573299999465235,
+      "over32": 2,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          40,
+          1500000026624,
+          -708.3179931640625,
+          12.446191787719727,
+          -18.61402130126953
+        ],
+        "GOING": [
+          0,
+          1500000026624,
+          -704.4884033203125,
+          14.660944938659668,
+          -23.205324172973633
+        ]
+      },
+      "hinges": 6,
+      "seats": 4,
+      "low": 0.7122323513031006,
+      "moving": 0,
+      "name": "Strasburg Mavis",
+      "high": 0.7260036468505859,
+      "broken": 0,
+      "roots": 7,
+      "loose": 0,
+      "motors": 4
+    }
+  },
+  "stock-094": {
+    "before": {
+      "spin": 0,
+      "worst": 25.06437338888645,
+      "wheels": 2,
+      "anchored": 0,
+      "welds": 356,
+      "mass": 471523.8705205023,
+      "scripts": 29,
+      "collision": 59,
+      "parts": 332,
+      "create": 13.994700002513127,
+      "over32": 0,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          10,
+          40000000,
+          -725.0115966796875,
+          9.096056938171387,
+          -19.666189193725586
+        ],
+        "GOING": [
+          0,
+          40000000,
+          -722.7762451171875,
+          12.454885482788086,
+          -23.20307731628418
+        ]
+      },
+      "hinges": 40,
+      "seats": 5,
+      "low": 0.9218349456787109,
+      "moving": 0,
+      "name": "Strasburg Thomas",
+      "high": 0.9293472766876221,
+      "broken": 0,
+      "roots": 32,
+      "loose": 0,
+      "motors": 3
+    },
+    "name": "Strasburg Thomas",
+    "after": {
+      "spin": 0,
+      "worst": 37.006475031375885,
+      "wheels": 2,
+      "anchored": 0,
+      "welds": 314,
+      "mass": 471523.8690556586,
+      "scripts": 11,
+      "collision": 59,
+      "parts": 332,
+      "create": 34.142799999244744,
+      "over32": 1,
+      "axles": 0,
+      "drives": {
+        "Drive": [
+          10,
+          40000000,
+          -725.010986328125,
+          9.095924377441406,
+          -19.66680145263672
+        ],
+        "GOING": [
+          0,
+          40000000,
+          -722.775390625,
+          12.454797744750977,
+          -23.2034912109375
+        ]
+      },
+      "hinges": 40,
+      "seats": 5,
+      "low": 0.9217627048492432,
+      "moving": 0,
+      "name": "Strasburg Thomas",
+      "high": 0.9293687343597412,
+      "broken": 0,
+      "roots": 32,
+      "loose": 0,
+      "motors": 3
+    }
+  },
+  "stock-096": {
+    "before": {
+      "spin": 0,
+      "worst": 35.991646349430084,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1045,
+      "mass": 504817.68877995014,
+      "scripts": 30,
+      "collision": 193,
+      "parts": 954,
+      "errors": {
+        "Whistle2 is not a valid member of Model \"Workspace.The bite of 475.ex. N&W M Class.GUI Drive\"": 1,
+        "Workspace.The bite of 475.ex. N&W M Class.GUI Drive.Drive.Script:65: attempt to index nil with 'PlayerGui'": 8
+      },
+      "create": 24.379400001635076,
+      "over32": 2,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -703.441162109375,
+          4.815400123596191,
+          -47.970096588134766
+        ],
+        "Drive": [
+          28.5,
+          300000000,
+          -704.7271118164062,
+          11.491283416748047,
+          -43.34748840332031
+        ]
+      },
+      "hinges": 47,
+      "seats": 7,
+      "low": 0.613025426864624,
+      "moving": 0,
+      "name": "The bite of 475",
+      "high": 0.6280767917633057,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    },
+    "name": "The bite of 475",
+    "after": {
+      "spin": 0,
+      "worst": 25.961728766560555,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 989,
+      "mass": 504817.68475162983,
+      "scripts": 5,
+      "collision": 193,
+      "parts": 954,
+      "create": 452.3728999993182,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "GOING": [
+          0,
+          300000000,
+          -703.465087890625,
+          4.8138933181762695,
+          -47.96957015991211
+        ],
+        "Drive": [
+          28.5,
+          300000000,
+          -704.7525024414062,
+          11.489120483398438,
+          -43.34642028808594
+        ]
+      },
+      "hinges": 47,
+      "seats": 7,
+      "low": 0.6149067878723145,
+      "moving": 0,
+      "name": "The bite of 475",
+      "high": 0.6275534629821777,
+      "broken": 8,
+      "roots": 37,
+      "loose": 0,
+      "motors": 4
+    }
+  },
+  "stock-097": {
+    "before": {
+      "spin": 0,
+      "worst": 40.947314351797104,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1398,
+      "mass": 671712.4182246178,
+      "scripts": 24,
+      "collision": 209,
+      "parts": 1356,
+      "errors": {
+        "Workspace.USATC  89.ex. GTW E12.GUI Drive.GOING.Script:2: attempt to index nil with 'Destroy'": 4
+      },
+      "create": 26.15440000226954,
+      "over32": 5,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          70,
+          200000000,
+          -701.6248779296875,
+          11.56639575958252,
+          -18.282194137573242
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -699.168212890625,
+          5.18860387802124,
+          -23.254932403564453
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.6098518371582031,
+      "moving": 0,
+      "name": "USATC  89",
+      "high": 0.8632457256317139,
+      "broken": 2,
+      "roots": 27,
+      "loose": 0,
+      "motors": 3
+    },
+    "name": "USATC  89",
+    "after": {
+      "spin": 0,
+      "worst": 30.970055609941483,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1346,
+      "mass": 671712.4182246178,
+      "scripts": 4,
+      "collision": 201,
+      "parts": 1356,
+      "create": 487.4535000017204,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          70,
+          200000000,
+          -701.5868530273438,
+          11.560734748840332,
+          -18.27619171142578
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -699.1301879882812,
+          5.185246467590332,
+          -23.251888275146484
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.6129891872406006,
+      "moving": 0,
+      "name": "USATC  89",
+      "high": 0.8618550300598145,
+      "broken": 2,
+      "roots": 27,
+      "loose": 0,
+      "motors": 3
+    }
+  },
+  "stock-098": {
+    "before": {
+      "spin": 0.25998830795288086,
+      "worst": 52.88280546665192,
+      "wheels": 28,
+      "anchored": 0,
+      "welds": 1584,
+      "mass": 313303.51025390625,
+      "scripts": 55,
+      "collision": 1159,
+      "parts": 1570,
+      "create": 33.64229999715462,
+      "over32": 1,
+      "axles": 38,
+      "drives": [],
+      "hinges": 10,
+      "seats": 4,
+      "low": 0.11247920989990234,
+      "moving": 2.071942090988159,
+      "name": "Vintage Freight",
+      "high": 0.8158259391784668,
+      "broken": 0,
+      "roots": 29,
+      "loose": 0,
+      "motors": 0
+    },
+    "name": "Vintage Freight",
+    "after": {
+      "spin": 0.46266210079193115,
+      "worst": 29.993519186973572,
+      "wheels": 28,
+      "anchored": 0,
+      "welds": 1553,
+      "mass": 313303.55505371094,
+      "scripts": 0,
+      "collision": 1159,
+      "parts": 1570,
+      "create": 487.090899998293,
+      "over32": 0,
+      "axles": 38,
+      "drives": [],
+      "hinges": 10,
+      "seats": 4,
+      "low": 0.1355578899383545,
+      "moving": 4.250885486602783,
+      "name": "Vintage Freight",
+      "high": 0.8147222995758057,
+      "broken": 0,
+      "roots": 29,
+      "loose": 0,
+      "motors": 0
+    }
+  },
+  "stock-099": {
+    "before": {
+      "spin": 0,
+      "worst": 34.05105695128441,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1229,
+      "mass": 688146.3748734444,
+      "scripts": 24,
+      "collision": 198,
+      "parts": 1184,
+      "errors": {
+        "Workspace.Yellow V1 89.ex. GTW E12.GUI Drive.GOING.Script:2: attempt to index nil with 'Destroy'": 13,
+        "Flag is not a valid member of Model \"Workspace.Yellow V1 89.ex. GTW E12.Model\"": 2
+      },
+      "create": 27.890199999092147,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          70,
+          200000000,
+          -682.9155883789062,
+          11.549403190612793,
+          -18.08191680908203
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -680.4672241210938,
+          5.185539245605469,
+          -23.329944610595703
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.6089000701904297,
+      "moving": 0,
+      "name": "Yellow V1 89",
+      "high": 0.8552982807159424,
+      "broken": 2,
+      "roots": 28,
+      "loose": 0,
+      "motors": 3
+    },
+    "name": "Yellow V1 89",
+    "after": {
+      "spin": 0,
+      "worst": 25.074150413274765,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1159,
+      "mass": 688146.4998734444,
+      "scripts": 4,
+      "collision": 197,
+      "parts": 1164,
+      "create": 486.2831000027654,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          70,
+          200000000,
+          -682.8475341796875,
+          11.548957824707031,
+          -18.091222763061523
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -680.3974609375,
+          5.184803485870361,
+          -23.338090896606445
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.6125438213348389,
+      "moving": 0,
+      "name": "Yellow V1 89",
+      "high": 0.857452392578125,
+      "broken": 2,
+      "roots": 28,
+      "loose": 0,
+      "motors": 3
+    }
+  },
+  "stock-100": {
+    "before": {
+      "spin": 0,
+      "worst": 41.11840948462486,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1177,
+      "mass": 687773.1561234444,
+      "scripts": 24,
+      "collision": 140,
+      "parts": 1132,
+      "errors": {
+        "Flag is not a valid member of Model \"Workspace.Yellow V2 89.ex. GTW E12.Model\"": 2,
+        "Workspace.Yellow V2 89.ex. GTW E12.GUI Drive.GOING.Script:2: attempt to index nil with 'Destroy'": 13
+      },
+      "create": 27.061599997978192,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          70,
+          200000000,
+          -682.9153442382812,
+          11.550223350524902,
+          -18.082120895385742
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -680.46728515625,
+          5.186115741729736,
+          -23.329999923706055
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.6088526248931885,
+      "moving": 0,
+      "name": "Yellow V2 89",
+      "high": 0.8554592132568359,
+      "broken": 2,
+      "roots": 28,
+      "loose": 0,
+      "motors": 3
+    },
+    "name": "Yellow V2 89",
+    "after": {
+      "spin": 0,
+      "worst": 24.974700063467026,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1107,
+      "mass": 687773.1248734444,
+      "scripts": 4,
+      "collision": 139,
+      "parts": 1112,
+      "create": 454.2401999970025,
+      "over32": 0,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          70,
+          200000000,
+          -682.8474731445312,
+          11.548956871032715,
+          -18.09125518798828
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -680.3973999023438,
+          5.184797763824463,
+          -23.338115692138672
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.6129112243652344,
+      "moving": 0,
+      "name": "Yellow V2 89",
+      "high": 0.8574502468109131,
+      "broken": 2,
+      "roots": 28,
+      "loose": 0,
+      "motors": 3
+    }
+  },
+  "stock-101": {
+    "before": {
+      "spin": 0,
+      "worst": 39.02897611260414,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1237,
+      "mass": 688131.2498734444,
+      "scripts": 24,
+      "collision": 196,
+      "parts": 1192,
+      "errors": {
+        "Flag is not a valid member of Model \"Workspace.Yellow V3 89.ex. GTW E12.Model\"": 2
+      },
+      "create": 25.07300000070245,
+      "over32": 1,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          70,
+          200000000,
+          -682.91552734375,
+          11.549388885498047,
+          -18.0819091796875
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -680.4671630859375,
+          5.185527324676514,
+          -23.32993507385254
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.6089169979095459,
+      "moving": 0,
+      "name": "Yellow V3 89",
+      "high": 0.8553011417388916,
+      "broken": 2,
+      "roots": 28,
+      "loose": 0,
+      "motors": 3
+    },
+    "name": "Yellow V3 89",
+    "after": {
+      "spin": 0,
+      "worst": 41.9037789106369,
+      "wheels": 6,
+      "anchored": 0,
+      "welds": 1167,
+      "mass": 688131.2811234444,
+      "scripts": 4,
+      "collision": 195,
+      "parts": 1172,
+      "create": 599.34290000092,
+      "over32": 6,
+      "axles": 12,
+      "drives": {
+        "Drive": [
+          70,
+          200000000,
+          -682.8475341796875,
+          11.5489501953125,
+          -18.09122657775879
+        ],
+        "GOING": [
+          0,
+          200000000,
+          -680.3974609375,
+          5.184794902801514,
+          -23.33808708190918
+        ]
+      },
+      "hinges": 32,
+      "seats": 4,
+      "low": 0.6125342845916748,
+      "moving": 0,
+      "name": "Yellow V3 89",
+      "high": 0.8574516773223877,
+      "broken": 2,
+      "roots": 28,
+      "loose": 0,
+      "motors": 3
+    }
+  }
+}

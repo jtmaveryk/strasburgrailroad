@@ -1,0 +1,129 @@
+{
+  "teamCreateVersion": 6314,
+  "published": false,
+  "studio": "Play Solo and detached Studio Edit clones",
+  "alignment": {
+    "legacyEngines": 65,
+    "pairs": 704,
+    "errors": [],
+    "peak": 0.0667726919054985,
+    "legacyPairs": 720,
+    "engines": 64,
+    "legacyPeak": 0.06671144813299179,
+    "stock-017": 0.0002526066964492202,
+    "byFamily": {
+      "Tank": 0.0003118912281934172,
+      "Atlantic": 0.0003072726249229163,
+      "E-10-a": 0.0667726919054985,
+      "A5s": 0.0006393262301571667,
+      "A4b": 0.0006769544561393559,
+      "O-9-a": 0.0012310566380620003,
+      "J": 0.038918472826480865,
+      "M": 0.0006735562346875668,
+      "Decapod": 0.0006125774816609919,
+      "K4s": 0.0035538743250072002,
+      "D16sb": 0.0018057384295389056
+    },
+    "stock-094": 0.0002441573888063431
+  },
+  "movement": {
+    "ok": 70,
+    "noRotation": [],
+    "errors": []
+  },
+  "assembly": {
+    "ok": 84,
+    "engines": 70,
+    "cars": 65,
+    "errors": [],
+    "remaining": 0,
+    "loose": 0,
+    "crew": 60
+  },
+  "legacyClient": {
+    "description": "95 render frames per run. Raw is the uncorrected joint distance including lateral bearing travel. Peak measures the rendered gap, excluding permitted travel for cylindrical bearings. Bad counts rendered gaps over 0.1 studs. Hidden and n count original and replacement visual parts.",
+    "serverOwned": {
+      "stock-094": {
+        "raw": 0.5453056693077087,
+        "bad": 0,
+        "count": 950,
+        "hidden": 29,
+        "per": {
+          "Driving Wheel w/ Eccentric Wheels>Side Rod": 0.00018694023310672492,
+          "Driving Wheels>Side Rod": 0.0002447178412694484,
+          "Cylinder Piston>Piston Rod": 0.00012266490375623107,
+          "Driving Wheels>Piston Rod": 0.00018442443979438394
+        },
+        "peak": 0.0002447178412694484,
+        "n": 29
+      },
+      "stock-017": {
+        "raw": 0.011117598973214626,
+        "bad": 0,
+        "count": 570,
+        "hidden": 17,
+        "per": {
+          "Rod>Driving Wheels": 0.0002579666906967759
+        },
+        "peak": 0.0002579666906967759,
+        "n": 17
+      },
+      "stock-073": {
+        "raw": 0.03772851824760437,
+        "bad": 0,
+        "count": 950,
+        "hidden": 36,
+        "per": {
+          "Wheel>Rod": 0.002192000625655055,
+          "Rod>Crosshead": 0.00018321920651942492
+        },
+        "peak": 0.002192000625655055,
+        "n": 36
+      },
+      "stock-077": {
+        "raw": 0.09995387494564056,
+        "bad": 0,
+        "count": 950,
+        "hidden": 28,
+        "per": {
+          "Wheel>main pain": 0.066536083817482,
+          "Crossheadineddy>pisston rood": 0.00012231686559971422,
+          "pisston rood>main pain": 0.00018315513443667442
+        },
+        "peak": 0.066536083817482,
+        "n": 28
+      },
+      "stock-041": {
+        "raw": 0.06097306311130524,
+        "bad": 0,
+        "count": 1330,
+        "hidden": 164,
+        "per": {
+          "Connecting Rod>Crosshead F": 0.012239422649145126,
+          "Connecting Rod>Crosshead E": 0.012097571045160294,
+          "Wheel>Coupling Rod": 0.03864160552620888,
+          "Connecting Rod>Coupling Rod": 0.00026308276574127376,
+          "Coupling Rod>Connecting Rod": 0.00026308276574127376
+        },
+        "peak": 0.03864160552620888,
+        "n": 164
+      }
+    },
+    "automaticOwnership": {
+      "stock-094": {
+        "raw": 0.6741437315940857,
+        "bad": 0,
+        "count": 950,
+        "hidden": 29,
+        "per": {
+          "Driving Wheel w/ Eccentric Wheels>Side Rod": 0.00018910245853476226,
+          "Driving Wheels>Side Rod": 0.0003238089557271451,
+          "Cylinder Piston>Piston Rod": 0.00012229455751366913,
+          "Driving Wheels>Piston Rod": 0.00018970209930557758
+        },
+        "peak": 0.0003238089557271451,
+        "n": 29
+      }
+    }
+  }
+}

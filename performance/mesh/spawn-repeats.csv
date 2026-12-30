@@ -1,0 +1,215 @@
+stockId,name,round,first,factory,spawnMsOriginal,spawnMsInstalled,peakMsOriginal,peakMsInstalled,p95MsOriginal,p95MsInstalled,over32Original,over32Installed,framesOriginal,framesInstalled
+stock-001,N&W 475 (Excursion Livery W/ Whitewalls),1,installed,full pass,441.05,390.74,38.5,30.27,19.27,20.04,2,0,157,157
+stock-001,N&W 475 (Excursion Livery W/ Whitewalls),2,original,full pass,490.1,452.11,49,47.91,20.04,20.96,2,2,160,155
+stock-002,AT&SF 576,1,original,full pass,460.83,62.4,46.53,30.06,19.07,18.17,2,0,159,138
+stock-002,AT&SF 576,2,installed,full pass,477.45,75.64,61.97,35.48,18.24,18.95,1,1,160,138
+stock-003,Black Livery 89,1,installed,full pass,492.21,73.9,33.14,42.16,18.99,19.03,1,1,163,138
+stock-003,Black Livery 89,2,original,full pass,477.96,103.55,39.14,48.87,18.28,18.06,1,3,162,137
+stock-004,BoxCar Freight Set,1,original,full pass,23.33,31.25,35.89,18.07,18.04,17.97,1,0,136,137
+stock-004,BoxCar Freight Set,2,installed,full pass,30.53,22.05,18.08,29.98,18.02,18.03,0,0,137,137
+stock-004,BoxCar Freight Set,3,installed,targeted,47.79,27.13,18.27,18.98,17.99,18.02,0,0,138,137
+stock-004,BoxCar Freight Set,4,original,targeted,26.56,47.93,19.13,18.49,18.03,17.98,0,0,137,137
+stock-004,BoxCar Freight Set,5,installed,targeted,31.03,26.42,18.08,18.06,18.01,18,0,0,137,137
+stock-004,BoxCar Freight Set,6,original,targeted,26.12,31.23,18.47,18.49,18.02,18.04,0,0,137,137
+stock-017,Dummy Thomas,1,installed,full pass,29.18,29.84,19.1,18.05,18.01,18,0,0,137,137
+stock-017,Dummy Thomas,2,original,full pass,29.87,28.71,19.01,18.28,18.03,18,0,0,137,137
+stock-017,Dummy Thomas,3,original,targeted,29.21,28.89,18.99,19.02,18.04,18.01,0,0,137,137
+stock-017,Dummy Thomas,4,installed,targeted,29.73,30.49,19.98,19.02,17.98,18.04,0,0,136,137
+stock-017,Dummy Thomas,5,original,targeted,30.38,45.96,20.11,18.15,18.04,18.02,0,0,137,138
+stock-017,Dummy Thomas,6,installed,targeted,29.51,30.37,18.11,21.03,17.99,18,0,0,137,137
+stock-018,Empty FlatCar Freight Set Paradise,1,original,full pass,29.56,31.09,18.97,19.07,17.99,18.03,0,0,137,137
+stock-018,Empty FlatCar Freight Set Paradise,2,installed,full pass,31.14,30.46,18.98,19.28,18.02,18.03,0,0,137,137
+stock-018,Empty FlatCar Freight Set Paradise,3,installed,targeted,30.05,31.02,18.83,19.18,18.01,18.02,0,0,137,137
+stock-018,Empty FlatCar Freight Set Paradise,4,original,targeted,30.47,30.73,18.42,18.26,18.07,18,0,0,137,136
+stock-018,Empty FlatCar Freight Set Paradise,5,installed,targeted,30.52,30.39,19.18,19.19,18.05,18.06,0,0,136,137
+stock-018,Empty FlatCar Freight Set Paradise,6,original,targeted,30.83,30.44,18.06,18.81,17.99,18.03,0,0,137,137
+stock-019,FlatCar Freight Set,1,installed,full pass,44.93,28.93,18.14,18.99,17.98,18.03,0,0,138,137
+stock-019,FlatCar Freight Set,2,original,full pass,47.05,23.4,19.05,18.99,18.01,18.03,0,0,138,136
+stock-020,FlatCar Freight Set Paradise,1,original,full pass,28.96,29.81,21.05,19.02,18.05,17.99,0,0,137,137
+stock-020,FlatCar Freight Set Paradise,2,installed,full pass,29.52,29.76,19.18,19.98,18.02,18.01,0,0,136,137
+stock-020,FlatCar Freight Set Paradise,3,installed,targeted,29.57,31.06,19.05,18.23,18.05,18,0,0,137,137
+stock-020,FlatCar Freight Set Paradise,4,original,targeted,30.74,28.97,18.06,18.99,18.01,17.99,0,0,137,137
+stock-020,FlatCar Freight Set Paradise,5,installed,targeted,29.03,28.5,18.27,18.34,17.99,17.99,0,0,137,136
+stock-020,FlatCar Freight Set Paradise,6,original,targeted,29,29.87,18.97,18.07,17.98,18.01,0,0,136,137
+stock-021,GMR V1 ,1,installed,full pass,475.59,66.47,28.05,29.99,19.01,19.01,0,0,162,137
+stock-021,GMR V1 ,2,original,full pass,443.98,91.84,45.83,43.01,19.9,18.44,1,2,159,137
+stock-022,GMR V2,1,original,full pass,493.43,85.42,48.6,32.06,18.05,18.07,1,1,162,139
+stock-022,GMR V2,2,installed,full pass,515.38,68.15,57.77,29.56,19.02,17.96,1,0,163,139
+stock-023,GMR V3 ,1,installed,full pass,462.5,71.84,25.92,28.11,18.05,18.25,0,0,163,139
+stock-023,GMR V3 ,2,original,full pass,542.24,87.72,46.04,32,18.08,18.07,1,1,166,139
+stock-024,GMR V4,1,original,full pass,493.86,79.51,49.14,30.85,18.16,18.36,1,0,163,139
+stock-024,GMR V4,2,installed,full pass,465.41,69.83,32,30.04,18.03,18.02,0,0,162,139
+stock-025,GMR V5,1,installed,full pass,463.4,50.84,35.1,32.16,18.03,18.04,1,1,162,139
+stock-025,GMR V5,2,original,full pass,487.42,97.14,30.9,42.13,18.05,18.07,0,1,165,139
+stock-026,Half Hourly Coaches,1,original,full pass,683.71,502.28,53.13,40.44,24.05,18.03,3,1,169,165
+stock-026,Half Hourly Coaches,2,installed,full pass,594.76,549.34,78.12,50.25,18.06,19,3,2,165,165
+stock-027,Hello Dolly,1,installed,full pass,758.88,90.43,65.28,32.98,22.06,18.08,4,1,168,139
+stock-027,Hello Dolly,2,original,full pass,723.89,125.95,59.1,79.98,19.1,18.25,5,1,173,139
+stock-028,Hopper Freight,1,original,full pass,161.62,46.12,113.19,21.65,17.99,17.99,1,0,139,137
+stock-028,Hopper Freight,2,installed,full pass,47,44.36,23.1,18.53,18.02,18,0,0,138,138
+stock-029,Hourly Coaches,1,installed,full pass,783.11,657.21,51.85,100.18,18.52,20.93,3,4,179,166
+stock-029,Hourly Coaches,2,original,full pass,989.82,653.8,112.95,58.61,25.98,18.08,4,3,178,170
+stock-029,Hourly Coaches,3,original,targeted,968.65,637.13,76.05,59.97,27.98,19.05,6,3,179,169
+stock-029,Hourly Coaches,4,installed,targeted,887.58,770.09,57.83,85.4,19,25.99,3,4,183,168
+stock-029,Hourly Coaches,5,original,targeted,1002.76,584.51,64,67.09,24.2,18.08,6,4,182,164
+stock-029,Hourly Coaches,6,installed,targeted,803.28,665.94,51.76,59.99,19.01,24.02,4,1,179,166
+stock-030,IV 475 (1999),1,original,full pass,560.07,384.49,85.89,48.5,22.01,21.02,2,1,159,147
+stock-030,IV 475 (1999),2,installed,full pass,468,438.32,28.05,46.96,19.05,18.99,0,1,162,160
+stock-031,Lady,1,installed,full pass,29.94,32.65,25.9,22.02,18.03,18.02,0,0,137,137
+stock-031,Lady,2,original,full pass,19.34,29.78,31.57,18.12,18.03,18.01,0,0,136,137
+stock-031,Lady,3,original,targeted,19.76,29.88,61.88,22.98,18.01,18.01,1,0,134,137
+stock-031,Lady,4,installed,targeted,30.33,15.67,18.51,61.83,18.02,18,0,1,137,135
+stock-031,Lady,5,original,targeted,25.35,29.82,52.57,18.11,18.04,17.99,1,0,135,137
+stock-031,Lady,6,installed,targeted,30.34,21.62,19.15,57.78,18.02,18.05,0,1,137,135
+stock-032,Mixed Freight Set,1,original,full pass,490.83,405.83,24.05,25.95,18.02,18.05,0,0,165,160
+stock-032,Mixed Freight Set,2,installed,full pass,419.06,410.01,20.91,20.04,18.06,18.02,0,0,161,160
+stock-033,Mixed Freight Set Paradise,1,installed,full pass,420.06,430.36,24.1,24.11,18.02,18.03,0,0,161,161
+stock-033,Mixed Freight Set Paradise,2,original,full pass,400.74,405.15,44.07,24.05,18.07,17.96,1,0,159,160
+stock-033,Mixed Freight Set Paradise,3,original,targeted,407.65,423.23,23.99,23.05,18.04,18.05,0,0,160,161
+stock-033,Mixed Freight Set Paradise,4,installed,targeted,404.75,407.18,25.07,23.97,18.03,18.06,0,0,160,160
+stock-033,Mixed Freight Set Paradise,5,original,targeted,419.33,420.09,33.85,23.09,18.83,18.03,1,0,161,161
+stock-033,Mixed Freight Set Paradise,6,installed,targeted,405.94,405.99,21.32,23.49,18.01,18.07,0,0,160,160
+stock-034,"N&W ""382"" (2010)",1,original,full pass,434.32,401.54,26.06,31.05,18.79,18.01,0,0,160,160
+stock-034,"N&W ""382"" (2010)",2,installed,full pass,456.79,425.67,36.96,27.11,20.36,18.05,1,0,159,161
+stock-035,"N&W ""382"" (2019)",1,installed,full pass,441.21,397.65,39.11,25.97,18.03,17.99,1,0,161,160
+stock-035,"N&W ""382"" (2019)",2,original,full pass,513.97,433.7,46.85,30.9,18.99,18.02,2,0,161,162
+stock-036,N&W 475 (2017-2018),1,original,full pass,434.88,395.25,34,30.93,18.11,18.02,1,0,160,159
+stock-036,N&W 475 (2017-2018),2,installed,full pass,497.57,427.12,35.99,27.94,19.04,18.01,1,0,162,161
+stock-037,N&W 475 (2019),1,installed,full pass,441.02,439.03,31.03,24.07,18.14,18.11,0,0,161,161
+stock-037,N&W 475 (2019),2,original,full pass,447.77,433.64,31.14,30.04,18.24,18.09,0,0,163,162
+stock-038,N&W 475 (2020-2021),1,original,full pass,436.61,435.82,33.11,27.95,18.3,18.01,1,0,161,161
+stock-038,N&W 475 (2020-2021),2,installed,full pass,444.25,426.8,26.08,20.94,18.28,18.02,0,0,161,161
+stock-039,N&W 475 Christmas Lights,1,installed,full pass,582.88,425.5,54.28,29.09,18.96,18.81,3,0,165,160
+stock-039,N&W 475 Christmas Lights,2,original,full pass,560.63,436,61.98,64.99,19.01,18.81,2,2,165,159
+stock-040,N&W 475 Snow,1,original,full pass,428.58,434.29,39.15,29.61,18.01,18.05,2,0,160,161
+stock-040,N&W 475 Snow,2,installed,full pass,493.86,427.72,29.04,29.9,18.97,18.02,0,0,164,161
+stock-040,N&W 475 Snow,3,installed,targeted,427.2,408.55,34.86,22.01,19.96,18.93,1,0,159,159
+stock-040,N&W 475 Snow,4,original,targeted,467.29,474.61,32.01,47.96,22.02,20.66,1,1,155,160
+stock-040,N&W 475 Snow,5,installed,targeted,449.83,419.82,35.06,26.1,20.97,19.18,1,0,155,158
+stock-040,N&W 475 Snow,6,original,targeted,480.8,427.82,45.52,32,21.95,18.06,2,1,158,160
+stock-041,N&W Class J #611,1,installed,full pass,1232.91,527.58,96.71,39.94,23.23,22.79,4,3,187,160
+stock-041,N&W Class J #611,2,original,full pass,1488.8,638.09,90.92,136.5,31.9,20.07,9,3,195,161
+stock-042,N&W Class J #611 Snow,1,original,full pass,1085.5,703.15,195.6,216.59,21.97,21.17,5,3,177,159
+stock-042,N&W Class J #611 Snow,2,installed,full pass,1420.52,554.73,103.42,59.79,31.94,21.43,7,3,194,161
+stock-043,N&W M Class #475 repaired,1,installed,full pass,464.45,400.3,33.01,61,20,19.02,1,2,161,155
+stock-043,N&W M Class #475 repaired,2,original,full pass,496.96,400.81,145.26,51.39,19.1,18.97,3,1,153,158
+stock-047,PRR 1223,1,installed,full pass,917.4,402.16,50.85,29.95,20.05,18.11,5,0,181,159
+stock-047,PRR 1223,2,original,full pass,964.74,427.19,57.16,70.19,21.02,20.98,4,2,184,152
+stock-048,PRR 1223 Penn Special,1,original,full pass,1013.53,448.98,127.85,127.6,22.88,18.58,4,2,176,154
+stock-048,PRR 1223 Penn Special,2,installed,full pass,1022.49,442.02,56.98,23.06,20.28,19.43,2,0,188,162
+stock-049,PRR 3730 K4,1,installed,full pass,718.32,82.86,59.73,32.05,20.02,18.08,3,1,172,138
+stock-049,PRR 3730 K4,2,original,full pass,877.18,181.55,71.05,109.91,27.3,18.07,5,2,175,139
+stock-050,PRR 7002 1902,1,original,full pass,760.12,160.13,110.65,99.28,20.99,18.21,3,2,169,140
+stock-050,PRR 7002 1902,2,installed,full pass,674.59,67.65,58.11,26.96,20,18.71,2,0,172,139
+stock-051,PRR 7002 1939,1,installed,full pass,678.16,55.22,58.95,29.36,20.05,19.01,2,0,170,137
+stock-051,PRR 7002 1939,2,original,full pass,824.98,106.24,62.6,57.04,24.89,18.02,4,2,175,138
+stock-052,PRR 8063,1,original,full pass,662.97,169.72,60.79,102.58,19.05,18.3,2,2,170,139
+stock-052,PRR 8063,2,installed,full pass,691.33,37.09,55.24,29.11,18.15,18.04,2,0,172,138
+stock-053,PRR 9331,1,installed,full pass,43.84,24.33,19.99,18.24,18.03,18.03,0,0,138,137
+stock-053,PRR 9331,2,original,full pass,84.69,29.56,54.63,19.02,19,18.02,1,0,138,136
+stock-054,PRR 94,1,original,full pass,537.04,421.81,31.61,43.21,18.08,18,0,1,167,160
+stock-054,PRR 94,2,installed,full pass,585.23,426.18,60.63,18.97,18.07,18.01,2,0,167,161
+stock-056,Pennsylvania Coach Set,1,original,full pass,591.1,585.44,49.19,60.84,18.06,18.77,2,2,168,166
+stock-056,Pennsylvania Coach Set,2,installed,full pass,682.28,614.8,67.95,45.16,18.39,20.13,3,2,171,168
+stock-057,Percy,1,installed,full pass,30.02,102.23,19.03,70.45,18.05,18.74,0,1,137,138
+stock-057,Percy,2,original,full pass,27.66,29.66,83.03,20.07,18.01,18.02,2,0,133,137
+stock-057,Percy,3,original,targeted,21.16,30,28.09,20.12,18.01,18.01,0,0,137,137
+stock-057,Percy,4,installed,targeted,29.73,34.23,18.58,20.86,18.07,18.01,0,0,137,137
+stock-057,Percy,5,original,targeted,20.83,29.61,31.94,19,18.13,17.95,0,0,137,137
+stock-057,Percy,6,installed,targeted,29.01,32.82,20,21.01,18.01,18.04,0,0,137,137
+stock-058,Powhatan Arrow,1,original,full pass,91.66,86.1,36.49,32.44,18.03,18.03,1,1,140,139
+stock-058,Powhatan Arrow,2,installed,full pass,83.64,61.63,36.28,26.99,18.05,18.03,2,0,139,139
+stock-059,RDG 1887,1,installed,full pass,82.36,75.71,37.87,33.08,18.97,19,1,1,139,138
+stock-059,RDG 1887,2,original,full pass,79.24,81.1,44.48,31.19,19.97,18.05,2,0,136,139
+stock-060,SRC  90 13-23,1,original,full pass,599.28,432.11,59.1,40.12,21.02,18.4,1,1,164,160
+stock-060,SRC  90 13-23,2,installed,full pass,628.23,430.25,79.07,53.1,18.98,21.25,1,1,168,155
+stock-061,"SRC ""Cinder Catcher"" Lounge Car w/ regen ANTILAG",1,installed,full pass,31.86,31.15,19.22,26.76,18.01,17.97,0,0,137,137
+stock-061,"SRC ""Cinder Catcher"" Lounge Car w/ regen ANTILAG",2,original,full pass,60.75,32.78,37.18,18.06,18.12,17.98,1,0,138,137
+stock-062,SRC 31 (2000),1,original,full pass,440.83,70.73,22.3,24.72,18.06,18.1,0,0,162,139
+stock-062,SRC 31 (2000),2,installed,full pass,451.93,43.31,24.03,28.06,18.04,18.02,0,0,163,138
+stock-063,SRC 31 (60's),1,installed,full pass,450.92,52,27.96,24.91,18.54,18.13,0,0,161,138
+stock-063,SRC 31 (60's),2,original,full pass,466.12,85.23,45.38,46.81,18.09,18.93,1,1,162,138
+stock-064,SRC 31 (80's),1,original,full pass,434.15,80.43,31.02,30.14,18.02,18.11,0,0,161,139
+stock-064,SRC 31 (80's),2,installed,full pass,468.21,54.32,23.92,26.99,18.03,18.05,0,0,164,138
+stock-065,SRC 33,1,installed,full pass,43.91,22.93,20.02,22.93,18.03,18.01,0,0,138,137
+stock-065,SRC 33,2,original,full pass,32.28,30.11,20.09,19.12,18.02,18.08,0,0,138,137
+stock-066,SRC 4,1,original,full pass,72.9,82.66,37.98,35.07,19.97,18.02,1,2,138,139
+stock-066,SRC 4,2,installed,full pass,98.13,62.5,35.11,42.08,18.69,19.93,1,1,140,136
+stock-066,SRC 4,3,installed,targeted,84.16,59.22,35.36,31.97,19.02,18.98,2,0,139,137
+stock-066,SRC 4,4,original,targeted,72.28,72.46,38.82,34.59,19.12,18.75,1,1,137,139
+stock-066,SRC 4,5,installed,targeted,70.6,74.49,38.06,33.25,19,19,2,1,138,137
+stock-066,SRC 4,6,original,targeted,76.1,84.51,51.07,51.59,19.08,18.13,2,2,136,137
+stock-067,SRC 475 (1993-1995),1,installed,full pass,442.8,396.37,26.92,29.99,18.12,19.04,0,0,162,158
+stock-067,SRC 475 (1993-1995),2,original,full pass,481.73,433.74,36.7,32.05,20.07,18.13,2,1,159,161
+stock-068,SRC 475 (1996-1998/2000-2004),1,original,full pass,449.05,463.58,33.97,45.7,18.09,19,1,1,161,159
+stock-068,SRC 475 (1996-1998/2000-2004),2,installed,full pass,487.3,472.73,45.22,32.86,18.91,18.07,2,1,161,163
+stock-068,SRC 475 (1996-1998/2000-2004),3,installed,targeted,482.45,435.89,42.13,29.98,19.03,21.01,2,0,161,158
+stock-068,SRC 475 (1996-1998/2000-2004),4,original,targeted,498.89,415.59,34.06,49.96,20.32,18.48,1,1,161,158
+stock-068,SRC 475 (1996-1998/2000-2004),5,installed,targeted,465.6,419.11,36.05,28.87,18.09,19.02,2,0,160,158
+stock-068,SRC 475 (1996-1998/2000-2004),6,original,targeted,456.51,432.79,38.47,44.38,21.09,18.07,2,1,158,160
+stock-069,SRC 475 (2005-2012),1,installed,full pass,456.62,414.24,29.16,26.04,18.04,18.43,0,0,162,161
+stock-069,SRC 475 (2005-2012),2,original,full pass,452.9,414.92,38.15,30.97,18.84,18.02,1,0,161,161
+stock-070,SRC 475 (2013>2015-2016),1,original,full pass,543.94,416.6,33.97,45.82,20.1,18.06,2,1,162,159
+stock-070,SRC 475 (2013>2015-2016),2,installed,full pass,427.99,420.09,41.21,23.49,18.06,18.02,2,0,159,161
+stock-071,SRC 475 (2014 1),1,installed,full pass,456.95,426.39,26.05,21.51,18.99,18.04,0,0,162,161
+stock-071,SRC 475 (2014 1),2,original,full pass,460.85,411.23,34.92,31.88,18.05,18.04,2,0,162,160
+stock-072,SRC 475 (2014 2),1,original,full pass,433.94,389.57,36.08,49.65,18.04,18.01,2,1,160,158
+stock-072,SRC 475 (2014 2),2,installed,full pass,441.83,446.95,36.49,22,18.07,18.06,2,0,160,162
+stock-073,SRC 7312,1,installed,full pass,439.5,54.36,22.18,25.09,17.97,18.04,0,0,162,138
+stock-073,SRC 7312,2,original,full pass,450.51,57.3,29.5,26.91,18.02,18.05,0,0,163,138
+stock-074,SRC 7312 Christmas Lights,1,original,full pass,520.49,107.47,40.17,50.2,18.38,18.96,1,2,166,138
+stock-074,SRC 7312 Christmas Lights,2,installed,full pass,467.95,58.01,51.9,25.94,18.31,18.09,1,0,161,139
+stock-075,SRC 7312 Snow,1,installed,full pass,425.09,45.97,26.95,24.02,18.03,18.02,0,0,161,138
+stock-075,SRC 7312 Snow,2,original,full pass,480.6,67.38,31.01,25.62,18.01,18.02,0,0,163,139
+stock-076,SRC 8618,1,original,full pass,68.17,25.87,42.02,18.94,18.05,18.02,1,0,137,136
+stock-076,SRC 8618,2,installed,full pass,45.53,27.62,21.03,23.46,17.98,17.97,0,0,138,137
+stock-077,SRC 89,1,installed,full pass,496.52,40.18,26.09,31.45,18.94,18.04,0,0,163,137
+stock-077,SRC 89,2,original,full pass,478.06,94.68,30.99,52,19.03,18.08,0,3,163,137
+stock-078,SRC 89 Christmas Lights,1,original,full pass,505.33,402.02,30.1,41.11,19.05,18.01,0,1,163,159
+stock-078,SRC 89 Christmas Lights,2,installed,full pass,603.6,446.44,57.05,32.7,19.01,18.02,1,1,169,161
+stock-079,SRC 89 Snow,1,installed,full pass,452.42,90.62,29.01,34.1,18.96,18.01,0,1,162,139
+stock-079,SRC 89 Snow,2,original,full pass,483.16,84.39,51.73,52.57,18.57,18.39,4,2,160,138
+stock-080,SRC 90 1980s,1,original,full pass,641.85,422.98,60.12,51.82,20.56,18.07,2,1,162,159
+stock-080,SRC 90 1980s,2,installed,full pass,683.03,497.72,86.16,35.04,21.18,20.06,2,2,168,161
+stock-081,SRC 90 Christmas Lights,1,installed,full pass,611.43,485.04,47.92,45.09,20.92,19.04,3,1,164,160
+stock-081,SRC 90 Christmas Lights,2,original,full pass,659.29,503.35,56.09,44.61,20.03,19.06,3,2,168,160
+stock-082,SRC 90 Egg,1,original,full pass,654.3,431.15,52.08,54.93,20.04,18.98,4,1,166,158
+stock-082,SRC 90 Egg,2,installed,full pass,690.39,509.54,72.29,35.09,22.69,19.38,3,2,168,164
+stock-083,SRC 90 Present Day,1,installed,full pass,625.74,432.53,71.62,27.99,20,19.23,3,0,164,160
+stock-083,SRC 90 Present Day,2,original,full pass,653.3,432.03,79.38,47.07,21,18.44,4,2,165,159
+stock-084,SRC 90 Snow,1,original,full pass,595.41,427.56,46.99,41.83,21.84,18.82,3,1,163,159
+stock-084,SRC 90 Snow,2,installed,full pass,561.67,469.61,58.2,32.01,19.08,19.91,1,1,164,162
+stock-085,SRC 911,1,installed,full pass,451.17,82.12,35.04,30.94,19.02,18.98,2,0,158,138
+stock-085,SRC 911,2,original,full pass,471.01,109.61,81.94,53.03,20.02,18.05,3,1,154,138
+stock-086,SRC Egg 89,1,original,full pass,509.99,89.38,38,35.05,18.04,18.32,3,1,162,137
+stock-086,SRC Egg 89,2,installed,full pass,475.89,73.96,61.87,37.12,18.43,18.03,2,1,161,139
+stock-087,SRC GW 90,1,installed,full pass,661.37,448.28,43.86,25.96,22.92,19.94,3,0,166,161
+stock-087,SRC GW 90,2,original,full pass,711.49,419.58,57.75,53.17,22.22,19,5,1,165,159
+stock-088,SRC GW 90 2013,1,original,full pass,539.34,441.16,55.29,41.33,18.18,19.02,2,1,163,159
+stock-088,SRC GW 90 2013,2,installed,full pass,611.33,433.97,96.96,32.11,21.05,18.07,1,1,165,161
+stock-090,Santa Fe Coaches,1,original,full pass,505.33,507.73,26.02,36.8,18.11,18.1,0,1,166,165
+stock-090,Santa Fe Coaches,2,installed,full pass,527.52,500.46,50.58,42,18.14,19,1,1,165,165
+stock-090,Santa Fe Coaches,3,installed,targeted,639.36,521.19,66.9,56.9,19.06,18.07,1,1,169,164
+stock-090,Santa Fe Coaches,4,original,targeted,644.99,560.1,83.32,45.81,18.76,18.23,1,2,169,167
+stock-090,Santa Fe Coaches,5,installed,targeted,595.86,494.56,53.22,59.96,18.01,18.15,2,1,168,162
+stock-090,Santa Fe Coaches,6,original,targeted,615.19,502.42,39.14,36.15,19.03,18.46,1,2,171,164
+stock-091,SilverStar,1,installed,full pass,432.54,113.95,24.16,56.98,19.05,19.93,0,1,159,137
+stock-091,SilverStar,2,original,full pass,444.26,84.4,72.7,33.01,19.02,18.09,2,1,157,139
+stock-092,Slopeback 90,1,original,full pass,656.39,476.37,69.81,54.57,25.03,19.05,3,1,164,160
+stock-092,Slopeback 90,2,installed,full pass,701.27,540.94,59.59,46.97,22.05,19.98,3,1,169,161
+stock-093,Strasburg Mavis,1,installed,full pass,63.12,59.82,20.71,32.07,18.02,18.04,0,1,139,138
+stock-093,Strasburg Mavis,2,original,full pass,91.27,29.08,49.9,18.95,18.65,17.97,1,0,138,137
+stock-094,Strasburg Thomas,1,original,full pass,43.14,25.18,57.92,27.02,19.01,18.01,1,0,135,137
+stock-094,Strasburg Thomas,2,installed,full pass,41.99,29.25,30.99,23.07,18.95,18.01,0,0,136,137
+stock-096,The bite of 475,1,original,full pass,458.38,431.53,27.72,29.11,20.77,18.08,0,0,161,161
+stock-096,The bite of 475,2,installed,full pass,476.22,436.28,46.02,20.97,18.95,18.89,2,0,161,161
+stock-097,USATC  89,1,installed,full pass,505.2,419.37,56.26,26.93,18.12,20.02,1,0,162,157
+stock-097,USATC  89,2,original,full pass,700.75,427.35,95.81,32.01,19.97,18.04,3,1,170,160
+stock-098,Vintage Freight,1,original,full pass,550.85,532.47,55.03,38.22,18.07,18.22,1,2,165,166
+stock-098,Vintage Freight,2,installed,full pass,516.08,506.82,47.82,55.43,18.93,18.09,1,1,165,164
+stock-099,Yellow V1 89,1,installed,full pass,493.43,90.63,33.87,37.89,19.21,18.97,1,2,163,139
+stock-099,Yellow V1 89,2,original,full pass,541.54,106.42,66.15,55.91,18.48,18.04,2,3,162,137
+stock-100,Yellow V2 89,1,original,full pass,442.39,87.54,54.27,30.92,18.06,18.01,1,0,160,139
+stock-100,Yellow V2 89,2,installed,full pass,492.39,81.4,28.04,38.79,19.95,18.21,0,1,163,139
+stock-101,Yellow V3 89,1,installed,full pass,478.25,66.92,34.77,31.68,18,18.04,1,0,163,139
+stock-101,Yellow V3 89,2,original,full pass,523.28,97.89,57.1,36.17,18.08,18.01,2,1,163,140

@@ -1,0 +1,41 @@
+{
+  "version": 6292,
+  "published": false,
+  "editAudit": {
+    "liveTextures": 0,
+    "railSurfaces": 4954,
+    "archivedStrips": 4625,
+    "tieTriangles": 2371404,
+    "oldTieTriangles": 3440172,
+    "meshPanels": 1520,
+    "rails": 4531,
+    "standTimbers": 64,
+    "backup": 2145,
+    "ties": 35161,
+    "solids": 2391,
+    "ballastCopies": 8,
+    "unions": 712,
+    "switchTimbers": 1988
+  },
+  "oldTieParts": 6706,
+  "panelsByTieCount": {
+    "8": 1041,
+    "16": 145,
+    "32": 73,
+    "64": 261
+  },
+  "maxPanelAlignmentErrorStuds": 0.017469283193349838,
+  "group": 445190,
+  "assetIds": {
+    "TimberColor": "rbxassetid://72963299533769&version=1",
+    "Color": "rbxassetid://101553929821727&version=1",
+    "Metalness": "rbxassetid://89759229071542&version=1",
+    "TimberNormal": "rbxassetid://138242399650701&version=1",
+    "Panel16": "rbxassetid://83300117071739&version=1",
+    "Panel8": "rbxassetid://138904668072928&version=1",
+    "Panel64": "rbxassetid://85282686125387&version=1",
+    "TimberRoughness": "rbxassetid://112097626822696&version=1",
+    "Panel32": "rbxassetid://133768620025528&version=1",
+    "Roughness": "rbxassetid://119435231859290&version=1"
+  }
+}

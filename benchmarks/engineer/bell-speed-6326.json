@@ -1,0 +1,89 @@
+{
+  "studioVersion": 6326,
+  "test": "Parked Rail Drive No. 90, Play Solo. Absolute angular speeds in radians per second for frames centered within 0.1 radians of vertical.",
+  "presentDay": {
+    "before": {
+      "frames": 395,
+      "samples": 38,
+      "slowest": 1.3804309431296362,
+      "fastest": 2.7766298852595948,
+      "median": 1.95535750786967
+    },
+    "after": {
+      "frames": 440,
+      "samples": 44,
+      "slowest": 1.8383947520740884,
+      "fastest": 1.9181427569273939,
+      "median": 1.8759498787388844
+    }
+  },
+  "snow": {
+    "bell": {
+      "outerMedian": 1.388431560342372,
+      "fastest": 1.9395257766174294,
+      "median": 1.8646881943581988,
+      "samples": 42,
+      "slowest": 1.8170614135316376
+    },
+    "clapper": {
+      "outerMedian": 2.995828624574967,
+      "fastest": 3.414885648505571,
+      "median": 3.286401743995922,
+      "samples": 24,
+      "slowest": 3.1962711876282173
+    }
+  },
+  "timing": {
+    "wraps": 2,
+    "peaks": [
+      {
+        "ms": -1,
+        "angle": 0.49999797344207764
+      },
+      {
+        "ms": -18,
+        "angle": 0.49989616870880127
+      },
+      {
+        "ms": -2,
+        "angle": 0.4999973177909851
+      },
+      {
+        "ms": 19,
+        "angle": 0.4999723434448242
+      },
+      {
+        "ms": 12,
+        "angle": 0.49972790479660034
+      },
+      {
+        "ms": -26,
+        "angle": 0.49984145164489746
+      },
+      {
+        "ms": -11,
+        "angle": 0.4999454617500305
+      },
+      {
+        "ms": -11,
+        "angle": 0.4999864101409912
+      },
+      {
+        "ms": 4,
+        "angle": 0.4999217391014099
+      }
+    ],
+    "turns": 0,
+    "frames": 465,
+    "holds": 0
+  },
+  "cord": {
+    "lengthError": 8.344650268554688e-7,
+    "ranges": [
+      0.09538841247558594,
+      1.356581211090088
+    ],
+    "frames": 96,
+    "travel": 1.098926305770874
+  }
+}

@@ -1,0 +1,70 @@
+stockId,model,hold_H,toggle_B,occupied_test
+stock-001,N&W 475 (Excursion Livery W/ Whitewalls),Whistle,Swinging bell,True
+stock-002,AT&SF 576,Whistle,Swinging bell,False
+stock-003,Black Livery 89,Whistle,Swinging bell,False
+stock-017,Dummy Thomas,Whistle,Unavailable,False
+stock-021,GMR V1 ,Whistle,Swinging bell,False
+stock-022,GMR V2,Whistle,Swinging bell,False
+stock-023,GMR V3 ,Whistle,Swinging bell,False
+stock-024,GMR V4,Whistle,Swinging bell,False
+stock-025,GMR V5,Whistle,Swinging bell,False
+stock-027,Hello Dolly,Whistle,Bell sound,False
+stock-030,IV 475 (1999),Whistle,Swinging bell,False
+stock-031,Lady,Whistle,Unavailable,False
+stock-034,"N&W ""382"" (2010)",Whistle,Swinging bell,False
+stock-035,"N&W ""382"" (2019)",Whistle,Swinging bell,False
+stock-036,N&W 475 (2017-2018),Whistle,Swinging bell,False
+stock-037,N&W 475 (2019),Whistle,Swinging bell,False
+stock-038,N&W 475 (2020-2021),Whistle,Swinging bell,False
+stock-039,N&W 475 Christmas Lights,Whistle,Swinging bell,False
+stock-040,N&W 475 Snow,Whistle,Swinging bell,False
+stock-041,N&W Class J #611,Whistle,Bell sound,True
+stock-042,N&W Class J #611 Snow,Whistle,Bell sound,False
+stock-043,N&W M Class #475 repaired,Whistle,Swinging bell,False
+stock-047,PRR 1223,Whistle,Bell sound,False
+stock-048,PRR 1223 Penn Special,Whistle,Bell sound,False
+stock-049,PRR 3730 K4,Whistle,Swinging bell,False
+stock-050,PRR 7002 1902,Whistle,Swinging bell,False
+stock-051,PRR 7002 1939,Whistle,Swinging bell,False
+stock-052,PRR 8063,Whistle,Swinging bell,False
+stock-053,PRR 9331,Horn,Bell sound,True
+stock-054,PRR 94,Whistle,Swinging bell,False
+stock-057,Percy,Whistle,Unavailable,True
+stock-059,RDG 1887,Whistle,Swinging bell,False
+stock-060,SRC  90 13-23,Whistle,Swinging bell,False
+stock-062,SRC 31 (2000),Whistle,Swinging bell,False
+stock-063,SRC 31 (60's),Whistle,Swinging bell,False
+stock-064,SRC 31 (80's),Whistle,Swinging bell,False
+stock-065,SRC 33,Horn,Bell sound,False
+stock-066,SRC 4,Whistle,Swinging bell,False
+stock-067,SRC 475 (1993-1995),Whistle,Swinging bell,False
+stock-068,SRC 475 (1996-1998/2000-2004),Whistle,Swinging bell,False
+stock-069,SRC 475 (2005-2012),Whistle,Swinging bell,False
+stock-070,SRC 475 (2013>2015-2016),Whistle,Swinging bell,False
+stock-071,SRC 475 (2014 1),Whistle,Swinging bell,False
+stock-072,SRC 475 (2014 2),Whistle,Swinging bell,False
+stock-073,SRC 7312,Whistle,Swinging bell,False
+stock-074,SRC 7312 Christmas Lights,Whistle,Swinging bell,False
+stock-075,SRC 7312 Snow,Whistle,Swinging bell,False
+stock-076,SRC 8618,Horn,Bell sound,False
+stock-077,SRC 89,Whistle,Swinging bell,False
+stock-078,SRC 89 Christmas Lights,Whistle,Swinging bell,False
+stock-079,SRC 89 Snow,Whistle,Swinging bell,False
+stock-080,SRC 90 1980s,Whistle,Swinging bell,False
+stock-081,SRC 90 Christmas Lights,Whistle,Swinging bell,False
+stock-082,SRC 90 Egg,Whistle,Swinging bell,False
+stock-083,SRC 90 Present Day,Whistle,Swinging bell,True
+stock-084,SRC 90 Snow,Whistle,Swinging bell,False
+stock-085,SRC 911,Whistle,Swinging bell,False
+stock-086,SRC Egg 89,Whistle,Swinging bell,False
+stock-087,SRC GW 90,Whistle,Swinging bell,False
+stock-088,SRC GW 90 2013,Whistle,Swinging bell,False
+stock-091,SilverStar,Whistle,Swinging bell,False
+stock-092,Slopeback 90,Whistle,Swinging bell,False
+stock-093,Strasburg Mavis,Horn,Bell sound,False
+stock-094,Strasburg Thomas,Whistle,Unavailable,False
+stock-096,The bite of 475,Whistle,Swinging bell,False
+stock-097,USATC  89,Whistle,Swinging bell,False
+stock-099,Yellow V1 89,Whistle,Swinging bell,False
+stock-100,Yellow V2 89,Whistle,Swinging bell,False
+stock-101,Yellow V3 89,Whistle,Swinging bell,False

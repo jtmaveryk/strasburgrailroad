@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>No. 765 · Casing and fittings</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#161819;color:#f2eae0;font:16px/1.5 system-ui,sans-serif}
+main{width:min(1180px,94vw);margin:3vh auto 5vh}
+header,nav{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+header{justify-content:space-between;margin-bottom:1rem}
+h1{font:normal clamp(2rem,4vw,3.5rem) Georgia,serif;letter-spacing:-.03em;margin:.05em 0}
+small{letter-spacing:.15em;color:#e0b47e;font-size:.72rem;font-weight:600}
+button{background:#26292b;color:inherit;font:inherit;border:1px solid #555;border-radius:4px;padding:.42em .8em;cursor:pointer}
+button[aria-pressed=true]{background:#ebbc82;border-color:#ebbc82;color:#141414}
+figure{margin:0;position:relative;background:#0b0d0e;aspect-ratio:1296/764;--x:50%;isolation:isolate}
+figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+#after{clip-path:inset(0 0 0 var(--x))}
+label,b{position:absolute;top:1rem;left:1rem;border-radius:3px;background:#0c0e10db;font:600 .85rem system-ui;padding:.28em .7em}
+b{left:auto;right:1rem;color:#ffce93}
+i{position:absolute;top:0;bottom:0;left:var(--x);width:2px;background:#f4e5d3;pointer-events:none}
+i:after{position:absolute;content:'‹  ›';white-space:pre;top:50%;left:50%;transform:translate(-50%,-50%);border-radius:50%;background:#f4e5d3;color:#121416;font:600 1.4rem/2.5rem system-ui;width:2.5rem;text-align:center}
+input{position:absolute;inset:0;margin:0;width:100%;height:100%;opacity:0;cursor:ew-resize;touch-action:pan-y}
+figure:focus-within{outline:2px solid #ebbc82}
+p{color:#d2c8ba;max-width:86ch;margin:.9em 0}
+footer{font-size:.9rem;color:#b2a89c}
+nav{width:100%;overflow-x:auto;flex-wrap:nowrap;padding:.35rem 0 .65rem;scrollbar-color:#a08b73 #26292b;scrollbar-width:thin}
+nav button{white-space:nowrap;font-size:.91rem}
+@media(max-width:640px){label,b{font-size:.68rem;top:.45rem;left:.45rem}b{left:auto;right:.45rem}}
+</style>
+<main>
+<header><div><small>NICKEL PLATE ROAD &nbsp; / &nbsp; RAIL DRIVE</small><h1>No. 765 · Casing and fittings</h1></div><nav aria-label="Camera angle"></nav></header>
+<figure><img id="before" alt=""><img id="after" alt=""><label for="split">Before</label><b>After</b><i></i>
+<input type="range" id="split" value="50" min="0" max="100" aria-label="Reveal original on the left"></figure>
+<p role="status"></p>
+<footer>Drag the divider or use the arrow keys. Each pair uses the same camera position and field of view in Studio.</footer>
+</main>
+<script>
+const photos={}
+const views=[
+  [
+    "whole",
+    "Full train",
+    "No. 765 and its tender. Both views use the same Studio camera and lighting."
+  ],
+  [
+    "logo",
+    "Oblique lettering",
+    "The road name, cab numbers and class marks now use opaque letter shapes traced from the original artwork."
+  ],
+  [
+    "flank",
+    "Tender finish",
+    "The tank sides use samples of the cab enamel with the same roughness and metalness. The rivet rows retain their relief."
+  ],
+  [
+    "bands",
+    "Boiler jacket",
+    "The jacket matches the cab finish. The raised bands use a lighter charcoal so the seams remain visible."
+  ],
+  [
+    "crown",
+    "Stack fittings",
+    "Removed the canister, box supports and redundant pipework. The remaining paired lines meet the transverse fitting directly."
+  ],
+  [
+    "front",
+    "Fireman’s side",
+    "The open bin and fasteners are gone from the fireman’s running board. The engineer’s bin stays in place."
+  ],
+  [
+    "join",
+    "Firebox joint",
+    "Cleared the projecting braces and stepped casting at the throat sheet, then seated the bolts along its slope."
+  ],
+  [
+    "joint",
+    "Opposite joint",
+    "The same transition on the engineer’s side, with the blowdown tube and other fittings retained."
+  ],
+  [
+    "tank",
+    "Tender steps",
+    "The forward sill ends flush at the tank trim. Both step assemblies and their fasteners move with it."
+  ],
+  [
+    "button",
+    "Rear beam",
+    "The Delete button sits against the beam. The four diagonal stubs above it are gone."
+  ],
+  [
+    "whistle",
+    "Whistle",
+    "The whistle boss, pivot and pull now share the overhead shaft’s centerline."
+  ],
+  [
+    "upper",
+    "Front window",
+    "Removed the overhead boxes and their fasteners. Black jambs replace the exposed wood around the forward glass."
+  ],
+  [
+    "eave",
+    "Awning",
+    "Both awnings extend into the cab side to close the opening beneath the eave."
+  ],
+  [
+    "seat",
+    "Cab layout",
+    "The front and rear cushions leave room for a seated crew member’s legs. The front backs and their hardware move together."
+  ],
+  [
+    "rider",
+    "Rear rider",
+    "A posed R15 reference rig shows the change from the old angled position to the new forward-facing seat. This is a Studio fit check."
+  ]
+]
+const get=s=>document.querySelector(s)
+const range=get('input')
+range.oninput=()=>get('figure').style.setProperty('--x',range.value+'%')
+for(const [name,title,description] of views){
+ const button=document.createElement('button')
+ button.textContent=title
+ button.onclick=()=>{
+   for(const item of get('nav').children)item.setAttribute('aria-pressed',String(item===button))
+   get('#before').src=photos[name+'Before']||name+'Before.jpg'
+   get('#after').src=photos[name+'After']||name+'After.jpg'
+   get('#before').alt=title+' before'
+   get('#after').alt=title+' after'
+   get('p').textContent=description
+   get("label").textContent=name==="blow"?"Closed":"Before"
+   get("b").textContent=name==="blow"?"Venting":"After"
+   history.replaceState(null,"","#"+name)
+   button.scrollIntoView({inline:"nearest",block:"nearest"})
+ }
+ get('nav').append(button)
+}
+get('nav').children[Math.max(0,views.findIndex(v=>v[0]===location.hash.slice(1)))].click()
+</script></html>

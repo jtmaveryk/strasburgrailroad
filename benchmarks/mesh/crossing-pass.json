@@ -1,0 +1,4 @@
+[
+{"finalSpeed":0.0064833262003958225,"triggerMs":0.2858000007108785,"after":true,"id":"stock-083","triggerX":-8800.76171875,"open":true,"passed":true,"cleaned":true,"releaseSec":9.975237300001027,"library":"RideOriginals","crossed":true,"seen":{"Part":true,"Tire and Flange":true,"Glider":true},"edgeCount":2,"endX":-8984.390625,"touches":10},
+{"finalSpeed":0.006481759715825319,"triggerMs":0.32439999995403923,"after":true,"id":"stock-083","triggerX":-8800.9072265625,"open":true,"passed":true,"cleaned":true,"releaseSec":9.952901100001327,"library":"RailroadStock","crossed":true,"seen":{"Part":true,"Tire and Flange":true,"Glider":true},"edgeCount":2,"endX":-8984.1552734375,"touches":10}
+]

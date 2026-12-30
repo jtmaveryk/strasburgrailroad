@@ -1,0 +1,435 @@
+{
+  "file": "YardScrapAxles.rbxm",
+  "sha256": "68CBF60B5DAD873B3DA1F52AAE160F5D86E790901F6EC083902D4E529AA2B5F5",
+  "bytes": 13046,
+  "descendants": 61,
+  "entries": [
+    {
+      "id": "scrap-axle-1",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-2",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-3",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-4",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-5",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-6",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-7",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-8",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-9",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-10",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-11",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-12",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-13",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-14",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-15",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-16",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-17",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-18",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-19",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-20",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-21",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-22",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-23",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-24",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-25",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-26",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-27",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-28",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-29",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-30",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-31",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-32",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-33",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-34",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-35",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-36",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-37",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-38",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-39",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-40",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-41",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-42",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-43",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-44",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-45",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-46",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-47",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-48",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-49",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-50",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-51",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-52",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-53",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-54",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-55",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-56",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-57",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-58",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-59",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-60",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    },
+    {
+      "id": "scrap-axle-61",
+      "parent": "Workspace.Man Made Objects.Yard scrap",
+      "name": "Axle",
+      "mode": "display",
+      "descendants": 0
+    }
+  ]
+}

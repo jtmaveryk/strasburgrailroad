@@ -1,0 +1,513 @@
+{
+  "file": "RailroadStock.rbxm",
+  "sha256": "03C529EE3C938851278F994C08BA5C00DB05C95FDEA1781BEFF917D610BC9F9B",
+  "bytes": 26875216,
+  "descendants": 164532,
+  "entries": [
+    {
+      "id": "stock-001",
+      "descendants": 1512,
+      "name": "N&W 475 (Excursion Livery W/ Whitewalls)"
+    },
+    {
+      "id": "stock-002",
+      "descendants": 1616,
+      "name": "AT&SF 576"
+    },
+    {
+      "id": "stock-003",
+      "descendants": 1592,
+      "name": "Black Livery 89"
+    },
+    {
+      "id": "stock-004",
+      "descendants": 307,
+      "name": "BoxCar Freight Set"
+    },
+    {
+      "id": "stock-005",
+      "descendants": 351,
+      "name": "Cagney #3"
+    },
+    {
+      "id": "stock-006",
+      "descendants": 613,
+      "name": "Coach No.59 \"Grasshopper Level\""
+    },
+    {
+      "id": "stock-007",
+      "descendants": 612,
+      "name": "Coach No.62 \"Gobblers Knob\""
+    },
+    {
+      "id": "stock-008",
+      "descendants": 971,
+      "name": "Coach No.65 \"Walnut Hollow\""
+    },
+    {
+      "id": "stock-009",
+      "descendants": 601,
+      "name": "Coach No.70 \"Cherry Crest\""
+    },
+    {
+      "id": "stock-010",
+      "descendants": 624,
+      "name": "Coach No.72 \"Mill Creek\""
+    },
+    {
+      "id": "stock-011",
+      "descendants": 626,
+      "name": "Coach No.72 \"Mill Creek\""
+    },
+    {
+      "id": "stock-012",
+      "descendants": 618,
+      "name": "Coach No.96 \"William McFarlan\""
+    },
+    {
+      "id": "stock-013",
+      "descendants": 616,
+      "name": "Coach No.96 \"William McFarlan\""
+    },
+    {
+      "id": "stock-014",
+      "descendants": 348,
+      "name": "Coaches"
+    },
+    {
+      "id": "stock-015",
+      "descendants": 700,
+      "name": "Combine No.60 \"Donald E.L. Hallock\""
+    },
+    {
+      "id": "stock-016",
+      "descendants": 700,
+      "name": "Combine No.60 \"Donald E.L. Hallock\""
+    },
+    {
+      "id": "stock-017",
+      "descendants": 353,
+      "name": "Dummy Thomas"
+    },
+    {
+      "id": "stock-018",
+      "descendants": 283,
+      "name": "Empty FlatCar Freight Set Paradise"
+    },
+    {
+      "id": "stock-019",
+      "descendants": 662,
+      "name": "FlatCar Freight Set"
+    },
+    {
+      "id": "stock-020",
+      "descendants": 481,
+      "name": "FlatCar Freight Set Paradise"
+    },
+    {
+      "id": "stock-021",
+      "descendants": 1611,
+      "name": "GMR V1 "
+    },
+    {
+      "id": "stock-022",
+      "descendants": 1633,
+      "name": "GMR V2"
+    },
+    {
+      "id": "stock-023",
+      "descendants": 1635,
+      "name": "GMR V3 "
+    },
+    {
+      "id": "stock-024",
+      "descendants": 1659,
+      "name": "GMR V4"
+    },
+    {
+      "id": "stock-025",
+      "descendants": 1659,
+      "name": "GMR V5"
+    },
+    {
+      "id": "stock-026",
+      "descendants": 2934,
+      "name": "Half Hourly Coaches"
+    },
+    {
+      "id": "stock-027",
+      "descendants": 3627,
+      "name": "Hello Dolly"
+    },
+    {
+      "id": "stock-028",
+      "descendants": 532,
+      "name": "Hopper Freight"
+    },
+    {
+      "id": "stock-029",
+      "descendants": 4043,
+      "name": "Hourly Coaches"
+    },
+    {
+      "id": "stock-030",
+      "descendants": 1514,
+      "name": "IV 475 (1999)"
+    },
+    {
+      "id": "stock-031",
+      "descendants": 270,
+      "name": "Lady"
+    },
+    {
+      "id": "stock-032",
+      "descendants": 1540,
+      "name": "Mixed Freight Set"
+    },
+    {
+      "id": "stock-033",
+      "descendants": 1659,
+      "name": "Mixed Freight Set Paradise"
+    },
+    {
+      "id": "stock-034",
+      "descendants": 1497,
+      "name": "N&W \"382\" (2010)"
+    },
+    {
+      "id": "stock-035",
+      "descendants": 1495,
+      "name": "N&W \"382\" (2019)"
+    },
+    {
+      "id": "stock-036",
+      "descendants": 1491,
+      "name": "N&W 475 (2017-2018)"
+    },
+    {
+      "id": "stock-037",
+      "descendants": 1490,
+      "name": "N&W 475 (2019)"
+    },
+    {
+      "id": "stock-038",
+      "descendants": 1495,
+      "name": "N&W 475 (2020-2021)"
+    },
+    {
+      "id": "stock-039",
+      "descendants": 2046,
+      "name": "N&W 475 Christmas Lights"
+    },
+    {
+      "id": "stock-040",
+      "descendants": 1533,
+      "name": "N&W 475 Snow"
+    },
+    {
+      "id": "stock-041",
+      "descendants": 8055,
+      "name": "N&W Class J #611"
+    },
+    {
+      "id": "stock-042",
+      "descendants": 8066,
+      "name": "N&W Class J #611 Snow"
+    },
+    {
+      "id": "stock-043",
+      "descendants": 1485,
+      "name": "N&W M Class #475 repaired"
+    },
+    {
+      "id": "stock-044",
+      "descendants": 714,
+      "name": "Open Car  #73 \"Pleasant  View\""
+    },
+    {
+      "id": "stock-045",
+      "descendants": 682,
+      "name": "Open Car #99 \"Valley View\""
+    },
+    {
+      "id": "stock-046",
+      "descendants": 677,
+      "name": "Open Car #99 \"Valley View\""
+    },
+    {
+      "id": "stock-047",
+      "descendants": 4123,
+      "name": "PRR 1223"
+    },
+    {
+      "id": "stock-048",
+      "descendants": 4177,
+      "name": "PRR 1223 Penn Special"
+    },
+    {
+      "id": "stock-049",
+      "descendants": 3518,
+      "name": "PRR 3730 K4"
+    },
+    {
+      "id": "stock-050",
+      "descendants": 2789,
+      "name": "PRR 7002 1902"
+    },
+    {
+      "id": "stock-051",
+      "descendants": 2947,
+      "name": "PRR 7002 1939"
+    },
+    {
+      "id": "stock-052",
+      "descendants": 2980,
+      "name": "PRR 8063"
+    },
+    {
+      "id": "stock-053",
+      "descendants": 341,
+      "name": "PRR 9331"
+    },
+    {
+      "id": "stock-054",
+      "descendants": 2142,
+      "name": "PRR 94"
+    },
+    {
+      "id": "stock-055",
+      "descendants": 864,
+      "name": "PRR Business Coach"
+    },
+    {
+      "id": "stock-056",
+      "descendants": 3309,
+      "name": "Pennsylvania Coach Set"
+    },
+    {
+      "id": "stock-057",
+      "descendants": 371,
+      "name": "Percy"
+    },
+    {
+      "id": "stock-058",
+      "descendants": 1085,
+      "name": "Powhatan Arrow"
+    },
+    {
+      "id": "stock-059",
+      "descendants": 969,
+      "name": "RDG 1887"
+    },
+    {
+      "id": "stock-060",
+      "descendants": 2058,
+      "name": "SRC  90 13-23"
+    },
+    {
+      "id": "stock-061",
+      "descendants": 201,
+      "name": "SRC \"Cinder Catcher\" Lounge Car w/ regen ANTILAG"
+    },
+    {
+      "id": "stock-062",
+      "descendants": 1258,
+      "name": "SRC 31 (2000)"
+    },
+    {
+      "id": "stock-063",
+      "descendants": 1343,
+      "name": "SRC 31 (60's)"
+    },
+    {
+      "id": "stock-064",
+      "descendants": 1330,
+      "name": "SRC 31 (80's)"
+    },
+    {
+      "id": "stock-065",
+      "descendants": 335,
+      "name": "SRC 33"
+    },
+    {
+      "id": "stock-066",
+      "descendants": 1008,
+      "name": "SRC 4"
+    },
+    {
+      "id": "stock-067",
+      "descendants": 1514,
+      "name": "SRC 475 (1993-1995)"
+    },
+    {
+      "id": "stock-068",
+      "descendants": 1514,
+      "name": "SRC 475 (1996-1998/2000-2004)"
+    },
+    {
+      "id": "stock-069",
+      "descendants": 1493,
+      "name": "SRC 475 (2005-2012)"
+    },
+    {
+      "id": "stock-070",
+      "descendants": 1492,
+      "name": "SRC 475 (2013>2015-2016)"
+    },
+    {
+      "id": "stock-071",
+      "descendants": 1491,
+      "name": "SRC 475 (2014 1)"
+    },
+    {
+      "id": "stock-072",
+      "descendants": 1491,
+      "name": "SRC 475 (2014 2)"
+    },
+    {
+      "id": "stock-073",
+      "descendants": 1236,
+      "name": "SRC 7312"
+    },
+    {
+      "id": "stock-074",
+      "descendants": 1481,
+      "name": "SRC 7312 Christmas Lights"
+    },
+    {
+      "id": "stock-075",
+      "descendants": 1247,
+      "name": "SRC 7312 Snow"
+    },
+    {
+      "id": "stock-076",
+      "descendants": 535,
+      "name": "SRC 8618"
+    },
+    {
+      "id": "stock-077",
+      "descendants": 1624,
+      "name": "SRC 89"
+    },
+    {
+      "id": "stock-078",
+      "descendants": 2069,
+      "name": "SRC 89 Christmas Lights"
+    },
+    {
+      "id": "stock-079",
+      "descendants": 1677,
+      "name": "SRC 89 Snow"
+    },
+    {
+      "id": "stock-080",
+      "descendants": 2490,
+      "name": "SRC 90 1980s"
+    },
+    {
+      "id": "stock-081",
+      "descendants": 2478,
+      "name": "SRC 90 Christmas Lights"
+    },
+    {
+      "id": "stock-082",
+      "descendants": 2521,
+      "name": "SRC 90 Egg"
+    },
+    {
+      "id": "stock-083",
+      "descendants": 2547,
+      "name": "SRC 90 Present Day"
+    },
+    {
+      "id": "stock-084",
+      "descendants": 2086,
+      "name": "SRC 90 Snow"
+    },
+    {
+      "id": "stock-085",
+      "descendants": 1762,
+      "name": "SRC 911"
+    },
+    {
+      "id": "stock-086",
+      "descendants": 1727,
+      "name": "SRC Egg 89"
+    },
+    {
+      "id": "stock-087",
+      "descendants": 2494,
+      "name": "SRC GW 90"
+    },
+    {
+      "id": "stock-088",
+      "descendants": 2081,
+      "name": "SRC GW 90 2013"
+    },
+    {
+      "id": "stock-089",
+      "descendants": 172,
+      "name": "SRC Vintage Set \"Rutland 9194\" Boxcar"
+    },
+    {
+      "id": "stock-090",
+      "descendants": 2262,
+      "name": "Santa Fe Coaches"
+    },
+    {
+      "id": "stock-091",
+      "descendants": 1522,
+      "name": "SilverStar"
+    },
+    {
+      "id": "stock-092",
+      "descendants": 2718,
+      "name": "Slopeback 90"
+    },
+    {
+      "id": "stock-093",
+      "descendants": 525,
+      "name": "Strasburg Mavis"
+    },
+    {
+      "id": "stock-094",
+      "descendants": 666,
+      "name": "Strasburg Thomas"
+    },
+    {
+      "id": "stock-095",
+      "descendants": 677,
+      "name": "Strasburg Thomas"
+    },
+    {
+      "id": "stock-096",
+      "descendants": 1565,
+      "name": "The bite of 475"
+    },
+    {
+      "id": "stock-097",
+      "descendants": 1906,
+      "name": "USATC  89"
+    },
+    {
+      "id": "stock-098",
+      "descendants": 2042,
+      "name": "Vintage Freight"
+    },
+    {
+      "id": "stock-099",
+      "descendants": 1662,
+      "name": "Yellow V1 89"
+    },
+    {
+      "id": "stock-100",
+      "descendants": 1614,
+      "name": "Yellow V2 89"
+    },
+    {
+      "id": "stock-101",
+      "descendants": 1674,
+      "name": "Yellow V3 89"
+    }
+  ]
+}

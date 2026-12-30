@@ -1,0 +1,3 @@
+# The staging snapshots and recovery data are shared via Git LFS.
+*.rbxlx.lock
+__pycache__/
