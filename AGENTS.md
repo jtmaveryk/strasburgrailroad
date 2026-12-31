@@ -4,8 +4,9 @@
 
 - Every contributor can work on every part of the project, including scripts, rolling stock, Blender models, audio, scenery, UI, tests and Studio integration. No task assignments, area reservations or designated editors are required.
 - Each developer uses a local clone and their own configured MCP connections. Never assume another session shares your chat, tools, credentials, selection or unsaved state. Use the relevant MCP for the task. Pure repository work needs no running editor.
-- Check the repository root, branch, working tree and relevant recent changes before editing. Start new feature branches from current main. Preserve unrelated and uncommitted work. Never force-push shared history.
-- Git branches do not isolate Team Create. Capture the target state before work and re-read it immediately before applying edits. Reconcile compatible changes. If edits conflict, preserve both versions and pause only the conflicting operation. Continue independent work.
+- Work directly on `main`. Make requested commits locally on `main` and leave pushes to the user. Do not create branches or open pull requests unless explicitly requested.
+- Check the repository root, branch, working tree and relevant recent changes before editing. Fetch `origin/main` and fast-forward local `main` when safe. Fetch again before committing and check for overlapping edits. Preserve unrelated work and local commits. If histories diverge, review both sides before reconciling. Never force-push shared history.
+- Everyone shares the same Team Create place. Capture the target state before work and re-read it immediately before applying edits. Reconcile compatible changes. If edits conflict, preserve both versions and pause only the conflicting operation. Continue independent work.
 - For overlapping binary edits, save separate versions and compare them in the authoring tool. Do not overwrite someone else's revision or assume Git can merge the files.
 
 ## Git commit messages

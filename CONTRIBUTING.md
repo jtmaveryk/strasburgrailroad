@@ -30,13 +30,16 @@ The small pointer files stand in for the assets. Before opening or editing an as
 
 For Studio work, open the group experience through Team Create. Confirm editing access and verify the place ID against the [Studio guide](docs/studio.md). The Git checkout alone cannot run the railroad.
 
-## One change at a time
+## Working directly on main
 
-- Fetch and pull main. Create a branch such as `feature/765-lamp`. Everyone can edit any area. Check the latest live state before editing.
-- Git branches share the same Team Create world. Record affected paths and the starting save in the issue or pull request. Test installers on an isolated copy first. If the live version changed, reconcile it before applying your edits.
+Everyone works and commits directly on `main`. No feature branch or pull request is required. Developers push their own commits. Agents leave pushes to the developer.
+
+- Before editing, check `git status` and confirm you are on `main`. Run `git pull --ff-only origin main` when safe. If Git reports conflicts or diverging history, preserve local work and compare both versions before proceeding.
+- For Team Create edits, record affected paths and the starting save. Test installers on an isolated copy first. Recheck the live source immediately before editing and reconcile concurrent changes.
 - For overlapping model, audio or art changes, preserve both revisions under separate names. Compare in the authoring tool before selecting the final version. Follow the [asset guide](docs/assets.md) for locations, permissions and recovery.
-- Review the Changes panel, including any large files. Commit the related source, assets and notes together using the [commit message format and examples](AGENTS.md#git-commit-messages). Publish the branch and open a pull request.
-- Review the changes, recheck the live source against the branch base, reconcile overlapping edits and verify in Play Solo. Record the commit and Studio save together. Publish only when explicitly requested and authorized.
+- Before committing, fetch updates, review the Changes panel and [run the relevant checks](#checks). Commit only the related source, assets and notes using the [commit message format and examples](AGENTS.md#git-commit-messages).
+- Fetch again before pushing to `main`. If a teammate pushed first, integrate their changes locally, review the combined diff and rerun affected checks. Never force-push.
+- Verify Studio changes in Play Solo and record the commit and Studio save together. Publish the experience only when explicitly requested and authorized.
 
 ## Checks
 
@@ -68,5 +71,5 @@ Audio processing is optional. It requires numpy, scipy, imageio-ffmpeg and a sou
 
 1. Review the initial import, asset permissions and LFS storage budget. The maintainer creates the first main commit and pushes it with Git LFS enabled.
 2. Run **Project checks** manually on main and verify a separate full clone. Confirm the shared group can access the referenced Studio assets.
-3. Once the check has run, configure main to require a pull request and the **Repository and Luau** check. Block force pushes and deletion. Keep GitHub access and Studio editing access separate.
-4. For each release, record the merged Git revision, Studio place, save and publication state together. To roll back, revert the Git change and review the corresponding Studio changes separately before restoring anything in the shared place.
+3. Allow developers to push directly to `main`. Block force pushes and deletion. Review **Repository and Luau** results after each push. Keep GitHub access and Studio editing access separate.
+4. For each release, record the Git revision, Studio place, save and publication state together. To roll back, revert the Git change and review the corresponding Studio changes separately before restoring anything in the shared place.

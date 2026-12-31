@@ -20,9 +20,9 @@ Use Git LFS on every checkout. Open local HTML reports after downloading the ass
 
 ## Working together
 
-Start with the [checkout options and checks](CONTRIBUTING.md). A code-only clone can run the pull request checks without downloading the models, recordings and previews. Use a full checkout for asset work and recovery.
+Start with the [checkout options and checks](CONTRIBUTING.md). A code-only clone can run the everyday checks without downloading the models, recordings and previews. Use a full checkout for asset work and recovery.
 
-Create a branch from current main for each change. Git branches share one Team Create place. Capture affected Studio paths before editing, recheck them immediately before applying changes and record the tested save in the pull request. The [Rojo pilot](docs/studio.md) stays offline.
+Work and commit directly on `main`. Fetch updates before editing and again before pushing. Everyone shares one Team Create place. Capture affected Studio paths before editing, recheck them immediately before applying changes and record the tested save with the commit. The [Rojo pilot](docs/studio.md) stays offline.
 
 ## Development notes
 
