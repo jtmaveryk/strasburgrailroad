@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strasburg Rail Road · Crossing comparison</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f3ec;color:#242622;font:16px/1.55 system-ui,sans-serif}
+main{width:min(1450px,94%);margin:20px auto 72px}
+header{display:flex;gap:20px;justify-content:space-between;align-items:end;flex-wrap:wrap;border-top:5px solid #8c3029;padding:18px 0}
+h1,h2{font:normal clamp(35px,4vw,62px)/1.08 Georgia,serif;letter-spacing:-.035em;margin:6px 0 0}
+h2{font-size:32px}
+small,figcaption,th,button{font:bold 12px/1.4 system-ui;letter-spacing:.08em;text-transform:uppercase}
+small,a{color:#8c3029}
+nav{display:flex;gap:5px;flex-wrap:wrap;margin:15px 0}
+button{padding:10px 14px;cursor:pointer;color:inherit;background:transparent;border:1px solid #bfbab0}
+button[aria-pressed=true]{background:#283833;color:white;border-color:#283833}
+button:hover{border-color:#8c3029}
+#pair{display:grid;grid-template-columns:1fr 1fr;gap:6px;position:relative}
+figure{margin:0;position:relative}
+img{display:block;width:100%;height:auto;aspect-ratio:1294/762}
+figcaption{position:absolute;top:14px;left:14px;background:#243631;color:white;padding:5px 11px}
+figure+figure figcaption{left:auto;right:14px;background:#8c3029}
+[hidden],#pair[hidden],#bar[hidden],#pair.overlay[hidden]{display:none}
+#pair.overlay{display:block;max-width:1050px;margin:auto}
+.overlay figure:first-child{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--cut)) 0 0);z-index:1}
+.overlay:after{content:"";position:absolute;inset:0 auto 0 var(--cut);width:3px;background:white;z-index:2}
+input{width:100%;accent-color:#8c3029;display:block;margin:10px auto;max-width:1050px;cursor:ew-resize}
+[hidden]{display:none}
+p{margin:12px 0;max-width:82ch}
+#description{font-size:19px}
+section{display:grid;grid-template-columns:1fr 1fr;gap:5%;border-top:1px solid #bab7ae;padding-top:26px;margin-top:32px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{padding:8px 0;border-bottom:1px solid #d2cec5;text-align:right}
+th:first-child,td:first-child{text-align:left}
+.note{font-size:14px;color:#575e54}
+@media(max-width:760px){#pair,section{grid-template-columns:1fr;gap:14px}main{margin-top:12px}button{padding:8px;font-size:11px}}
+#hero{margin:8px auto 18px;max-width:1090px}
+#hero img{max-height:68vh;width:auto;max-width:100%;margin:auto}
+#hero figcaption{position:static;background:none;color:#454d44;padding:8px 0}
+#bar{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:12px}
+#bar label{font-weight:600}
+select{font:inherit;background:#fffdf7;padding:7px;color:#243631;border:1px solid #bfbab0}
+#survey{margin-right:18px}#pair img{object-fit:contain}
+</style>
+<main>
+<header><div><small>Strasburg Rail Road &nbsp; / &nbsp; Studio field notes</small><h1>Four road crossings</h1></div>
+<small>Team Create · 6811 &nbsp; / &nbsp; Unpublished</small></header>
+<nav aria-label="Comparison views"></nav>
+<figure id="hero"><a href="ParadiseSouth.jpg"><img src="ParadiseSouth.jpg" alt="Paradise Lane south approach"></a><figcaption></figcaption></figure>
+<div id="bar"><label>Compare the rebuild with &nbsp; <select id="baseline"><option value="6809">Previous · 6809</option><option value="6806">First pass · 6806</option><option value="old">Original models</option></select></label><button id="compare" aria-pressed="false">Use comparison slider</button></div>
+<div id="pair" style="--cut:50%">
+<figure><img id="before" src="OldActive.jpg" alt="Original Cherry Hill gates down"><figcaption>Original</figcaption></figure>
+<figure><img id="after" src="CherryActive.jpg" alt="New Cherry Hill gates down"><figcaption>Replacement</figcaption></figure>
+</div>
+<input hidden type="range" value="50" aria-label="Percentage of original visible">
+<p id="description" aria-live="polite"></p>
+<a id="survey">See the April 2022 crossing survey ↗</a><a id="earth">View in Google Earth ↗</a>
+<p class="note" id="method"></p>
+<section><div>
+<small>01 &nbsp; / &nbsp; Model inventory</small>
+<h2>Across all four roads</h2>
+<table><thead><tr><th>Measure</th><th>Original</th><th>6806</th><th>6811</th></tr></thead>
+<tbody>
+<tr><td>Model descendants</td><td>1,437</td><td>1,223</td><td>2,343</td></tr>
+<tr><td>Physical parts</td><td>559</td><td>647</td><td>1,569</td></tr>
+<tr><td>Solid parts</td><td>436</td><td>44</td><td>52</td></tr>
+<tr><td>Touch enabled</td><td>559</td><td>39</td><td>39</td></tr>
+<tr><td>CSG unions</td><td>348</td><td>36</td><td>530</td></tr>
+<tr><td>Light objects</td><td>64</td><td>16</td><td>16</td></tr>
+<tr><td>Bell emitters</td><td>8</td><td>4</td><td>4</td></tr>
+<tr><td>Active crossing scripts</td><td>36</td><td>10</td><td>10</td></tr>
+</tbody></table>
+<p class="note">The script count includes the shared server detector and client lamp script. Model counts exclude those two scripts and the server-only rollback copies.</p>
+<h2>Rendering at Cherry Hill</h2>
+<p>The original, first pass and rebuild used <b>41, 20 and 21 draw calls</b> and <b>54,248, 14,688 and 30,480 triangles</b> respectively. The new fittings increase part count and draw cost over 6806. Two runs gave identical counts with static models, the same camera, and the empty view subtracted. These figures cover opaque, transparent and UI passes only. They do not predict full-route frame rates.</p>
+</div><div>
+<small>02 &nbsp; / &nbsp; Play Solo</small>
+<h2>How the warning changes</h2>
+<p>The previous setup commanded descent after 0.1 seconds. The new sequence gives three seconds of lights and bell first. Both arms must report raised before the flashers clear.</p>
+<table><thead><tr><th>Road</th><th>Both arms down</th><th>Bell mast</th></tr></thead>
+<tbody><tr><td>Paradise Lane</td><td>8.95 s</td><td>South</td></tr>
+<tr><td>Esbenshade</td><td>8.77 s</td><td>North</td></tr>
+<tr><td>Cherry Hill</td><td>9.07 s</td><td>North</td></tr>
+<tr><td>Black Horse</td><td>8.42 s</td><td>South</td></tr></tbody></table>
+<p class="note">Elapsed time from introducing test cars. All four sites cleared. A following car held Cherry Hill closed and a second approach reversed the rising arms at Paradise Lane.</p>
+<figure><img src="CherryNight.jpg" alt="Cherry Hill closed with the warning lights on at night"><figcaption>Cherry Hill · Night test</figcaption></figure>
+</div></section>
+</main>
+<script>
+const views=[
+["Gates down","OldActive","NewActive","Cherry Hill Road. Look for the steady end lamps, the two alternating markers on each arm, and the matching phase on the two approaching faces.","G-Q/Paradise/Cherry_Hill"],
+["Paradise Lane","Before0","After0","The pre-2015 reconstruction uses RACO gates and the motel-side warning sign. Choose version 6809 to see the later WCH installation. Paradise still shares the Carpenter’s bell recording.","R-Z/Strasburg/Paradise"],
+["Esbenshade Road","Before1","After1","WRRS Type 3564 equipment inspired these gates. Both arms carry straight bands. A single bell stands on the north mast, above the incandescent-style flashers.","R-Z/Strasburg/Esbenshade"],
+["Cherry Hill Road","Before2","After2","The offset drive, straight lift forks and north-side Griswold bell distinguish this pair. Only the southern arm carries diagonal stripes.","G-Q/Paradise/Cherry_Hill"],
+["Black Horse Road","Before3","After3","Carpenter’s Crossing combines WABCO-style north heads with WRRS-style south heads. The reversed diagonal bands and south-side bell follow the survey.","G-Q/Paradise/Black_Horse"]];
+const $=s=>document.querySelector(s), pair=$("#pair"),slider=$("input"),switcher=$("#compare");
+const feature=[
+ ["Motel approach","ParadiseSouth","Paradise Lane · South approach","The first photo appears to show the earlier RACO installation. Compare the separate warning sign, the plain section next to the lift fork, the five diagonal panels and the three gate lamps."],
+ ["No. 89","CherrySouth","Cherry Hill Road · South approach","The south mast has a capped post, five diagonal bands and a narrow offset drive. The game’s No. 89 stood still for this camera comparison with the supplied photo."],
+ ["Drive detail","Hardware","Cherry Hill Road · RACO case · 6809","The twin forks share a spindle. Follow the bent ends to the cross pin, then the cable from the bottom of the case to the mast base. All eight ID plates omit telephone numbers."],
+ ["Arm travel","CherryTravel","Cherry Hill Road · Mid-travel","The arm rotates about the shaft near the top of the case. The stationary locomotive provides scale during a test of automatic gate release."],
+ ["Night","CherryNight","Cherry Hill Road · North approach","The outer marker stays lit. The two inner markers alternate with the heads. A nearby directional light casts red onto the mechanism."]
+];
+const earth=["39.9929,-76.1288","39.9849,-76.1516","39.9876,-76.1395","39.9929,-76.1288","39.9947,-76.1202"];
+const baseline=$("#baseline"),hero=$("#hero");
+let selected=0;
+function show(i){
+ selected=i;
+ const single=i<feature.length;
+ const j=single?(i===0?1:0):i-feature.length;
+ const [road,a,b,description,link]=views[j];
+ const first=baseline.value==="6806";
+ baseline.querySelector('option[value="6809"]').disabled=j===2||j===4;
+ if((j===2||j===4)&&baseline.value==="6809"){baseline.value="old"}
+ hero.hidden=!single;
+ pair.hidden=$("#bar").hidden=single;
+ slider.hidden=single||!pair.classList.contains("overlay");
+ if(single){
+  const [,file,label,caption]=feature[i];
+  $("#hero a").href=$("#hero img").src=file+".jpg";
+  $("#hero img").alt=$("#hero figcaption").textContent=label;
+  $("#description").textContent=caption;
+ }else{
+  const previous=baseline.value==="6809";
+  const prior=j===0?"RebuiltActive":"Rebuilt"+(j-1);
+  const filename=["CherryActive","ParadiseRest","Rebuilt1","CherryRest","Rebuilt3"][j];
+  for(const [id,file,label] of [["before",previous?prior:first?b:a,previous?"Previous · 6809":first?"First pass · 6806":"Original"],["after",filename,"Rebuild · 6811"]]){
+   const img=$("#"+id);img.src=file+".jpg";img.alt=label+" · "+road;
+   img.nextElementSibling.textContent=label;
+  }
+  $("#description").textContent=description;
+ }
+ document.querySelectorAll("nav button").forEach((el,k)=>el.setAttribute("aria-pressed",String(i===k)));
+ $("#survey").href="https://www.rxrsignals.com/Pennsylvania/"+link+"/";
+ $("#earth").href="https://earth.google.com/web/@"+earth[j]+",135a,150d,35y,0h,0t,0r";
+ $("#method").textContent=single?"Studio capture. Open the image for full resolution.":j===0?"Operating gates from the same viewpoint in separate Play Solo runs.":"The original models were captured in their stored state with red lenses. Later captures show idle gates. Streaming can change the surrounding scenery.";
+}
+baseline.onchange=()=>show(selected);
+[...feature,...views].forEach(([name],i)=>{const button=document.createElement("button");button.textContent=name;button.onclick=()=>show(i);$("nav").append(button)});
+switcher.onclick=()=>{const on=pair.classList.toggle("overlay");slider.hidden=!on;switcher.setAttribute("aria-pressed",String(on));switcher.textContent=on?"Show side by side":"Use comparison slider"};
+slider.oninput=()=>pair.style.setProperty("--cut",slider.value+"%");
+show(0);
+</script>
+</html>

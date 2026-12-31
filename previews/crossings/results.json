@@ -1,0 +1,728 @@
+{
+  "sourceBase": "1f18b97",
+  "teamCreateSave": 6811,
+  "teamCreateBaseline": 6782,
+  "siteOrder": [
+    "Paradise Lane",
+    "Esbenshade Road",
+    "Cherry Hill Road",
+    "Black Horse Road"
+  ],
+  "models": [
+    {
+      "before": {
+        "total": 360,
+        "solid": 109,
+        "touch": 140,
+        "parts": 140,
+        "scripts": 9,
+        "moving": 46,
+        "union": 87,
+        "sound": 2,
+        "light": 16
+      },
+      "after": {
+        "total": 580,
+        "solid": 13,
+        "touch": 10,
+        "parts": 405,
+        "scripts": 2,
+        "moving": 98,
+        "union": 135,
+        "sound": 1,
+        "light": 4
+      }
+    },
+    {
+      "before": {
+        "total": 357,
+        "solid": 109,
+        "touch": 139,
+        "parts": 139,
+        "scripts": 9,
+        "moving": 46,
+        "union": 87,
+        "sound": 2,
+        "light": 16
+      },
+      "after": {
+        "total": 589,
+        "solid": 13,
+        "touch": 9,
+        "parts": 389,
+        "scripts": 2,
+        "moving": 100,
+        "union": 134,
+        "sound": 1,
+        "light": 4
+      }
+    },
+    {
+      "before": {
+        "total": 362,
+        "solid": 109,
+        "touch": 141,
+        "parts": 141,
+        "scripts": 9,
+        "moving": 46,
+        "union": 87,
+        "sound": 2,
+        "light": 16
+      },
+      "after": {
+        "total": 561,
+        "solid": 13,
+        "touch": 11,
+        "parts": 386,
+        "scripts": 2,
+        "moving": 93,
+        "union": 127,
+        "sound": 1,
+        "light": 4
+      }
+    },
+    {
+      "before": {
+        "total": 358,
+        "solid": 109,
+        "touch": 139,
+        "parts": 139,
+        "scripts": 9,
+        "moving": 46,
+        "union": 87,
+        "sound": 2,
+        "light": 16
+      },
+      "after": {
+        "total": 613,
+        "solid": 13,
+        "touch": 9,
+        "parts": 389,
+        "scripts": 2,
+        "moving": 100,
+        "union": 134,
+        "sound": 1,
+        "light": 4
+      }
+    }
+  ],
+  "sharedScriptsAdded": {
+    "server": 1,
+    "client": 1
+  },
+  "cameraPositionsAndTargets": [
+    [
+      [
+        -3916,
+        36,
+        -53
+      ],
+      [
+        -3930,
+        42,
+        -18
+      ]
+    ],
+    [
+      [
+        -10011,
+        37,
+        82
+      ],
+      [
+        -9998,
+        42,
+        45
+      ]
+    ],
+    [
+      [
+        -13875,
+        27,
+        2111
+      ],
+      [
+        -13861,
+        32,
+        2074
+      ]
+    ],
+    [
+      [
+        -16810,
+        26,
+        2130
+      ],
+      [
+        -16821,
+        31,
+        2167
+      ]
+    ]
+  ],
+  "activeCamera": [
+    [
+      -13877,
+      25,
+      2109
+    ],
+    [
+      -13876,
+      27,
+      2059
+    ]
+  ],
+  "isolatedCherryHill": {
+    "passes": [
+      "Opaque",
+      "Transparent",
+      "UI"
+    ],
+    "fields": [
+      "drawCalls",
+      "triangles"
+    ],
+    "views": [
+      "empty",
+      "original",
+      "replacement",
+      "original",
+      "replacement"
+    ],
+    "measurements": [
+      [
+        1,
+        1
+      ],
+      [
+        42,
+        54249
+      ],
+      [
+        22,
+        30481
+      ],
+      [
+        42,
+        54249
+      ],
+      [
+        22,
+        30481
+      ]
+    ]
+  },
+  "gateTestSeconds": [
+    {
+      "clear": true,
+      "warning": 0.05,
+      "command": 3.07,
+      "down": 8.95,
+      "bell": true,
+      "road": "Paradise Lane"
+    },
+    {
+      "clear": true,
+      "warning": 0.05,
+      "command": 3.07,
+      "down": 8.77,
+      "bell": true,
+      "road": "Esbenshade Road"
+    },
+    {
+      "clear": true,
+      "warning": 0.05,
+      "command": 3.07,
+      "down": 9.07,
+      "bell": true,
+      "road": "Cherry Hill Road"
+    },
+    {
+      "clear": true,
+      "warning": 0.05,
+      "command": 3.07,
+      "down": 8.42,
+      "bell": true,
+      "road": "Black Horse Road"
+    }
+  ],
+  "no89StaticCamera": [
+    [
+      -13904.7,
+      22.3,
+      2005
+    ],
+    [
+      -13887.6,
+      31.6,
+      2043
+    ]
+  ],
+  "no89Fov": 45,
+  "editAudit": {
+    "foil": 0,
+    "plates": 8,
+    "masts": 8,
+    "decals": 0,
+    "archived": 8,
+    "heads": 32,
+    "leds": 48
+  },
+  "firstPass6806": {
+    "sourceBase": "e797474",
+    "teamCreateSave": 6806,
+    "teamCreateBaseline": 6782,
+    "siteOrder": [
+      "Paradise Lane",
+      "Esbenshade Road",
+      "Cherry Hill Road",
+      "Black Horse Road"
+    ],
+    "models": [
+      {
+        "before": {
+          "total": 360,
+          "solid": 109,
+          "touch": 140,
+          "parts": 140,
+          "scripts": 9,
+          "moving": 46,
+          "union": 87,
+          "sound": 2,
+          "light": 16
+        },
+        "after": {
+          "total": 292,
+          "solid": 11,
+          "touch": 10,
+          "parts": 160,
+          "scripts": 2,
+          "moving": 46,
+          "union": 9,
+          "sound": 1,
+          "light": 4
+        }
+      },
+      {
+        "before": {
+          "total": 357,
+          "solid": 109,
+          "touch": 139,
+          "parts": 139,
+          "scripts": 9,
+          "moving": 46,
+          "union": 87,
+          "sound": 2,
+          "light": 16
+        },
+        "after": {
+          "total": 291,
+          "solid": 11,
+          "touch": 9,
+          "parts": 159,
+          "scripts": 2,
+          "moving": 46,
+          "union": 9,
+          "sound": 1,
+          "light": 4
+        }
+      },
+      {
+        "before": {
+          "total": 362,
+          "solid": 109,
+          "touch": 141,
+          "parts": 141,
+          "scripts": 9,
+          "moving": 46,
+          "union": 87,
+          "sound": 2,
+          "light": 16
+        },
+        "after": {
+          "total": 317,
+          "solid": 11,
+          "touch": 11,
+          "parts": 169,
+          "scripts": 2,
+          "moving": 46,
+          "union": 9,
+          "sound": 1,
+          "light": 4
+        }
+      },
+      {
+        "before": {
+          "total": 358,
+          "solid": 109,
+          "touch": 139,
+          "parts": 139,
+          "scripts": 9,
+          "moving": 46,
+          "union": 87,
+          "sound": 2,
+          "light": 16
+        },
+        "after": {
+          "total": 323,
+          "solid": 11,
+          "touch": 9,
+          "parts": 159,
+          "scripts": 2,
+          "moving": 46,
+          "union": 9,
+          "sound": 1,
+          "light": 4
+        }
+      }
+    ],
+    "sharedScriptsAdded": {
+      "server": 1,
+      "client": 1
+    },
+    "cameraPositionsAndTargets": [
+      [
+        [
+          -3916,
+          36,
+          -53
+        ],
+        [
+          -3930,
+          42,
+          -18
+        ]
+      ],
+      [
+        [
+          -10011,
+          37,
+          82
+        ],
+        [
+          -9998,
+          42,
+          45
+        ]
+      ],
+      [
+        [
+          -13875,
+          27,
+          2111
+        ],
+        [
+          -13861,
+          32,
+          2074
+        ]
+      ],
+      [
+        [
+          -16810,
+          26,
+          2130
+        ],
+        [
+          -16821,
+          31,
+          2167
+        ]
+      ]
+    ],
+    "activeCamera": [
+      [
+        -13877,
+        25,
+        2109
+      ],
+      [
+        -13876,
+        27,
+        2059
+      ]
+    ],
+    "isolatedCherryHill": {
+      "passes": [
+        "Opaque",
+        "Transparent",
+        "UI"
+      ],
+      "fields": [
+        "drawCalls",
+        "triangles"
+      ],
+      "views": [
+        "empty",
+        "original",
+        "replacement",
+        "original",
+        "replacement"
+      ],
+      "measurements": [
+        [
+          1,
+          1
+        ],
+        [
+          42,
+          54249
+        ],
+        [
+          21,
+          14689
+        ],
+        [
+          42,
+          54249
+        ],
+        [
+          21,
+          14689
+        ]
+      ]
+    },
+    "gateTestSeconds": [
+      {
+        "clear": true,
+        "warning": 0.06,
+        "command": 3.08,
+        "down": 8.06,
+        "bell": true,
+        "road": "Paradise Lane"
+      },
+      {
+        "clear": true,
+        "warning": 0.06,
+        "command": 3.08,
+        "down": 8.48,
+        "bell": true,
+        "road": "Esbenshade Road"
+      },
+      {
+        "clear": true,
+        "warning": 0.06,
+        "command": 3.08,
+        "down": 8.78,
+        "bell": true,
+        "road": "Cherry Hill Road"
+      },
+      {
+        "clear": true,
+        "warning": 0.06,
+        "command": 3.08,
+        "down": 8.13,
+        "bell": true,
+        "road": "Black Horse Road"
+      }
+    ],
+    "legacyNo90": {
+      "finalSpeed": 0.006514313630759716,
+      "triggerMs": -32.65549999923678,
+      "after": true,
+      "id": "stock-083",
+      "triggerX": -8800.0634765625,
+      "open": true,
+      "passed": true,
+      "cleaned": true,
+      "releaseSec": 10.019134000000122,
+      "library": "RailroadStock",
+      "crossed": true,
+      "seen": {
+        "Part": true,
+        "Tire and Flange": true,
+        "Glider": true
+      },
+      "edgeCount": 2,
+      "endX": -8984.77734375,
+      "touches": 10
+    }
+  },
+  "paradiseSouthCamera": [
+    [
+      -3917.6,
+      37.3,
+      -36.88
+    ],
+    [
+      -3918.85,
+      37.74,
+      -18
+    ]
+  ],
+  "paradiseSouthFov": 68.5,
+  "previous6809": {
+    "models": [
+      {
+        "before": {
+          "total": 360,
+          "solid": 109,
+          "touch": 140,
+          "parts": 140,
+          "scripts": 9,
+          "moving": 46,
+          "union": 87,
+          "sound": 2,
+          "light": 16
+        },
+        "after": {
+          "total": 584,
+          "solid": 13,
+          "touch": 10,
+          "parts": 388,
+          "scripts": 2,
+          "moving": 96,
+          "union": 132,
+          "sound": 1,
+          "light": 4
+        }
+      },
+      {
+        "before": {
+          "total": 357,
+          "solid": 109,
+          "touch": 139,
+          "parts": 139,
+          "scripts": 9,
+          "moving": 46,
+          "union": 87,
+          "sound": 2,
+          "light": 16
+        },
+        "after": {
+          "total": 589,
+          "solid": 13,
+          "touch": 9,
+          "parts": 389,
+          "scripts": 2,
+          "moving": 100,
+          "union": 134,
+          "sound": 1,
+          "light": 4
+        }
+      },
+      {
+        "before": {
+          "total": 362,
+          "solid": 109,
+          "touch": 141,
+          "parts": 141,
+          "scripts": 9,
+          "moving": 46,
+          "union": 87,
+          "sound": 2,
+          "light": 16
+        },
+        "after": {
+          "total": 575,
+          "solid": 13,
+          "touch": 11,
+          "parts": 381,
+          "scripts": 2,
+          "moving": 88,
+          "union": 122,
+          "sound": 1,
+          "light": 4
+        }
+      },
+      {
+        "before": {
+          "total": 358,
+          "solid": 109,
+          "touch": 139,
+          "parts": 139,
+          "scripts": 9,
+          "moving": 46,
+          "union": 87,
+          "sound": 2,
+          "light": 16
+        },
+        "after": {
+          "total": 613,
+          "solid": 13,
+          "touch": 9,
+          "parts": 389,
+          "scripts": 2,
+          "moving": 100,
+          "union": 134,
+          "sound": 1,
+          "light": 4
+        }
+      }
+    ],
+    "isolatedCherryHill": {
+      "passes": [
+        "Opaque",
+        "Transparent",
+        "UI"
+      ],
+      "fields": [
+        "drawCalls",
+        "triangles"
+      ],
+      "views": [
+        "empty",
+        "original",
+        "replacement",
+        "original",
+        "replacement"
+      ],
+      "measurements": [
+        [
+          1,
+          1
+        ],
+        [
+          42,
+          54249
+        ],
+        [
+          26,
+          30431
+        ],
+        [
+          42,
+          54249
+        ],
+        [
+          26,
+          30431
+        ]
+      ]
+    },
+    "gateTestSeconds": [
+      {
+        "clear": true,
+        "warning": 0.06,
+        "command": 3.06,
+        "down": 8.39,
+        "bell": true,
+        "road": "Paradise Lane"
+      },
+      {
+        "clear": true,
+        "warning": 0.06,
+        "command": 3.06,
+        "down": 8.71,
+        "bell": true,
+        "road": "Esbenshade Road"
+      },
+      {
+        "clear": true,
+        "warning": 0.06,
+        "command": 3.06,
+        "down": 9.07,
+        "bell": true,
+        "road": "Cherry Hill Road"
+      },
+      {
+        "clear": true,
+        "warning": 0.06,
+        "command": 3.06,
+        "down": 8.39,
+        "bell": true,
+        "road": "Black Horse Road"
+      }
+    ]
+  }
+}

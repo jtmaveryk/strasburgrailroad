@@ -846,9 +846,11 @@ local function bindCoupler(part,v2,railDrive)
 			ref.Value.Transparency=1
 			ref.Value.CanQuery=false
 		end
+		part:RemoveTag("LegacyCrossingCoupler")
 		part:AddTag("MovingCoupler")
 	else
 		part:RemoveTag("MovingCoupler")
+		part:AddTag("LegacyCrossingCoupler")
 	end
 	part.Touched:Connect(function(hit)
 		if railDrive or hit.Name ~= "Connect" or hit:HasTag("MovingCoupler")~=part:HasTag("MovingCoupler") or hit == part or part:GetAttribute("GuidedCoach") or hit:GetAttribute("GuidedCoach") or separating[part]==hit or separating[hit]==part then return end
