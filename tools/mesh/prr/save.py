@@ -1,0 +1,24 @@
+from pathlib import Path
+
+_output = Path(__file__).resolve().parents[3] / "build" / "prr"
+_output.mkdir(parents=True, exist_ok=True)
+import bpy
+
+if not bpy.app.background or not bpy.data.filepath:
+    raise RuntimeError("Open a disposable input file in background mode")
+_target = _output / Path(bpy.data.filepath).name
+
+s = bpy.data.scenes["Pennsylvania 1361"]
+bpy.context.window.scene = s
+for a in bpy.context.screen.areas:
+    if a.type == "VIEW_3D":
+        v = a.spaces.active
+        v.shading.color_type = "VERTEX"
+        v.overlay.show_overlays = False
+        v.region_3d.view_rotation = s.camera.rotation_euler.to_quaternion()
+        v.region_3d.view_location = (0, 0, 0)
+        v.region_3d.view_distance = 53
+        v.region_3d.view_perspective = "ORTHO"
+s.render.filepath = "//PRR1361.png"
+bpy.context.preferences.filepaths.save_version = 0
+bpy.ops.wm.save_as_mainfile(filepath=str(_target), compress=True, copy=True)

@@ -1,0 +1,26 @@
+{
+  "Black Horse Corn": {
+    "missingGround": 0,
+    "groundSamples": 8523,
+    "worst": "-17306.79296875, 21.914472579956055, 2285.641845703125",
+    "clipped": 0,
+    "open": 0,
+    "maxGap": -0.0027179718017578125,
+    "upperSamples": 1762,
+    "edges": 261,
+    "sides": 530,
+    "minHeight": 2.384182929992676
+  },
+  "Grove West Straw": {
+    "missingGround": 0,
+    "groundSamples": 6709,
+    "worst": "-16750.89453125, 8.27437686920166, 2102.96630859375",
+    "clipped": 0,
+    "open": 0,
+    "maxGap": -1.5944738388061523,
+    "upperSamples": 2092,
+    "edges": 230,
+    "sides": 462,
+    "minHeight": 1.73095703125
+  }
+}

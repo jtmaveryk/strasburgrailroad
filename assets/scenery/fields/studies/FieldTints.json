@@ -1,0 +1,658 @@
+[
+  {
+    "crop": "Wheat",
+    "path": "Workspace.Rail Mud Crops.South WestWheat2.Canopy",
+    "style": "Original",
+    "original": "9895b8",
+    "mesh": "rbxassetid://136880258868588&version=1",
+    "shade": "7d7b98"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.Rail Mud Crops.South WestWheat2.Stalks",
+    "style": "Original",
+    "original": "b2a9cb",
+    "mesh": "rbxassetid://85701351972279&version=1",
+    "shade": "938ba7"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.Rail Mud Crops.South Corn1.Canopy",
+    "style": "Original",
+    "original": "a2a7b7",
+    "mesh": "rbxassetid://119868144111396&version=1",
+    "shade": "868a97"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.Rail Mud Crops.South Corn1.Stalks",
+    "style": "Original",
+    "original": "919cac",
+    "mesh": "rbxassetid://139676863032208&version=1",
+    "shade": "78818e"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.Rail Mud Crops.North WestWheat5.Canopy",
+    "style": "Original",
+    "original": "9895b8",
+    "mesh": "rbxassetid://87304513208627&version=1",
+    "shade": "7d7b98"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.Rail Mud Crops.North WestWheat5.Stalks",
+    "style": "Original",
+    "original": "b2a9cb",
+    "mesh": "rbxassetid://107844486551776&version=1",
+    "shade": "938ba7"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.Rail Mud Crops.North WestWheat1.Canopy",
+    "style": "Original",
+    "original": "9895b8",
+    "mesh": "rbxassetid://139711034530321&version=1",
+    "shade": "7d7b98"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.Rail Mud Crops.North WestWheat1.Stalks",
+    "style": "Original",
+    "original": "b2a9cb",
+    "mesh": "rbxassetid://74676899296466&version=1",
+    "shade": "938ba7"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.Rail Mud Crops.North WestWheat3.Canopy",
+    "style": "Original",
+    "original": "9895b8",
+    "mesh": "rbxassetid://85624735787881&version=1",
+    "shade": "7d7b98"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.Rail Mud Crops.North WestWheat3.Stalks",
+    "style": "Original",
+    "original": "b2a9cb",
+    "mesh": "rbxassetid://92191498095111&version=1",
+    "shade": "938ba7"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.Rail Mud Crops.North Corn2.Canopy",
+    "style": "Original",
+    "original": "a2a7b7",
+    "mesh": "rbxassetid://84437056431811&version=1",
+    "shade": "868a97"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.Rail Mud Crops.North Corn2.Stalks",
+    "style": "Original",
+    "original": "919cac",
+    "mesh": "rbxassetid://106082507429228&version=1",
+    "shade": "78818e"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.Rail Mud Crops.North Corn4.Canopy",
+    "style": "Original",
+    "original": "a2a7b7",
+    "mesh": "rbxassetid://71550902171014&version=1",
+    "shade": "868a97"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.Rail Mud Crops.North Corn4.Stalks",
+    "style": "Original",
+    "original": "919cac",
+    "mesh": "rbxassetid://81416890234180&version=1",
+    "shade": "78818e"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.Rail Mud Crops.South WestWheat4.Canopy",
+    "style": "Original",
+    "original": "9895b8",
+    "mesh": "rbxassetid://71394724191175&version=1",
+    "shade": "7d7b98"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.Rail Mud Crops.South WestWheat4.Stalks",
+    "style": "Original",
+    "original": "b2a9cb",
+    "mesh": "rbxassetid://76056321353355&version=1",
+    "shade": "938ba7"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.Rail Mud Crops.South Corn5.Canopy",
+    "style": "Original",
+    "original": "a2a7b7",
+    "mesh": "rbxassetid://93963309591470&version=1",
+    "shade": "868a97"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.Rail Mud Crops.South Corn5.Stalks",
+    "style": "Original",
+    "original": "919cac",
+    "mesh": "rbxassetid://111770224830814&version=1",
+    "shade": "78818e"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.Rail Mud Crops.South Corn3.Canopy",
+    "style": "Original",
+    "original": "a2a7b7",
+    "mesh": "rbxassetid://111043617590975&version=1",
+    "shade": "868a97"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.Rail Mud Crops.South Corn3.Stalks",
+    "style": "Original",
+    "original": "919cac",
+    "mesh": "rbxassetid://112462825067444&version=1",
+    "shade": "78818e"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.Crossing Fields.North WestWheat3.Canopy",
+    "style": "Original",
+    "original": "9895b8",
+    "mesh": "rbxassetid://111331324184137&version=1",
+    "shade": "7d7b98"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.Crossing Fields.North WestWheat3.Stalks",
+    "style": "Original",
+    "original": "b2a9cb",
+    "mesh": "rbxassetid://137422769350876&version=1",
+    "shade": "938ba7"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.Crossing Fields.South WestWheat4.Canopy",
+    "style": "Original",
+    "original": "9895b8",
+    "mesh": "rbxassetid://85556378063483&version=1",
+    "shade": "7d7b98"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.Crossing Fields.South WestWheat4.Stalks",
+    "style": "Original",
+    "original": "b2a9cb",
+    "mesh": "rbxassetid://87607426307025&version=1",
+    "shade": "938ba7"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.Crossing Fields.South Corn3.Canopy",
+    "style": "Original",
+    "original": "a2a7b7",
+    "mesh": "rbxassetid://90331904606710&version=1",
+    "shade": "868a97"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.Crossing Fields.South Corn3.Stalks",
+    "style": "Original",
+    "original": "919cac",
+    "mesh": "rbxassetid://104802632691463&version=1",
+    "shade": "78818e"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.Crossing Fields.South Corn1.Canopy",
+    "style": "Original",
+    "original": "a2a7b7",
+    "mesh": "rbxassetid://103380929645512&version=1",
+    "shade": "868a97"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.Crossing Fields.South Corn1.Stalks",
+    "style": "Original",
+    "original": "919cac",
+    "mesh": "rbxassetid://107218629991481&version=1",
+    "shade": "78818e"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.Crossing Fields.North Corn4.Canopy",
+    "style": "Original",
+    "original": "a2a7b7",
+    "mesh": "rbxassetid://102982058472185&version=1",
+    "shade": "868a97"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.Crossing Fields.North Corn4.Stalks",
+    "style": "Original",
+    "original": "919cac",
+    "mesh": "rbxassetid://74475644057715&version=1",
+    "shade": "78818e"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.Crossing Fields.South WestWheat2.Canopy",
+    "style": "Original",
+    "original": "9895b8",
+    "mesh": "rbxassetid://125875711918765&version=1",
+    "shade": "7d7b98"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.Crossing Fields.South WestWheat2.Stalks",
+    "style": "Original",
+    "original": "b2a9cb",
+    "mesh": "rbxassetid://104394309519260&version=1",
+    "shade": "938ba7"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.Crossing Fields.North WestWheat1.Canopy",
+    "style": "Original",
+    "original": "9895b8",
+    "mesh": "rbxassetid://91985993948071&version=1",
+    "shade": "7d7b98"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.Crossing Fields.North WestWheat1.Stalks",
+    "style": "Original",
+    "original": "b2a9cb",
+    "mesh": "rbxassetid://103682052735809&version=1",
+    "shade": "938ba7"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.Crossing Fields.North Corn2.Canopy",
+    "style": "Original",
+    "original": "a2a7b7",
+    "mesh": "rbxassetid://88964296706795&version=1",
+    "shade": "868a97"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.Crossing Fields.North Corn2.Stalks",
+    "style": "Original",
+    "original": "919cac",
+    "mesh": "rbxassetid://103151695249056&version=1",
+    "shade": "78818e"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.West Crossing Fields.South Corn3.Canopy",
+    "style": "Original",
+    "original": "a2a7b7",
+    "mesh": "rbxassetid://75204381370174&version=1",
+    "shade": "868a97"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.West Crossing Fields.South Corn3.Stalks",
+    "style": "Original",
+    "original": "919cac",
+    "mesh": "rbxassetid://114883130820375&version=1",
+    "shade": "78818e"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.West Crossing Fields.North WestWheat3.Canopy",
+    "style": "Original",
+    "original": "9895b8",
+    "mesh": "rbxassetid://121063309654689&version=1",
+    "shade": "7d7b98"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.West Crossing Fields.North WestWheat3.Stalks",
+    "style": "Original",
+    "original": "b2a9cb",
+    "mesh": "rbxassetid://74276922453444&version=1",
+    "shade": "938ba7"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.West Crossing Fields.North Corn2.Canopy",
+    "style": "Original",
+    "original": "a2a7b7",
+    "mesh": "rbxassetid://87079976520476&version=1",
+    "shade": "868a97"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.West Crossing Fields.North Corn2.Stalks",
+    "style": "Original",
+    "original": "919cac",
+    "mesh": "rbxassetid://123101863037910&version=1",
+    "shade": "78818e"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.West Crossing Fields.North WestWheat1.Canopy",
+    "style": "Original",
+    "original": "9895b8",
+    "mesh": "rbxassetid://82766990349975&version=1",
+    "shade": "7d7b98"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.West Crossing Fields.North WestWheat1.Stalks",
+    "style": "Original",
+    "original": "b2a9cb",
+    "mesh": "rbxassetid://78886367341442&version=1",
+    "shade": "938ba7"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.West Crossing Fields.South WestWheat2.Canopy",
+    "style": "Style D",
+    "original": "ffffff",
+    "mesh": "rbxassetid://87527003577308",
+    "shade": "bebebe"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.West Crossing Fields.South WestWheat2.Stalks",
+    "style": "Style D",
+    "original": "ffffff",
+    "mesh": "rbxassetid://103131556203594",
+    "shade": "bebebe"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.West Crossing Fields.South Corn1.Canopy",
+    "style": "Style D",
+    "original": "ffffff",
+    "mesh": "rbxassetid://131021795306399",
+    "shade": "c4c4c4"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.West Crossing Fields.South Corn1.Stalks",
+    "style": "Style D",
+    "original": "ffffff",
+    "mesh": "rbxassetid://113532535500879",
+    "shade": "c4c4c4"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.Station Fields.Corn1.Canopy",
+    "style": "Original",
+    "original": "9fa6ab",
+    "mesh": "rbxassetid://96503598049145",
+    "shade": "83898d"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.Station Fields.Corn1.Stalks",
+    "style": "Original",
+    "original": "97a2af",
+    "mesh": "rbxassetid://93262782621920",
+    "shade": "7d8690"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.Station Fields.Wheat2.Canopy",
+    "style": "Original",
+    "original": "9d97bf",
+    "mesh": "rbxassetid://136550240395244",
+    "shade": "827d9e"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.Station Fields.Wheat2.Stalks",
+    "style": "Original",
+    "original": "b4acd5",
+    "mesh": "rbxassetid://107682300478642",
+    "shade": "958eb0"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.Station Fields.Corn3.Canopy",
+    "style": "Original",
+    "original": "9fa6ab",
+    "mesh": "rbxassetid://72649832541399",
+    "shade": "83898d"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.Station Fields.Corn3.Stalks",
+    "style": "Original",
+    "original": "97a2af",
+    "mesh": "rbxassetid://113500579273901",
+    "shade": "7d8690"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.Station Fields.Wheat0.Canopy",
+    "style": "Original",
+    "original": "9d97bf",
+    "mesh": "rbxassetid://79013129181817",
+    "shade": "827d9e"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.Station Fields.Wheat0.Stalks",
+    "style": "Original",
+    "original": "b4acd5",
+    "mesh": "rbxassetid://109651579577108",
+    "shade": "958eb0"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.Museum Fields.Corn1.Canopy",
+    "style": "Style D",
+    "original": "ffffff",
+    "mesh": "rbxassetid://133402586681332",
+    "shade": "c4c4c4"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.Museum Fields.Corn1.Stalks",
+    "style": "Style D",
+    "original": "ffffff",
+    "mesh": "rbxassetid://119774403653114",
+    "shade": "c4c4c4"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.Museum Fields.Wheat0.Canopy",
+    "style": "Style D",
+    "original": "ffffff",
+    "mesh": "rbxassetid://87655386402978",
+    "shade": "bebebe"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.Museum Fields.Wheat0.Stalks",
+    "style": "Style D",
+    "original": "ffffff",
+    "mesh": "rbxassetid://132123547164583",
+    "shade": "bebebe"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.Museum Fields.Wheat2.Canopy",
+    "style": "Style D",
+    "original": "ffffff",
+    "mesh": "rbxassetid://86632212044410",
+    "shade": "bebebe"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.Museum Fields.Wheat2.Stalks",
+    "style": "Style D",
+    "original": "ffffff",
+    "mesh": "rbxassetid://90860306150214",
+    "shade": "bebebe"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.Yard Fields.Corn.Canopy",
+    "style": "Style D",
+    "original": "ffffff",
+    "mesh": "rbxassetid://74143190433275",
+    "shade": "c4c4c4"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.Yard Fields.Corn.Stalks",
+    "style": "Style D",
+    "original": "ffffff",
+    "mesh": "rbxassetid://135128134274585",
+    "shade": "c4c4c4"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.Yard Fields.EastWheat.Canopy",
+    "style": "Style D",
+    "original": "ffffff",
+    "mesh": "rbxassetid://100547505972922",
+    "shade": "bebebe"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.Yard Fields.EastWheat.Stalks",
+    "style": "Style D",
+    "original": "ffffff",
+    "mesh": "rbxassetid://86542829734377",
+    "shade": "bebebe"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.North Corn1.Canopy",
+    "style": "Style D",
+    "original": "ffffff",
+    "mesh": "rbxassetid://100481123423290",
+    "shade": "c4c4c4"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.North Corn1.Stalks",
+    "style": "Style D",
+    "original": "ffffff",
+    "mesh": "rbxassetid://89081682788685",
+    "shade": "c4c4c4"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.East Lane Fields.Corn1.Canopy",
+    "style": "Original",
+    "original": "9fa6ab",
+    "mesh": "rbxassetid://84849493617754",
+    "shade": "83898d"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.East Lane Fields.Corn1.Stalks",
+    "style": "Original",
+    "original": "97a2af",
+    "mesh": "rbxassetid://74907143482330",
+    "shade": "7d8690"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.East Lane Fields.Wheat0.Canopy",
+    "style": "Original",
+    "original": "9d97bf",
+    "mesh": "rbxassetid://75896245915341",
+    "shade": "827d9e"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.East Lane Fields.Wheat0.Stalks",
+    "style": "Original",
+    "original": "b4acd5",
+    "mesh": "rbxassetid://132452846871927",
+    "shade": "958eb0"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.Trackside Fields.WestWheat.Canopy",
+    "style": "Style D",
+    "original": "ffffff",
+    "mesh": "rbxassetid://109052658055323",
+    "shade": "bebebe"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.Trackside Fields.WestWheat.Stalks",
+    "style": "Style D",
+    "original": "ffffff",
+    "mesh": "rbxassetid://107466937806619",
+    "shade": "bebebe"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.Trackside Fields.EastWheat.Canopy",
+    "style": "Style D",
+    "original": "ffffff",
+    "mesh": "rbxassetid://77166058979803",
+    "shade": "bebebe"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.Trackside Fields.EastWheat.Stalks",
+    "style": "Style D",
+    "original": "ffffff",
+    "mesh": "rbxassetid://111315560717235",
+    "shade": "bebebe"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.Trackside Fields.Corn.Canopy",
+    "style": "Style D",
+    "original": "ffffff",
+    "mesh": "rbxassetid://105688471352449",
+    "shade": "c4c4c4"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.Trackside Fields.Corn.Stalks",
+    "style": "Style D",
+    "original": "ffffff",
+    "mesh": "rbxassetid://113128394503078",
+    "shade": "c4c4c4"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.North Corn3.Canopy",
+    "style": "Style D",
+    "original": "ffffff",
+    "mesh": "rbxassetid://130783220287600",
+    "shade": "c4c4c4"
+  },
+  {
+    "crop": "Corn",
+    "path": "Workspace.North Corn3.Stalks",
+    "style": "Style D",
+    "original": "ffffff",
+    "mesh": "rbxassetid://87723232815955",
+    "shade": "c4c4c4"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.North WestWheat2.Canopy",
+    "style": "Style D",
+    "original": "ffffff",
+    "mesh": "rbxassetid://91100518278775",
+    "shade": "bebebe"
+  },
+  {
+    "crop": "Wheat",
+    "path": "Workspace.North WestWheat2.Stalks",
+    "style": "Style D",
+    "original": "ffffff",
+    "mesh": "rbxassetid://95782299655063",
+    "shade": "bebebe"
+  }
+]

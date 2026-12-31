@@ -1,0 +1,26 @@
+{
+  "Yard Corn": {
+    "missingGround": 0,
+    "groundSamples": 11130,
+    "worst": "-18725.798828125, 35.846981048583984, 5531.49658203125",
+    "clipped": 0,
+    "open": 0,
+    "maxGap": -2.365009307861328,
+    "upperSamples": 2628,
+    "edges": 365,
+    "sides": 730,
+    "minHeight": 7.257759094238281
+  },
+  "Yard Wheat": {
+    "missingGround": 0,
+    "groundSamples": 12243,
+    "worst": "-19598.111328125, 10.480834007263184, 5358.12890625",
+    "clipped": 0,
+    "open": 0,
+    "maxGap": -2.349015235900879,
+    "upperSamples": 3817,
+    "edges": 415,
+    "sides": 830,
+    "minHeight": 4.082637786865234
+  }
+}

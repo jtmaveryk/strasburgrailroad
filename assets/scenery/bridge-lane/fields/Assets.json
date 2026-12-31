@@ -1,0 +1,320 @@
+{
+  "LaneCornStalks": {
+    "path": "Workspace.West Crossing Fields.Bridge Lane Fields.Lane Corn.Stalks",
+    "source": "Terrain",
+    "tint": "9caba3",
+    "rim": 211,
+    "crop": "Corn",
+    "uvs": 27166,
+    "xyz": [
+      -19060.13247680664,
+      -3.9275665283203125,
+      2364.142906188965
+    ],
+    "base": "ffffff",
+    "n": 15268,
+    "coverage": 18212,
+    "maps": {
+      "ColorMap": "rbxassetid://114883387400191",
+      "NormalMap": "rbxassetid://77229716581340",
+      "RoughnessMap": "rbxassetid://99919022894981",
+      "MetalnessMap": ""
+    },
+    "clearance": 7.270549774169922,
+    "id": "133859138471473",
+    "t": 9110,
+    "alpha": "Transparency",
+    "placedSize": [
+      1093.0939331054688,
+      37.674983978271484,
+      420.8284149169922
+    ],
+    "world": [
+      -19060.1328125,
+      -3.9275665283203125,
+      2364.142822265625,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "idx": 3,
+    "part": "Stalks",
+    "area": 291284.2842288017,
+    "size": [
+      136.6367416381836,
+      37.674983978271484,
+      52.60355186462402
+    ]
+  },
+  "RailWheatStalks": {
+    "path": "Workspace.West Crossing Fields.Bridge Lane Fields.Rail Wheat.Stalks",
+    "source": "Terrain",
+    "tint": "bebebe",
+    "rim": 195,
+    "crop": "Wheat",
+    "uvs": 6750,
+    "xyz": [
+      -18946.408142089844,
+      -0.009143829345703125,
+      2737.012725830078
+    ],
+    "base": "ffffff",
+    "n": 3336,
+    "coverage": 14231,
+    "maps": {
+      "ColorMap": "rbxassetid://112418983226319",
+      "NormalMap": "rbxassetid://140321795286765",
+      "RoughnessMap": "rbxassetid://85215023461290",
+      "MetalnessMap": ""
+    },
+    "clearance": 4.212996482849121,
+    "id": "121586479410457",
+    "t": 2250,
+    "alpha": "Transparency",
+    "placedSize": [
+      935.267333984375,
+      40.481910705566406,
+      467.86798095703125
+    ],
+    "world": [
+      -18946.408203125,
+      -0.009143829345703125,
+      2737.0126953125,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "idx": 2,
+    "part": "Stalks",
+    "area": 227649.54977989197,
+    "size": [
+      116.90841674804688,
+      40.481910705566406,
+      58.483497619628906
+    ]
+  },
+  "LaneCornCanopy": {
+    "path": "Workspace.West Crossing Fields.Bridge Lane Fields.Lane Corn.Canopy",
+    "source": "Terrain",
+    "tint": "9caba3",
+    "rim": 211,
+    "crop": "Corn",
+    "uvs": 12879,
+    "xyz": [
+      -19060.3994140625,
+      -6.331020355224609,
+      2364.3284912109375
+    ],
+    "base": "34411e",
+    "n": 2253,
+    "coverage": 18212,
+    "maps": {
+      "ColorMap": "rbxassetid://130665558634036",
+      "NormalMap": "rbxassetid://78388405085731",
+      "RoughnessMap": "rbxassetid://71176112376846",
+      "MetalnessMap": ""
+    },
+    "clearance": 7.270549774169922,
+    "id": "106631302497215",
+    "t": 4293,
+    "alpha": "Overlay",
+    "placedSize": [
+      1085.146484375,
+      34.16807556152344,
+      412.688232421875
+    ],
+    "world": [
+      -19060.3984375,
+      -6.331020355224609,
+      2364.32861328125,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "idx": 3,
+    "part": "Canopy",
+    "area": 291284.2842288017,
+    "size": [
+      135.643310546875,
+      34.16807556152344,
+      51.586029052734375
+    ]
+  },
+  "LagoonWheatCanopy": {
+    "path": "Workspace.West Crossing Fields.Bridge Lane Fields.Lagoon Wheat.Canopy",
+    "source": "Terrain",
+    "tint": "bebebe",
+    "rim": 314,
+    "crop": "Wheat",
+    "uvs": 24990,
+    "xyz": [
+      -19350.2236328125,
+      -24.571847915649414,
+      1742.1197509765625
+    ],
+    "base": "70512a",
+    "n": 4323,
+    "coverage": 33027,
+    "maps": {
+      "ColorMap": "rbxassetid://106703528207303",
+      "NormalMap": "rbxassetid://87612261665881",
+      "RoughnessMap": "rbxassetid://104684999358334",
+      "MetalnessMap": ""
+    },
+    "clearance": 4.140703201293945,
+    "id": "104206227409212",
+    "t": 8330,
+    "alpha": "Overlay",
+    "placedSize": [
+      1259.853515625,
+      30.58559799194336,
+      751.024658203125
+    ],
+    "world": [
+      -19350.22265625,
+      -24.571847915649414,
+      1742.1197509765625,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "idx": 1,
+    "part": "Canopy",
+    "area": 528518.3942775279,
+    "size": [
+      157.481689453125,
+      30.58559799194336,
+      93.87808227539062
+    ]
+  },
+  "LagoonWheatStalks": {
+    "path": "Workspace.West Crossing Fields.Bridge Lane Fields.Lagoon Wheat.Stalks",
+    "source": "Terrain",
+    "tint": "bebebe",
+    "rim": 314,
+    "crop": "Wheat",
+    "uvs": 10392,
+    "xyz": [
+      -19349.55615234375,
+      -23.16759729385376,
+      1742.1597290039062
+    ],
+    "base": "ffffff",
+    "n": 5050,
+    "coverage": 33027,
+    "maps": {
+      "ColorMap": "rbxassetid://112418983226319",
+      "NormalMap": "rbxassetid://140321795286765",
+      "RoughnessMap": "rbxassetid://85215023461290",
+      "MetalnessMap": ""
+    },
+    "clearance": 4.140703201293945,
+    "id": "75781524318048",
+    "t": 3464,
+    "alpha": "Transparency",
+    "placedSize": [
+      1263.051025390625,
+      31.37409496307373,
+      754.7380981445312
+    ],
+    "world": [
+      -19349.556640625,
+      -23.1675968170166,
+      1742.15966796875,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "idx": 1,
+    "part": "Stalks",
+    "area": 528518.3942775279,
+    "size": [
+      157.88137817382812,
+      31.37409496307373,
+      94.3422622680664
+    ]
+  },
+  "RailWheatCanopy": {
+    "path": "Workspace.West Crossing Fields.Bridge Lane Fields.Rail Wheat.Canopy",
+    "source": "Terrain",
+    "tint": "bebebe",
+    "rim": 195,
+    "crop": "Wheat",
+    "uvs": 15363,
+    "xyz": [
+      -18946.6240234375,
+      -1.3394832611083984,
+      2736.9676513671875
+    ],
+    "base": "70512a",
+    "n": 2659,
+    "coverage": 14231,
+    "maps": {
+      "ColorMap": "rbxassetid://106703528207303",
+      "NormalMap": "rbxassetid://87612261665881",
+      "RoughnessMap": "rbxassetid://104684999358334",
+      "MetalnessMap": ""
+    },
+    "clearance": 4.212996482849121,
+    "id": "87780793784037",
+    "t": 5121,
+    "alpha": "Overlay",
+    "placedSize": [
+      932.443359375,
+      39.84122848510742,
+      464.298583984375
+    ],
+    "world": [
+      -18946.625,
+      -1.3394832611083984,
+      2736.9677734375,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "idx": 2,
+    "part": "Canopy",
+    "area": 227649.54977989197,
+    "size": [
+      116.555419921875,
+      39.84122848510742,
+      58.037322998046875
+    ]
+  }
+}

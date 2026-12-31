@@ -1,0 +1,218 @@
+{
+  "YardCornCanopy": {
+    "path": "Workspace.West Crossing Fields.Rail Yard Fields.Yard Corn.Canopy",
+    "source": "Terrain",
+    "tint": "9caba3",
+    "rim": 365,
+    "crop": "Corn",
+    "uvs": 4818,
+    "xyz": [
+      -18685.8740234375,
+      33.22528076171875,
+      5946.893310546875
+    ],
+    "base": "34411e",
+    "n": 2993,
+    "coverage": 39819,
+    "maps": {
+      "ColorMap": "rbxassetid://130665558634036",
+      "NormalMap": "rbxassetid://78388405085731",
+      "RoughnessMap": "rbxassetid://71176112376846",
+      "MetalnessMap": ""
+    },
+    "clearance": 7.291118621826172,
+    "id": "120921290888766",
+    "t": 5619,
+    "alpha": "Overlay",
+    "world": [
+      -18685.875,
+      33.22528076171875,
+      5946.8935546875,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "placedSize": [
+      1051.771484375,
+      29.916587829589844,
+      1992.10986328125
+    ],
+    "idx": 2,
+    "part": "Canopy",
+    "yaw": 0,
+    "area": 637197.703347683,
+    "size": [
+      131.471435546875,
+      29.916587829589844,
+      249.01373291015625
+    ]
+  },
+  "YardWheatStalks": {
+    "path": "Workspace.West Crossing Fields.Rail Yard Fields.Yard Wheat.Stalks",
+    "source": "Terrain",
+    "tint": "bebebe",
+    "rim": 415,
+    "crop": "Wheat",
+    "uvs": 15142,
+    "xyz": [
+      -19028.395385742188,
+      24.881715774536133,
+      5960.053131103516
+    ],
+    "base": "ffffff",
+    "n": 7612,
+    "coverage": 39829,
+    "maps": {
+      "ColorMap": "rbxassetid://112418983226319",
+      "NormalMap": "rbxassetid://140321795286765",
+      "RoughnessMap": "rbxassetid://85215023461290",
+      "MetalnessMap": ""
+    },
+    "clearance": 4.278324127197266,
+    "id": "134961709479052",
+    "t": 5048,
+    "alpha": "Transparency",
+    "world": [
+      -19028.39453125,
+      24.881715774536133,
+      5960.05322265625,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "placedSize": [
+      1210.514892578125,
+      29.46408462524414,
+      1973.0632934570312
+    ],
+    "idx": 1,
+    "part": "Stalks",
+    "yaw": 0,
+    "area": 637206.0860366821,
+    "size": [
+      151.31436157226562,
+      29.46408462524414,
+      246.6329116821289
+    ]
+  },
+  "YardCornStalks": {
+    "path": "Workspace.West Crossing Fields.Rail Yard Fields.Yard Corn.Stalks",
+    "source": "Terrain",
+    "tint": "9caba3",
+    "rim": 365,
+    "crop": "Corn",
+    "uvs": 43738,
+    "xyz": [
+      -18686.304718017578,
+      35.85111713409424,
+      5946.636444091797
+    ],
+    "base": "ffffff",
+    "n": 24604,
+    "coverage": 39819,
+    "maps": {
+      "ColorMap": "rbxassetid://114883387400191",
+      "NormalMap": "rbxassetid://77229716581340",
+      "RoughnessMap": "rbxassetid://99919022894981",
+      "MetalnessMap": ""
+    },
+    "clearance": 7.291118621826172,
+    "id": "73864646466010",
+    "t": 14746,
+    "alpha": "Transparency",
+    "world": [
+      -18686.3046875,
+      35.85111618041992,
+      5946.63623046875,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "placedSize": [
+      1059.5974731445312,
+      33.86826133728027,
+      2000.0328979492188
+    ],
+    "idx": 2,
+    "part": "Stalks",
+    "yaw": 0,
+    "area": 637197.703347683,
+    "size": [
+      132.4496841430664,
+      33.86826133728027,
+      250.00411224365234
+    ]
+  },
+  "YardWheatCanopy": {
+    "path": "Workspace.West Crossing Fields.Rail Yard Fields.Yard Wheat.Canopy",
+    "source": "Terrain",
+    "tint": "bebebe",
+    "rim": 415,
+    "crop": "Wheat",
+    "uvs": 6313,
+    "xyz": [
+      -19028.1806640625,
+      23.4666109085083,
+      5960.59033203125
+    ],
+    "base": "70512a",
+    "n": 4232,
+    "coverage": 39829,
+    "maps": {
+      "ColorMap": "rbxassetid://106703528207303",
+      "NormalMap": "rbxassetid://87612261665881",
+      "RoughnessMap": "rbxassetid://104684999358334",
+      "MetalnessMap": ""
+    },
+    "clearance": 4.278324127197266,
+    "id": "71656534001993",
+    "t": 8047,
+    "alpha": "Overlay",
+    "world": [
+      -19028.1796875,
+      23.466609954833984,
+      5960.59033203125,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "placedSize": [
+      1206.630859375,
+      28.65387535095215,
+      1970.5888671875
+    ],
+    "idx": 1,
+    "part": "Canopy",
+    "yaw": 0,
+    "area": 637206.0860366821,
+    "size": [
+      150.828857421875,
+      28.65387535095215,
+      246.3236083984375
+    ]
+  }
+}

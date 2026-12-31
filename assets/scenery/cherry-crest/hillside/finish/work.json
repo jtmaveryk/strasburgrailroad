@@ -1,0 +1,455 @@
+[
+ {
+  "key": "Aged_apple_0",
+  "hash": "ed92743230",
+  "tri": 11036,
+  "part": "apple_0",
+  "old": "e09777f61b"
+ },
+ {
+  "key": "Aged_bales_0",
+  "hash": "93900298ee",
+  "tri": 13360,
+  "part": "bales_0",
+  "old": "7824dae177"
+ },
+ {
+  "key": "Aged_battle_0",
+  "hash": "d867048957",
+  "tri": 5456,
+  "part": "battle_0",
+  "old": "f0c57fa625"
+ },
+ {
+  "key": "Aged_byre_0",
+  "hash": "37239f2a7a",
+  "tri": 4588,
+  "part": "byre_0",
+  "old": "79807f71a4"
+ },
+ {
+  "key": "Aged_combine_0",
+  "hash": "15cd83469e",
+  "tri": 6042,
+  "part": "combine_0",
+  "old": "94ea341d98"
+ },
+ {
+  "key": "Aged_cornShed_0",
+  "hash": "9a1700230f",
+  "tri": 4336,
+  "part": "cornShed_0",
+  "old": "7cbb4ad6e4"
+ },
+ {
+  "key": "Aged_crow_0",
+  "hash": "6ddcd89d9e",
+  "tri": 17948,
+  "part": "crow_0",
+  "old": "15a885b772"
+ },
+ {
+  "key": "Aged_ducks_0",
+  "hash": "267f8513ef",
+  "tri": 5376,
+  "part": "ducks_0",
+  "old": "3cb4a03e8a"
+ },
+ {
+  "key": "Aged_gallery_0",
+  "hash": "14ca7e5488",
+  "tri": 4668,
+  "part": "gallery_0",
+  "old": "3e39b6adaf"
+ },
+ {
+  "key": "Aged_gateFarm_0",
+  "hash": "51109be82a",
+  "tri": 84,
+  "part": "gateFarm_0",
+  "old": "b2c2b88ca3"
+ },
+ {
+  "key": "Aged_jump_0",
+  "hash": "f3ab8c39cf",
+  "tri": 13640,
+  "part": "jump_0",
+  "old": "725f20785d"
+ },
+ {
+  "key": "Aged_lawn_0",
+  "hash": "1233d808ae",
+  "tri": 36,
+  "part": "lawn_0",
+  "old": "a1a67472e4"
+ },
+ {
+  "key": "Aged_loadBay_0",
+  "hash": "53a5d5a013",
+  "tri": 2028,
+  "part": "loadBay_0",
+  "old": "3da34af0c2"
+ },
+ {
+  "key": "Aged_loft_0",
+  "hash": "3f53fe78ff",
+  "tri": 2132,
+  "part": "loft_0",
+  "old": "995e648e21"
+ },
+ {
+  "key": "Aged_museum_0",
+  "hash": "e273e23468",
+  "tri": 24,
+  "part": "museum_0",
+  "old": "fe0085ac77"
+ },
+ {
+  "key": "Aged_piano_0",
+  "hash": "d5f4b59f90",
+  "tri": 4568,
+  "part": "piano_0",
+  "old": "3a4cd3859c"
+ },
+ {
+  "key": "Aged_pickup_0",
+  "hash": "36c278d636",
+  "tri": 4656,
+  "part": "pickup_0",
+  "old": "d8dcc97cf1"
+ },
+ {
+  "key": "Aged_pigRun_0",
+  "hash": "b0dfe80c0e",
+  "tri": 2832,
+  "part": "pigRun_0",
+  "old": "1d43fc1759"
+ },
+ {
+  "key": "Aged_poly_0",
+  "hash": "1051b0721f",
+  "tri": 384,
+  "part": "poly_0",
+  "old": "09d3a537fd"
+ },
+ {
+  "key": "Aged_raceBarn_0",
+  "hash": "8f217d5036",
+  "tri": 3540,
+  "part": "raceBarn_0",
+  "old": "f3f2725d4d"
+ },
+ {
+  "key": "Aged_range_0",
+  "hash": "d86d41d32c",
+  "tri": 3768,
+  "part": "range_0",
+  "old": "185b6b738a"
+ },
+ {
+  "key": "Aged_rangefront_0",
+  "hash": "44f3ba7c84",
+  "tri": 1392,
+  "part": "rangefront_0",
+  "old": "0d186542b7"
+ },
+ {
+  "key": "Aged_ride_0",
+  "hash": "1b133864ca",
+  "tri": 5660,
+  "part": "ride_0",
+  "old": "fad7f6b8ce"
+ },
+ {
+  "key": "Aged_rideSign_0",
+  "hash": "4923a5e4f2",
+  "tri": 84,
+  "part": "rideSign_0",
+  "old": "0280ea12d1"
+ },
+ {
+  "key": "Aged_ropeWorks_0",
+  "hash": "fd69eea2c4",
+  "tri": 3920,
+  "part": "ropeWorks_0",
+  "old": "2f23aed4e8"
+ },
+ {
+  "key": "Aged_stage_0",
+  "hash": "9ebfd3cef2",
+  "tri": 2656,
+  "part": "stage_0",
+  "old": "19bcc23dcb"
+ },
+ {
+  "key": "Aged_stands_0",
+  "hash": "c1cd82603b",
+  "tri": 900,
+  "part": "stands_0",
+  "old": "c14437da9e"
+ },
+ {
+  "key": "Aged_swings_0",
+  "hash": "9af61747b8",
+  "tri": 1908,
+  "part": "swings_0",
+  "old": "02724197f2"
+ },
+ {
+  "key": "Aged_truckSlide_0",
+  "hash": "5643769325",
+  "tri": 5246,
+  "part": "truckSlide_0",
+  "old": "3d324e1826"
+ },
+ {
+  "key": "Aged_wash_0",
+  "hash": "296c692d8a",
+  "tri": 2532,
+  "part": "wash_0",
+  "old": "d227f54894"
+ },
+ {
+  "key": "Painted_00",
+  "hash": "f0655f279c",
+  "tri": 3923,
+  "sign": "Country Road Carts",
+  "source": "loadBay",
+  "w": 21.5,
+  "h": 2.14
+ },
+ {
+  "key": "Painted_01",
+  "hash": "564e309384",
+  "tri": 2743,
+  "sign": "Barnyard Jump",
+  "source": "jump",
+  "w": 26,
+  "h": 3.78
+ },
+ {
+  "key": "Painted_02",
+  "hash": "35fb8d5dfd",
+  "tri": 1308,
+  "sign": "Women",
+  "source": "wash",
+  "w": 9,
+  "h": 1.9
+ },
+ {
+  "key": "Painted_03",
+  "hash": "3d637d4998",
+  "tri": 736,
+  "sign": "Men",
+  "source": "wash",
+  "w": 9,
+  "h": 1.9
+ },
+ {
+  "key": "Painted_04",
+  "hash": "b9c2598e9b",
+  "tri": 2564,
+  "sign": "Restrooms",
+  "source": "wash",
+  "w": 12,
+  "h": 1.88
+ },
+ {
+  "key": "Painted_05",
+  "hash": "9fdd8422f2",
+  "tri": 3019,
+  "sign": "Straw Bale Tunnel",
+  "source": "hayhut",
+  "w": 12.89,
+  "h": 2.72
+ },
+ {
+  "key": "Painted_06",
+  "hash": "81275ebf3b",
+  "tri": 3967,
+  "sign": "Round Bale Racers",
+  "source": "bales",
+  "w": 20,
+  "h": 2.5
+ },
+ {
+  "key": "Painted_07",
+  "hash": "c8858a44f2",
+  "tri": 2967,
+  "sign": "West Party Barn",
+  "source": "loft",
+  "w": 21,
+  "h": 2.57
+ },
+ {
+  "key": "Painted_08",
+  "hash": "8be78887b9",
+  "tri": 2907,
+  "sign": "Tractor Display",
+  "source": "museum",
+  "w": 20,
+  "h": 2.72
+ },
+ {
+  "key": "Painted_09",
+  "hash": "a28e70775f",
+  "tri": 2255,
+  "sign": "Giant Swing",
+  "source": "shaker",
+  "w": 14,
+  "h": 2.53
+ },
+ {
+  "key": "Painted_10",
+  "hash": "3aeae30b4d",
+  "tri": 3635,
+  "sign": "Farm Sounds Piano",
+  "source": "piano",
+  "w": 14.2,
+  "h": 2.14
+ },
+ {
+  "key": "Painted_11",
+  "hash": "3917350c3b",
+  "tri": 1491,
+  "sign": "Wall Ball",
+  "source": "piano",
+  "w": 13.74,
+  "h": 2.14
+ },
+ {
+  "key": "Painted_12",
+  "hash": "b773e846cc",
+  "tri": 724,
+  "sign": "APPLE",
+  "source": "apple",
+  "w": 14.73,
+  "h": 2.86
+ },
+ {
+  "key": "Painted_13",
+  "hash": "c2d525e20f",
+  "tri": 2515,
+  "sign": "Cherry Crest",
+  "source": "apple",
+  "w": 14.73,
+  "h": 2.86
+ },
+ {
+  "key": "Painted_14",
+  "hash": "4f4b36a81a",
+  "tri": 1608,
+  "sign": "BLASTERS",
+  "source": "apple",
+  "w": 14.73,
+  "h": 2.86
+ },
+ {
+  "key": "Painted_15",
+  "hash": "a25628e5fc",
+  "tri": 3203,
+  "sign": "Paintball Range",
+  "source": "gallery",
+  "w": 25,
+  "h": 2.66
+ },
+ {
+  "key": "Painted_16",
+  "hash": "504b3a66bb",
+  "tri": 2341,
+  "sign": "Battle Zone",
+  "source": "rangefront",
+  "w": 12.88,
+  "h": 2.03
+ },
+ {
+  "key": "Painted_17",
+  "hash": "a09400235e",
+  "tri": 2799,
+  "sign": "Farm Tour Wagon",
+  "source": "rideSign",
+  "w": 14.28,
+  "h": 2.52
+ },
+ {
+  "key": "Painted_18",
+  "hash": "348a328c9f",
+  "tri": 2543,
+  "sign": "CONK THE CROW",
+  "source": "crow",
+  "w": 17,
+  "h": 1.89
+ },
+ {
+  "key": "Painted_19",
+  "hash": "b3d9d9ffb5",
+  "tri": 3915,
+  "sign": "Twisted Tail Rope Maker",
+  "source": "ropeWorks",
+  "w": 19,
+  "h": 2.11
+ },
+ {
+  "key": "Painted_20",
+  "hash": "1f9169492f",
+  "tri": 3315,
+  "sign": "Lil' Farmers Playland",
+  "source": "lawn",
+  "w": 20,
+  "h": 2.45
+ },
+ {
+  "key": "Painted_21",
+  "hash": "f2213635e0",
+  "tri": 1995,
+  "sign": "Corn Barn",
+  "source": "cornShed",
+  "w": 15,
+  "h": 2.5
+ },
+ {
+  "key": "Painted_22",
+  "hash": "4ac2ea98f5",
+  "tri": 3412,
+  "sign": "Country Pig Races",
+  "source": "raceBarn",
+  "w": 12.43,
+  "h": 2.76
+ },
+ {
+  "key": "Painted_23",
+  "hash": "5797926754",
+  "tri": 2364,
+  "sign": "Cherry Crest",
+  "source": "raceBarn",
+  "w": 7.12,
+  "h": 1.39
+ },
+ {
+  "key": "Painted_24",
+  "hash": "f8ab8b1ba6",
+  "tri": 1979,
+  "sign": "Barnyard",
+  "source": "gateFarm",
+  "w": 15.96,
+  "h": 2.52
+ },
+ {
+  "key": "Painted_25",
+  "hash": "2ffa75f426",
+  "tri": 3443,
+  "sign": "Sunflower Stage",
+  "source": "stage",
+  "w": 22,
+  "h": 3.01
+ },
+ {
+  "key": "Painted_26",
+  "hash": "09a4f33c84",
+  "tri": 3083,
+  "sign": "Grilled Cheese",
+  "source": "foodCart",
+  "w": 14,
+  "h": 2.34
+ }
+]

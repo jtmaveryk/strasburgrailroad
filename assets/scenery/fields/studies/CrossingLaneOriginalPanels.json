@@ -1,0 +1,937 @@
+[
+  {
+    "Textures": [
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Front",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      },
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Back",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      }
+    ],
+    "CanQuery": true,
+    "CanCollide": true,
+    "Color": "1b2a35",
+    "CFrame": [
+      -17896.53515625,
+      10.759061813354492,
+      2541.424072265625,
+      0.9426068067550659,
+      -0.07418476045131683,
+      0.32555875182151794,
+      0.07845909148454666,
+      0.9969173073768616,
+      0,
+      -0.324554979801178,
+      0.025543030351400375,
+      0.9455215334892273
+    ],
+    "CanTouch": true,
+    "Transparency": 1,
+    "Name": "Part",
+    "Anchored": true,
+    "Locked": false,
+    "Material": "Metal",
+    "CastShadow": true,
+    "Size": [
+      48.14164733886719,
+      7.59999942779541,
+      0.05000000074505806
+    ]
+  },
+  {
+    "Textures": [
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Back",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      },
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Front",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      }
+    ],
+    "CanQuery": true,
+    "CanCollide": true,
+    "Color": "1b2a35",
+    "CFrame": [
+      -17851.232421875,
+      13.689494132995605,
+      2525.825927734375,
+      0.9446215629577637,
+      -0.041243068873882294,
+      0.32555875182151794,
+      0.04361938685178757,
+      0.9990481734275818,
+      0,
+      -0.32524868845939636,
+      0.014200665056705475,
+      0.9455215334892273
+    ],
+    "CanTouch": true,
+    "Transparency": 1,
+    "Name": "Part",
+    "Anchored": true,
+    "Locked": false,
+    "Material": "Metal",
+    "CastShadow": true,
+    "Size": [
+      48.14164733886719,
+      7.59999942779541,
+      0.05000000074505806
+    ]
+  },
+  {
+    "Textures": [
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Front",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      },
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Back",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      }
+    ],
+    "CanQuery": true,
+    "CanCollide": true,
+    "Color": "1b2a35",
+    "CFrame": [
+      -17939.107421875,
+      7.046771049499512,
+      2562.670166015625,
+      0.8262274265289307,
+      -0.07418476045131683,
+      0.5584301948547363,
+      0.07578565925359726,
+      0.9969173073768616,
+      0.020306706428527832,
+      -0.5582150220870972,
+      0.025543030351400375,
+      0.8293026685714722
+    ],
+    "CanTouch": true,
+    "Transparency": 1,
+    "Name": "Part",
+    "Anchored": true,
+    "Locked": false,
+    "Material": "Metal",
+    "CastShadow": true,
+    "Size": [
+      48.14164733886719,
+      7.59999942779541,
+      0.05000000074505806
+    ]
+  },
+  {
+    "Textures": [
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Front",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      },
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Back",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      }
+    ],
+    "CanQuery": true,
+    "CanCollide": true,
+    "Color": "1b2a35",
+    "CFrame": [
+      -18068.3203125,
+      -4.160938262939453,
+      2624.8154296875,
+      0.9106455445289612,
+      -0.07418476045131683,
+      0.40647345781326294,
+      0.07816053181886673,
+      0.9969173073768616,
+      0.006838160566985607,
+      -0.4057275652885437,
+      0.025543030351400375,
+      0.9136366844177246
+    ],
+    "CanTouch": true,
+    "Transparency": 1,
+    "Name": "Part",
+    "Anchored": true,
+    "Locked": false,
+    "Material": "Metal",
+    "CastShadow": true,
+    "Size": [
+      240.11666870117188,
+      7.59999942779541,
+      0.05000000074505806
+    ]
+  },
+  {
+    "Textures": [
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Front",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      },
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Back",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      }
+    ],
+    "CanQuery": true,
+    "CanCollide": true,
+    "Color": "1b2a35",
+    "CFrame": [
+      -18209.8359375,
+      -13.21241569519043,
+      2687.843017578125,
+      0.9136459231376648,
+      0.005465514957904816,
+      0.40647345781326294,
+      -0.00902394950389862,
+      0.9999359250068665,
+      0.006838160566985607,
+      -0.40640988945961,
+      -0.009915651753544807,
+      0.9136366844177246
+    ],
+    "CanTouch": true,
+    "Transparency": 1,
+    "Name": "Part",
+    "Anchored": true,
+    "Locked": false,
+    "Material": "Metal",
+    "CastShadow": true,
+    "Size": [
+      71.11666107177734,
+      7.59999942779541,
+      0.05000000074505806
+    ]
+  },
+  {
+    "Textures": [
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Back",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      },
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Front",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      }
+    ],
+    "CanQuery": true,
+    "CanCollide": true,
+    "Color": "1b2a35",
+    "CFrame": [
+      -18242.2421875,
+      -12.82509708404541,
+      2707.71875,
+      -0.025895794853568077,
+      0.005465497728437185,
+      0.9996470808982849,
+      -0.009770953096449375,
+      0.9999359250068665,
+      -0.005720200017094612,
+      -0.9996145963668823,
+      -0.00991562195122242,
+      -0.025839446112513542
+    ],
+    "CanTouch": true,
+    "Transparency": 1,
+    "Name": "Part",
+    "Anchored": true,
+    "Locked": false,
+    "Material": "Metal",
+    "CastShadow": true,
+    "Size": [
+      10.96661376953125,
+      7.59999942779541,
+      0.05000000074505806
+    ]
+  },
+  {
+    "Textures": [
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Front",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      },
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Back",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      }
+    ],
+    "CanQuery": true,
+    "CanCollide": true,
+    "Color": "1b2a35",
+    "CFrame": [
+      -18241.685546875,
+      -12.714616775512695,
+      2719.16748046875,
+      -0.06947514414787292,
+      0.005465497728437185,
+      0.9975661039352417,
+      -0.009512142278254032,
+      0.9999359250068665,
+      -0.006140958517789841,
+      -0.9975360631942749,
+      -0.00991562195122242,
+      -0.06941743195056915
+    ],
+    "CanTouch": true,
+    "Transparency": 1,
+    "Name": "Part",
+    "Anchored": true,
+    "Locked": false,
+    "Material": "Metal",
+    "CastShadow": true,
+    "Size": [
+      11.96661376953125,
+      7.59999942779541,
+      0.05000000074505806
+    ]
+  },
+  {
+    "Textures": [
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Front",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      },
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Back",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      }
+    ],
+    "CanQuery": true,
+    "CanCollide": true,
+    "Color": "1b2a35",
+    "CFrame": [
+      -18240.59375,
+      -12.602456092834473,
+      2731.079833984375,
+      -0.11292224377393723,
+      0.005465497728437185,
+      0.9935861825942993,
+      -0.00923522375524044,
+      0.9999359250068665,
+      -0.006550027523189783,
+      -0.9935586452484131,
+      -0.00991562195122242,
+      -0.11286327242851257
+    ],
+    "CanTouch": true,
+    "Transparency": 1,
+    "Name": "Part",
+    "Anchored": true,
+    "Locked": false,
+    "Material": "Metal",
+    "CastShadow": true,
+    "Size": [
+      11.96661376953125,
+      7.59999942779541,
+      0.05000000074505806
+    ]
+  },
+  {
+    "Textures": [
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Front",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      },
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Back",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      }
+    ],
+    "CanQuery": true,
+    "CanCollide": true,
+    "Color": "1b2a35",
+    "CFrame": [
+      -18238.984375,
+      -12.49371337890625,
+      2742.93310546875,
+      -0.15615439414978027,
+      0.005465497728437185,
+      0.9877148866653442,
+      -0.008940725587308407,
+      0.9999359250068665,
+      -0.0069466279819607735,
+      -0.9876899719238281,
+      -0.00991562195122242,
+      -0.1560942679643631
+    ],
+    "CanTouch": true,
+    "Transparency": 1,
+    "Name": "Part",
+    "Anchored": true,
+    "Locked": false,
+    "Material": "Metal",
+    "CastShadow": true,
+    "Size": [
+      11.96661376953125,
+      7.59999942779541,
+      0.05000000074505806
+    ]
+  },
+  {
+    "Textures": [
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Front",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      },
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Back",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      }
+    ],
+    "CanQuery": true,
+    "CanCollide": true,
+    "Color": "1b2a35",
+    "CFrame": [
+      -18223.15234375,
+      -11.794475555419922,
+      2822.174072265625,
+      -0.19908928871154785,
+      0.005465497728437185,
+      0.9799634218215942,
+      -0.00862920843064785,
+      0.9999359250068665,
+      -0.007330005522817373,
+      -0.979941189289093,
+      -0.00991562195122242,
+      -0.1990281343460083
+    ],
+    "CanTouch": true,
+    "Transparency": 1,
+    "Name": "Part",
+    "Anchored": true,
+    "Locked": false,
+    "Material": "Metal",
+    "CastShadow": true,
+    "Size": [
+      149.66661071777344,
+      7.59999942779541,
+      0.05000000074505806
+    ]
+  },
+  {
+    "Textures": [
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Back",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      },
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Front",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      }
+    ],
+    "CanQuery": true,
+    "CanCollide": true,
+    "Color": "1b2a35",
+    "CFrame": [
+      -18203.4921875,
+      -9.89571762084961,
+      2918.9111328125,
+      -0.19913820922374725,
+      -0.0032238569110631943,
+      0.9799634218215942,
+      -0.05223758891224861,
+      0.9986078143119812,
+      -0.007330005522817373,
+      -0.9785760045051575,
+      -0.05265061929821968,
+      -0.1990281343460083
+    ],
+    "CanTouch": true,
+    "Transparency": 1,
+    "Name": "Part",
+    "Anchored": true,
+    "Locked": false,
+    "Material": "Metal",
+    "CastShadow": true,
+    "Size": [
+      48.1666259765625,
+      7.59999942779541,
+      0.05000000074505806
+    ]
+  },
+  {
+    "Textures": [
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Front",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      },
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Back",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      }
+    ],
+    "CanQuery": true,
+    "CanCollide": true,
+    "Color": "1b2a35",
+    "CFrame": [
+      -18164.072265625,
+      1.9616931676864624,
+      3112.56689453125,
+      -0.1991024911403656,
+      -0.004961520899087191,
+      0.9799634218215942,
+      -0.060949984937906265,
+      0.9981139302253723,
+      -0.007330005522817373,
+      -0.9780793190002441,
+      -0.061188191175460815,
+      -0.1990281343460083
+    ],
+    "CanTouch": true,
+    "Transparency": 1,
+    "Name": "Part",
+    "Anchored": true,
+    "Locked": false,
+    "Material": "Metal",
+    "CastShadow": true,
+    "Size": [
+      347.8666076660156,
+      7.59999942779541,
+      0.05000000074505806
+    ]
+  },
+  {
+    "Textures": [
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Back",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      },
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Front",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      }
+    ],
+    "CanQuery": true,
+    "CanCollide": true,
+    "Color": "1b2a35",
+    "CFrame": [
+      -18093.603515625,
+      21.96424674987793,
+      3458.806884765625,
+      -0.19913820922374725,
+      -0.0032238569110631943,
+      0.9799634218215942,
+      -0.05223758891224861,
+      0.9986078143119812,
+      -0.007330005522817373,
+      -0.9785760045051575,
+      -0.05265061557292938,
+      -0.1990281343460083
+    ],
+    "CanTouch": true,
+    "Transparency": 1,
+    "Name": "Part",
+    "Anchored": true,
+    "Locked": false,
+    "Material": "Metal",
+    "CastShadow": true,
+    "Size": [
+      360.0166015625,
+      7.59999942779541,
+      0.05000000074505806
+    ]
+  },
+  {
+    "Textures": [
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Back",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      },
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Front",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      }
+    ],
+    "CanQuery": true,
+    "CanCollide": true,
+    "Color": "1b2a35",
+    "CFrame": [
+      -18021.923828125,
+      42.33707046508789,
+      3810.98876953125,
+      -0.1991024911403656,
+      -0.004961520899087191,
+      0.9799634218215942,
+      -0.060949984937906265,
+      0.9981139302253723,
+      -0.007330005522817373,
+      -0.9780793190002441,
+      -0.061188191175460815,
+      -0.1990281343460083
+    ],
+    "CanTouch": true,
+    "Transparency": 1,
+    "Name": "Part",
+    "Anchored": true,
+    "Locked": false,
+    "Material": "Metal",
+    "CastShadow": true,
+    "Size": [
+      360.0166015625,
+      7.59999942779541,
+      0.05000000074505806
+    ]
+  },
+  {
+    "Textures": [
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Front",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      },
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Back",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      }
+    ],
+    "CanQuery": true,
+    "CanCollide": true,
+    "Color": "1b2a35",
+    "CFrame": [
+      -17981.3984375,
+      56.82019805908203,
+      4009.99267578125,
+      -0.19791242480278015,
+      -0.02229556441307068,
+      0.9799634218215942,
+      -0.14770939946174622,
+      0.9890036582946777,
+      -0.007330005522817373,
+      -0.9690245389938354,
+      -0.14620056748390198,
+      -0.1990281343460083
+    ],
+    "CanTouch": true,
+    "Transparency": 1,
+    "Name": "Part",
+    "Anchored": true,
+    "Locked": false,
+    "Material": "Metal",
+    "CastShadow": true,
+    "Size": [
+      48.01659393310547,
+      7.59999942779541,
+      0.05000000074505806
+    ]
+  },
+  {
+    "Textures": [
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Front",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      },
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Back",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      }
+    ],
+    "CanQuery": true,
+    "CanCollide": true,
+    "Color": "1b2a35",
+    "CFrame": [
+      -17975.4921875,
+      60.70565414428711,
+      4038.93310546875,
+      -0.1991024911403656,
+      -0.004961520433425903,
+      0.9799634218215942,
+      -0.060949988663196564,
+      0.9981139302253723,
+      -0.007330005522817373,
+      -0.9780793786048889,
+      -0.06118818372488022,
+      -0.1990281343460083
+    ],
+    "CanTouch": true,
+    "Transparency": 1,
+    "Name": "Part",
+    "Anchored": true,
+    "Locked": false,
+    "Material": "Metal",
+    "CastShadow": true,
+    "Size": [
+      12.266593933105469,
+      7.59999942779541,
+      0.05000000074505806
+    ]
+  },
+  {
+    "Textures": [
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Back",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      },
+      {
+        "OffsetStudsU": 0,
+        "OffsetStudsV": 0,
+        "Face": "Front",
+        "StudsPerTileU": 12,
+        "Transparency": 0,
+        "Name": "Texture",
+        "StudsPerTileV": 6,
+        "Color3": "969696",
+        "Texture": "rbxassetid://2070372688"
+      }
+    ],
+    "CanQuery": true,
+    "CanCollide": true,
+    "Color": "1b2a35",
+    "CFrame": [
+      -17970.705078125,
+      61.228816986083984,
+      4062.482177734375,
+      -0.19908928871154785,
+      0.005465499125421047,
+      0.9799634218215942,
+      -0.0086292065680027,
+      0.9999358654022217,
+      -0.007330005522817373,
+      -0.9799412488937378,
+      -0.009915605187416077,
+      -0.1990281343460083
+    ],
+    "CanTouch": true,
+    "Transparency": 1,
+    "Name": "Part",
+    "Anchored": true,
+    "Locked": false,
+    "Material": "Metal",
+    "CastShadow": true,
+    "Size": [
+      36.21659469604492,
+      7.59999942779541,
+      0.05000000074505806
+    ]
+  }
+]

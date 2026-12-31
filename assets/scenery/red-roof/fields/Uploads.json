@@ -1,0 +1,201 @@
+{
+  "groupId": 445190,
+  "model": "Workspace.West Crossing Fields.Red Roof Fields",
+  "placedMeshes": 10,
+  "permanentUploads": 18,
+  "activeTriangles": 78207,
+  "active": [
+    {
+      "name": "CreekCornCanopy",
+      "assetId": "rbxassetid://114282315160418",
+      "path": "Workspace.West Crossing Fields.Red Roof Fields.Creek Corn.Canopy",
+      "placedSizeStuds": [
+        596.3984375,
+        36.67154574394226,
+        1915.296875
+      ],
+      "triangles": 6585
+    },
+    {
+      "name": "RailBendWheatCanopy",
+      "assetId": "rbxassetid://105713689084821",
+      "path": "Workspace.West Crossing Fields.Red Roof Fields.Rail Bend Wheat.Canopy",
+      "placedSizeStuds": [
+        1374.1663279376958,
+        37.48852729797363,
+        1789.4877393299935
+      ],
+      "triangles": 7928
+    },
+    {
+      "name": "TerraceCornStalks",
+      "assetId": "rbxassetid://131936469213659",
+      "path": "Workspace.West Crossing Fields.Red Roof Fields.Terrace Corn.Stalks",
+      "placedSizeStuds": [
+        1297.389250854298,
+        44.086185455322266,
+        1826.6465122118623
+      ],
+      "triangles": 14886
+    },
+    {
+      "name": "DairyWheatStalks",
+      "assetId": "rbxassetid://103560583184715",
+      "path": "Workspace.West Crossing Fields.Red Roof Fields.Dairy Wheat.Stalks",
+      "placedSizeStuds": [
+        977.0964965820312,
+        19.907489776611328,
+        1311.4588623046875
+      ],
+      "triangles": 4102
+    },
+    {
+      "name": "DairyWheatCanopy",
+      "assetId": "rbxassetid://106939359939942",
+      "path": "Workspace.West Crossing Fields.Red Roof Fields.Dairy Wheat.Canopy",
+      "placedSizeStuds": [
+        973.7109375,
+        19.131439208984375,
+        1308.4443359375
+      ],
+      "triangles": 6545
+    },
+    {
+      "name": "PondRidgeWheatStalks",
+      "assetId": "rbxassetid://74389107492281",
+      "path": "Workspace.West Crossing Fields.Red Roof Fields.Pond Ridge Wheat.Stalks",
+      "placedSizeStuds": [
+        1140.4688252192632,
+        34.29300498962402,
+        1797.8010517492028
+      ],
+      "triangles": 4304
+    },
+    {
+      "name": "CreekCornStalks",
+      "assetId": "rbxassetid://112451316154414",
+      "path": "Workspace.West Crossing Fields.Red Roof Fields.Creek Corn.Stalks",
+      "placedSizeStuds": [
+        604.4802856445312,
+        39.784425258636475,
+        1921.2127075195312
+      ],
+      "triangles": 13984
+    },
+    {
+      "name": "RailBendWheatStalks",
+      "assetId": "rbxassetid://120141857633243",
+      "path": "Workspace.West Crossing Fields.Red Roof Fields.Rail Bend Wheat.Stalks",
+      "placedSizeStuds": [
+        1378.3635852695315,
+        39.09131622314453,
+        1793.2752418218367
+      ],
+      "triangles": 4878
+    },
+    {
+      "name": "PondRidgeWheatCanopy",
+      "assetId": "rbxassetid://82997718276949",
+      "path": "Workspace.West Crossing Fields.Red Roof Fields.Pond Ridge Wheat.Canopy",
+      "placedSizeStuds": [
+        1137.3746441595556,
+        33.531967639923096,
+        1794.2837076091873
+      ],
+      "triangles": 8267
+    },
+    {
+      "name": "TerraceCornCanopy",
+      "assetId": "rbxassetid://70734672955815",
+      "path": "Workspace.West Crossing Fields.Red Roof Fields.Terrace Corn.Canopy",
+      "placedSizeStuds": [
+        1289.423568903334,
+        40.88498783111572,
+        1820.3770687962208
+      ],
+      "triangles": 6728
+    }
+  ],
+  "superseded": [
+    {
+      "name": "RailBendWheatCanopy",
+      "assetId": "rbxassetid://79324101636806",
+      "placedSizeStuds": [
+        650.234375,
+        37.35257148742676,
+        1722.585205078125
+      ],
+      "triangles": 6615
+    },
+    {
+      "name": "RailBendWheatStalks",
+      "assetId": "rbxassetid://87267395323502",
+      "placedSizeStuds": [
+        653.3184814453125,
+        39.08941078186035,
+        1726.3820190429688
+      ],
+      "triangles": 4118
+    },
+    {
+      "name": "TerraceCornCanopy",
+      "assetId": "rbxassetid://140183843255677",
+      "placedSizeStuds": [
+        509.80859375,
+        40.76558780670166,
+        1953.76953125
+      ],
+      "triangles": 6812
+    },
+    {
+      "name": "TerraceCornStalks",
+      "assetId": "rbxassetid://110777289394423",
+      "placedSizeStuds": [
+        518.4752197265625,
+        44.08369827270508,
+        1962.7487182617188
+      ],
+      "triangles": 14766
+    },
+    {
+      "name": "PondRidgeWheatCanopy",
+      "assetId": "rbxassetid://128621051770897",
+      "placedSizeStuds": [
+        527.125,
+        33.528026819229126,
+        1942.80810546875
+      ],
+      "triangles": 8444
+    },
+    {
+      "name": "PondRidgeWheatStalks",
+      "assetId": "rbxassetid://134751299011859",
+      "placedSizeStuds": [
+        529.7686767578125,
+        34.43613147735596,
+        1945.7877197265625
+      ],
+      "triangles": 4616
+    },
+    {
+      "name": "CreekCornCanopy",
+      "assetId": "rbxassetid://101227357348478",
+      "placedSizeStuds": [
+        970.3046875,
+        36.63926637172699,
+        1915.46630859375
+      ],
+      "triangles": 7312
+    },
+    {
+      "name": "CreekCornStalks",
+      "assetId": "rbxassetid://104704302093651",
+      "placedSizeStuds": [
+        978.6604614257812,
+        39.66582143306732,
+        1921.330078125
+      ],
+      "triangles": 16158
+    }
+  ]
+}

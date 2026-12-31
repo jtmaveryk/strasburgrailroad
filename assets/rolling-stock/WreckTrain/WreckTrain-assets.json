@@ -1,0 +1,56 @@
+{
+  "group": 445190,
+  "model": "70611763420546",
+  "name": "Workspace.WreckTrain",
+  "source": "blender/WreckTrain.blend",
+  "export": "exports/WreckTrain.glb",
+  "trianglesGLB": 19266,
+  "studsPerFoot": 1.33,
+  "localFit": "../../../tools/studio/rolling-stock/FitWreckTrain.luau",
+  "studioAdditions": "Static track fit with separate truck angles, surface tints, two builder plates, eight hopper liners and ten ServerStorage.StrasburgCoupler clones at 2.712 studs over rail",
+  "coupler": "4758068060",
+  "surface": {
+    "color": "108536095512187",
+    "normal": "129798729086721",
+    "roughness": "74649355664356",
+    "metalness": "126593337673606"
+  },
+  "meshOrder": [
+    "body",
+    "truck A",
+    "truck B"
+  ],
+  "meshIds": {
+    "CR45210": [
+      "121525841374629",
+      "103280955336383",
+      "87193631861850"
+    ],
+    "CR31188": [
+      "99342877314678",
+      "75719801526810",
+      "86853613219207"
+    ],
+    "LNE14518": [
+      "90207230627634",
+      "134650540782701",
+      "81408861778359"
+    ],
+    "PRR33164": [
+      "79205216879126",
+      "84974372028015",
+      "95126875872240"
+    ],
+    "PRR477947": [
+      "140176916464812",
+      "114458053087002",
+      "114458053087002"
+    ]
+  },
+  "references": [
+    "https://www.rrmuseumpa.org/our-trains",
+    "https://hawkinsrails.net/preservation/rmp/rmp_stock.html",
+    "https://conrailphotos.thecrhs.org/galleries/wreck-train-equipment",
+    "https://davidpride.com/USA/Pennsylvania/RRM_PA_12_065.htm"
+  ]
+}

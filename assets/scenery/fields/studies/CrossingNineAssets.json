@@ -1,0 +1,546 @@
+{
+  "fields": [
+    {
+      "path": "Workspace.Rail Mud Crops.South Corn1",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://77229716581340",
+          "roughness": "rbxassetid://99919022894981",
+          "position": [
+            -7372.040634155273,
+            42.04862403869629,
+            364.88555908203125
+          ],
+          "color": "rbxassetid://114883387400191",
+          "triangles": 6318,
+          "mesh": "80603385105585",
+          "oldMesh": "rbxassetid://139676863032208&version=1"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://78388405085731",
+          "roughness": "rbxassetid://71176112376846",
+          "position": [
+            -7371.256301879883,
+            40.43059730529785,
+            365.7838134765625
+          ],
+          "color": "rbxassetid://130665558634036",
+          "triangles": 1900,
+          "mesh": "120905040338021",
+          "oldMesh": "rbxassetid://119868144111396&version=1"
+        }
+      },
+      "size": [
+        774.2783203125,
+        32.166324615478516,
+        663.5159912109375
+      ]
+    },
+    {
+      "path": "Workspace.Crossing Fields.South WestWheat4",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://140321795286765",
+          "roughness": "rbxassetid://85215023461290",
+          "position": [
+            -8031.223342895508,
+            37.47123050689697,
+            413.30865478515625
+          ],
+          "color": "rbxassetid://112418983226319",
+          "triangles": 3440,
+          "mesh": "107577337452978",
+          "oldMesh": "rbxassetid://87607426307025&version=1"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://87612261665881",
+          "roughness": "rbxassetid://104684999358334",
+          "position": [
+            -8031,
+            36.692139625549316,
+            414.3505554199219
+          ],
+          "color": "rbxassetid://106703528207303",
+          "triangles": 2119,
+          "mesh": "104801455886163",
+          "oldMesh": "rbxassetid://85556378063483&version=1"
+        }
+      },
+      "size": [
+        533.895751953125,
+        23.025358200073242,
+        761.35791015625
+      ]
+    },
+    {
+      "path": "Workspace.Crossing Fields.North WestWheat3",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://140321795286765",
+          "roughness": "rbxassetid://85215023461290",
+          "position": [
+            -8336.127838134766,
+            37.04676532745361,
+            -472.25067138671875
+          ],
+          "color": "rbxassetid://112418983226319",
+          "triangles": 4920,
+          "mesh": "111003613481215",
+          "oldMesh": "rbxassetid://137422769350876&version=1"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://87612261665881",
+          "roughness": "rbxassetid://104684999358334",
+          "position": [
+            -8336,
+            36.43279838562012,
+            -472.8140869140625
+          ],
+          "color": "rbxassetid://106703528207303",
+          "triangles": 2673,
+          "mesh": "120759733028780",
+          "oldMesh": "rbxassetid://111331324184137&version=1"
+        }
+      },
+      "size": [
+        644.5218505859375,
+        24.425092697143555,
+        873.77587890625
+      ]
+    },
+    {
+      "path": "Workspace.Crossing Fields.North Corn4",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://77229716581340",
+          "roughness": "rbxassetid://99919022894981",
+          "position": [
+            -7496.701278686523,
+            37.75711917877197,
+            -465.596923828125
+          ],
+          "color": "rbxassetid://114883387400191",
+          "triangles": 6500,
+          "mesh": "92446104652011",
+          "oldMesh": "rbxassetid://74475644057715&version=1"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://78388405085731",
+          "roughness": "rbxassetid://71176112376846",
+          "position": [
+            -7497.098617553711,
+            36.123159408569336,
+            -466.82496643066406
+          ],
+          "color": "rbxassetid://130665558634036",
+          "triangles": 1987,
+          "mesh": "90107250294100",
+          "oldMesh": "rbxassetid://102982058472185&version=1"
+        }
+      },
+      "size": [
+        1028.1285400390625,
+        25.56452178955078,
+        865.8910522460938
+      ]
+    },
+    {
+      "path": "Workspace.Crossing Fields.North Corn2",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://77229716581340",
+          "roughness": "rbxassetid://99919022894981",
+          "position": [
+            -8984.064559936523,
+            40.50727462768555,
+            -466.16748046875
+          ],
+          "color": "rbxassetid://114883387400191",
+          "triangles": 5110,
+          "mesh": "99690015162799",
+          "oldMesh": "rbxassetid://103151695249056&version=1"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://78388405085731",
+          "roughness": "rbxassetid://71176112376846",
+          "position": [
+            -8984,
+            39.122169494628906,
+            -467.30738830566406
+          ],
+          "color": "rbxassetid://130665558634036",
+          "triangles": 1988,
+          "mesh": "131187994923761",
+          "oldMesh": "rbxassetid://88964296706795&version=1"
+        }
+      },
+      "size": [
+        646.4046630859375,
+        31.245391845703125,
+        849.2114868164062
+      ]
+    },
+    {
+      "path": "Workspace.Crossing Fields.South Corn3",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://77229716581340",
+          "roughness": "rbxassetid://99919022894981",
+          "position": [
+            -8575.932327270508,
+            42.111714363098145,
+            474.5789031982422
+          ],
+          "color": "rbxassetid://114883387400191",
+          "triangles": 3594,
+          "mesh": "131640550185186",
+          "oldMesh": "rbxassetid://104802632691463&version=1"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://78388405085731",
+          "roughness": "rbxassetid://71176112376846",
+          "position": [
+            -8576,
+            39.783525466918945,
+            475.33287048339844
+          ],
+          "color": "rbxassetid://130665558634036",
+          "triangles": 1557,
+          "mesh": "139168487232708",
+          "oldMesh": "rbxassetid://90331904606710&version=1"
+        }
+      },
+      "size": [
+        550.7257080078125,
+        31.941429138183594,
+        884.3565673828125
+      ]
+    },
+    {
+      "path": "Workspace.Crossing Fields.South Corn1",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://77229716581340",
+          "roughness": "rbxassetid://99919022894981",
+          "position": [
+            -9680.07551574707,
+            33.7946195602417,
+            365.99859619140625
+          ],
+          "color": "rbxassetid://114883387400191",
+          "triangles": 5040,
+          "mesh": "74917076312793",
+          "oldMesh": "rbxassetid://107218629991481&version=1"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://78388405085731",
+          "roughness": "rbxassetid://71176112376846",
+          "position": [
+            -9680,
+            32.015647888183594,
+            366.2749938964844
+          ],
+          "color": "rbxassetid://130665558634036",
+          "triangles": 1113,
+          "mesh": "134103837245262",
+          "oldMesh": "rbxassetid://103380929645512&version=1"
+        }
+      },
+      "size": [
+        550.253662109375,
+        15.029237747192383,
+        666.0516967773438
+      ]
+    },
+    {
+      "path": "Workspace.Crossing Fields.North WestWheat1",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://140321795286765",
+          "roughness": "rbxassetid://85215023461290",
+          "position": [
+            -9632.492736816406,
+            33.410292625427246,
+            -452.09437561035156
+          ],
+          "color": "rbxassetid://112418983226319",
+          "triangles": 6980,
+          "mesh": "116657983379384",
+          "oldMesh": "rbxassetid://103682052735809&version=1"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://87612261665881",
+          "roughness": "rbxassetid://104684999358334",
+          "position": [
+            -9632,
+            31.34925651550293,
+            -452.1676940917969
+          ],
+          "color": "rbxassetid://106703528207303",
+          "triangles": 1638,
+          "mesh": "87381421957876",
+          "oldMesh": "rbxassetid://91985993948071&version=1"
+        }
+      },
+      "size": [
+        644.2452392578125,
+        17.08164405822754,
+        833.8199462890625
+      ]
+    },
+    {
+      "path": "Workspace.Crossing Fields.South WestWheat2",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://140321795286765",
+          "roughness": "rbxassetid://85215023461290",
+          "position": [
+            -9128.109176635742,
+            37.46243667602539,
+            470.45545959472656
+          ],
+          "color": "rbxassetid://112418983226319",
+          "triangles": 3672,
+          "mesh": "136217806333488",
+          "oldMesh": "rbxassetid://104394309519260&version=1"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://87612261665881",
+          "roughness": "rbxassetid://104684999358334",
+          "position": [
+            -9128,
+            36.745107650756836,
+            471.2033386230469
+          ],
+          "color": "rbxassetid://106703528207303",
+          "triangles": 2276,
+          "mesh": "104963094745857",
+          "oldMesh": "rbxassetid://125875711918765&version=1"
+        }
+      },
+      "size": [
+        548.1507568359375,
+        25.013046264648438,
+        873.1087646484375
+      ]
+    }
+  ],
+  "uniqueMeshes": 18,
+  "triangles": 62825,
+  "group": 445190,
+  "place": 5690559708,
+  "backup": "ServerStorage.Before Style D - Crossing Nine",
+  "source": "../Style D - Crossing Nine Final.blend",
+  "heightChecks": [
+    [
+      "Rail Mud Crops",
+      "South Corn1",
+      8990,
+      0,
+      2.4576937866210926,
+      [
+        -7277,
+        663
+      ]
+    ],
+    [
+      "Crossing Fields",
+      "South WestWheat4",
+      7717,
+      0,
+      1.6965701293945301,
+      [
+        -7768,
+        697
+      ]
+    ],
+    [
+      "Crossing Fields",
+      "North WestWheat3",
+      11141,
+      0,
+      1.6373957824707048,
+      [
+        -8016,
+        -401
+      ]
+    ],
+    [
+      "Crossing Fields",
+      "North Corn4",
+      12425,
+      0,
+      2.9562823486328114,
+      [
+        -7487,
+        -719
+      ]
+    ],
+    [
+      "Crossing Fields",
+      "North Corn2",
+      10679,
+      0,
+      2.6824557495117176,
+      [
+        -9140,
+        -858
+      ]
+    ],
+    [
+      "Crossing Fields",
+      "South Corn3",
+      9207,
+      0,
+      2.5779144287109403,
+      [
+        -8306,
+        431
+      ]
+    ],
+    [
+      "Crossing Fields",
+      "South Corn1",
+      7059,
+      0,
+      2.64615509033203,
+      [
+        -9410,
+        319
+      ]
+    ],
+    [
+      "Crossing Fields",
+      "North WestWheat1",
+      10250,
+      0,
+      1.6954467010498036,
+      [
+        -9312,
+        -387
+      ]
+    ],
+    [
+      "Crossing Fields",
+      "South WestWheat2",
+      8593,
+      0,
+      1.7287203979492176,
+      [
+        -9250,
+        39
+      ]
+    ]
+  ],
+  "steepSlopes": [
+    [
+      "Rail Mud Crops",
+      "South Corn1",
+      165791,
+      0,
+      2.0843035888671864,
+      [
+        -7089,
+        603
+      ]
+    ],
+    [
+      "Crossing Fields",
+      "South WestWheat4",
+      55492,
+      0,
+      1.6570672607421884,
+      [
+        -8271,
+        792
+      ]
+    ],
+    [
+      "Crossing Fields",
+      "North WestWheat3",
+      78578,
+      0,
+      1.5007551574707065,
+      [
+        -8016,
+        -404
+      ]
+    ],
+    [
+      "Crossing Fields",
+      "North Corn4",
+      98200,
+      0,
+      2.026213378906249,
+      [
+        -7446,
+        -460
+      ]
+    ],
+    [
+      "Crossing Fields",
+      "North Corn2",
+      130488,
+      0,
+      2.3480975341796864,
+      [
+        -9139,
+        -859
+      ]
+    ],
+    [
+      "Crossing Fields",
+      "South Corn3",
+      93148,
+      0,
+      1.9787722778320287,
+      [
+        -8848,
+        478
+      ]
+    ],
+    [
+      "Crossing Fields",
+      "South Corn1",
+      65102,
+      0,
+      2.14597198486328,
+      [
+        -9952,
+        358
+      ]
+    ],
+    [
+      "Crossing Fields",
+      "North WestWheat1",
+      374,
+      0,
+      1.445258712768556,
+      [
+        -9929,
+        -866
+      ]
+    ],
+    [
+      "Crossing Fields",
+      "South WestWheat2",
+      19339,
+      0,
+      1.331322479248044,
+      [
+        -9315,
+        683
+      ]
+    ]
+  ],
+  "firstCanopies": [
+    [
+      2,
+      "111293834106565"
+    ],
+    [
+      9,
+      "110833123741476"
+    ]
+  ]
+}

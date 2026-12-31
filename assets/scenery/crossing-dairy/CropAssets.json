@@ -1,0 +1,239 @@
+{
+  "group": 445190,
+  "meshes": {
+    "Dairy03Canopy": {
+      "source": "Terrain",
+      "rim": 159,
+      "crop": "Corn",
+      "xyz": [
+        -17713.3515625,
+        21.42156195640564,
+        3361.34033203125
+      ],
+      "n": 1295,
+      "coverage": 19187,
+      "normalMap": "rbxassetid://78388405085731",
+      "alphaMode": "Overlay",
+      "clearance": 3.2663440704345703,
+      "id": "78932317831175",
+      "t": 2111,
+      "roughnessMap": "rbxassetid://71176112376846",
+      "idx": 3,
+      "name": "Back Lane Corn",
+      "colorMap": "rbxassetid://130665558634036",
+      "part": "Canopy",
+      "color": "9caba3",
+      "area": 307180.22078323364,
+      "size": [
+        780.6328125,
+        49.92675828933716,
+        667.89013671875
+      ]
+    },
+    "Dairy04Stalks": {
+      "source": "Terrain",
+      "rim": 104,
+      "crop": "Wheat",
+      "xyz": [
+        -17031.54685974121,
+        34.19861125946045,
+        3213.1022720336914
+      ],
+      "n": 6260,
+      "coverage": 7759,
+      "normalMap": "rbxassetid://140321795286765",
+      "alphaMode": "Transparency",
+      "clearance": 2.531919479370117,
+      "id": "119771280722498",
+      "t": 3548,
+      "roughnessMap": "rbxassetid://85215023461290",
+      "idx": 4,
+      "name": "South Drive Wheat",
+      "colorMap": "rbxassetid://112418983226319",
+      "part": "Stalks",
+      "color": "bebebe",
+      "area": 124280.84892272949,
+      "size": [
+        526.4423522949219,
+        33.446603775024414,
+        371.4801483154297
+      ]
+    },
+    "Dairy04Canopy": {
+      "source": "Terrain",
+      "rim": 104,
+      "crop": "Wheat",
+      "xyz": [
+        -17031.6142578125,
+        33.480682373046875,
+        3213.8409423828125
+      ],
+      "n": 1344,
+      "coverage": 7759,
+      "normalMap": "rbxassetid://87612261665881",
+      "alphaMode": "Overlay",
+      "clearance": 2.531919479370117,
+      "id": "115108442971799",
+      "t": 2374,
+      "roughnessMap": "rbxassetid://104684999358334",
+      "idx": 4,
+      "name": "South Drive Wheat",
+      "colorMap": "rbxassetid://106703528207303",
+      "part": "Canopy",
+      "color": "bebebe",
+      "area": 124280.84892272949,
+      "size": [
+        523.138671875,
+        31.23028564453125,
+        368.582275390625
+      ]
+    },
+    "Dairy03Stalks": {
+      "source": "Terrain",
+      "rim": 159,
+      "crop": "Corn",
+      "xyz": [
+        -17713.261749267578,
+        23.312731504440308,
+        3361.3651733398438
+      ],
+      "n": 13416,
+      "coverage": 19187,
+      "normalMap": "rbxassetid://77229716581340",
+      "alphaMode": "Transparency",
+      "clearance": 3.2663440704345703,
+      "id": "90769857098234",
+      "t": 7312,
+      "roughnessMap": "rbxassetid://99919022894981",
+      "idx": 3,
+      "name": "Back Lane Corn",
+      "colorMap": "rbxassetid://114883387400191",
+      "part": "Stalks",
+      "color": "9caba3",
+      "area": 307180.22078323364,
+      "size": [
+        785.6895141601562,
+        54.41234064102173,
+        671.8173828125
+      ]
+    },
+    "Dairy01Canopy": {
+      "source": "Terrain",
+      "rim": 167,
+      "crop": "Wheat",
+      "xyz": [
+        -17799.6953125,
+        3.99100399017334,
+        2737.430419921875
+      ],
+      "n": 1713,
+      "coverage": 19724,
+      "normalMap": "rbxassetid://87612261665881",
+      "alphaMode": "Overlay",
+      "clearance": 2.6854562759399414,
+      "id": "78651535570025",
+      "t": 2923,
+      "roughnessMap": "rbxassetid://104684999358334",
+      "idx": 1,
+      "name": "Rail Bend Wheat",
+      "colorMap": "rbxassetid://106703528207303",
+      "part": "Canopy",
+      "color": "bebebe",
+      "area": 315632.26098012924,
+      "size": [
+        811.234375,
+        39.25969886779785,
+        572.1298828125
+      ]
+    },
+    "Dairy02Canopy": {
+      "source": "Terrain",
+      "rim": 163,
+      "crop": "Corn",
+      "xyz": [
+        -17127.630859375,
+        33.754743576049805,
+        2673.0064697265625
+      ],
+      "n": 1266,
+      "coverage": 18116,
+      "normalMap": "rbxassetid://78388405085731",
+      "alphaMode": "Overlay",
+      "clearance": 3.393115997314453,
+      "id": "117177642903923",
+      "t": 2041,
+      "roughnessMap": "rbxassetid://71176112376846",
+      "idx": 2,
+      "name": "Hedgerow Corn",
+      "colorMap": "rbxassetid://130665558634036",
+      "part": "Canopy",
+      "color": "9caba3",
+      "area": 289950.7139136791,
+      "size": [
+        664.61328125,
+        36.74443435668945,
+        697.983642578125
+      ]
+    },
+    "Dairy01Stalks": {
+      "source": "Terrain",
+      "rim": 167,
+      "crop": "Wheat",
+      "xyz": [
+        -17799.671417236328,
+        4.582623481750488,
+        2737.3408966064453
+      ],
+      "n": 9980,
+      "coverage": 19724,
+      "normalMap": "rbxassetid://140321795286765",
+      "alphaMode": "Transparency",
+      "clearance": 2.6854562759399414,
+      "id": "118597156411043",
+      "t": 5654,
+      "roughnessMap": "rbxassetid://85215023461290",
+      "idx": 1,
+      "name": "Rail Bend Wheat",
+      "colorMap": "rbxassetid://112418983226319",
+      "part": "Stalks",
+      "color": "bebebe",
+      "area": 315632.26098012924,
+      "size": [
+        813.4185791015625,
+        41.226205825805664,
+        575.7827453613281
+      ]
+    },
+    "Dairy02Stalks": {
+      "source": "Terrain",
+      "rim": 163,
+      "crop": "Corn",
+      "xyz": [
+        -17127.69512939453,
+        35.32111167907715,
+        2673.0626678466797
+      ],
+      "n": 12220,
+      "coverage": 18116,
+      "normalMap": "rbxassetid://77229716581340",
+      "alphaMode": "Transparency",
+      "clearance": 3.393115997314453,
+      "id": "75262664888497",
+      "t": 6644,
+      "roughnessMap": "rbxassetid://99919022894981",
+      "idx": 2,
+      "name": "Hedgerow Corn",
+      "colorMap": "rbxassetid://114883387400191",
+      "part": "Stalks",
+      "color": "9caba3",
+      "area": 289950.7139136791,
+      "size": [
+        668.7261352539062,
+        40.594120025634766,
+        703.5594177246094
+      ]
+    }
+  },
+  "folder": "Workspace.West Crossing Fields.Dairy Fields",
+  "place": 5690559708
+}

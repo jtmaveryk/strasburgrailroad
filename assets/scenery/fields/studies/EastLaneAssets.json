@@ -1,0 +1,114 @@
+{
+  "fields": [
+    {
+      "path": "Workspace.East Lane Fields.Wheat0",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://140321795286765",
+          "roughness": "rbxassetid://85215023461290",
+          "position": [
+            1225.0123901367188,
+            15.344619512557983,
+            587.1254272460938
+          ],
+          "color": "rbxassetid://112418983226319",
+          "triangles": 9352,
+          "mesh": "96889099582588",
+          "oldMesh": "rbxassetid://132452846871927"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://87612261665881",
+          "roughness": "rbxassetid://104684999358334",
+          "position": [
+            1225.0449829101562,
+            14.036665439605713,
+            586.9999694824219
+          ],
+          "color": "rbxassetid://106703528207303",
+          "triangles": 1199,
+          "mesh": "109054181718277",
+          "oldMesh": "rbxassetid://75896245915341"
+        }
+      },
+      "size": [
+        372.5987854003906,
+        35.02259826660156,
+        971.306884765625
+      ]
+    },
+    {
+      "path": "Workspace.East Lane Fields.Corn1",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://77229716581340",
+          "roughness": "rbxassetid://99919022894981",
+          "position": [
+            1680.640121459961,
+            18.953990697860718,
+            590.9864196777344
+          ],
+          "color": "rbxassetid://114883387400191",
+          "triangles": 9814,
+          "mesh": "92677855765963",
+          "oldMesh": "rbxassetid://74907143482330"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://78388405085731",
+          "roughness": "rbxassetid://71176112376846",
+          "position": [
+            1681,
+            16.860180377960205,
+            590.5000305175781
+          ],
+          "color": "rbxassetid://130665558634036",
+          "triangles": 1420,
+          "mesh": "72554290050765",
+          "oldMesh": "rbxassetid://84849493617754"
+        }
+      },
+      "size": [
+        523.2235107421875,
+        42.24134063720703,
+        966.7928466796875
+      ]
+    }
+  ],
+  "uniqueMeshes": 4,
+  "triangles": 21785,
+  "group": 445190,
+  "place": 5690559708,
+  "backup": "ServerStorage.Before Style D - East Lane",
+  "source": "../Style D - East Lane.blend",
+  "checks": [
+    [
+      "Wheat0",
+      "Canopy",
+      1199,
+      0.0001726334885461256
+    ],
+    [
+      "Wheat0",
+      "Stalks",
+      9352,
+      0
+    ],
+    [
+      "Corn1",
+      "filled opening samples and minimum clearance",
+      420,
+      9.952220916748047
+    ],
+    [
+      "Corn1",
+      "Canopy",
+      1420,
+      0.0001726334885461256
+    ],
+    [
+      "Corn1",
+      "Stalks",
+      9814,
+      0
+    ]
+  ]
+}

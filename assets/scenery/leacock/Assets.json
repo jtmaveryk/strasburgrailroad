@@ -1,0 +1,441 @@
+{
+  "group": 445190,
+  "place": 5690559708,
+  "store": {
+    "Homestead": {
+      "c": [
+        130.3574981689453,
+        14.125,
+        -60.27499771118164
+      ],
+      "size": [
+        72.64498901367188,
+        38.25,
+        67.04999542236328
+      ],
+      "nv": 4220,
+      "nt": 5224,
+      "id": "77492733045163",
+      "color": "d2d3d1",
+      "path": "Workspace.Scenery.Leacock Shoe Store.Homestead",
+      "maps": {
+        "ColorMap": "rbxassetid://86783109316434",
+        "NormalMap": "rbxassetid://82180168752829",
+        "RoughnessMap": "rbxassetid://111315521256929",
+        "MetalnessMap": "rbxassetid://113022796889388"
+      },
+      "world": [
+        -16952.337890625,
+        19.375,
+        1995.5042724609375,
+        -0.9961947202682495,
+        0,
+        -0.08715564012527466,
+        0,
+        1,
+        0,
+        0.08715564012527466,
+        0,
+        -0.9961947202682495
+      ]
+    },
+    "LeacockStore": {
+      "c": [
+        240.94869232177734,
+        14.850000381469727,
+        -74.69113492965698
+      ],
+      "size": [
+        121.42738342285156,
+        39.70000076293945,
+        118.97771549224854
+      ],
+      "nv": 6336,
+      "nt": 6658,
+      "id": "123419672087868",
+      "color": "d2d3d1",
+      "path": "Workspace.Scenery.Leacock Shoe Store.LeacockStore",
+      "maps": {
+        "ColorMap": "rbxassetid://86783109316434",
+        "NormalMap": "rbxassetid://82180168752829",
+        "RoughnessMap": "rbxassetid://111315521256929",
+        "MetalnessMap": "rbxassetid://113022796889388"
+      },
+      "world": [
+        -17061.25390625,
+        20.100000381469727,
+        2019.5042724609375,
+        -0.9961947202682495,
+        0,
+        -0.08715564012527466,
+        0,
+        1,
+        0,
+        0.08715564012527466,
+        0,
+        -0.9961947202682495
+      ]
+    },
+    "Garden": {
+      "c": [
+        239.78750610351562,
+        7.957500457763672,
+        -79.0225019454956
+      ],
+      "size": [
+        179.07501220703125,
+        17.915000915527344,
+        123.96500587463379
+      ],
+      "nv": 1246,
+      "nt": 1888,
+      "id": "94084496798797",
+      "color": "d2d3d1",
+      "path": "Workspace.Scenery.Leacock Shoe Store.Garden",
+      "maps": {
+        "ColorMap": "rbxassetid://86783109316434",
+        "NormalMap": "rbxassetid://82180168752829",
+        "RoughnessMap": "rbxassetid://111315521256929",
+        "MetalnessMap": "rbxassetid://113022796889388"
+      },
+      "world": [
+        -17059.71875,
+        13.207500457763672,
+        2023.7177734375,
+        -0.9961947202682495,
+        0,
+        -0.08715564012527466,
+        0,
+        1,
+        0,
+        0.08715564012527466,
+        0,
+        -0.9961947202682495
+      ]
+    },
+    "PicketFence": {
+      "c": [
+        165,
+        5.242500066757202,
+        -106
+      ],
+      "size": [
+        140.77999877929688,
+        13.275000095367432,
+        74.77999877929688
+      ],
+      "nv": 3472,
+      "nt": 5208,
+      "id": "88138832324522",
+      "color": "d2d3d1",
+      "path": "Workspace.Scenery.Leacock Shoe Store.PicketFence",
+      "maps": {
+        "ColorMap": "rbxassetid://86783109316434",
+        "NormalMap": "rbxassetid://82180168752829",
+        "RoughnessMap": "rbxassetid://111315521256929",
+        "MetalnessMap": "rbxassetid://113022796889388"
+      },
+      "world": [
+        -16982.86328125,
+        10.492500305175781,
+        2044.074462890625,
+        -0.9961947202682495,
+        0,
+        -0.08715564012527466,
+        0,
+        1,
+        0,
+        0.08715564012527466,
+        0,
+        -0.9961947202682495
+      ]
+    },
+    "PastureRails": {
+      "c": [
+        233.85500621795654,
+        3.362499713897705,
+        -89.94249725341797
+      ],
+      "size": [
+        420.6900119781494,
+        17.72499942779541,
+        108.88499450683594
+      ],
+      "nv": 2888,
+      "nt": 4388,
+      "id": "117033155129134",
+      "color": "d2d3d1",
+      "path": "Workspace.Scenery.Leacock Shoe Store.PastureRails",
+      "maps": {
+        "ColorMap": "rbxassetid://86783109316434",
+        "NormalMap": "rbxassetid://82180168752829",
+        "RoughnessMap": "rbxassetid://111315521256929",
+        "MetalnessMap": "rbxassetid://113022796889388"
+      },
+      "world": [
+        -17052.857421875,
+        8.612499237060547,
+        2034.079345703125,
+        -0.9961947202682495,
+        0,
+        -0.08715564012527466,
+        0,
+        1,
+        0,
+        0.08715564012527466,
+        0,
+        -0.9961947202682495
+      ]
+    }
+  },
+  "maps": {
+    "ColorMap": "86783109316434",
+    "NormalMap": "82180168752829",
+    "RoughnessMap": "111315521256929",
+    "MetalnessMap": "113022796889388"
+  },
+  "corn": {
+    "Canopy": {
+      "path": "Workspace.West Crossing Fields.Black Horse Corn.Canopy",
+      "source": "rows/Leacock Rows.blend",
+      "rim": 300,
+      "crop": "Corn",
+      "uvs": 3987,
+      "xyz": [
+        -17634.8203125,
+        9.771512031555176,
+        2278.2188720703125
+      ],
+      "base": "34411e",
+      "n": 2487,
+      "coverage": 28003,
+      "maps": {
+        "ColorMap": "rbxassetid://130665558634036",
+        "NormalMap": "rbxassetid://78388405085731",
+        "RoughnessMap": "rbxassetid://71176112376846",
+        "MetalnessMap": ""
+      },
+      "clearance": 6.3139190673828125,
+      "id": "106242633204561",
+      "t": 4672,
+      "alpha": "Overlay",
+      "world": [
+        -17634.8203125,
+        9.771512031555176,
+        2278.21875,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "idx": 3,
+      "part": "Canopy",
+      "area": 447920.1459133625,
+      "meshSize": [
+        197.91943359375,
+        66.24227714538574,
+        66.58358764648438
+      ],
+      "size": [
+        1583.35546875,
+        66.24227714538574,
+        532.668701171875
+      ],
+      "color": "9caba3",
+      "pack": "Rows/TrackCornCanopy.pack"
+    },
+    "Stalks": {
+      "path": "Workspace.West Crossing Fields.Black Horse Corn.Stalks",
+      "source": "rows/Leacock Rows.blend",
+      "rim": 300,
+      "crop": "Corn",
+      "uvs": 38278,
+      "xyz": [
+        -17635.033905029297,
+        11.302806854248047,
+        2277.795700073242
+      ],
+      "base": "ffffff",
+      "n": 21460,
+      "coverage": 28003,
+      "maps": {
+        "ColorMap": "rbxassetid://114883387400191",
+        "NormalMap": "rbxassetid://77229716581340",
+        "RoughnessMap": "rbxassetid://99919022894981",
+        "MetalnessMap": ""
+      },
+      "clearance": 6.3139190673828125,
+      "id": "92850962765434",
+      "t": 12820,
+      "alpha": "Transparency",
+      "world": [
+        -17635.033203125,
+        11.302806854248047,
+        2277.795654296875,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "idx": 3,
+      "part": "Stalks",
+      "area": 447920.1459133625,
+      "meshSize": [
+        198.94200897216797,
+        68.00486755371094,
+        67.7036247253418
+      ],
+      "size": [
+        1591.5360717773438,
+        68.00486755371094,
+        541.6289978027344
+      ],
+      "color": "9caba3",
+      "pack": "Rows/TrackCornStalks.pack"
+    }
+  },
+  "straw": {
+    "Canopy": {
+      "crop": "Wheat",
+      "part": "Canopy",
+      "n": 2322,
+      "t": 4412,
+      "xyz": [
+        -16305.105487034922,
+        6.202996457083527,
+        1838.2772531463834
+      ],
+      "id": "86840047741936",
+      "meshSize": [
+        125.85482553452016,
+        20.564413833618165,
+        68.13452870995843
+      ],
+      "size": [
+        1006.8386042761613,
+        20.564413833618165,
+        545.0762296796674
+      ],
+      "source": "Grove Ridge Wheat.blend",
+      "pack": "GroveRidgeCanopy.pack",
+      "color": "bebebe",
+      "path": "Workspace.West Crossing Fields.Grove Harvest.Grove West Straw.Canopy",
+      "maps": {
+        "ColorMap": "rbxassetid://106703528207303",
+        "NormalMap": "rbxassetid://87612261665881",
+        "RoughnessMap": "rbxassetid://104684999358334",
+        "MetalnessMap": ""
+      },
+      "world": [
+        -16305.10546875,
+        6.202996253967285,
+        1838.2772216796875,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "Stalks": {
+      "crop": "Wheat",
+      "part": "Stalks",
+      "n": 4164,
+      "t": 2772,
+      "xyz": [
+        -16304.764635046702,
+        7.196555427600492,
+        1837.9820050610167
+      ],
+      "id": "106298490561507",
+      "meshSize": [
+        126.30312575669495,
+        21.191531774652095,
+        68.60056999495902
+      ],
+      "size": [
+        1010.4250060535596,
+        21.191531774652095,
+        548.8045599596721
+      ],
+      "source": "Grove Ridge Wheat.blend",
+      "pack": "GroveRidgeStalks.pack",
+      "color": "bebebe",
+      "path": "Workspace.West Crossing Fields.Grove Harvest.Grove West Straw.Stalks",
+      "maps": {
+        "ColorMap": "rbxassetid://112418983226319",
+        "NormalMap": "rbxassetid://140321795286765",
+        "RoughnessMap": "rbxassetid://85215023461290",
+        "MetalnessMap": ""
+      },
+      "world": [
+        -16304.7646484375,
+        7.1965556144714355,
+        1837.9820556640625,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  "meadow": {
+    "MeadowLink": {
+      "size": [
+        144,
+        86.85,
+        1265
+      ],
+      "xyz": [
+        -17640,
+        12.975,
+        337.5
+      ],
+      "n": 125,
+      "t": 186,
+      "crop": "Meadow",
+      "id": "135228189252925",
+      "color": "64a37f",
+      "path": "Workspace.Outer Meadow Hills.MeadowLink",
+      "maps": {
+        "ColorMap": "rbxassetid://96543811971413",
+        "NormalMap": "",
+        "RoughnessMap": "rbxassetid://135484032670270",
+        "MetalnessMap": "rbxassetid://83053620715950"
+      },
+      "world": [
+        -17640,
+        12.975000381469727,
+        337.5,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  }
+}

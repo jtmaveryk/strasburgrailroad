@@ -1,0 +1,28 @@
+{
+  "model": "Reading Company No. 1",
+  "reference": "https://www.hmdb.org/m.asp?m=19967",
+  "groupId": "445190",
+  "modelAssetId": "110986258819966",
+  "meshes": {
+    "Reading1_Crusader": {"meshId":"112310069868691","triangles":3330},
+    "Reading1_Trucks": {"meshId":"130483228415833","triangles":2126}
+  },
+  "sharedSurfaceAppearance": {
+    "ColorMap": "118246609730643",
+    "NormalMap": "124821614976820",
+    "RoughnessMap": "92707790504829",
+    "MetalnessMap": "86505158037029"
+  },
+  "studioInstance": {
+    "path": "Workspace.Reading1",
+    "tintRGB": [151,149,145],
+    "studsPerFoot": 1.33,
+    "pivot": [459.928436,1.32828,-167.46962],
+    "rightVector": [0.983254552,0,0.182237521],
+    "upVector": [0,1,0],
+    "anchored": true,
+    "couplerTemplate": "ServerStorage.StrasburgCoupler",
+    "couplerMeshId": "4758068060",
+    "outwardCouplerCentersLocal": [[-53.35875,2.712,0],[54.09158,2.712,0]]
+  }
+}

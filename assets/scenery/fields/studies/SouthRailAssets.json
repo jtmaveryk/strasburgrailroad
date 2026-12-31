@@ -1,0 +1,278 @@
+{
+  "fields": [
+    {
+      "path": "Workspace.Rail Mud Crops.South WestWheat2",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://140321795286765",
+          "roughness": "rbxassetid://85215023461290",
+          "position": [
+            -6739.093948364258,
+            36.088494300842285,
+            363.52284240722656
+          ],
+          "color": "rbxassetid://112418983226319",
+          "triangles": 5902,
+          "mesh": "135900140615733",
+          "oldMesh": "rbxassetid://85701351972279&version=1"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://87612261665881",
+          "roughness": "rbxassetid://104684999358334",
+          "position": [
+            -6739.139999389648,
+            34.818264961242676,
+            364.5
+          ],
+          "color": "rbxassetid://106703528207303",
+          "triangles": 1570,
+          "mesh": "132863084854329",
+          "oldMesh": "rbxassetid://136880258868588&version=1"
+        }
+      },
+      "size": [
+        554.1412353515625,
+        22.810270309448242,
+        650.1209716796875
+      ]
+    },
+    {
+      "path": "Workspace.Rail Mud Crops.South Corn3",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://77229716581340",
+          "roughness": "rbxassetid://99919022894981",
+          "position": [
+            -6136.172119140625,
+            42.3154878616333,
+            363.6051025390625
+          ],
+          "color": "rbxassetid://114883387400191",
+          "triangles": 4040,
+          "mesh": "132857523009863",
+          "oldMesh": "rbxassetid://112462825067444&version=1"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://78388405085731",
+          "roughness": "rbxassetid://71176112376846",
+          "position": [
+            -6136,
+            40.9919319152832,
+            364.5000305175781
+          ],
+          "color": "rbxassetid://130665558634036",
+          "triangles": 1709,
+          "mesh": "111942654850169",
+          "oldMesh": "rbxassetid://111043617590975&version=1"
+        }
+      },
+      "size": [
+        645.68701171875,
+        32.613975524902344,
+        651.5074462890625
+      ]
+    },
+    {
+      "path": "Workspace.Rail Mud Crops.South WestWheat4",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://140321795286765",
+          "roughness": "rbxassetid://85215023461290",
+          "position": [
+            -5488.324188232422,
+            38.63383483886719,
+            363.64720153808594
+          ],
+          "color": "rbxassetid://112418983226319",
+          "triangles": 4634,
+          "mesh": "84765930385599",
+          "oldMesh": "rbxassetid://76056321353355&version=1"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://87612261665881",
+          "roughness": "rbxassetid://104684999358334",
+          "position": [
+            -5488,
+            37.52936363220215,
+            364.5000305175781
+          ],
+          "color": "rbxassetid://106703528207303",
+          "triangles": 1753,
+          "mesh": "113280186682184",
+          "oldMesh": "rbxassetid://71394724191175&version=1"
+        }
+      },
+      "size": [
+        644.2742309570312,
+        25.387069702148438,
+        649.8712158203125
+      ]
+    },
+    {
+      "path": "Workspace.Rail Mud Crops.South Corn5",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://77229716581340",
+          "roughness": "rbxassetid://99919022894981",
+          "position": [
+            -4888.181838989258,
+            35.38053607940674,
+            364.81976318359375
+          ],
+          "color": "rbxassetid://114883387400191",
+          "triangles": 7586,
+          "mesh": "74987712859954",
+          "oldMesh": "rbxassetid://111770224830814&version=1"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://78388405085731",
+          "roughness": "rbxassetid://71176112376846",
+          "position": [
+            -4888,
+            33.374817848205566,
+            364.5
+          ],
+          "color": "rbxassetid://130665558634036",
+          "triangles": 1080,
+          "mesh": "110820490282315",
+          "oldMesh": "rbxassetid://93963309591470&version=1"
+        }
+      },
+      "size": [
+        550.7840576171875,
+        20.48171043395996,
+        653.5245971679688
+      ]
+    }
+  ],
+  "uniqueMeshes": 8,
+  "triangles": 28274,
+  "group": 445190,
+  "place": 5690559708,
+  "backup": "ServerStorage.Before Style D - South Rail",
+  "source": "../Style D - South Rail.blend",
+  "checks": [
+    [
+      "South WestWheat2",
+      "Canopy",
+      1570,
+      0.000492081162519753
+    ],
+    [
+      "South WestWheat2",
+      "Stalks",
+      5902,
+      0
+    ],
+    [
+      "South Corn3",
+      "Canopy",
+      1709,
+      0.00006103515625
+    ],
+    [
+      "South Corn3",
+      "Stalks",
+      4040,
+      0
+    ],
+    [
+      "South WestWheat4",
+      "Canopy",
+      1753,
+      0.00048828125
+    ],
+    [
+      "South WestWheat4",
+      "Stalks",
+      4634,
+      0
+    ],
+    [
+      "South Corn5",
+      "Canopy",
+      1080,
+      0.00048828125
+    ],
+    [
+      "South Corn5",
+      "Stalks",
+      7586,
+      0
+    ]
+  ],
+  "samples": [
+    [
+      "SouthRail01Canopy",
+      94,
+      {
+        "Mud": 94
+      },
+      [],
+      41
+    ],
+    [
+      "SouthRail01Stalks",
+      2137,
+      {
+        "Mud": 2137
+      },
+      [],
+      38.46234130859375
+    ],
+    [
+      "SouthRail02Canopy",
+      76,
+      {
+        "Mud": 76
+      },
+      [],
+      41.000030517578125
+    ],
+    [
+      "SouthRail02Stalks",
+      2432,
+      {
+        "Mud": 2432
+      },
+      [],
+      37.85137939453125
+    ],
+    [
+      "SouthRail03Canopy",
+      76,
+      {
+        "Mud": 76
+      },
+      [],
+      41.000030517578125
+    ],
+    [
+      "SouthRail03Stalks",
+      2016,
+      {
+        "Mud": 2016
+      },
+      [],
+      38.71160888671875
+    ],
+    [
+      "SouthRail04Canopy",
+      119,
+      {
+        "Mud": 119
+      },
+      [],
+      41
+    ],
+    [
+      "SouthRail04Stalks",
+      3258,
+      {
+        "Mud": 3258
+      },
+      [],
+      38.057464599609375
+    ]
+  ]
+}

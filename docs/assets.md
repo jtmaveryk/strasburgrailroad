@@ -4,6 +4,7 @@
 | --- | --- | --- |
 | [Originals](../archive/studio/6105/README.md) | Three model exports and companion JSON manifests from save 6105 | Verify the hashes, then follow the archive guide in an isolated place. |
 | [Mesh workshop](../tools/mesh/) | Seven Studio staging places, recovery geometry, builders and upload helpers | Use the [conversion notes](../tools/mesh/README.md) to identify inputs. These are partial working files. |
+| [Museum exhibits and scenery](../assets/README.md) | Editable Blender files, exports, surveys, textures, placement records and generators | Work in a disposable copy. Compare historical placements with the separate Edit capture for version 6782. |
 | [Catalog](../performance/mesh/models.csv) | Model IDs and conversion history | Pair with the [asset table](../performance/mesh/assets.csv) for hosted dependencies. |
 | [Audio](../audio/) | Produced clips, scripts and voice packages | For No. 90, run `python tools/no90_audio.py "path/to/recording.m4a"` from the root. The original field recording lives outside this checkout. |
 | [Previews](../previews/) | Before/after views, videos, design files and distribution ZIPs | Open an index locally. Keep linked image sets together. |

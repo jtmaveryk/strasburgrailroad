@@ -1,0 +1,61 @@
+{
+  "group": 445190,
+  "place": 5690559708,
+  "folder": "Workspace.West Crossing Fields",
+  "backup": "ServerStorage.West Crossing - Before Style D",
+  "uploads": 17,
+  "supersededCornEdgeColor": "122900738651407",
+  "source": "West Crossing - Terrain Fit.blend",
+  "materialSource": "../../../tools/studio/scenery/fields/WestCropMaps.luau",
+  "notes": "Crown maps 1024 x 1024. Edge maps 1024 x 512 with transparency. Corn Stalks lowered 0.31 studs in Studio for atlas padding. Rotation 30 degrees around Y. Sizes and positions in studs. Final Studio tints are white.",
+  "models": [
+    {
+      "Stalks": {
+        "normal": "rbxassetid://77229716581340",
+        "alpha": "Transparency",
+        "tint": "ffffff",
+        "position": "-11737.3466796875, 33.72379684448242, 1340.374755859375",
+        "color": "rbxassetid://114883387400191",
+        "roughness": "rbxassetid://99919022894981",
+        "mesh": "rbxassetid://113532535500879",
+        "triangles": 4812
+      },
+      "Canopy": {
+        "normal": "rbxassetid://78388405085731",
+        "alpha": "Overlay",
+        "tint": "ffffff",
+        "position": "-11737.966796875, 31.650177001953125, 1341.6343994140625",
+        "color": "rbxassetid://130665558634036",
+        "roughness": "rbxassetid://71176112376846",
+        "mesh": "rbxassetid://131021795306399",
+        "triangles": 1188
+      },
+      "name": "South Corn1",
+      "size": "836.3150634765625, 32.94575500488281, 515.8424072265625"
+    },
+    {
+      "Stalks": {
+        "normal": "rbxassetid://140321795286765",
+        "alpha": "Transparency",
+        "tint": "ffffff",
+        "position": "-10975.6357421875, 29.15633773803711, 935.884033203125",
+        "color": "rbxassetid://112418983226319",
+        "roughness": "rbxassetid://85215023461290",
+        "mesh": "rbxassetid://103131556203594",
+        "triangles": 5294
+      },
+      "Canopy": {
+        "normal": "rbxassetid://87612261665881",
+        "alpha": "Overlay",
+        "tint": "ffffff",
+        "position": "-10974.515625, 27.70560646057129, 936.0897216796875",
+        "color": "rbxassetid://106703528207303",
+        "roughness": "rbxassetid://104684999358334",
+        "mesh": "rbxassetid://87527003577308",
+        "triangles": 1263
+      },
+      "name": "South WestWheat2",
+      "size": "867.59423828125, 28.222450256347656, 546.0912475585938"
+    }
+  ]
+}

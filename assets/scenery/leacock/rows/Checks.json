@@ -1,0 +1,38 @@
+{
+  "Leacock Wheat": {
+    "missingGround": 0,
+    "groundSamples": 10083,
+    "worst": "-17413.587890625, 3.6400599479675293, 1477.589111328125",
+    "clipped": 0,
+    "open": 0,
+    "maxGap": -2.379669666290283,
+    "upperSamples": 3049,
+    "edges": 329,
+    "sides": 658,
+    "minHeight": 4.027309417724609
+  },
+  "Black Horse Corn": {
+    "missingGround": 0,
+    "groundSamples": 8569,
+    "worst": "-17272.91796875, 7.649567604064941, 2119.378662109375",
+    "clipped": 0,
+    "open": 0,
+    "maxGap": -1.632155418395996,
+    "upperSamples": 2187,
+    "edges": 300,
+    "sides": 600,
+    "minHeight": 5.987812042236328
+  },
+  "Leacock Corn": {
+    "missingGround": 0,
+    "groundSamples": 10113,
+    "worst": "-18316.025390625, 1.979898452758789, 1199.154541015625",
+    "clipped": 0,
+    "open": 0,
+    "maxGap": -2.110921859741211,
+    "upperSamples": 3459,
+    "edges": 335,
+    "sides": 670,
+    "minHeight": 6.759387016296387
+  }
+}

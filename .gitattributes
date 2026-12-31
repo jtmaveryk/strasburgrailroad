@@ -12,6 +12,10 @@
 *.blend.gz filter=lfs diff=lfs merge=lfs -text -eol
 *.fbx filter=lfs diff=lfs merge=lfs -text -eol
 *.glb filter=lfs diff=lfs merge=lfs -text -eol
+# Embedded geometry buffers and encoded mesh or survey data.
+assets/**/*.gltf filter=lfs diff=lfs merge=lfs -text -eol
+assets/**/*.pack filter=lfs diff=lfs merge=lfs -text -eol
+assets/**/*.b64 filter=lfs diff=lfs merge=lfs -text -eol
 *.bin filter=lfs diff=lfs merge=lfs -text -eol
 *.stl filter=lfs diff=lfs merge=lfs -text -eol
 *.obj filter=lfs diff=lfs merge=lfs -text -eol

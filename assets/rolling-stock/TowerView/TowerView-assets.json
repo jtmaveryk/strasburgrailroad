@@ -1,0 +1,28 @@
+{
+  "referenceMatch": "PRR 8420 Tower View",
+  "museum": "https://www.rrmuseumpa.org/our-trains",
+  "groupId": "445190",
+  "modelAssetId": "117037168434894",
+  "uploadCount": 1,
+  "meshes": {
+    "TowerView_Observation": {"meshId":"78705507821483","triangles":3489,"studioTintRGB":[182,195,202]},
+    "TowerView_Trucks": {"meshId":"99222089820155","triangles":2668,"studioTintRGB":[172,174,174]}
+  },
+  "sharedSurfaceAppearance": {
+    "ColorMap": "119804014139688",
+    "NormalMap": "132378919469441",
+    "RoughnessMap": "72318527408440",
+    "MetalnessMap": "116910266262521"
+  },
+  "studioInstance": {
+    "path": "Workspace.TowerView",
+    "studsPerFoot": 1.33,
+    "pivot": [979.086853,1.32828,-71.248215],
+    "rightVector": [0.983254552,0,0.182237521],
+    "upVector": [0,1,0],
+    "anchored": true,
+    "couplerTemplate": "ServerStorage.StrasburgCoupler",
+    "couplerMeshId": "4758068060",
+    "outwardCouplerCentersLocal": [[-53.72369,2.712,0],[53.72369,2.712,0]]
+  }
+}
