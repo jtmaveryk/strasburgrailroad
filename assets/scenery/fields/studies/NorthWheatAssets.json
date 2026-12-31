@@ -1,0 +1,68 @@
+{
+  "fields": [
+    {
+      "path": "Workspace.Rail Mud Crops.North WestWheat1",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://140321795286765",
+          "roughness": "rbxassetid://85215023461290",
+          "position": [
+            -6568.443496704102,
+            38.33227062225342,
+            -318.88502502441406
+          ],
+          "color": "rbxassetid://112418983226319",
+          "triangles": 5072,
+          "mesh": "106598774620812",
+          "oldMesh": "rbxassetid://74676899296466&version=1"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://87612261665881",
+          "roughness": "rbxassetid://104684999358334",
+          "position": [
+            -6568,
+            37.5153226852417,
+            -319.6349639892578
+          ],
+          "color": "rbxassetid://106703528207303",
+          "triangles": 3166,
+          "mesh": "135044959390814",
+          "oldMesh": "rbxassetid://139711034530321&version=1"
+        }
+      },
+      "size": [
+        628.7525634765625,
+        24.679582595825195,
+        560.0621337890625
+      ]
+    }
+  ],
+  "uniqueMeshes": 2,
+  "triangles": 8238,
+  "group": 445190,
+  "place": 5690559708,
+  "source": "../Style D - North Wheat.blend",
+  "backup": "ServerStorage.Before Style D - North Wheat",
+  "installation": [
+    [
+      [
+        "North WestWheat1",
+        "Canopy",
+        3166,
+        0.00006103515625
+      ],
+      [
+        "North WestWheat1",
+        "Stalks",
+        5072,
+        0
+      ]
+    ],
+    []
+  ],
+  "verification": {
+    "gaps": 0,
+    "samples": 6728,
+    "minClearance": 0.3303182983398436
+  }
+}

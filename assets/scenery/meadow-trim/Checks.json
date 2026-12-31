@@ -1,0 +1,179 @@
+[
+  {
+    "zone": 1,
+    "removed": {
+      "records": [],
+      "materials": {
+        "2": 53086,
+        "6": 387,
+        "12": 20
+      },
+      "changed": 53493,
+      "count": 79,
+      "columns": 14520
+    },
+    "remaining": {
+      "records": [],
+      "materials": [],
+      "changed": 0,
+      "count": 0,
+      "columns": 0
+    }
+  },
+  {
+    "zone": 2,
+    "removed": {
+      "records": [],
+      "materials": {
+        "2": 115443,
+        "12": 7865,
+        "14": 32382
+      },
+      "changed": 155690,
+      "count": 106,
+      "columns": 38950
+    },
+    "remaining": {
+      "records": [],
+      "materials": [],
+      "changed": 0,
+      "count": 0,
+      "columns": 0
+    }
+  },
+  {
+    "zone": 3,
+    "removed": {
+      "records": [],
+      "materials": {
+        "2": 24129
+      },
+      "changed": 24129,
+      "count": 7,
+      "columns": 5274
+    },
+    "remaining": {
+      "records": [],
+      "materials": [],
+      "changed": 0,
+      "count": 0,
+      "columns": 0
+    }
+  },
+  {
+    "zone": 4,
+    "removed": {
+      "records": [],
+      "materials": {
+        "2": 839080
+      },
+      "changed": 839080,
+      "count": 43,
+      "columns": 217800
+    },
+    "remaining": {
+      "records": [],
+      "materials": [],
+      "changed": 0,
+      "count": 0,
+      "columns": 0
+    }
+  },
+  {
+    "zone": 5,
+    "removed": {
+      "records": [],
+      "materials": {
+        "2": 84528
+      },
+      "changed": 84528,
+      "count": 8,
+      "columns": 22544
+    },
+    "remaining": {
+      "records": [],
+      "materials": [],
+      "changed": 0,
+      "count": 0,
+      "columns": 0
+    }
+  },
+  {
+    "zone": 6,
+    "removed": {
+      "records": [],
+      "materials": {
+        "2": 138179
+      },
+      "changed": 138179,
+      "count": 43,
+      "columns": 27451
+    },
+    "remaining": {
+      "records": [],
+      "materials": [],
+      "changed": 0,
+      "count": 0,
+      "columns": 0
+    }
+  },
+  {
+    "zone": 7,
+    "removed": {
+      "records": [],
+      "materials": {
+        "2": 132296
+      },
+      "changed": 132296,
+      "count": 68,
+      "columns": 11482
+    },
+    "remaining": {
+      "records": [],
+      "materials": [],
+      "changed": 0,
+      "count": 0,
+      "columns": 0
+    }
+  },
+  {
+    "zone": 8,
+    "removed": {
+      "records": [],
+      "materials": {
+        "2": 44890,
+        "10": 4625,
+        "14": 887
+      },
+      "changed": 50402,
+      "count": 34,
+      "columns": 6257
+    },
+    "remaining": {
+      "records": [],
+      "materials": [],
+      "changed": 0,
+      "count": 0,
+      "columns": 0
+    }
+  },
+  {
+    "zone": 9,
+    "removed": {
+      "records": [],
+      "materials": {
+        "2": 732
+      },
+      "changed": 732,
+      "count": 8,
+      "columns": 242
+    },
+    "remaining": {
+      "records": [],
+      "materials": [],
+      "changed": 0,
+      "count": 0,
+      "columns": 0
+    }
+  }
+]

@@ -1,0 +1,193 @@
+{
+  "fields": [
+    {
+      "path": "Workspace.Scenery.Cherry Crest | Hillside Crops.Solar Corn",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://77229716581340",
+          "position": [
+            -13005.236328125,
+            57.32590103149414,
+            2364.920642852783
+          ],
+          "tint": "c4c4c4",
+          "color": "rbxassetid://114883387400191",
+          "roughness": "rbxassetid://99919022894981",
+          "mesh": "94883659227960",
+          "triangles": 6212
+        },
+        "Canopy": {
+          "normal": "rbxassetid://78388405085731",
+          "position": [
+            -13004.931503295898,
+            55.414480209350586,
+            2365.193500518799
+          ],
+          "tint": "c4c4c4",
+          "color": "rbxassetid://130665558634036",
+          "roughness": "rbxassetid://71176112376846",
+          "mesh": "132608522208858",
+          "triangles": 997
+        }
+      },
+      "size": [
+        715.3156127929688,
+        39.81092071533203,
+        221.20004272460938
+      ]
+    },
+    {
+      "path": "Workspace.Scenery.Cherry Crest | Hillside Crops.Hillside Wheat",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://140321795286765",
+          "position": [
+            -12287.558883666992,
+            40.40323829650879,
+            2292.3911361694336
+          ],
+          "tint": "bebebe",
+          "color": "rbxassetid://112418983226319",
+          "roughness": "rbxassetid://85215023461290",
+          "mesh": "109766528917414",
+          "triangles": 6686
+        },
+        "Canopy": {
+          "normal": "rbxassetid://87612261665881",
+          "position": [
+            -12287.039505004883,
+            39.18672752380371,
+            2291.7795028686523
+          ],
+          "tint": "bebebe",
+          "color": "rbxassetid://106703528207303",
+          "roughness": "rbxassetid://104684999358334",
+          "mesh": "116152809905812",
+          "triangles": 1062
+        }
+      },
+      "size": [
+        725.1849365234375,
+        16.389392852783203,
+        361.2679443359375
+      ]
+    },
+    {
+      "path": "Workspace.Scenery.Cherry Crest | Hillside Crops.Bend Corn",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://77229716581340",
+          "position": [
+            -11745.216064453125,
+            35.89920616149902,
+            2080.313751220703
+          ],
+          "tint": "c4c4c4",
+          "color": "rbxassetid://114883387400191",
+          "roughness": "rbxassetid://99919022894981",
+          "mesh": "96426282326376",
+          "triangles": 5652
+        },
+        "Canopy": {
+          "normal": "rbxassetid://78388405085731",
+          "position": [
+            -11745.563003540039,
+            34.392282485961914,
+            2081.1089935302734
+          ],
+          "tint": "c4c4c4",
+          "color": "rbxassetid://130665558634036",
+          "roughness": "rbxassetid://71176112376846",
+          "mesh": "113010635936516",
+          "triangles": 904
+        }
+      },
+      "size": [
+        583.5257568359375,
+        33.65361404418945,
+        521.7852783203125
+      ]
+    }
+  ],
+  "uniqueMeshes": 6,
+  "triangles": 21513,
+  "group": 445190,
+  "place": 5690559708,
+  "source": "../Style D - Hillside Crops.blend",
+  "checks": [
+    [
+      "Solar Corn",
+      "Canopy",
+      997,
+      0.0010066175600513816
+    ],
+    [
+      "Solar Corn",
+      "Stalks",
+      6212,
+      0
+    ],
+    [
+      "Hillside Wheat",
+      "Canopy",
+      1062,
+      0.0010066175600513816
+    ],
+    [
+      "Hillside Wheat",
+      "Stalks",
+      6686,
+      0
+    ],
+    [
+      "Bend Corn",
+      "Canopy",
+      904,
+      0.0010066175600513816
+    ],
+    [
+      "Bend Corn",
+      "Stalks",
+      5652,
+      0
+    ]
+  ],
+  "terrainSamples": [
+    {
+      "field": "Solar Corn",
+      "part": "Canopy",
+      "count": 394,
+      "outsideMud": 0
+    },
+    {
+      "field": "Solar Corn",
+      "part": "Stalks",
+      "count": 6397,
+      "outsideMud": 0
+    },
+    {
+      "field": "Hillside Wheat",
+      "part": "Canopy",
+      "count": 436,
+      "outsideMud": 0
+    },
+    {
+      "field": "Hillside Wheat",
+      "part": "Stalks",
+      "count": 5267,
+      "outsideMud": 0
+    },
+    {
+      "field": "Bend Corn",
+      "part": "Canopy",
+      "count": 372,
+      "outsideMud": 0
+    },
+    {
+      "field": "Bend Corn",
+      "part": "Stalks",
+      "count": 6038,
+      "outsideMud": 0
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "Rail Bend Wheat": {
+    "missingGround": 0,
+    "groundSamples": 11495,
+    "worst": "-19397.41796875, -1.037774682044983, 2822.057861328125",
+    "clipped": 0,
+    "open": 0,
+    "maxGap": -2.3216949701309204,
+    "upperSamples": 3756,
+    "edges": 418,
+    "sides": 836,
+    "minHeight": 3.9470443725585938
+  },
+  "Dairy Wheat": {
+    "missingGround": 0,
+    "groundSamples": 9059,
+    "worst": "-20182.388671875, -33.23308563232422, 2330.423095703125",
+    "clipped": 0,
+    "open": 0,
+    "maxGap": -2.3155136108398438,
+    "upperSamples": 3090,
+    "edges": 367,
+    "sides": 734,
+    "minHeight": 4.099987030029297
+  },
+  "Creek Corn": {
+    "missingGround": 0,
+    "groundSamples": 9996,
+    "worst": "-20266.189453125, -17.573348999023438, 3287.673828125",
+    "clipped": 0,
+    "open": 0,
+    "maxGap": -2.1933441162109375,
+    "upperSamples": 3117,
+    "edges": 353,
+    "sides": 706,
+    "minHeight": 7.174043655395508
+  },
+  "Pond Ridge Wheat": {
+    "missingGround": 0,
+    "groundSamples": 10409,
+    "worst": "-20134.994140625, -8.94874382019043, 4119.9375",
+    "clipped": 0,
+    "open": 0,
+    "maxGap": -2.3069286346435547,
+    "upperSamples": 3957,
+    "edges": 355,
+    "sides": 710,
+    "minHeight": 4.104436874389648
+  },
+  "Terrace Corn": {
+    "missingGround": 0,
+    "groundSamples": 11015,
+    "worst": "-19939.09375, -0.7481722831726074, 3896.889404296875",
+    "clipped": 0,
+    "open": 0,
+    "maxGap": -2.184070110321045,
+    "upperSamples": 3173,
+    "edges": 384,
+    "sides": 768,
+    "minHeight": 6.918766021728516
+  }
+}

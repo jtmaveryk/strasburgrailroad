@@ -1,0 +1,28 @@
+{
+  "referenceMatch": "PRR 1650 P53, provisional identification",
+  "drawing": "https://erausa.org/pdf/bulletin/2010s/2014/2014-07-bulletin.pdf#page=16",
+  "groupId": "445190",
+  "modelAssetId": "110519303894011",
+  "uploadCount": 1,
+  "meshes": {
+    "P53_Coach": {"meshId":"109204370682563","triangles":3782,"studioTintRGB":[117,144,153]},
+    "P53_Trucks": {"meshId":"135511515208179","triangles":2714,"studioTintRGB":[172,174,174]}
+  },
+  "sharedSurfaceAppearance": {
+    "ColorMap": "105067620375210",
+    "NormalMap": "97496764603914",
+    "RoughnessMap": "118773313782670",
+    "MetalnessMap": "115435000568560"
+  },
+  "studioInstance": {
+    "path": "Workspace.P53",
+    "studsPerFoot": 1.33,
+    "pivot": [877.811646,1.32828,-90.018677],
+    "rightVector": [0.983254552,0,0.182237521],
+    "upVector": [0,1,0],
+    "anchored": true,
+    "couplerTemplate": "ServerStorage.StrasburgCoupler",
+    "couplerMeshId": "4758068060",
+    "outwardCouplerCentersLocal": [[-38.7473,2.712,0],[38.7473,2.712,0]]
+  }
+}

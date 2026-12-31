@@ -1,0 +1,28 @@
+{
+  "model": "Monongahela Connecting Railroad 701 | ALCO C415",
+  "references": ["https://www.rrmuseumpa.org/our-trains","https://www.thedieselshop.us/DataC415.HTML","https://www.american-rails.com/415.html"],
+  "groupId": "445190",
+  "modelAssetId": "99528238654291",
+  "uploadCount": 1,
+  "meshes": {
+    "MCRR701_C415": {"meshId":"101001257539116","triangles":5284,"studioTintRGB":[181,198,211]},
+    "MCRR701_Trucks": {"meshId":"81971556184180","triangles":3394,"studioTintRGB":[181,194,198]}
+  },
+  "sharedSurfaceAppearance": {
+    "ColorMap": "110011645418970",
+    "NormalMap": "94539340983894",
+    "RoughnessMap": "107279843490806",
+    "MetalnessMap": "103412227743904"
+  },
+  "studioInstance": {
+    "path": "Workspace.MCRR701",
+    "studsPerFoot": 1.33,
+    "pivot": [1086.09485,1.333746,-262.57077],
+    "rightVector": [-0.727766454,0,-0.68582505],
+    "upVector": [0,1,0],
+    "anchored": true,
+    "couplerTemplate": "ServerStorage.StrasburgCoupler",
+    "couplerMeshId": "4758068060",
+    "outwardCouplerCentersLocal": [[-35.2422,2.712,0],[35.2422,2.712,0]]
+  }
+}

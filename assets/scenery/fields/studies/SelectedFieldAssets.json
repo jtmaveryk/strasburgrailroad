@@ -1,0 +1,487 @@
+{
+  "fields": [
+    {
+      "path": "Workspace.Yard Fields.Corn",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://77229716581340",
+          "roughness": "rbxassetid://99919022894981",
+          "position": [
+            -3469.5307006835938,
+            30.266836166381836,
+            516.185302734375
+          ],
+          "color": "rbxassetid://114883387400191",
+          "triangles": 4922,
+          "mesh": "135128134274585",
+          "oldMesh": "rbxassetid://124802674921536"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://78388405085731",
+          "roughness": "rbxassetid://71176112376846",
+          "position": [
+            -3469.50244140625,
+            30.043994426727295,
+            517.000244140625
+          ],
+          "color": "rbxassetid://130665558634036",
+          "triangles": 2356,
+          "mesh": "74143190433275",
+          "oldMesh": "rbxassetid://118547340455141"
+        }
+      },
+      "size": [
+        753.4599609375,
+        36.12723159790039,
+        944.8201904296875
+      ],
+      "check": {
+        "maxError": 0.0000686347484588623,
+        "boundary": 216,
+        "faces": 2356,
+        "area": 696681.4510307312
+      }
+    },
+    {
+      "path": "Workspace.Yard Fields.EastWheat",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://140321795286765",
+          "roughness": "rbxassetid://85215023461290",
+          "position": [
+            -2693.1407623291016,
+            12.923567354679108,
+            516.6401519775391
+          ],
+          "color": "rbxassetid://112418983226319",
+          "triangles": 5034,
+          "mesh": "86542829734377",
+          "oldMesh": "rbxassetid://114320792556390"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://87612261665881",
+          "roughness": "rbxassetid://104684999358334",
+          "position": [
+            -2692.499755859375,
+            11.909743070602417,
+            517.4996337890625
+          ],
+          "color": "rbxassetid://106703528207303",
+          "triangles": 2038,
+          "mesh": "100547505972922",
+          "oldMesh": "rbxassetid://74275489927833"
+        }
+      },
+      "size": [
+        781.3807373046875,
+        27.513092041015625,
+        941.828369140625
+      ],
+      "check": {
+        "maxError": 0.00007453965372405946,
+        "boundary": 222,
+        "faces": 2038,
+        "area": 715131.2696454525
+      }
+    },
+    {
+      "path": "Workspace.Trackside Fields.WestWheat",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://140321795286765",
+          "roughness": "rbxassetid://85215023461290",
+          "position": [
+            -3732.258403778076,
+            32.239930152893066,
+            -266.8533172607422
+          ],
+          "color": "rbxassetid://112418983226319",
+          "triangles": 1834,
+          "mesh": "107466937806619",
+          "oldMesh": "rbxassetid://77650029106379"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://87612261665881",
+          "roughness": "rbxassetid://104684999358334",
+          "position": [
+            -3733,
+            30.71187400817871,
+            -267.4301452636719
+          ],
+          "color": "rbxassetid://106703528207303",
+          "triangles": 447,
+          "mesh": "109052658055323",
+          "oldMesh": "rbxassetid://122345847075053"
+        }
+      },
+      "size": [
+        256.09686279296875,
+        13.231138229370117,
+        442.7414855957031
+      ],
+      "check": {
+        "maxError": 0.000054367799748433754,
+        "boundary": 89,
+        "faces": 447,
+        "area": 107952.80911636353
+      }
+    },
+    {
+      "path": "Workspace.Trackside Fields.EastWheat",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://140321795286765",
+          "roughness": "rbxassetid://85215023461290",
+          "position": [
+            -2664.361099243164,
+            6.690578937530518,
+            -390.7918701171875
+          ],
+          "color": "rbxassetid://112418983226319",
+          "triangles": 4096,
+          "mesh": "111315560717235",
+          "oldMesh": "rbxassetid://96964265385143"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://87612261665881",
+          "roughness": "rbxassetid://104684999358334",
+          "position": [
+            -2664.5048828125,
+            5.32726263999939,
+            -391.4746398925781
+          ],
+          "color": "rbxassetid://106703528207303",
+          "triangles": 2133,
+          "mesh": "77166058979803",
+          "oldMesh": "rbxassetid://128200487505491"
+        }
+      },
+      "size": [
+        707.2945556640625,
+        27.4527587890625,
+        747.1475219726562
+      ],
+      "check": {
+        "maxError": 0.00006392598152160645,
+        "boundary": 195,
+        "faces": 2133,
+        "area": 443607.55895900726
+      }
+    },
+    {
+      "path": "Workspace.Trackside Fields.Corn",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://77229716581340",
+          "roughness": "rbxassetid://99919022894981",
+          "position": [
+            -3316.606674194336,
+            24.55390167236328,
+            -450.6411895751953
+          ],
+          "color": "rbxassetid://114883387400191",
+          "triangles": 3498,
+          "mesh": "113128394503078",
+          "oldMesh": "rbxassetid://84936838682326"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://78388405085731",
+          "roughness": "rbxassetid://71176112376846",
+          "position": [
+            -3316.5,
+            22.85188627243042,
+            -451.461181640625
+          ],
+          "color": "rbxassetid://130665558634036",
+          "triangles": 1324,
+          "mesh": "105688471352449",
+          "oldMesh": "rbxassetid://101605296329483"
+        }
+      },
+      "size": [
+        525.25244140625,
+        30.219703674316406,
+        846.865234375
+      ],
+      "check": {
+        "maxError": 0.00006423168815672398,
+        "boundary": 168,
+        "faces": 1324,
+        "area": 409776.1077709198
+      }
+    },
+    {
+      "path": "Workspace.North Corn1",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://77229716581340",
+          "roughness": "rbxassetid://99919022894981",
+          "position": [
+            -1959.3100280761719,
+            17.577177792787552,
+            615.0735778808594
+          ],
+          "color": "rbxassetid://114883387400191",
+          "triangles": 3794,
+          "mesh": "89081682788685",
+          "oldMesh": "rbxassetid://133939999752345&version=1"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://78388405085731",
+          "roughness": "rbxassetid://71176112376846",
+          "position": [
+            -1960,
+            15.977358877658844,
+            616
+          ],
+          "color": "rbxassetid://130665558634036",
+          "triangles": 1422,
+          "mesh": "100481123423290",
+          "oldMesh": "rbxassetid://112530407651804&version=1"
+        }
+      },
+      "size": [
+        564.0977172851562,
+        36.81239700317383,
+        852.5704345703125
+      ],
+      "check": {
+        "maxError": 0.00002143116398656275,
+        "boundary": 180,
+        "faces": 1422,
+        "area": 471558.70671081543
+      }
+    },
+    {
+      "path": "Workspace.North WestWheat2",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://140321795286765",
+          "roughness": "rbxassetid://85215023461290",
+          "position": [
+            -1384.3409729003906,
+            13.322334587574005,
+            618.2216949462891
+          ],
+          "color": "rbxassetid://112418983226319",
+          "triangles": 3834,
+          "mesh": "95782299655063",
+          "oldMesh": "rbxassetid://79139918463147&version=1"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://87612261665881",
+          "roughness": "rbxassetid://104684999358334",
+          "position": [
+            -1384,
+            12.590067058801651,
+            618.703125
+          ],
+          "color": "rbxassetid://106703528207303",
+          "triangles": 1416,
+          "mesh": "91100518278775",
+          "oldMesh": "rbxassetid://79708060762578&version=1"
+        }
+      },
+      "size": [
+        564.322265625,
+        28.232669830322266,
+        844.731201171875
+      ],
+      "check": {
+        "maxError": 0.00001696168510534335,
+        "boundary": 178,
+        "faces": 1416,
+        "area": 464955.6597471237
+      }
+    },
+    {
+      "path": "Workspace.Museum Fields.Corn1",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://77229716581340",
+          "roughness": "rbxassetid://99919022894981",
+          "position": [
+            -907.9497756958008,
+            0.030011653900146484,
+            -762.5546112060547
+          ],
+          "color": "rbxassetid://114883387400191",
+          "triangles": 5394,
+          "mesh": "119774403653114",
+          "oldMesh": "rbxassetid://101448432841220"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://78388405085731",
+          "roughness": "rbxassetid://71176112376846",
+          "position": [
+            -908.0000610351562,
+            -1.4174914360046387,
+            -761.4417724609375
+          ],
+          "color": "rbxassetid://130665558634036",
+          "triangles": 1211,
+          "mesh": "133402586681332",
+          "oldMesh": "rbxassetid://82398402543169"
+        }
+      },
+      "size": [
+        503.87847900390625,
+        17.394023895263672,
+        640.1905517578125
+      ],
+      "check": {
+        "maxError": 0.0000247955322265625,
+        "boundary": 153,
+        "faces": 1211,
+        "area": 281486.18548727036
+      }
+    },
+    {
+      "path": "Workspace.Museum Fields.Wheat0",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://140321795286765",
+          "roughness": "rbxassetid://85215023461290",
+          "position": [
+            -1448.2784729003906,
+            -2.786283850669861,
+            -802.0951843261719
+          ],
+          "color": "rbxassetid://112418983226319",
+          "triangles": 5102,
+          "mesh": "132123547164583",
+          "oldMesh": "rbxassetid://133574896837181"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://87612261665881",
+          "roughness": "rbxassetid://104684999358334",
+          "position": [
+            -1448.5609130859375,
+            -4.027810335159302,
+            -801.2584228515625
+          ],
+          "color": "rbxassetid://106703528207303",
+          "triangles": 978,
+          "mesh": "87655386402978",
+          "oldMesh": "rbxassetid://76270955156040"
+        }
+      },
+      "size": [
+        558.5841674804688,
+        8.240991592407227,
+        558.8164672851562
+      ],
+      "check": {
+        "maxError": 0.000028689591999864206,
+        "boundary": 162,
+        "faces": 978,
+        "area": 259843.16949138045
+      }
+    },
+    {
+      "path": "Workspace.Museum Fields.Wheat2",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://140321795286765",
+          "roughness": "rbxassetid://85215023461290",
+          "position": [
+            -343.50331115722656,
+            -2.4456942081451416,
+            -905.3712615966797
+          ],
+          "color": "rbxassetid://112418983226319",
+          "triangles": 4302,
+          "mesh": "90860306150214",
+          "oldMesh": "rbxassetid://73137805109274"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://87612261665881",
+          "roughness": "rbxassetid://104684999358334",
+          "position": [
+            -343.0752868652344,
+            -3.582092523574829,
+            -904.3078002929688
+          ],
+          "color": "rbxassetid://106703528207303",
+          "triangles": 1410,
+          "mesh": "86632212044410",
+          "oldMesh": "rbxassetid://117065490752748"
+        }
+      },
+      "size": [
+        607.6422119140625,
+        18.671630859375,
+        352.73876953125
+      ],
+      "check": {
+        "maxError": 0.00003337860107421875,
+        "boundary": 142,
+        "faces": 1410,
+        "area": 146453.80593895912
+      }
+    },
+    {
+      "path": "Workspace.North Corn3",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://77229716581340",
+          "roughness": "rbxassetid://99919022894981",
+          "position": [
+            -748.2206115722656,
+            16.393550872802734,
+            615.01513671875
+          ],
+          "color": "rbxassetid://114883387400191",
+          "triangles": 4380,
+          "mesh": "87723232815955",
+          "oldMesh": "rbxassetid://91306799801512&version=1"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://78388405085731",
+          "roughness": "rbxassetid://71176112376846",
+          "position": [
+            -748,
+            14.934169292449951,
+            616
+          ],
+          "color": "rbxassetid://130665558634036",
+          "triangles": 1767,
+          "mesh": "130783220287600",
+          "oldMesh": "rbxassetid://103392556780849&version=1"
+        }
+      },
+      "size": [
+        685.7162475585938,
+        38.48078155517578,
+        852.6873168945312
+      ],
+      "check": {
+        "maxError": 0.000029586728487629443,
+        "boundary": 223,
+        "faces": 1767,
+        "area": 500002.2361431122
+      }
+    }
+  ],
+  "uniqueMeshes": 22,
+  "triangles": 62692,
+  "group": 445190,
+  "place": 5690559708,
+  "uploads": 22,
+  "backup": "ServerStorage.Before Style D - 11 fields",
+  "source": "../Style D - 11 fields.blend",
+  "spotChecks": [
+    {
+      "misses": 0,
+      "minClearance": 3.9111242294311523,
+      "checked": 1681,
+      "field": "Workspace.Yard Fields.EastWheat"
+    },
+    {
+      "misses": 0,
+      "minClearance": 3.826356887817383,
+      "checked": 1681,
+      "field": "Workspace.North WestWheat2"
+    }
+  ]
+}

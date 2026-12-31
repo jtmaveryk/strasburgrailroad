@@ -1,0 +1,322 @@
+{
+  "fields": [
+    {
+      "path": "Workspace.Rail Mud Crops.North Corn2",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://77229716581340",
+          "roughness": "rbxassetid://99919022894981",
+          "position": [
+            -5928.203079223633,
+            42.25925922393799,
+            -312.79026794433594
+          ],
+          "color": "rbxassetid://114883387400191",
+          "triangles": 3924,
+          "mesh": "123806715580736",
+          "oldMesh": "rbxassetid://106082507429228&version=1"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://78388405085731",
+          "roughness": "rbxassetid://71176112376846",
+          "position": [
+            -5928,
+            40.44615459442139,
+            -313.7949676513672
+          ],
+          "color": "rbxassetid://130665558634036",
+          "triangles": 1739,
+          "mesh": "99253750916342",
+          "oldMesh": "rbxassetid://84437056431811&version=1"
+        }
+      },
+      "size": [
+        646.26171875,
+        32.53356170654297,
+        549.9656982421875
+      ]
+    },
+    {
+      "path": "Workspace.Rail Mud Crops.North WestWheat3",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://140321795286765",
+          "roughness": "rbxassetid://85215023461290",
+          "position": [
+            -5280.469284057617,
+            36.27700614929199,
+            -322.44041442871094
+          ],
+          "color": "rbxassetid://112418983226319",
+          "triangles": 4028,
+          "mesh": "129244846590388",
+          "oldMesh": "rbxassetid://92191498095111&version=1"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://87612261665881",
+          "roughness": "rbxassetid://104684999358334",
+          "position": [
+            -5280,
+            35.82199478149414,
+            -322.8333435058594
+          ],
+          "color": "rbxassetid://106703528207303",
+          "triangles": 1865,
+          "mesh": "132083499208711",
+          "oldMesh": "rbxassetid://85624735787881&version=1"
+        }
+      },
+      "size": [
+        643.891357421875,
+        20.57077407836914,
+        572.287109375
+      ]
+    },
+    {
+      "path": "Workspace.Rail Mud Crops.North Corn4",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://77229716581340",
+          "roughness": "rbxassetid://99919022894981",
+          "position": [
+            -4631.94108581543,
+            38.82847881317139,
+            -323.51087951660156
+          ],
+          "color": "rbxassetid://114883387400191",
+          "triangles": 3950,
+          "mesh": "133525254381732",
+          "oldMesh": "rbxassetid://81416890234180&version=1"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://78388405085731",
+          "roughness": "rbxassetid://71176112376846",
+          "position": [
+            -4632,
+            36.323079109191895,
+            -323.94444274902344
+          ],
+          "color": "rbxassetid://130665558634036",
+          "triangles": 1469,
+          "mesh": "80057399195474",
+          "oldMesh": "rbxassetid://71550902171014&version=1"
+        }
+      },
+      "size": [
+        645.789794921875,
+        28.357728958129883,
+        571.694091796875
+      ]
+    },
+    {
+      "path": "Workspace.Rail Mud Crops.North WestWheat5",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://140321795286765",
+          "roughness": "rbxassetid://85215023461290",
+          "position": [
+            -4130.580360412598,
+            35.203919410705566,
+            -321.46571350097656
+          ],
+          "color": "rbxassetid://112418983226319",
+          "triangles": 6020,
+          "mesh": "120838433379743",
+          "oldMesh": "rbxassetid://107844486551776&version=1"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://87612261665881",
+          "roughness": "rbxassetid://104684999358334",
+          "position": [
+            -4130.5,
+            34.8201379776001,
+            -321.7949905395508
+          ],
+          "color": "rbxassetid://106703528207303",
+          "triangles": 1289,
+          "mesh": "103535725468713",
+          "oldMesh": "rbxassetid://87304513208627&version=1"
+        }
+      },
+      "size": [
+        351.6939697265625,
+        21.31427574157715,
+        565.1307373046875
+      ]
+    }
+  ],
+  "uniqueMeshes": 8,
+  "triangles": 24284,
+  "group": 445190,
+  "place": 5690559708,
+  "backup": "ServerStorage.Before Style D - Rail Front",
+  "source": "../Style D - Rail Front.blend",
+  "checks": [
+    [
+      "North Corn2",
+      "Canopy",
+      1739,
+      0.00006103515625
+    ],
+    [
+      "North Corn2",
+      "Stalks",
+      3924,
+      0
+    ],
+    [
+      "North WestWheat3",
+      "Canopy",
+      1865,
+      0.00006103515625
+    ],
+    [
+      "North WestWheat3",
+      "Stalks",
+      4028,
+      0
+    ],
+    [
+      "North Corn4",
+      "Canopy",
+      1469,
+      0.00006103515625
+    ],
+    [
+      "North Corn4",
+      "Stalks",
+      3950,
+      0
+    ],
+    [
+      "North WestWheat5",
+      "Canopy",
+      1289,
+      0.00006103515625
+    ],
+    [
+      "North WestWheat5",
+      "Stalks",
+      6020,
+      0
+    ]
+  ],
+  "samples": [
+    [
+      "RailFront01Canopy",
+      78,
+      {
+        "Ground": 78
+      },
+      [],
+      -41,
+      -5608
+    ],
+    [
+      "RailFront01Stalks",
+      2420,
+      {
+        "Ground": 2420
+      },
+      [],
+      -37.80743408203125,
+      -5605.072265625
+    ],
+    [
+      "RailFront02Canopy",
+      82,
+      {
+        "Ground": 82
+      },
+      [],
+      -37.66668701171875,
+      -4960
+    ],
+    [
+      "RailFront02Stalks",
+      1927,
+      {
+        "Ground": 1927
+      },
+      [],
+      -36.296875,
+      -4958.5234375
+    ],
+    [
+      "RailFront03Canopy",
+      76,
+      {
+        "Ground": 76
+      },
+      [],
+      -39.888916015625,
+      -4312
+    ],
+    [
+      "RailFront03Stalks",
+      2396,
+      {
+        "Ground": 2396
+      },
+      [],
+      -37.663818359375,
+      -4309.0458984375
+    ],
+    [
+      "RailFront04Canopy",
+      199,
+      {
+        "Ground": 177,
+        "Mud": 22
+      },
+      [],
+      -41,
+      -3957
+    ],
+    [
+      "RailFront04Stalks",
+      2647,
+      {
+        "Ground": 2539,
+        "Mud": 108
+      },
+      [],
+      -38.90032958984375,
+      -3954.733642578125
+    ]
+  ],
+  "coverage": [
+    {
+      "coverage": 665,
+      "lowestClearance": 6.343070831298828,
+      "previousFront": -80.91796875,
+      "misses": 0,
+      "newFront": -41,
+      "field": "North Corn2"
+    },
+    {
+      "coverage": 665,
+      "lowestClearance": 2.545677032470703,
+      "previousFront": -96,
+      "misses": 0,
+      "newFront": -37.66668701171875,
+      "field": "North WestWheat3"
+    },
+    {
+      "coverage": 665,
+      "lowestClearance": 4.8483351135253905,
+      "previousFront": -96,
+      "misses": 0,
+      "newFront": -39.888916015625,
+      "field": "North Corn4"
+    },
+    {
+      "coverage": 322,
+      "lowestClearance": 2.924236145019531,
+      "previousFront": -96,
+      "misses": 0,
+      "newFront": -41,
+      "field": "North WestWheat5"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "field": "Workspace.Rail Mud Crops.North WestWheat1",
+  "source": "../Style D - North Wheat.blend",
+  "formerOpening": {
+    "underImplement": 253,
+    "missing": 0,
+    "sampled": 6728,
+    "maxUnderImplement": 0.4095571899414061,
+    "lowest": 0.3303182983398436
+  },
+  "frontAndTractorTerrain": [
+    [
+      "NorthWheat01Canopy",
+      637,
+      {
+        "Mud": 581,
+        "Ground": 56
+      },
+      [],
+      -40.99993896484375
+    ],
+    [
+      "NorthWheat01Stalks",
+      2409,
+      {
+        "Mud": 785,
+        "Ground": 1624
+      },
+      [],
+      -38.85394287109375
+    ]
+  ],
+  "meshes": {
+    "NorthWheat01Canopy": {
+      "idx": 1,
+      "part": "Canopy",
+      "crop": "Wheat",
+      "n": 1824,
+      "t": 3166,
+      "xyz": [
+        -6568,
+        37.5153226852417,
+        -319.6349639892578
+      ],
+      "size": [
+        624,
+        22.510644912719727,
+        557.2699890136719
+      ],
+      "area": 339673.79291793914,
+      "coverage": 5271,
+      "clearance": 0.3342933654785156,
+      "rim": 160,
+      "source": "rbxassetid://139711034530321&version=1"
+    },
+    "NorthWheat01Stalks": {
+      "idx": 1,
+      "part": "Stalks",
+      "crop": "Wheat",
+      "n": 8992,
+      "t": 5072,
+      "xyz": [
+        -6568.443496704102,
+        38.33227062225342,
+        -318.88502502441406
+      ],
+      "size": [
+        628.7525329589844,
+        24.679582595825195,
+        560.0621032714844
+      ],
+      "area": 339673.79291793914,
+      "coverage": 5271,
+      "clearance": 0.3342933654785156,
+      "rim": 160,
+      "source": "rbxassetid://74676899296466&version=1"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "group": 445190,
+  "place": 5690559708,
+  "source": "../Style D - Farm Bend.blend",
+  "meshes": {
+    "FarmBend01Canopy": {
+      "idx": 1,
+      "part": "Canopy",
+      "crop": "Corn",
+      "n": 1327,
+      "t": 2016,
+      "xyz": [
+        -12506.558244299256,
+        26.074851512908936,
+        782.5598110830006
+      ],
+      "size": [
+        931.4635009765625,
+        24.029702186584473,
+        1030.6953735351562
+      ],
+      "area": 484442.23701761226,
+      "coverage": 7569,
+      "clearance": 2.628396987915039,
+      "rim": 212,
+      "source": "Terrain",
+      "id": "92377127328224"
+    },
+    "FarmBend01Stalks": {
+      "idx": 1,
+      "part": "Stalks",
+      "crop": "Corn",
+      "n": 11826,
+      "t": 6356,
+      "xyz": [
+        -12506.53994901117,
+        27.34203577041626,
+        782.613384691399
+      ],
+      "size": [
+        936.0533142089844,
+        27.022311210632324,
+        1032.8697814941406
+      ],
+      "area": 484442.23701761226,
+      "coverage": 7569,
+      "clearance": 2.628396987915039,
+      "rim": 212,
+      "source": "Terrain",
+      "id": "112854712823806"
+    }
+  },
+  "initialInstallation": [
+    [
+      [
+        "North Corn0",
+        "Stalks",
+        6356,
+        0,
+        "rbxassetid://112854712823806",
+        "rbxassetid://114883387400191"
+      ],
+      [
+        "North Corn0",
+        "Canopy",
+        2016,
+        0.000984162325039506,
+        "rbxassetid://82580203343211",
+        "rbxassetid://130665558634036"
+      ]
+    ],
+    [],
+    "Workspace.West Crossing Fields.North Corn0"
+  ],
+  "shadingUpdate": [
+    "Workspace.West Crossing Fields.North Corn0.Canopy",
+    "rbxassetid://92377127328224",
+    2016,
+    0,
+    true,
+    true,
+    "Precise",
+    "SmoothPlastic"
+  ],
+  "checks": [
+    [
+      [
+        "West Crossing Fields",
+        "North Corn0",
+        9889,
+        0,
+        2.3661218261718737,
+        [
+          -12367,
+          1286
+        ]
+      ]
+    ],
+    [
+      [
+        "West Crossing Fields",
+        "North Corn0",
+        159258,
+        0,
+        2.2597079467773433,
+        [
+          -12684,
+          959
+        ]
+      ]
+    ]
+  ],
+  "canopyNormals": "Area-weighted top normals blended 65% toward vertical at import. Flat side normals."
+}

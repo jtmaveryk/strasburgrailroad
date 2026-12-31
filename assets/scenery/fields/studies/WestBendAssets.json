@@ -1,0 +1,434 @@
+{
+  "fields": [
+    {
+      "path": "Workspace.West Crossing Fields.South Corn3",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://77229716581340",
+          "roughness": "rbxassetid://99919022894981",
+          "position": [
+            -10384.28694152832,
+            32.30412578582764,
+            570.5870208740234
+          ],
+          "color": "rbxassetid://114883387400191",
+          "triangles": 4722,
+          "mesh": "79532373376559",
+          "oldMesh": "rbxassetid://114883130820375&version=1"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://78388405085731",
+          "roughness": "rbxassetid://71176112376846",
+          "position": [
+            -10384.912063598633,
+            30.906506538391113,
+            571.1979522705078
+          ],
+          "color": "rbxassetid://130665558634036",
+          "triangles": 961,
+          "mesh": "113006737467171",
+          "oldMesh": "rbxassetid://75204381370174&version=1"
+        }
+      },
+      "size": [
+        891.5507202148438,
+        18.241289138793945,
+        912.4302368164062
+      ]
+    },
+    {
+      "path": "Workspace.West Crossing Fields.North WestWheat1",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://140321795286765",
+          "roughness": "rbxassetid://85215023461290",
+          "position": [
+            -11842.435119628906,
+            30.115355491638184,
+            417.6822814941406
+          ],
+          "color": "rbxassetid://112418983226319",
+          "triangles": 5254,
+          "mesh": "136137875255083",
+          "oldMesh": "rbxassetid://78886367341442&version=1"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://87612261665881",
+          "roughness": "rbxassetid://104684999358334",
+          "position": [
+            -11842.80874633789,
+            29.316418647766113,
+            417.4846496582031
+          ],
+          "color": "rbxassetid://106703528207303",
+          "triangles": 2482,
+          "mesh": "115070869765219",
+          "oldMesh": "rbxassetid://82766990349975&version=1"
+        }
+      },
+      "size": [
+        1660.1240234375,
+        8.37657356262207,
+        1670.493408203125
+      ]
+    },
+    {
+      "path": "Workspace.West Crossing Fields.North Corn2",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://77229716581340",
+          "roughness": "rbxassetid://99919022894981",
+          "position": [
+            -11091.633056640625,
+            28.260395526885986,
+            -0.29730224609375
+          ],
+          "color": "rbxassetid://114883387400191",
+          "triangles": 5480,
+          "mesh": "116821660715855",
+          "oldMesh": "rbxassetid://123101863037910&version=1"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://78388405085731",
+          "roughness": "rbxassetid://71176112376846",
+          "position": [
+            -11091.654113769531,
+            27.165987014770508,
+            -0.56787109375
+          ],
+          "color": "rbxassetid://130665558634036",
+          "triangles": 2437,
+          "mesh": "134096375093933",
+          "oldMesh": "rbxassetid://87079976520476&version=1"
+        }
+      },
+      "size": [
+        1700.6505126953125,
+        26.49317169189453,
+        1720.345703125
+      ]
+    },
+    {
+      "path": "Workspace.West Crossing Fields.North WestWheat3",
+      "parts": {
+        "Stalks": {
+          "normal": "rbxassetid://140321795286765",
+          "roughness": "rbxassetid://85215023461290",
+          "position": [
+            -10495.06526184082,
+            30.135396003723145,
+            -349.99720764160156
+          ],
+          "color": "rbxassetid://112418983226319",
+          "triangles": 7522,
+          "mesh": "122736385178284",
+          "oldMesh": "rbxassetid://74276922453444&version=1"
+        },
+        "Canopy": {
+          "normal": "rbxassetid://87612261665881",
+          "roughness": "rbxassetid://104684999358334",
+          "position": [
+            -10495.731750488281,
+            28.971267700195312,
+            -349.98313903808594
+          ],
+          "color": "rbxassetid://106703528207303",
+          "triangles": 1821,
+          "mesh": "130735277712520",
+          "oldMesh": "rbxassetid://121063309654689&version=1"
+        }
+      },
+      "size": [
+        1253.740234375,
+        7.890790939331055,
+        1299.7977294921875
+      ]
+    }
+  ],
+  "uniqueMeshes": 8,
+  "triangles": 30679,
+  "group": 445190,
+  "place": 5690559708,
+  "source": "../Style D - West Bend.blend",
+  "backup": "ServerStorage.Before Style D - West Bend",
+  "installed": [
+    [
+      [
+        "South Corn3",
+        "Canopy",
+        961,
+        0.0009770392207428813
+      ],
+      [
+        "South Corn3",
+        "Stalks",
+        4722,
+        0
+      ],
+      [
+        "North WestWheat1",
+        "Canopy",
+        2482,
+        0.0009784679859876633
+      ],
+      [
+        "North WestWheat1",
+        "Stalks",
+        5254,
+        0
+      ],
+      [
+        "North Corn2",
+        "Canopy",
+        2437,
+        0.0009770392207428813
+      ],
+      [
+        "North Corn2",
+        "Stalks",
+        5480,
+        0
+      ],
+      [
+        "North WestWheat3",
+        "Canopy",
+        1821,
+        0.0009784679859876633
+      ],
+      [
+        "North WestWheat3",
+        "Stalks",
+        7522,
+        0
+      ]
+    ],
+    []
+  ],
+  "terrain": [
+    [
+      "West Crossing Fields",
+      "South Corn3",
+      5287,
+      0,
+      2.6954905700683582,
+      [
+        -10072,
+        428
+      ]
+    ],
+    [
+      "West Crossing Fields",
+      "North WestWheat1",
+      16916,
+      0,
+      1.749122161865234,
+      [
+        -12434,
+        253
+      ]
+    ],
+    [
+      "West Crossing Fields",
+      "North Corn2",
+      17211,
+      0,
+      2.831427688598634,
+      [
+        -11678,
+        -152
+      ]
+    ],
+    [
+      "West Crossing Fields",
+      "North WestWheat3",
+      12640,
+      0,
+      1.7948901367187489,
+      [
+        -10066,
+        -291
+      ]
+    ]
+  ],
+  "slopes": [
+    [
+      "West Crossing Fields",
+      "South Corn3",
+      56181,
+      0,
+      2.2244615173339852,
+      [
+        -10318,
+        331
+      ]
+    ],
+    [
+      "West Crossing Fields",
+      "North WestWheat1",
+      488,
+      0,
+      1.7594386291503916,
+      [
+        -11720,
+        -192
+      ]
+    ],
+    [
+      "West Crossing Fields",
+      "North Corn2",
+      193128,
+      0,
+      2.46140968322754,
+      [
+        -11680,
+        -152
+      ]
+    ],
+    [
+      "West Crossing Fields",
+      "North WestWheat3",
+      0,
+      0,
+      {
+        "m": null,
+        "t": "numeric",
+        "v": "inf"
+      },
+      []
+    ]
+  ],
+  "preflight": [
+    [
+      "WestBend01Canopy",
+      408,
+      {
+        "Mud": 408
+      },
+      [],
+      103.48701506663679,
+      162324,
+      2.2244615173339852,
+      0,
+      [
+        -10318,
+        331
+      ]
+    ],
+    [
+      "WestBend01Stalks",
+      5333,
+      {
+        "Mud": 5333
+      },
+      [],
+      101.15805563868003,
+      0,
+      1000,
+      0,
+      []
+    ],
+    [
+      "WestBend02Canopy",
+      1119,
+      {
+        "Mud": 1119
+      },
+      [],
+      42.25011490334782,
+      36267,
+      1.7128916931152354,
+      0,
+      [
+        -11483,
+        785
+      ]
+    ],
+    [
+      "WestBend02Stalks",
+      5013,
+      {
+        "Mud": 5011,
+        "Grass": 2
+      },
+      [
+        [
+          -11505.564453125,
+          509.3606262207031
+        ],
+        [
+          -11505.1865234375,
+          509.3606262207031
+        ]
+      ],
+      40.980171566899344,
+      0,
+      1000,
+      0,
+      []
+    ],
+    [
+      "WestBend03Canopy",
+      1087,
+      {
+        "Mud": 1087
+      },
+      [],
+      45.65569209366015,
+      488378,
+      2.46140968322754,
+      0,
+      [
+        -11680,
+        -152
+      ]
+    ],
+    [
+      "WestBend03Stalks",
+      6948,
+      {
+        "Mud": 6948
+      },
+      [],
+      43.68513882518255,
+      0,
+      1000,
+      0,
+      []
+    ],
+    [
+      "WestBend04Canopy",
+      808,
+      {
+        "Mud": 808
+      },
+      [],
+      34.48599038228963,
+      24767,
+      1.7258517456054676,
+      0,
+      [
+        -10340,
+        -842
+      ]
+    ],
+    [
+      "WestBend04Stalks",
+      6666,
+      {
+        "Mud": 6665,
+        "Grass": 1
+      },
+      [
+        [
+          -10533.400390625,
+          -693.5451049804688
+        ]
+      ],
+      33.430478379995634,
+      0,
+      1000,
+      0,
+      []
+    ]
+  ]
+}

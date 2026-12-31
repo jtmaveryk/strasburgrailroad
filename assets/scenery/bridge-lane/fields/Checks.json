@@ -1,0 +1,38 @@
+{
+  "Lane Corn": {
+    "missingGround": 0,
+    "groundSamples": 6170,
+    "worst": "-18905.513671875, -19.802616119384766, 2303.6279296875",
+    "clipped": 0,
+    "open": 0,
+    "maxGap": -2.308765411376953,
+    "upperSamples": 2042,
+    "edges": 211,
+    "sides": 422,
+    "minHeight": 7.194204330444336
+  },
+  "Lagoon Wheat": {
+    "missingGround": 0,
+    "groundSamples": 7932,
+    "worst": "-18970.26953125, -35.884544372558594, 1739.08203125",
+    "clipped": 0,
+    "open": 0,
+    "maxGap": -2.1615219116210938,
+    "upperSamples": 4009,
+    "edges": 314,
+    "sides": 628,
+    "minHeight": 3.7132797241210938
+  },
+  "Rail Wheat": {
+    "missingGround": 0,
+    "groundSamples": 5347,
+    "worst": "-18588.861328125, -20.72197151184082, 2508.945556640625",
+    "clipped": 0,
+    "open": 0,
+    "maxGap": -2.319002151489258,
+    "upperSamples": 2464,
+    "edges": 195,
+    "sides": 390,
+    "minHeight": 4.029817581176758
+  }
+}

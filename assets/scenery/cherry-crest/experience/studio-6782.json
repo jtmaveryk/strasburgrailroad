@@ -1,0 +1,1408 @@
+{
+  "place": 5690559708,
+  "group": 445190,
+  "version": 6782,
+  "mode": "Edit",
+  "placements": [
+    {
+      "key": "LaneCrest",
+      "mesh": "rbxassetid://101589988622400",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.10 | Cherry Hill Road flower island.LaneCrest",
+      "anchored": true,
+      "transform": [
+        -13833.3779296875,
+        16.731874465942383,
+        1575.374755859375,
+        0.9961947202682495,
+        0,
+        -0.08715573698282242,
+        0,
+        1,
+        0,
+        0.08715573698282242,
+        0,
+        0.9961947202682495
+      ],
+      "size": [
+        19.760000228881836,
+        17.295000076293945,
+        2
+      ]
+    },
+    {
+      "key": "DiscoveryTimber",
+      "mesh": "rbxassetid://102950713042469",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.01 | Discovery Barn.DiscoveryTimber",
+      "anchored": true,
+      "transform": [
+        -13775,
+        22.190000534057617,
+        1742,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        44.70000076293945,
+        28.700000762939453,
+        86.83999633789062
+      ]
+    },
+    {
+      "key": "FlowerBed",
+      "mesh": "rbxassetid://102985994222613",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.09 | Wash station and entrance.FlowerBed",
+      "anchored": true,
+      "transform": [
+        -13720.7763671875,
+        6.25699520111084,
+        1693.073486328125,
+        0.9702957272529602,
+        0,
+        0.24192190170288086,
+        0,
+        1,
+        0,
+        -0.24192190170288086,
+        0,
+        0.9702957272529602
+      ],
+      "size": [
+        5.8623151779174805,
+        2.212193727493286,
+        4.295940399169922
+      ]
+    },
+    {
+      "key": "FlowerBed",
+      "mesh": "rbxassetid://102985994222613",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.09 | Wash station and entrance.FlowerBed",
+      "anchored": true,
+      "transform": [
+        -13712.7763671875,
+        6.513442039489746,
+        1693.073486328125,
+        0.9702957272529602,
+        0,
+        0.24192190170288086,
+        0,
+        1,
+        0,
+        -0.24192190170288086,
+        0,
+        0.9702957272529602
+      ],
+      "size": [
+        5.8623151779174805,
+        2.212193727493286,
+        4.295940399169922
+      ]
+    },
+    {
+      "key": "FlowerBed",
+      "mesh": "rbxassetid://102985994222613",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.09 | Wash station and entrance.FlowerBed",
+      "anchored": true,
+      "transform": [
+        -13704.7763671875,
+        6.891005516052246,
+        1693.073486328125,
+        0.9702957272529602,
+        0,
+        0.24192190170288086,
+        0,
+        1,
+        0,
+        -0.24192190170288086,
+        0,
+        0.9702957272529602
+      ],
+      "size": [
+        5.8623151779174805,
+        2.212193727493286,
+        4.295940399169922
+      ]
+    },
+    {
+      "key": "ShadeSail",
+      "mesh": "rbxassetid://107737350855463",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.03 | Demonstration court.ShadeSail",
+      "anchored": true,
+      "transform": [
+        -13777.998046875,
+        18.529998779296875,
+        1816,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        52.52568817138672,
+        19.80000114440918,
+        36.12757873535156
+      ]
+    },
+    {
+      "key": "FeedWheel",
+      "mesh": "rbxassetid://111968082584676",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.05 | Goat walk and Farm Experience gateway.FeedWheel",
+      "anchored": true,
+      "transform": [
+        -13768.24609375,
+        10.47249984741211,
+        1673.54345703125,
+        -0.1736481934785843,
+        0,
+        0.9848077297210693,
+        0,
+        1,
+        0,
+        -0.9848077297210693,
+        0,
+        -0.1736481934785843
+      ],
+      "size": [
+        6.400000095367432,
+        9.614999771118164,
+        1.1399999856948853
+      ]
+    },
+    {
+      "key": "SailclothPeaks",
+      "mesh": "rbxassetid://128545516379609",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.07 | Picnic marquee.SailclothPeaks",
+      "anchored": true,
+      "transform": [
+        -13695,
+        23.677541732788086,
+        1743,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        60.689998626708984,
+        16.80978775024414,
+        70.69000244140625
+      ]
+    },
+    {
+      "key": "StoneBorder",
+      "mesh": "rbxassetid://128987405735167",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.10 | Cherry Hill Road flower island.StoneBorder",
+      "anchored": true,
+      "transform": [
+        -13833.3779296875,
+        8.029375076293945,
+        1575.374755859375,
+        0.9961947202682495,
+        0,
+        -0.08715573698282242,
+        0,
+        1,
+        0,
+        0.08715573698282242,
+        0,
+        0.9961947202682495
+      ],
+      "size": [
+        35.7599983215332,
+        4.090000152587891,
+        13.920000076293945
+      ]
+    },
+    {
+      "key": "WagonCanvas",
+      "mesh": "rbxassetid://129520651303192",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.08 | Fixin's wagon and emigrant wagon.WagonCanvas",
+      "anchored": true,
+      "transform": [
+        -13753.9462890625,
+        15.583963394165039,
+        1682.486328125,
+        -0.9945219159126282,
+        0.006397022400051355,
+        0.1043325662612915,
+        0,
+        0.9981256127357483,
+        -0.06119883805513382,
+        -0.10452849417924881,
+        -0.06086358428001404,
+        -0.9926577806472778
+      ],
+      "size": [
+        9.278511047363281,
+        5.718869209289551,
+        19.520000457763672
+      ]
+    },
+    {
+      "key": "WagonCanvas",
+      "mesh": "rbxassetid://129520651303192",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.08 | Fixin's wagon and emigrant wagon.WagonCanvas",
+      "anchored": true,
+      "transform": [
+        -13645,
+        13.833965301513672,
+        1742,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        9.278511047363281,
+        5.718869209289551,
+        19.520000457763672
+      ]
+    },
+    {
+      "key": "FixinCover",
+      "mesh": "rbxassetid://131684513874067",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.08 | Fixin's wagon and emigrant wagon.FixinCover",
+      "anchored": true,
+      "transform": [
+        -13645,
+        12.789531707763672,
+        1742,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        9.180000305175781,
+        7.289999961853027,
+        16.899999618530273
+      ]
+    },
+    {
+      "key": "MarqueeRig",
+      "mesh": "rbxassetid://133188390374285",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.07 | Picnic marquee.MarqueeRig",
+      "anchored": true,
+      "transform": [
+        -13695,
+        18.34749984741211,
+        1743,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        68.19200134277344,
+        28.51500129699707,
+        78.16627502441406
+      ]
+    },
+    {
+      "key": "WalkWire",
+      "mesh": "rbxassetid://135270416776100",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.05 | Goat walk and Farm Experience gateway.WalkWire",
+      "anchored": true,
+      "transform": [
+        -13754.591796875,
+        16.05500030517578,
+        1650,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        37.970001220703125,
+        18.470001220703125,
+        53.15399932861328
+      ]
+    },
+    {
+      "key": "CornCrib",
+      "mesh": "rbxassetid://139250196136941",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.06 | Stockyard and corn crib.CornCrib",
+      "anchored": true,
+      "transform": [
+        -13810,
+        13.389572143554688,
+        1678,
+        -4.371138828673793e-08,
+        0,
+        1,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        -4.371138828673793e-08
+      ],
+      "size": [
+        14.1899995803833,
+        13.860856056213379,
+        17.899999618530273
+      ]
+    },
+    {
+      "key": "CrestLetters",
+      "mesh": "rbxassetid://78268851028272",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.10 | Cherry Hill Road flower island.CrestLetters",
+      "anchored": true,
+      "transform": [
+        -13833.427734375,
+        15.997247695922852,
+        1575.930419921875,
+        0.9961947202682495,
+        0,
+        -0.08715573698282242,
+        0,
+        1,
+        0,
+        0.08715573698282242,
+        0,
+        0.9961947202682495
+      ],
+      "size": [
+        15.3100004196167,
+        8.334253311157227,
+        0.46559998393058777
+      ]
+    },
+    {
+      "key": "CrestLetters",
+      "mesh": "rbxassetid://78268851028272",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.10 | Cherry Hill Road flower island.CrestLetters",
+      "anchored": true,
+      "transform": [
+        -13833.3291015625,
+        15.997247695922852,
+        1574.8187255859375,
+        -0.9961947202682495,
+        0,
+        0.08715564012527466,
+        0,
+        1,
+        0,
+        -0.08715564012527466,
+        0,
+        -0.9961947202682495
+      ],
+      "size": [
+        15.3100004196167,
+        8.334253311157227,
+        0.46559998393058777
+      ]
+    },
+    {
+      "key": "PioneerWheels",
+      "mesh": "rbxassetid://82482400530059",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.08 | Fixin's wagon and emigrant wagon.PioneerWheels",
+      "anchored": true,
+      "transform": [
+        -13753.529296875,
+        10.127755165100098,
+        1678.5250244140625,
+        -0.9945219159126282,
+        0.006397022400051355,
+        0.1043325662612915,
+        0,
+        0.9981256127357483,
+        -0.06119883805513382,
+        -0.10452849417924881,
+        -0.06086358428001404,
+        -0.9926577806472778
+      ],
+      "size": [
+        10.739999771118164,
+        6.505568027496338,
+        25.1200008392334
+      ]
+    },
+    {
+      "key": "PioneerWheels",
+      "mesh": "rbxassetid://82482400530059",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.08 | Fixin's wagon and emigrant wagon.PioneerWheels",
+      "anchored": true,
+      "transform": [
+        -13645,
+        8.631747245788574,
+        1746.31005859375,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        10.739999771118164,
+        6.505568027496338,
+        25.1200008392334
+      ]
+    },
+    {
+      "key": "TimberBleachers",
+      "mesh": "rbxassetid://83178557256121",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.03 | Demonstration court.TimberBleachers",
+      "anchored": true,
+      "transform": [
+        -13778,
+        12.315000534057617,
+        1816.290283203125,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        47.15999984741211,
+        6.5,
+        26.64954948425293
+      ]
+    },
+    {
+      "key": "CoopAndLeanTo",
+      "mesh": "rbxassetid://86696318401779",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.01 | Discovery Barn.CoopAndLeanTo",
+      "anchored": true,
+      "transform": [
+        -13802.822265625,
+        14.733987808227539,
+        1741.9324951171875,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        11.44404411315918,
+        13.127974510192871,
+        48.13500213623047
+      ]
+    },
+    {
+      "key": "PicnicGingham",
+      "mesh": "rbxassetid://88288852100147",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.07 | Picnic marquee.PicnicGingham",
+      "anchored": true,
+      "transform": [
+        -13721,
+        7.270773410797119,
+        1716.4599609375,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        6.578000068664551,
+        4.078653812408447,
+        11.177999496459961
+      ]
+    },
+    {
+      "key": "PicnicGingham",
+      "mesh": "rbxassetid://88288852100147",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.07 | Picnic marquee.PicnicGingham",
+      "anchored": true,
+      "transform": [
+        -13721,
+        7.270773410797119,
+        1729.72998046875,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        6.578000068664551,
+        4.078653812408447,
+        11.177999496459961
+      ]
+    },
+    {
+      "key": "PicnicGingham",
+      "mesh": "rbxassetid://88288852100147",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.07 | Picnic marquee.PicnicGingham",
+      "anchored": true,
+      "transform": [
+        -13721,
+        7.270773410797119,
+        1743,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        6.578000068664551,
+        4.078653812408447,
+        11.177999496459961
+      ]
+    },
+    {
+      "key": "PicnicGingham",
+      "mesh": "rbxassetid://88288852100147",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.07 | Picnic marquee.PicnicGingham",
+      "anchored": true,
+      "transform": [
+        -13721,
+        7.270773410797119,
+        1756.27001953125,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        6.578000068664551,
+        4.078653812408447,
+        11.177999496459961
+      ]
+    },
+    {
+      "key": "PicnicGingham",
+      "mesh": "rbxassetid://88288852100147",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.07 | Picnic marquee.PicnicGingham",
+      "anchored": true,
+      "transform": [
+        -13721,
+        7.270773410797119,
+        1769.5400390625,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        6.578000068664551,
+        4.078653812408447,
+        11.177999496459961
+      ]
+    },
+    {
+      "key": "PicnicGingham",
+      "mesh": "rbxassetid://88288852100147",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.07 | Picnic marquee.PicnicGingham",
+      "anchored": true,
+      "transform": [
+        -13710,
+        7.270773410797119,
+        1716.4599609375,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        6.578000068664551,
+        4.078653812408447,
+        11.177999496459961
+      ]
+    },
+    {
+      "key": "PicnicGingham",
+      "mesh": "rbxassetid://88288852100147",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.07 | Picnic marquee.PicnicGingham",
+      "anchored": true,
+      "transform": [
+        -13710,
+        7.270773410797119,
+        1729.72998046875,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        6.578000068664551,
+        4.078653812408447,
+        11.177999496459961
+      ]
+    },
+    {
+      "key": "PicnicGingham",
+      "mesh": "rbxassetid://88288852100147",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.07 | Picnic marquee.PicnicGingham",
+      "anchored": true,
+      "transform": [
+        -13710,
+        7.270773410797119,
+        1743,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        6.578000068664551,
+        4.078653812408447,
+        11.177999496459961
+      ]
+    },
+    {
+      "key": "PicnicGingham",
+      "mesh": "rbxassetid://88288852100147",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.07 | Picnic marquee.PicnicGingham",
+      "anchored": true,
+      "transform": [
+        -13710,
+        7.270773410797119,
+        1756.27001953125,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        6.578000068664551,
+        4.078653812408447,
+        11.177999496459961
+      ]
+    },
+    {
+      "key": "PicnicGingham",
+      "mesh": "rbxassetid://88288852100147",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.07 | Picnic marquee.PicnicGingham",
+      "anchored": true,
+      "transform": [
+        -13710,
+        7.270773410797119,
+        1769.5400390625,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        6.578000068664551,
+        4.078653812408447,
+        11.177999496459961
+      ]
+    },
+    {
+      "key": "PicnicGingham",
+      "mesh": "rbxassetid://88288852100147",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.07 | Picnic marquee.PicnicGingham",
+      "anchored": true,
+      "transform": [
+        -13680,
+        7.270773410797119,
+        1716.4599609375,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        6.578000068664551,
+        4.078653812408447,
+        11.177999496459961
+      ]
+    },
+    {
+      "key": "PicnicGingham",
+      "mesh": "rbxassetid://88288852100147",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.07 | Picnic marquee.PicnicGingham",
+      "anchored": true,
+      "transform": [
+        -13680,
+        7.270773410797119,
+        1729.72998046875,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        6.578000068664551,
+        4.078653812408447,
+        11.177999496459961
+      ]
+    },
+    {
+      "key": "PicnicGingham",
+      "mesh": "rbxassetid://88288852100147",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.07 | Picnic marquee.PicnicGingham",
+      "anchored": true,
+      "transform": [
+        -13680,
+        7.270773410797119,
+        1743,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        6.578000068664551,
+        4.078653812408447,
+        11.177999496459961
+      ]
+    },
+    {
+      "key": "PicnicGingham",
+      "mesh": "rbxassetid://88288852100147",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.07 | Picnic marquee.PicnicGingham",
+      "anchored": true,
+      "transform": [
+        -13680,
+        7.270773410797119,
+        1756.27001953125,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        6.578000068664551,
+        4.078653812408447,
+        11.177999496459961
+      ]
+    },
+    {
+      "key": "PicnicGingham",
+      "mesh": "rbxassetid://88288852100147",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.07 | Picnic marquee.PicnicGingham",
+      "anchored": true,
+      "transform": [
+        -13680,
+        7.270773410797119,
+        1769.5400390625,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        6.578000068664551,
+        4.078653812408447,
+        11.177999496459961
+      ]
+    },
+    {
+      "key": "PicnicGingham",
+      "mesh": "rbxassetid://88288852100147",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.07 | Picnic marquee.PicnicGingham",
+      "anchored": true,
+      "transform": [
+        -13669,
+        7.270773410797119,
+        1716.4599609375,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        6.578000068664551,
+        4.078653812408447,
+        11.177999496459961
+      ]
+    },
+    {
+      "key": "PicnicGingham",
+      "mesh": "rbxassetid://88288852100147",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.07 | Picnic marquee.PicnicGingham",
+      "anchored": true,
+      "transform": [
+        -13669,
+        7.270773410797119,
+        1729.72998046875,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        6.578000068664551,
+        4.078653812408447,
+        11.177999496459961
+      ]
+    },
+    {
+      "key": "PicnicGingham",
+      "mesh": "rbxassetid://88288852100147",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.07 | Picnic marquee.PicnicGingham",
+      "anchored": true,
+      "transform": [
+        -13669,
+        7.270773410797119,
+        1743,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        6.578000068664551,
+        4.078653812408447,
+        11.177999496459961
+      ]
+    },
+    {
+      "key": "PicnicGingham",
+      "mesh": "rbxassetid://88288852100147",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.07 | Picnic marquee.PicnicGingham",
+      "anchored": true,
+      "transform": [
+        -13669,
+        7.270773410797119,
+        1756.27001953125,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        6.578000068664551,
+        4.078653812408447,
+        11.177999496459961
+      ]
+    },
+    {
+      "key": "PicnicGingham",
+      "mesh": "rbxassetid://88288852100147",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.07 | Picnic marquee.PicnicGingham",
+      "anchored": true,
+      "transform": [
+        -13669,
+        7.270773410797119,
+        1769.5400390625,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        6.578000068664551,
+        4.078653812408447,
+        11.177999496459961
+      ]
+    },
+    {
+      "key": "GoatTrestle",
+      "mesh": "rbxassetid://90306436884208",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.05 | Goat walk and Farm Experience gateway.GoatTrestle",
+      "anchored": true,
+      "transform": [
+        -13754.55859375,
+        12.871541023254395,
+        1650,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        37.8818359375,
+        15.326358795166016,
+        53
+      ]
+    },
+    {
+      "key": "TwinCupolas",
+      "mesh": "rbxassetid://91507949078659",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.01 | Discovery Barn.TwinCupolas",
+      "anchored": true,
+      "transform": [
+        -13775,
+        27.364999771118164,
+        1742,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        47.408714294433594,
+        37.810001373291016,
+        87.72000122070312
+      ]
+    },
+    {
+      "key": "Hatchery",
+      "mesh": "rbxassetid://91777945898971",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.01 | Discovery Barn.Hatchery",
+      "anchored": true,
+      "transform": [
+        -13775,
+        15.272500038146973,
+        1742,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        42.45000076293945,
+        13.895000457763672,
+        76.80000305175781
+      ]
+    },
+    {
+      "key": "StockShed",
+      "mesh": "rbxassetid://92524179489975",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.04 | Pony pasture.StockShed",
+      "anchored": true,
+      "transform": [
+        -13806,
+        17.498950958251953,
+        1854,
+        -4.371138828673793e-08,
+        0,
+        1,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        -4.371138828673793e-08
+      ],
+      "size": [
+        13.573599815368652,
+        13.893200874328613,
+        16.78839874267578
+      ]
+    },
+    {
+      "key": "StockShed",
+      "mesh": "rbxassetid://92524179489975",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.04 | Pony pasture.StockShed",
+      "anchored": true,
+      "transform": [
+        -13797.599609375,
+        18.325700759887695,
+        1874.1099853515625,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        14.4399995803833,
+        14.780000686645508,
+        17.85999870300293
+      ]
+    },
+    {
+      "key": "StockShed",
+      "mesh": "rbxassetid://92524179489975",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.06 | Stockyard and corn crib.StockShed",
+      "anchored": true,
+      "transform": [
+        -13766,
+        11.800800323486328,
+        1618,
+        0.9975640773773193,
+        0,
+        0.06975647062063217,
+        0,
+        1,
+        0,
+        -0.06975647062063217,
+        0,
+        0.9975640773773193
+      ],
+      "size": [
+        10.97439956665039,
+        11.232800483703613,
+        13.573598861694336
+      ]
+    },
+    {
+      "key": "StockShed",
+      "mesh": "rbxassetid://92524179489975",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.06 | Stockyard and corn crib.StockShed",
+      "anchored": true,
+      "transform": [
+        -13745,
+        11.800800323486328,
+        1618,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": [
+        10.97439956665039,
+        11.232800483703613,
+        13.573598861694336
+      ]
+    },
+    {
+      "key": "ExperienceLetters",
+      "mesh": "rbxassetid://97856375261984",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.05 | Goat walk and Farm Experience gateway.Experience relief",
+      "anchored": true,
+      "transform": [
+        -13770.1435546875,
+        17.895000457763672,
+        1661.5216064453125,
+        1.3113415775478643e-07,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1.3113415775478643e-07
+      ],
+      "size": [
+        12.236700057983398,
+        3.2404799461364746,
+        0.11580000817775726
+      ]
+    },
+    {
+      "key": "ExperienceLetters",
+      "mesh": "rbxassetid://97856375261984",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.05 | Goat walk and Farm Experience gateway.Experience relief",
+      "anchored": true,
+      "transform": [
+        -13769.8564453125,
+        17.895000457763672,
+        1661.4783935546875,
+        -4.371138828673793e-08,
+        0,
+        1,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        -4.371138828673793e-08
+      ],
+      "size": [
+        12.236700057983398,
+        3.2404799461364746,
+        0.11580000817775726
+      ]
+    },
+    {
+      "key": "ExperienceLetters",
+      "mesh": "rbxassetid://97856375261984",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.05 | Goat walk and Farm Experience gateway.Experience relief",
+      "anchored": true,
+      "transform": [
+        -13736.041015625,
+        21.19038963317871,
+        1802.861328125,
+        -0.9902680516242981,
+        0,
+        -0.13917319476604462,
+        0,
+        1,
+        0,
+        0.13917319476604462,
+        0,
+        -0.9902680516242981
+      ],
+      "size": [
+        12.236700057983398,
+        3.2404799461364746,
+        0.11580000817775726
+      ]
+    },
+    {
+      "key": "ExperienceLetters",
+      "mesh": "rbxassetid://97856375261984",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.05 | Goat walk and Farm Experience gateway.Experience relief",
+      "anchored": true,
+      "transform": [
+        -13735.958984375,
+        21.19038963317871,
+        1803.138671875,
+        0.9902680516242981,
+        0,
+        0.13917310535907745,
+        0,
+        1,
+        0,
+        -0.13917310535907745,
+        0,
+        0.9902680516242981
+      ],
+      "size": [
+        12.236700057983398,
+        3.2404799461364746,
+        0.11580000817775726
+      ]
+    },
+    {
+      "key": "WashStation",
+      "mesh": "rbxassetid://98154033575618",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.09 | Wash station and entrance.WashStation",
+      "anchored": true,
+      "transform": [
+        -13694,
+        8.946381568908691,
+        1698.5,
+        -4.371138828673793e-08,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        -4.371138828673793e-08
+      ],
+      "size": [
+        15.739999771118164,
+        7.070000171661377,
+        2.9800000190734863
+      ]
+    },
+    {
+      "key": "AnimalLodge",
+      "mesh": "rbxassetid://98623396762220",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.06 | Stockyard and corn crib.AnimalLodge",
+      "anchored": true,
+      "transform": [
+        -13809.5,
+        13.325000762939453,
+        1627.25,
+        -4.371138828673793e-08,
+        0,
+        1,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        -4.371138828673793e-08
+      ],
+      "size": [
+        15.633476257324219,
+        14.449999809265137,
+        15.600000381469727
+      ]
+    },
+    {
+      "key": "AnimalLodge",
+      "mesh": "rbxassetid://98623396762220",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.06 | Stockyard and corn crib.AnimalLodge",
+      "anchored": true,
+      "transform": [
+        -13809.5,
+        13.325000762939453,
+        1643.5,
+        -4.371138828673793e-08,
+        0,
+        1,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        -4.371138828673793e-08
+      ],
+      "size": [
+        15.633476257324219,
+        14.449999809265137,
+        15.600000381469727
+      ]
+    },
+    {
+      "key": "AnimalLodge",
+      "mesh": "rbxassetid://98623396762220",
+      "path": "Workspace.Scenery.Cherry Crest | Farm Experience Center.06 | Stockyard and corn crib.AnimalLodge",
+      "anchored": true,
+      "transform": [
+        -13809.5,
+        13.325000762939453,
+        1659.75,
+        -4.371138828673793e-08,
+        0,
+        1,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        -4.371138828673793e-08
+      ],
+      "size": [
+        15.633476257324219,
+        14.449999809265137,
+        15.600000381469727
+      ]
+    }
+  ]
+}

@@ -11,6 +11,7 @@ Private development project for the Strasburg Rail Road Roblox experience. The r
 | Driving and rolling stock | [Runtime code](src/) · [Cab scripts](src/stock/) · [Valve tooling](tools/valves/) |
 | 765 | [Cab, pilot and tender](previews/765-detail/README.md) · [Geometry](tools/mesh/Graphite765.luau) · [Studio installer](tools/studio/Graphite765.luau) |
 | Models and materials | [Conversion guide](tools/mesh/README.md) · [Mesh catalog](performance/mesh/assets.csv) · [Original models](archive/studio/6105/README.md) |
+| Museum and scenery | [Exhibits, farms and field sources](assets/README.md) · [Cherry Crest gallery](previews/cherry-crest/west/index.html) · [Studio tools](tools/studio/scenery/README.md) |
 | Sound | [No. 90](audio/90/) · [Narration](audio/Strasburg%20Narration/) |
 | Verification | [Engineer tests](benchmarks/engineer/README.md) · [Mesh checks](benchmarks/mesh/README.md) · [Performance](performance/RESULTS.md) |
 | Releases | [Announcement](COMMUNITY-ANNOUNCEMENT.md) · [Update log](COMMUNITY-UPDATE-LOG.md) · [Preview packages](previews/) |

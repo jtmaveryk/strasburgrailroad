@@ -1,0 +1,26 @@
+{
+  "Leacock Wheat": {
+    "missingGround": 0,
+    "groundSamples": 8257,
+    "worst": "-18313.9609375, 2.1626577377319336, 1198.431640625",
+    "clipped": 0,
+    "open": 0,
+    "maxGap": -2.118973731994629,
+    "upperSamples": 2741,
+    "edges": 224,
+    "sides": 455,
+    "minHeight": 1.867300033569336
+  },
+  "Leacock Corn": {
+    "missingGround": 0,
+    "groundSamples": 8049,
+    "worst": "-17764.84375, -0.03625673055648804, 1009.8666381835938",
+    "clipped": 0,
+    "open": 0,
+    "maxGap": -2.229646623134613,
+    "upperSamples": 2468,
+    "edges": 211,
+    "sides": 430,
+    "minHeight": 2.9074511528015137
+  }
+}

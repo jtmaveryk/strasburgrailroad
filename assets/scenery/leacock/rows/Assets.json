@@ -1,0 +1,325 @@
+{
+  "group": 445190,
+  "place": 5690559708,
+  "source": "Leacock Rows.blend",
+  "meshes": {
+    "RearCornStalks": {
+      "path": "Workspace.West Crossing Fields.Leacock Corner.Leacock Corn.Stalks",
+      "source": "Terrain",
+      "tint": "9caba3",
+      "rim": 335,
+      "crop": "Corn",
+      "uvs": 42888,
+      "xyz": [
+        -17828.842254638672,
+        1.7965984344482422,
+        1272.2257080078125
+      ],
+      "base": "ffffff",
+      "n": 24208,
+      "coverage": 47953,
+      "maps": {
+        "ColorMap": "rbxassetid://114883387400191",
+        "NormalMap": "rbxassetid://77229716581340",
+        "RoughnessMap": "rbxassetid://99919022894981",
+        "MetalnessMap": ""
+      },
+      "clearance": 7.138653755187988,
+      "id": "81250780494774",
+      "t": 14444,
+      "alpha": "Transparency",
+      "placedSize": [
+        1818.8334350585938,
+        50.98778533935547,
+        620.9447631835938
+      ],
+      "world": [
+        -17828.841796875,
+        1.7965984344482422,
+        1272.2257080078125,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "idx": 2,
+      "part": "Stalks",
+      "area": 766583.2953354269,
+      "size": [
+        227.35417938232422,
+        50.98778533935547,
+        77.61809539794922
+      ]
+    },
+    "TrackCornCanopy": {
+      "path": "Workspace.West Crossing Fields.Black Horse Corn.Canopy",
+      "source": "Terrain",
+      "tint": "9caba3",
+      "rim": 300,
+      "crop": "Corn",
+      "uvs": 3987,
+      "xyz": [
+        -17634.8203125,
+        9.771512031555176,
+        2278.2188720703125
+      ],
+      "base": "34411e",
+      "n": 2487,
+      "coverage": 28003,
+      "maps": {
+        "ColorMap": "rbxassetid://130665558634036",
+        "NormalMap": "rbxassetid://78388405085731",
+        "RoughnessMap": "rbxassetid://71176112376846",
+        "MetalnessMap": ""
+      },
+      "clearance": 6.3139190673828125,
+      "id": "106242633204561",
+      "t": 4672,
+      "alpha": "Overlay",
+      "placedSize": [
+        1583.35546875,
+        66.24227714538574,
+        532.668701171875
+      ],
+      "world": [
+        -17634.8203125,
+        9.771512031555176,
+        2278.21875,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "idx": 3,
+      "part": "Canopy",
+      "area": 447920.1459133625,
+      "size": [
+        197.91943359375,
+        66.24227714538574,
+        66.58358764648438
+      ]
+    },
+    "TrackCornStalks": {
+      "path": "Workspace.West Crossing Fields.Black Horse Corn.Stalks",
+      "source": "Terrain",
+      "tint": "9caba3",
+      "rim": 300,
+      "crop": "Corn",
+      "uvs": 38278,
+      "xyz": [
+        -17635.033905029297,
+        11.302806854248047,
+        2277.795700073242
+      ],
+      "base": "ffffff",
+      "n": 21460,
+      "coverage": 28003,
+      "maps": {
+        "ColorMap": "rbxassetid://114883387400191",
+        "NormalMap": "rbxassetid://77229716581340",
+        "RoughnessMap": "rbxassetid://99919022894981",
+        "MetalnessMap": ""
+      },
+      "clearance": 6.3139190673828125,
+      "id": "92850962765434",
+      "t": 12820,
+      "alpha": "Transparency",
+      "placedSize": [
+        1591.5360717773438,
+        68.00486755371094,
+        541.6289978027344
+      ],
+      "world": [
+        -17635.033203125,
+        11.302806854248047,
+        2277.795654296875,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "idx": 3,
+      "part": "Stalks",
+      "area": 447920.1459133625,
+      "size": [
+        198.94200897216797,
+        68.00486755371094,
+        67.7036247253418
+      ]
+    },
+    "RearCornCanopy": {
+      "path": "Workspace.West Crossing Fields.Leacock Corner.Leacock Corn.Canopy",
+      "source": "Terrain",
+      "tint": "9caba3",
+      "rim": 335,
+      "crop": "Corn",
+      "uvs": 5469,
+      "xyz": [
+        -17828.892578125,
+        -0.20441341400146484,
+        1271.9781494140625
+      ],
+      "base": "34411e",
+      "n": 3794,
+      "coverage": 47953,
+      "maps": {
+        "ColorMap": "rbxassetid://130665558634036",
+        "NormalMap": "rbxassetid://78388405085731",
+        "RoughnessMap": "rbxassetid://71176112376846",
+        "MetalnessMap": ""
+      },
+      "clearance": 7.138653755187988,
+      "id": "74082804565055",
+      "t": 7251,
+      "alpha": "Overlay",
+      "placedSize": [
+        1811.203125,
+        48.2857608795166,
+        613.532470703125
+      ],
+      "world": [
+        -17828.892578125,
+        -0.20441341400146484,
+        1271.9781494140625,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "idx": 2,
+      "part": "Canopy",
+      "area": 766583.2953354269,
+      "size": [
+        226.400390625,
+        48.2857608795166,
+        76.69155883789062
+      ]
+    },
+    "RoadWheatCanopy": {
+      "path": "Workspace.West Crossing Fields.Leacock Corner.Leacock Wheat.Canopy",
+      "source": "Terrain",
+      "tint": "bebebe",
+      "rim": 329,
+      "crop": "Wheat",
+      "uvs": 5023,
+      "xyz": [
+        -17771.4111328125,
+        -2.0920333862304688,
+        1725.64013671875
+      ],
+      "base": "70512a",
+      "n": 3378,
+      "coverage": 47901,
+      "maps": {
+        "ColorMap": "rbxassetid://106703528207303",
+        "NormalMap": "rbxassetid://87612261665881",
+        "RoughnessMap": "rbxassetid://104684999358334",
+        "MetalnessMap": ""
+      },
+      "clearance": 4.249712944030762,
+      "id": "132622281643862",
+      "t": 6425,
+      "alpha": "Overlay",
+      "placedSize": [
+        1783.583984375,
+        44.55165481567383,
+        576.14599609375
+      ],
+      "world": [
+        -17771.41015625,
+        -2.0920333862304688,
+        1725.64013671875,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "idx": 1,
+      "part": "Canopy",
+      "area": 766426.1392058134,
+      "size": [
+        222.947998046875,
+        44.55165481567383,
+        72.01824951171875
+      ]
+    },
+    "RoadWheatStalks": {
+      "path": "Workspace.West Crossing Fields.Leacock Corner.Leacock Wheat.Stalks",
+      "source": "Terrain",
+      "tint": "bebebe",
+      "rim": 329,
+      "crop": "Wheat",
+      "uvs": 12276,
+      "xyz": [
+        -17771.217071533203,
+        -0.7509260177612305,
+        1725.963638305664
+      ],
+      "base": "ffffff",
+      "n": 6216,
+      "coverage": 47901,
+      "maps": {
+        "ColorMap": "rbxassetid://112418983226319",
+        "NormalMap": "rbxassetid://140321795286765",
+        "RoughnessMap": "rbxassetid://85215023461290",
+        "MetalnessMap": ""
+      },
+      "clearance": 4.249712944030762,
+      "id": "110276432250788",
+      "t": 4092,
+      "alpha": "Transparency",
+      "placedSize": [
+        1787.0901489257812,
+        45.2138729095459,
+        579.4314880371094
+      ],
+      "world": [
+        -17771.216796875,
+        -0.7509260177612305,
+        1725.963623046875,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "idx": 1,
+      "part": "Stalks",
+      "area": 766426.1392058134,
+      "size": [
+        223.38626861572266,
+        45.2138729095459,
+        72.42893600463867
+      ]
+    }
+  }
+}
